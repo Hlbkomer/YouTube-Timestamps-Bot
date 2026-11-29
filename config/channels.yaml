@@ -32,3 +32,17 @@ channels:
     min_duration_minutes: 15
     languages:
       - en
+
+  - name: Nux Taku
+    channel_id: UCBBU7zUOhR_qShfMV26UUCA
+    enabled: true
+    min_duration_minutes: 15
+    languages:
+      - en
+
+  - name: Nuxanor
+    channel_id: UCNgWKYz-_O0ji11BG9crjLA
+    enabled: true
+    min_duration_minutes: 15
+    languages:
+      - en
