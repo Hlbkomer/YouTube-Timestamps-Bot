@@ -96,6 +96,7 @@ class ChapterPipeline:
             self._generator = GeminiChapterGenerator(
                 api_key=self.settings.gemini_api_key,
                 model=self.settings.gemini_model,
+                enable_search=self.settings.gemini_enable_search,
             )
         return self._generator
 

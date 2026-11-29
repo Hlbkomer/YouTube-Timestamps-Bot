@@ -51,7 +51,8 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run != '' && inputs.dry_run != 'default' && inputs.dry_run || vars.DRY_RUN || 'true' }}
           MAX_COMMENTS_PER_DAY: ${{ vars.MAX_COMMENTS_PER_DAY || '5' }}
           MAX_COMMENTS_PER_RUN: ${{ vars.MAX_COMMENTS_PER_RUN || '2' }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_ENABLE_SEARCH: ${{ vars.GEMINI_ENABLE_SEARCH || 'true' }}
           MIN_DURATION_MINUTES: ${{ vars.MIN_DURATION_MINUTES || '15' }}
           MAX_VIDEO_AGE_HOURS: ${{ vars.MAX_VIDEO_AGE_HOURS || '24' }}
           MAX_TRANSCRIPT_WAIT_HOURS: ${{ vars.MAX_TRANSCRIPT_WAIT_HOURS || '6' }}

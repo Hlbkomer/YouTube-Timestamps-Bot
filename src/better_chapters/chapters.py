@@ -20,14 +20,17 @@ _LEADING_NOISE_RE = re.compile(
 _MARKDOWN_RE = re.compile(r"[*_`]+")
 
 SYSTEM_INSTRUCTION = """\
-You create accurate, concise, high-signal YouTube video chapters from timestamped transcripts.
+You write standout, comprehensive YouTube chapter timestamps from raw video transcripts—the kind viewers immediately upvote to the top of the comments.
 
 Rules:
-1. Identify the main topic transitions in chronological order.
+1. Cover EVERY real topic shift, fight, story, segment, argument, or standout moment across the ENTIRE video in chronological order. Never skip sections or merge distinct topics just to keep the list short.
 2. Always start the first chapter at 0 seconds (0:00).
 3. Ground every timestamp strictly in the transcript timestamps provided—never invent times past the end of the transcript.
-4. Keep chapter titles natural, specific, and concise (3 to 8 words, plain text, no emojis, no markdown, no clickbait, no leading numbers or timestamps).
-5. Capture genuine topic shifts rather than minor digressions; avoid overlapping or back-to-back timestamps.
+4. Make every chapter title specific, vivid, and worth clicking (plain text, no emojis, no markdown, no leading numbers or timestamps).
+   - Name the actual person, matchup, game, feature, hot take, or specific moment being discussed.
+   - NEVER use generic filler titles like "Introduction", "Initial Impressions", "Gameplay Review", "Discussion", "Wrap Up", or "Final Thoughts".
+   - Match the vibe of the channel (punchy/conversational for commentary & streamers; crisp/informative for interviews, fight breakdowns, & podcasts).
+5. Auto-captions frequently mangle proper nouns (fighters, guests, streamers, games, recent events). Actively use the video title, description, and Google Search (when available) to verify and fix misspelled names.
 6. Match the language of the video/transcript.
 """
 
@@ -48,9 +51,9 @@ def format_timestamp(seconds: int) -> str:
 
 def format_transcript_for_llm(
     segments: list[TranscriptSegment],
-    block_seconds: float = 20.0,
+    block_seconds: float = 10.0,
 ) -> str:
-    """Group short caption cues into ~20-second timestamped blocks for cleaner LLM prompting."""
+    """Group short caption cues into ~10-second timestamped blocks for precise chapter timing."""
     if not segments:
         return ""
 
@@ -78,17 +81,6 @@ def format_transcript_for_llm(
     return "\n".join(lines)
 
 
-def recommend_chapter_range(duration_seconds: int) -> tuple[int, int, int]:
-    """Return (min_chapters, max_chapters, min_gap_seconds) scaled to video duration."""
-    if duration_seconds < 1800:  # < 30 min
-        return 5, 10, 45
-    if duration_seconds < 4500:  # 30–75 min
-        return 8, 15, 75
-    if duration_seconds < 9000:  # 75–150 min
-        return 12, 20, 105
-    return 15, 26, 120  # 2.5h+ marathon podcasts
-
-
 def clean_chapter_title(raw_title: str) -> str:
     """Strip markdown, leading bullets/timestamps, and normalize whitespace."""
     title = _MARKDOWN_RE.sub("", raw_title).strip()
@@ -105,15 +97,16 @@ def validate_and_clean_chapters(
     *,
     duration_seconds: int,
     max_transcript_seconds: float | None = None,
-    min_gap_seconds: int | None = None,
+    min_gap_seconds: int = 10,
 ) -> list[Chapter]:
-    """Deterministically verify, deduplicate, bound, and normalize generated chapters."""
+    """Deterministically verify, deduplicate, bound, and normalize generated chapters.
+
+    Enforces only YouTube's technical chapter requirements: 0:00 start, strictly ascending
+    timestamps within video bounds, and at least `min_gap_seconds` (default 10s) apart.
+    """
     effective_max = duration_seconds
     if effective_max <= 0 and max_transcript_seconds is not None:
         effective_max = int(max_transcript_seconds) + 10
-
-    if min_gap_seconds is None:
-        _, _, min_gap_seconds = recommend_chapter_range(effective_max or 3600)
 
     # 1. Clean titles & filter out-of-bounds timestamps
     upper_bound = max(effective_max - 5, 0) if effective_max > 10 else None
@@ -168,11 +161,17 @@ def format_chapters_comment(chapters: list[Chapter]) -> str:
 class GeminiChapterGenerator:
     """Generates and validates YouTube chapters via the official google-genai SDK."""
 
-    def __init__(self, api_key: str, model: str = "gemini-2.5-flash") -> None:
+    def __init__(
+        self,
+        api_key: str,
+        model: str = "gemini-3.8-flash",
+        enable_search: bool = True,
+    ) -> None:
         if not api_key:
             raise ValueError("GEMINI_API_KEY is required to generate chapters.")
         self.api_key = api_key
         self.model = model
+        self.enable_search = enable_search
 
     def generate(
         self,
@@ -188,13 +187,16 @@ class GeminiChapterGenerator:
 
         max_seg_end = max((s.start + s.duration for s in segments), default=0.0)
         effective_duration = video.duration_seconds or int(max_seg_end)
-        min_ch, max_ch, min_gap = recommend_chapter_range(effective_duration)
+
+        desc_snippet = " ".join(video.description.split())[:600]
+        desc_block = f"Description context: {desc_snippet}\n" if desc_snippet else ""
 
         prompt = (
             f"Video title: {video.title}\n"
             f"Channel: {video.channel_title}\n"
-            f"Total duration: {format_timestamp(effective_duration)} ({effective_duration} seconds)\n"
-            f"Target chapter count: {min_ch} to {max_ch} well-spaced chapters.\n\n"
+            f"{desc_block}"
+            f"Total duration: {format_timestamp(effective_duration)} ({effective_duration} seconds)\n\n"
+            f"Create complete, accurate chapters covering every topic/segment in this transcript:\n\n"
             f"Transcript:\n{transcript_text}"
         )
 
@@ -209,6 +211,7 @@ class GeminiChapterGenerator:
             api_key=self.api_key,
             http_options=types.HttpOptions(api_version="v1beta"),
         )
+        tools = [types.Tool(google_search=types.GoogleSearch())] if self.enable_search else None
         response = client.models.generate_content(
             model=self.model,
             contents=prompt,
@@ -217,8 +220,15 @@ class GeminiChapterGenerator:
                 response_mime_type="application/json",
                 response_schema=ChapterListResponse,
                 temperature=0.2,
+                tools=tools,
             ),
         )
+
+        if self.enable_search and response.candidates:
+            gm = getattr(response.candidates[0], "grounding_metadata", None)
+            queries = getattr(gm, "web_search_queries", None) if gm else None
+            if queries:
+                logger.info("Gemini search grounding queries: %s", queries)
 
         parsed: ChapterListResponse | None = getattr(response, "parsed", None)
         if parsed is None:
@@ -231,5 +241,4 @@ class GeminiChapterGenerator:
             parsed.chapters,
             duration_seconds=effective_duration,
             max_transcript_seconds=max_seg_end,
-            min_gap_seconds=min_gap,
         )
