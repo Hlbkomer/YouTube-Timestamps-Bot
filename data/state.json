@@ -1,9 +1,25 @@
 {
   "daily_counts": {
-    "2026-11-29": 4
+    "2026-11-29": 8
   },
   "version": 1,
   "videos": {
+    "-FdDPFt5VMM": {
+      "channel_id": "UCRIhV3w6H2i_NmnYrovWo5g",
+      "channel_name": "Životy slavných",
+      "comment_id": "UgxiZtMAHFiznU9CfGN4AaABAg",
+      "first_seen_at": "2026-11-29T19:26:11.924130Z",
+      "note": "Posted 13 chapters.",
+      "pending_publish": null,
+      "published_at": "2024-05-14T16:00:00Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "Jan Amos Komenský: Jeden z největších Čechů, který nikdy neztratil víru",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-11-29T19:26:11.924130Z",
+      "video_id": "-FdDPFt5VMM"
+    },
     "-V8jDI2-qgw": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -243,6 +259,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "5iM0qNBE27o"
+    },
+    "6STwEw8G6ng": {
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "comment_id": "Ugwe5ogjsL-sEBgVR4R4AaABAg",
+      "first_seen_at": "2026-11-29T19:23:52.515114Z",
+      "note": "Posted 15 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-11-22T23:39:53Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "We Are NOT Ready for What's Coming",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-11-29T19:23:52.515114Z",
+      "video_id": "6STwEw8G6ng"
     },
     "73J4tJhpYNM": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
@@ -868,6 +900,22 @@
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "Sk5KeNI99LI"
     },
+    "SvrLyMHYx18": {
+      "channel_id": "UCK983B5t96AwA4Ih69KmEiQ",
+      "channel_name": "Jiri BJP Prochazka",
+      "comment_id": "UgwTJZ6uo14xcpk4xi54AaABAg",
+      "first_seen_at": "2026-11-29T19:25:13.710073Z",
+      "note": "Posted 23 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-11-16T17:00:10Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "Jiří Procházka: Absolutně nová energie, která smetla ze stolu všechen smutek! // 24.9.2026 - Brno",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-11-29T19:25:13.710073Z",
+      "video_id": "SvrLyMHYx18"
+    },
     "TNRb0GJXmS8": {
       "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
       "channel_name": "Bigelow Podcast",
@@ -1139,6 +1187,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "ZHjNWVhHdJ8"
+    },
+    "ZP_AJspYnMQ": {
+      "channel_id": "UChsyBFKTWZ2Tn066JgdORuw",
+      "channel_name": "Dr. Q",
+      "comment_id": "UgyYUpnQm531jS_ARRB4AaABAg",
+      "first_seen_at": "2026-11-29T19:25:47.548842Z",
+      "note": "Posted 32 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-11-03T20:52:52Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "Birdie Jaworski: 30 Years of Remote Viewing, the Grays and Our Future",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-11-29T19:25:47.548842Z",
+      "video_id": "ZP_AJspYnMQ"
     },
     "_k9l-Qx3YvY": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
