@@ -67,3 +67,10 @@ channels:
     min_duration_minutes: 15
     languages:
       - en
+
+  - name: Michael Bisping Podcast
+    channel_id: UCMTmbsnNJ8zj7E0UZfsoS7A
+    enabled: true
+    min_duration_minutes: 15
+    languages:
+      - en
