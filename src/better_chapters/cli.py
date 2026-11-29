@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import logging
 import sys
+import time
 from pathlib import Path
 
 from better_chapters.config import Settings, append_channel_to_config
@@ -62,22 +63,36 @@ def _cmd_test_video(args: argparse.Namespace) -> int:
     _configure_logging(settings.log_level)
     pipeline = ChapterPipeline(settings)
     langs = [lang.strip() for lang in args.languages.split(",") if lang.strip()] if args.languages else None
-    video, comment_text, comment_id, shared_ok = pipeline.preview_single_video(
-        args.video,
-        languages=langs,
-        post=args.post,
-        publish_shared=args.publish_shared,
-    )
-    print(f"\n=== {video.title} ({video.video_id}) ===")
-    print(comment_text)
-    print("=" * 40)
-    if args.post and comment_id:
-        print(f"Posted comment ID: {comment_id}")
-    if shared_ok:
-        print(f"Published shared chapters to {settings.shared_chapters_repo} (chapters/{video.video_id}.json)")
-    if not args.post and not shared_ok:
-        print("(Dry-run preview only; pass --post and/or --publish-shared to publish)")
-    return 0
+    failed = 0
+    for idx, video_ref in enumerate(args.videos):
+        if idx > 0 and args.post and args.delay > 0:
+            time.sleep(args.delay)
+        try:
+            video, comment_text, comment_id, shared_ok = pipeline.preview_single_video(
+                video_ref,
+                languages=langs,
+                post=args.post,
+                publish_shared=args.publish_shared,
+            )
+        except Exception as exc:
+            logging.getLogger(__name__).exception("Failed processing %s", video_ref)
+            print(f"\n=== FAILED: {video_ref} ({type(exc).__name__}: {exc}) ===")
+            failed += 1
+            continue
+
+        print(f"\n=== {video.title} ({video.video_id}) ===")
+        print(comment_text)
+        print("=" * 40)
+        if args.post and comment_id:
+            print(f"Posted comment ID: {comment_id}")
+        if shared_ok:
+            print(
+                f"Published shared chapters to {settings.shared_chapters_repo} "
+                f"(chapters/{video.video_id}.json)"
+            )
+        if not args.post and not shared_ok:
+            print("(Dry-run preview only; pass --post and/or --publish-shared to publish)")
+    return 1 if failed == len(args.videos) else 0
 
 
 def _resolve_channel_id_and_title(settings: Settings, channel_ref: str) -> tuple[str, str]:
@@ -207,9 +222,9 @@ def build_parser() -> argparse.ArgumentParser:
 
     test_p = sub.add_parser(
         "test-video",
-        help="Generate chapters for a single YouTube video ID or URL.",
+        help="Generate chapters for one or more YouTube video IDs or URLs.",
     )
-    test_p.add_argument("video", help="YouTube video ID or full URL.")
+    test_p.add_argument("videos", nargs="+", help="One or more YouTube video IDs or URLs.")
     test_p.add_argument(
         "--languages",
         default="",
@@ -224,6 +239,12 @@ def build_parser() -> argparse.ArgumentParser:
         "--publish-shared",
         action="store_true",
         help="Publish the generated chapters JSON to YouTube-Shared-Chapters.",
+    )
+    test_p.add_argument(
+        "--delay",
+        type=float,
+        default=10.0,
+        help="Seconds to pause between multiple YouTube comments (default: 10).",
     )
     test_p.set_defaults(func=_cmd_test_video)
 

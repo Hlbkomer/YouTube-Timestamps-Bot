@@ -1,9 +1,14 @@
 # Posted Comments
 
-Total posted: **11**
+Total posted: **16**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
+| 2026-11-29 22:28 | PowerfulJRE | [Joe Rogan Experience #2588 - Deric Poston & Ehsan Ahmad](https://www.youtube.com/watch?v=cf1n4m2TajQ) | [View comment](https://www.youtube.com/watch?v=cf1n4m2TajQ&lc=UgyuVeW5aEcNSGiUu3V4AaABAg) | Posted 61 chapters. |
+| 2026-11-29 22:27 | Nuxanor | [🚨 HOLY SH*T... THE LEAKS TELL THE WHOLE STORY 🚨](https://www.youtube.com/watch?v=RSZ2Apn4kL0) | [View comment](https://www.youtube.com/watch?v=RSZ2Apn4kL0&lc=Ugz6vdMA8TX1JVRKwJp4AaABAg) | Posted 44 chapters. |
+| 2026-11-29 22:26 | Bigelow Podcast | [Does Consciousness Survive Death? Chris Carter on the Case for the Afterlife \| Bigelow Podcast Ep.12](https://www.youtube.com/watch?v=SDTn_cgUdZw) | [View comment](https://www.youtube.com/watch?v=SDTn_cgUdZw&lc=Ugw9hkzqpurs8zAjNnB4AaABAg) | Posted 35 chapters. |
+| 2026-11-29 22:25 | The Ariel Helwani Show | [What We're Thankful For in MMA/Boxing/Wrestling: Dana v Eddie, Inoue, Bret Hart \| The Uncrowned Beat](https://www.youtube.com/watch?v=cjQcWdEnx_U) | [View comment](https://www.youtube.com/watch?v=cjQcWdEnx_U&lc=UgyxlT8GL9OKY3-sVTF4AaABAg) | Posted 23 chapters. |
+| 2026-11-29 22:25 | MorePegasus | [Hasan’s Girlfriend Just Got Exposed Bad..](https://www.youtube.com/watch?v=u9CcMwmd_c4) | [View comment](https://www.youtube.com/watch?v=u9CcMwmd_c4&lc=Ugzcc1S1MXZov1fnJIF4AaABAg) | Posted 13 chapters. |
 | 2026-11-29 22:01 | SKizzle | [Gamers WON... GTA 6 FIRES Woke Devs & MASS Refunds‼️😭 - Asmongold, xQC on GTA 6 Gameplay PS5 & Xbox](https://www.youtube.com/watch?v=7TNSLVv9RkI) | [View comment](https://www.youtube.com/watch?v=7TNSLVv9RkI&lc=UgzVISY1CbaT4WKwKjJ4AaABAg) | Posted 17 chapters. |
 | 2026-11-29 21:57 | Lily Nova Starseed | [We Are Being Prepared! Ships Surround Earth \| Pleiadian Message](https://www.youtube.com/watch?v=MxpP4B5Olw8) | [View comment](https://www.youtube.com/watch?v=MxpP4B5Olw8&lc=Ugw0SIZDgRa-ZQ3v8r54AaABAg) | Posted 16 chapters. |
 | 2026-11-29 19:40 | The Woke Critic | [The Rings of Power Finale: An EPIC MASTERPIECE!](https://www.youtube.com/watch?v=TK225fTjM_c) | [View comment](https://www.youtube.com/watch?v=TK225fTjM_c&lc=UgzHFcZx4GrbikBOo0d4AaABAg) | Posted 15 chapters. |
