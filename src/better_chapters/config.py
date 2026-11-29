@@ -50,6 +50,7 @@ class Settings(BaseSettings):
     # Paths & logging
     channels_config_path: Path = Path("config/channels.yaml")
     state_file_path: Path = Path("data/state.json")
+    posted_log_path: Path = Path("POSTED_COMMENTS.md")
     log_level: str = "INFO"
 
     @property

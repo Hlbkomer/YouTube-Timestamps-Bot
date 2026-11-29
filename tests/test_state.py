@@ -37,3 +37,38 @@ def test_state_store_roundtrip_and_daily_cap(tmp_path: Path) -> None:
     assert rec is not None
     assert rec.retry_count == 1
     assert len(reloaded.get_retryable_videos()) == 1
+
+
+def test_write_posted_markdown(tmp_path: Path) -> None:
+    state_path = tmp_path / "state.json"
+    md_path = tmp_path / "POSTED_COMMENTS.md"
+    now = datetime(2026, 11, 29, 14, 44, tzinfo=UTC)
+
+    store = StateStore(state_path)
+    store.upsert_video(
+        video_id="Xq4QJm7zCZg",
+        channel_id="UCVOdVp54jLrFhRUm4S29HeA",
+        channel_name="The Ariel Helwani Show",
+        title="Fight Breakdown | Part 1",
+        published_at=now,
+        status=VideoStatus.POSTED,
+        comment_id="Ugws1T7cccHV3iK1rn54AaABAg",
+        note="Posted 9 chapters.",
+        now=now,
+    )
+    store.upsert_video(
+        video_id="skipped0001",
+        channel_id="UC123",
+        channel_name="Other",
+        title="Skipped Short",
+        published_at=now,
+        status=VideoStatus.SKIPPED_TOO_SHORT,
+        now=now,
+    )
+    store.write_posted_markdown(md_path)
+
+    content = md_path.read_text(encoding="utf-8")
+    assert "Total posted: **1**" in content
+    assert "Fight Breakdown \\| Part 1" in content
+    assert "https://www.youtube.com/watch?v=Xq4QJm7zCZg&lc=Ugws1T7cccHV3iK1rn54AaABAg" in content
+    assert "Skipped Short" not in content

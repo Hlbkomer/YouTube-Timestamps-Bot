@@ -1,5 +1,7 @@
 {
-  "daily_counts": {},
+  "daily_counts": {
+    "2026-11-29": 1
+  },
   "version": 1,
   "videos": {
     "-V8jDI2-qgw": {
@@ -169,6 +171,20 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "UP1SD8NZA_A"
+    },
+    "Xq4QJm7zCZg": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": "Ugws1T7cccHV3iK1rn54AaABAg",
+      "first_seen_at": "2026-11-29T14:44:34Z",
+      "note": "Posted 9 chapters.",
+      "published_at": "2026-11-29T14:44:34Z",
+      "retry_count": 0,
+      "status": "posted",
+      "title": "Yaroslav Amosov RESPONDS to Ian Machado Garry’s Past Comments, Why He’s Surprised UFC Offered Fight",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-11-29T14:44:34Z",
+      "video_id": "Xq4QJm7zCZg"
     },
     "Y9pO4mCZcyE": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",

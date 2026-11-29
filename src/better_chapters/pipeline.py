@@ -459,6 +459,7 @@ class ChapterPipeline:
                 now=current_time,
             )
             self.state.save()
+            self.state.write_posted_markdown(self.settings.posted_log_path)
             comments_this_run += 1
             summary.posted.append(video.video_id)
 
@@ -500,5 +501,21 @@ class ChapterPipeline:
         comment_id: str | None = None
         if post:
             comment_id = self.youtube.post_comment(video_id, comment_text)
+            now = utc_now()
+            self.state.increment_daily_count(now=now)
+            self.state.upsert_video(
+                video_id=video.video_id,
+                channel_id=video.channel_id,
+                channel_name=video.channel_title,
+                title=video.title,
+                published_at=video.published_at,
+                status=VideoStatus.POSTED,
+                comment_id=comment_id,
+                transcript_provider=transcript.provider,
+                note=f"Posted {len(chapters)} chapters.",
+                now=now,
+            )
+            self.state.save()
+            self.state.write_posted_markdown(self.settings.posted_log_path)
 
         return video, comment_text, comment_id

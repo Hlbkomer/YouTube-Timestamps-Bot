@@ -116,3 +116,37 @@ class StateStore:
         """Return videos waiting for a livestream to end or captions to appear."""
         retryable = {VideoStatus.PENDING_LIVE, VideoStatus.PENDING_TRANSCRIPT}
         return [rec for rec in self.state.videos.values() if rec.status in retryable]
+
+    def write_posted_markdown(self, path: Path) -> None:
+        """Render a clean Markdown table of all posted comments sorted newest-first."""
+        posted = [
+            rec for rec in self.state.videos.values() if rec.status == VideoStatus.POSTED
+        ]
+        posted.sort(key=lambda rec: rec.updated_at, reverse=True)
+
+        lines = [
+            "# Posted Comments",
+            "",
+            f"Total posted: **{len(posted)}**",
+            "",
+            "| Posted (UTC) | Channel | Video | Comment | Details |",
+            "| --- | --- | --- | --- | --- |",
+        ]
+
+        for rec in posted:
+            ts = rec.updated_at.astimezone(UTC).strftime("%Y-%m-%d %H:%M")
+            channel = rec.channel_name.replace("|", "\\|")
+            title = rec.title.replace("|", "\\|")
+            video_url = f"https://www.youtube.com/watch?v={rec.video_id}"
+            if rec.comment_id:
+                comment_url = f"{video_url}&lc={rec.comment_id}"
+                comment_cell = f"[View comment]({comment_url})"
+            else:
+                comment_cell = "—"
+            note = (rec.note or "").replace("|", "\\|")
+            lines.append(
+                f"| {ts} | {channel} | [{title}]({video_url}) | {comment_cell} | {note} |"
+            )
+
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("\n".join(lines) + "\n", encoding="utf-8")
