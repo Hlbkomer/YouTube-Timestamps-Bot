@@ -1,0 +1,85 @@
+name: Better Chapters Bot
+
+on:
+  schedule:
+    # Run every 15 minutes (~96 runs/day; well within GitHub Actions free tier)
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Override DRY_RUN setting for this run"
+        type: choice
+        default: default
+        options:
+          - default
+          - "true"
+          - "false"
+      seed:
+        description: "Seed current channel feeds without posting comments"
+        type: boolean
+        default: false
+
+# Prevent overlapping runs from colliding on data/state.json
+concurrency:
+  group: better-chapters-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          version: "latest"
+
+      - name: Set up Python 3.12
+        run: uv python install 3.12
+
+      - name: Install dependencies
+        run: uv sync --python 3.12
+
+      - name: Run Better Chapters
+        env:
+          DRY_RUN: ${{ inputs.dry_run != '' && inputs.dry_run != 'default' && inputs.dry_run || vars.DRY_RUN || 'true' }}
+          MAX_COMMENTS_PER_DAY: ${{ vars.MAX_COMMENTS_PER_DAY || '5' }}
+          MAX_COMMENTS_PER_RUN: ${{ vars.MAX_COMMENTS_PER_RUN || '2' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          MIN_DURATION_MINUTES: ${{ vars.MIN_DURATION_MINUTES || '15' }}
+          MAX_VIDEO_AGE_HOURS: ${{ vars.MAX_VIDEO_AGE_HOURS || '24' }}
+          MAX_TRANSCRIPT_WAIT_HOURS: ${{ vars.MAX_TRANSCRIPT_WAIT_HOURS || '6' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          SUPADATA_API_KEY: ${{ secrets.SUPADATA_API_KEY }}
+          TRANSCRIPT_PROXY_URL: ${{ secrets.TRANSCRIPT_PROXY_URL }}
+          WEBSHARE_PROXY_USERNAME: ${{ secrets.WEBSHARE_PROXY_USERNAME }}
+          WEBSHARE_PROXY_PASSWORD: ${{ secrets.WEBSHARE_PROXY_PASSWORD }}
+        run: |
+          if [ "${{ inputs.seed }}" = "true" ]; then
+            uv run --python 3.12 better-chapters seed
+          else
+            uv run --python 3.12 better-chapters run
+          fi
+
+      - name: Persist updated state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet data/state.json; then
+            git add data/state.json
+            git commit -m "chore(state): update processed videos [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          else
+            echo "No state changes to commit."
+          fi

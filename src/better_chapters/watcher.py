@@ -1,0 +1,121 @@
+"""Zero-quota YouTube channel watcher using public Atom RSS feeds."""
+
+from __future__ import annotations
+
+import logging
+import re
+import xml.etree.ElementTree as ET
+from datetime import UTC, datetime
+
+import httpx
+
+from better_chapters.models import ChannelConfig, FeedEntry
+
+logger = logging.getLogger(__name__)
+
+RSS_URL_TEMPLATE = "https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
+ATOM_NS = {"atom": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
+_EXTERNAL_CHANNEL_ID_RE = re.compile(r'"(?:channelId|externalId)"\s*:\s*"(UC[\w-]{22})"')
+_AUTHOR_NAME_RE = re.compile(r'"(?:author|ownerChannelName)"\s*:\s*"([^"]+)"')
+
+
+def resolve_channel_public(handle_or_url: str, timeout: float = 15.0) -> tuple[str, str]:
+    """Resolve a YouTube video URL, channel URL, or @handle to (channel_id, name) without an API key."""
+    raw = handle_or_url.strip()
+    if raw.startswith(("http://", "https://")):
+        url = raw
+    elif raw.startswith("UC") and len(raw) == 24:
+        url = f"https://www.youtube.com/channel/{raw}"
+    else:
+        handle = raw if raw.startswith("@") else f"@{raw}"
+        url = f"https://www.youtube.com/{handle}"
+
+    headers = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"}
+    with httpx.Client(follow_redirects=True, timeout=timeout) as client:
+        resp = client.get(url, headers=headers)
+        resp.raise_for_status()
+        html = resp.text
+
+    ch_match = _EXTERNAL_CHANNEL_ID_RE.search(html)
+    if not ch_match:
+        raise ValueError(f"Could not find UC... channel ID on page {url}")
+    channel_id = ch_match.group(1)
+
+    name_match = _AUTHOR_NAME_RE.search(html)
+    if name_match:
+        name = name_match.group(1).encode("utf-8").decode("unicode_escape")
+    else:
+        # Fallback to Atom feed title
+        feed_resp = httpx.get(
+            RSS_URL_TEMPLATE.format(channel_id=channel_id),
+            headers={"User-Agent": "BetterChaptersBot/0.1"},
+            timeout=timeout,
+        )
+        root = ET.fromstring(feed_resp.text)
+        title_el = root.find("atom:title", ATOM_NS)
+        name = (title_el.text or channel_id).strip() if title_el is not None else channel_id
+
+    return channel_id, name
+
+
+def parse_feed_xml(xml_text: str, channel: ChannelConfig) -> list[FeedEntry]:
+    """Parse YouTube's Atom XML feed into FeedEntry objects (newest first)."""
+    root = ET.fromstring(xml_text)
+    entries: list[FeedEntry] = []
+
+    for entry_el in root.findall("atom:entry", ATOM_NS):
+        video_id_el = entry_el.find("yt:videoId", ATOM_NS)
+        title_el = entry_el.find("atom:title", ATOM_NS)
+        published_el = entry_el.find("atom:published", ATOM_NS)
+        link_el = entry_el.find("atom:link", ATOM_NS)
+
+        if video_id_el is None or not video_id_el.text:
+            continue
+
+        video_id = video_id_el.text.strip()
+        title = (title_el.text or "").strip() if title_el is not None else ""
+        url = (
+            link_el.attrib.get("href", f"https://www.youtube.com/watch?v={video_id}")
+            if link_el is not None
+            else f"https://www.youtube.com/watch?v={video_id}"
+        )
+
+        published_raw = (published_el.text or "").strip() if published_el is not None else ""
+        if published_raw:
+            published_at = datetime.fromisoformat(published_raw)
+        else:
+            published_at = datetime.now(UTC)
+
+        entries.append(
+            FeedEntry(
+                video_id=video_id,
+                channel_id=channel.channel_id,
+                channel_name=channel.name,
+                title=title,
+                published_at=published_at,
+                url=url,
+            )
+        )
+
+    entries.sort(key=lambda e: e.published_at, reverse=True)
+    return entries
+
+
+def fetch_channel_feed(
+    channel: ChannelConfig,
+    http_client: httpx.Client | None = None,
+    timeout: float = 15.0,
+) -> list[FeedEntry]:
+    """Fetch and parse a single YouTube channel's Atom RSS feed."""
+    url = RSS_URL_TEMPLATE.format(channel_id=channel.channel_id)
+    headers = {"User-Agent": "BetterChaptersBot/0.1 (+https://github.com)"}
+
+    if http_client is not None:
+        resp = http_client.get(url, headers=headers, timeout=timeout)
+        resp.raise_for_status()
+        return parse_feed_xml(resp.text, channel)
+
+    with httpx.Client(follow_redirects=True, timeout=timeout) as client:
+        resp = client.get(url, headers=headers)
+        resp.raise_for_status()
+        return parse_feed_xml(resp.text, channel)

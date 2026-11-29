@@ -1,0 +1,27 @@
+# Channels watched by Better Chapters.
+# Use `uv run better-chapters resolve-channel @handle` to look up a channel's UC... ID.
+#
+# Per-channel overrides are optional:
+#   - min_duration_minutes: override global minimum length
+#   - languages: preferred transcript languages (defaults to ["en"])
+#   - enabled: set to false to pause a channel without removing it
+
+defaults:
+  min_duration_minutes: 15
+  languages:
+    - en
+
+channels:
+  - name: PowerfulJRE
+    channel_id: UCzQUP1qoWDoEbmsQxvdjxgQ
+    enabled: true
+    min_duration_minutes: 30
+    languages:
+      - en
+
+  - name: The Ariel Helwani Show
+    channel_id: UCVOdVp54jLrFhRUm4S29HeA
+    enabled: true
+    min_duration_minutes: 15
+    languages:
+      - en

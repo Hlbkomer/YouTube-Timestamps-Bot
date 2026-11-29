@@ -1,0 +1,118 @@
+"""Persistent JSON state store for tracking processed videos and daily limits."""
+
+from __future__ import annotations
+
+import json
+import os
+import tempfile
+from datetime import UTC, datetime, timedelta
+from pathlib import Path
+
+from better_chapters.models import BotState, VideoRecord, VideoStatus
+
+
+def utc_now() -> datetime:
+    return datetime.now(UTC)
+
+
+def utc_date_key(dt: datetime | None = None) -> str:
+    return (dt or utc_now()).astimezone(UTC).strftime("%Y-%m-%d")
+
+
+class StateStore:
+    """Manages loading, updating, and atomically saving BotState."""
+
+    def __init__(self, path: Path) -> None:
+        self.path = path
+        self.state: BotState = self._load()
+
+    def _load(self) -> BotState:
+        if not self.path.exists():
+            return BotState()
+        raw_text = self.path.read_text(encoding="utf-8").strip()
+        if not raw_text:
+            return BotState()
+        return BotState.model_validate_json(raw_text)
+
+    def save(self) -> None:
+        """Atomically persist state as deterministic pretty JSON (git-diff friendly)."""
+        self._prune_old_daily_counts()
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        payload = self.state.model_dump(mode="json")
+        serialized = json.dumps(payload, indent=2, sort_keys=True, ensure_ascii=False) + "\n"
+
+        fd, tmp_name = tempfile.mkstemp(dir=self.path.parent, suffix=".tmp")
+        try:
+            with os.fdopen(fd, "w", encoding="utf-8") as tmp_file:
+                tmp_file.write(serialized)
+            os.replace(tmp_name, self.path)
+        except Exception:
+            if os.path.exists(tmp_name):
+                os.unlink(tmp_name)
+            raise
+
+    def _prune_old_daily_counts(self, keep_days: int = 30) -> None:
+        cutoff = (utc_now() - timedelta(days=keep_days)).strftime("%Y-%m-%d")
+        self.state.daily_counts = {
+            day: count for day, count in self.state.daily_counts.items() if day >= cutoff
+        }
+
+    def get_video(self, video_id: str) -> VideoRecord | None:
+        return self.state.videos.get(video_id)
+
+    def comments_posted_today(self, now: datetime | None = None) -> int:
+        return self.state.daily_counts.get(utc_date_key(now), 0)
+
+    def remaining_daily_quota(self, max_per_day: int, now: datetime | None = None) -> int:
+        return max(0, max_per_day - self.comments_posted_today(now))
+
+    def increment_daily_count(self, now: datetime | None = None) -> int:
+        key = utc_date_key(now)
+        new_count = self.state.daily_counts.get(key, 0) + 1
+        self.state.daily_counts[key] = new_count
+        return new_count
+
+    def upsert_video(
+        self,
+        *,
+        video_id: str,
+        channel_id: str,
+        channel_name: str,
+        title: str,
+        published_at: datetime,
+        status: VideoStatus,
+        note: str | None = None,
+        comment_id: str | None = None,
+        transcript_provider: str | None = None,
+        increment_retry: bool = False,
+        now: datetime | None = None,
+    ) -> VideoRecord:
+        timestamp = now or utc_now()
+        existing = self.state.videos.get(video_id)
+        first_seen = existing.first_seen_at if existing else timestamp
+        retry_count = existing.retry_count if existing else 0
+        if increment_retry:
+            retry_count += 1
+
+        record = VideoRecord(
+            video_id=video_id,
+            channel_id=channel_id,
+            channel_name=channel_name,
+            title=title,
+            published_at=published_at,
+            status=status,
+            updated_at=timestamp,
+            first_seen_at=first_seen,
+            retry_count=retry_count,
+            comment_id=comment_id or (existing.comment_id if existing else None),
+            transcript_provider=transcript_provider
+            or (existing.transcript_provider if existing else None),
+            note=note,
+        )
+        self.state.videos[video_id] = record
+        return record
+
+    def get_retryable_videos(self) -> list[VideoRecord]:
+        """Return videos waiting for a livestream to end or captions to appear."""
+        retryable = {VideoStatus.PENDING_LIVE, VideoStatus.PENDING_TRANSCRIPT}
+        return [rec for rec in self.state.videos.values() if rec.status in retryable]
