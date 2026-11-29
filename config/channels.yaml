@@ -53,3 +53,10 @@ channels:
     min_duration_minutes: 15
     languages:
       - en
+
+  - name: MorePegasus
+    channel_id: UCjuKQCmKlCtrPL2wl1uIphQ
+    enabled: true
+    min_duration_minutes: 15
+    languages:
+      - en
