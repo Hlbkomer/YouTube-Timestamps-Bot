@@ -1,6 +1,6 @@
 {
   "daily_counts": {
-    "2026-11-29": 8
+    "2026-11-29": 9
   },
   "version": 1,
   "videos": {
@@ -915,6 +915,22 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-11-29T19:25:13.710073Z",
       "video_id": "SvrLyMHYx18"
+    },
+    "TK225fTjM_c": {
+      "channel_id": "UCayHmrTQfWTSFjjaAKki4fQ",
+      "channel_name": "The Woke Critic",
+      "comment_id": "UgzHFcZx4GrbikBOo0d4AaABAg",
+      "first_seen_at": "2026-11-29T19:40:44.741640Z",
+      "note": "Posted 15 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-11-29T19:24:58Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "The Rings of Power Finale: An EPIC MASTERPIECE!",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-11-29T19:40:44.741640Z",
+      "video_id": "TK225fTjM_c"
     },
     "TNRb0GJXmS8": {
       "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
