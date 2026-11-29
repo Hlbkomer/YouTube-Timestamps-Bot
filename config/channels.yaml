@@ -46,3 +46,10 @@ channels:
     min_duration_minutes: 15
     languages:
       - en
+
+  - name: Bigelow Podcast
+    channel_id: UCsVcWJzbROaYDCM4fKSJ68w
+    enabled: true
+    min_duration_minutes: 15
+    languages:
+      - en

@@ -214,6 +214,20 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "9i5VBuUtTbg"
     },
+    "9o8qJbln7AA": {
+      "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
+      "channel_name": "Bigelow Podcast",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T15:36:54.066046Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-09-01T18:59:06Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "The Future of Skinwalker Ranch | Bigelow Podcast Ep. 5",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T15:36:54.066046Z",
+      "video_id": "9o8qJbln7AA"
+    },
     "AAORpxApXXs": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
       "channel_name": "Nuxanor",
@@ -269,6 +283,20 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "D5WOl3lq7PA"
+    },
+    "D7_PP6vCiV0": {
+      "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
+      "channel_name": "Bigelow Podcast",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T15:36:54.066046Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-09-08T18:59:06Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "Jacques Vallée: Lessons Learned after Lifetime of Investigation | Bigelow Podcast Ep. 6",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T15:36:54.066046Z",
+      "video_id": "D7_PP6vCiV0"
     },
     "Ddir3NX2Ogg": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
@@ -339,6 +367,20 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "J9UkXnWNrn0"
+    },
+    "J9ZC0dfmOGo": {
+      "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
+      "channel_name": "Bigelow Podcast",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T15:36:54.066046Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-08-25T18:59:05Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "Bigelow/Fugal—Meeting of the Moguls | Bigelow Podcast Ep. 4",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T15:36:54.066046Z",
+      "video_id": "J9ZC0dfmOGo"
     },
     "KvlOR5Ljupk": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -438,6 +480,20 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "OXdGzv7aLh8"
     },
+    "PsQ-0h9I2Vc": {
+      "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
+      "channel_name": "Bigelow Podcast",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T15:36:54.066046Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-09-22T18:59:08Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "The New Space Race, AI Threats, and National Survival | Bigelow Podcast Ep. 8",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T15:36:54.066046Z",
+      "video_id": "PsQ-0h9I2Vc"
+    },
     "Q3j0E4eRF54": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -479,6 +535,34 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "S0DjaBur_C8"
+    },
+    "SDTn_cgUdZw": {
+      "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
+      "channel_name": "Bigelow Podcast",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T15:36:54.066046Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-10-20T18:59:05Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "Does Consciousness Survive Death? Chris Carter on the Case for the Afterlife | Bigelow Podcast Ep.12",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T15:36:54.066046Z",
+      "video_id": "SDTn_cgUdZw"
+    },
+    "TNRb0GJXmS8": {
+      "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
+      "channel_name": "Bigelow Podcast",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T15:36:54.066046Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-08-04T22:57:03Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "The Oval Office: ET's, UAP's and Disclosure | Bigelow Podcast Ep. 1",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T15:36:54.066046Z",
+      "video_id": "TNRb0GJXmS8"
     },
     "UP1SD8NZA_A": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -690,6 +774,20 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "dWTj4vTt_Qo"
     },
+    "dwglHRc0OEI": {
+      "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
+      "channel_name": "Bigelow Podcast",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T15:36:54.066046Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-09-15T18:59:06Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "Jacques Vallée: Is A.I. the “Alien\" Intelligence We’ve Been Awaiting? | Bigelow Podcast Ep. 7",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T15:36:54.066046Z",
+      "video_id": "dwglHRc0OEI"
+    },
     "e-JVvhC-6ps": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
       "channel_name": "Nuxanor",
@@ -788,6 +886,20 @@
       "updated_at": "2026-11-29T15:29:55.041546Z",
       "video_id": "hjHhQ8vc6uc"
     },
+    "hz7jHEgYzQw": {
+      "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
+      "channel_name": "Bigelow Podcast",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T15:36:54.066046Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-08-11T19:00:06Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "The Evolution of AAWSAP | Bigelow Podcast Ep. 2",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T15:36:54.066046Z",
+      "video_id": "hz7jHEgYzQw"
+    },
     "iBA1btP3LHk": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -843,6 +955,20 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:29:55.041546Z",
       "video_id": "jzqc2C7FFqg"
+    },
+    "lJ9M3Uk8D1s": {
+      "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
+      "channel_name": "Bigelow Podcast",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T15:36:54.066046Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-09-29T18:59:06Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "Blueprint for Survival: National Pandemic Centers & Solving Homelessness | Bigelow Podcast Ep. 9",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T15:36:54.066046Z",
+      "video_id": "lJ9M3Uk8D1s"
     },
     "ml1hyhqBEJE": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -928,6 +1054,20 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "rt9NaxDMqbM"
     },
+    "s5uvuIn4ayE": {
+      "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
+      "channel_name": "Bigelow Podcast",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T15:36:54.066046Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-10-06T18:59:07Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "DIA Says it Finally Located the Missing AAWSAP Files | Bigelow Podcast Ep.10",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T15:36:54.066046Z",
+      "video_id": "s5uvuIn4ayE"
+    },
     "sw5UInlYJo4": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
       "channel_name": "Nuxanor",
@@ -1012,6 +1152,20 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "uUwt9nVSIik"
     },
+    "vabzzz6bgWY": {
+      "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
+      "channel_name": "Bigelow Podcast",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T15:36:54.066046Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-10-13T18:59:08Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "Three Beings at the Bedside: Bigelow & Nolan's Childhood Encounters | Bigelow Podcast Ep. 11",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T15:36:54.066046Z",
+      "video_id": "vabzzz6bgWY"
+    },
     "w8ZeVRjjXQE": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
       "channel_name": "Nuxanor",
@@ -1053,6 +1207,20 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "yukM-KhDN3A"
+    },
+    "zawJJ1lHFvs": {
+      "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
+      "channel_name": "Bigelow Podcast",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T15:36:54.066046Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-08-18T15:00:10Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "ET Communication: Politicians, Lawyers, A.I. or Telepaths | Bigelow Podcast Ep. 3",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T15:36:54.066046Z",
+      "video_id": "zawJJ1lHFvs"
     },
     "zhHJ3-aLxXE": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
