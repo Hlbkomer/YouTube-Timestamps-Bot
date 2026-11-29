@@ -1,6 +1,6 @@
 {
   "daily_counts": {
-    "2026-11-29": 2
+    "2026-11-29": 3
   },
   "version": 1,
   "videos": {
@@ -130,6 +130,20 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "4GuNg3WT6E0"
     },
+    "4S0-ehJ5IvU": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T17:27:19.471867Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-13T23:08:28Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "Don't lose control.",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T17:27:19.471867Z",
+      "video_id": "4S0-ehJ5IvU"
+    },
     "4XjqOxsqjLk": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -185,6 +199,20 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "5PM-fDUzspA"
+    },
+    "5iM0qNBE27o": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T17:27:19.471867Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-19T00:57:16Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "GTA 6 LIVE STREAM - (GAMEPLAY)",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T17:27:19.471867Z",
+      "video_id": "5iM0qNBE27o"
     },
     "7A5pQae8L3I": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -256,6 +284,20 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "9i5VBuUtTbg"
     },
+    "9mFfyMWGKiw": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": "UgxKZH5VlsVPkTJ9RNh4AaABAg",
+      "first_seen_at": "2026-11-29T17:26:32.131351Z",
+      "note": "Posted 19 chapters.",
+      "published_at": "2026-11-27T13:44:41Z",
+      "retry_count": 0,
+      "status": "posted",
+      "title": "UFC Predictions Adesanya vs Magomedov | Full Card Betting Breakdown",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-11-29T17:26:32.131351Z",
+      "video_id": "9mFfyMWGKiw"
+    },
     "9o8qJbln7AA": {
       "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
       "channel_name": "Bigelow Podcast",
@@ -311,6 +353,20 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "BoGxWYnbPKM"
+    },
+    "CGyiYoNL7O4": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T17:27:19.471867Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-27T00:50:19Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "Ranking Bookies for MMA",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T17:27:19.471867Z",
+      "video_id": "CGyiYoNL7O4"
     },
     "D0s70SuXTGU": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -536,6 +592,20 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "NMfZT9Kyu20"
     },
+    "O8zkZUahTnk": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T17:27:19.471867Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-16T22:16:16Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "How to Cheat Roulette: Comment on the Instagram post for the FREE guide",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T17:27:19.471867Z",
+      "video_id": "O8zkZUahTnk"
+    },
     "OXdGzv7aLh8": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -606,6 +676,20 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "S0DjaBur_C8"
     },
+    "S2Dbe9CcXQA": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T17:27:19.471867Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-20T00:53:49Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "UFC play - take it to the bank 💰",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T17:27:19.471867Z",
+      "video_id": "S2Dbe9CcXQA"
+    },
     "SDTn_cgUdZw": {
       "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
       "channel_name": "Bigelow Podcast",
@@ -619,6 +703,20 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:36:54.066046Z",
       "video_id": "SDTn_cgUdZw"
+    },
+    "Sk5KeNI99LI": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T17:27:19.471867Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-18T00:46:43Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "First thing that comes to mind UFC edition 👀",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T17:27:19.471867Z",
+      "video_id": "Sk5KeNI99LI"
     },
     "TNRb0GJXmS8": {
       "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
@@ -676,6 +774,20 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "UP1SD8NZA_A"
     },
+    "UTVKhlgoAaY": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T17:27:19.471867Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-22T22:39:39Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "While everyone else was getting smoked at UFC Qatar, we somehow grinded out a profit. 💰",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T17:27:19.471867Z",
+      "video_id": "UTVKhlgoAaY"
+    },
     "UXlFGRRhGRY": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
       "channel_name": "MorePegasus",
@@ -703,6 +815,34 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:54:53.373166Z",
       "video_id": "VW51nbVTxW8"
+    },
+    "Vq-nJyGC_Bo": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T17:27:19.471867Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-15T05:50:03Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "UFC Predictions Prochazka vs Stirling | Full Card Betting Breakdown",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T17:27:19.471867Z",
+      "video_id": "Vq-nJyGC_Bo"
+    },
+    "WJ4csY8Ua10": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T17:27:19.471867Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-23T22:21:18Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "Link in comments to learn how to profit from sports betting the right way.",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T17:27:19.471867Z",
+      "video_id": "WJ4csY8Ua10"
     },
     "Xlhqu6HJfVo": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -886,6 +1026,20 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "dMBBOawFy_4"
     },
+    "dPUETv5JFlM": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T17:27:19.471867Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-24T20:38:53Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "Grand Theft Lucrative",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T17:27:19.471867Z",
+      "video_id": "dPUETv5JFlM"
+    },
     "dWTj4vTt_Qo": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -955,6 +1109,20 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:54:53.373166Z",
       "video_id": "eQbPxaj0SP0"
+    },
+    "fnVd5hb14VQ": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T17:27:19.471867Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-19T21:28:54Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "Stupid question",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T17:27:19.471867Z",
+      "video_id": "fnVd5hb14VQ"
     },
     "gIjV5Yy_hiA": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
@@ -1138,6 +1306,20 @@
       "updated_at": "2026-11-29T15:36:54.066046Z",
       "video_id": "lJ9M3Uk8D1s"
     },
+    "lThgcYiA0To": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T17:27:19.471867Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-17T22:02:13Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "Who you got winning this one?",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T17:27:19.471867Z",
+      "video_id": "lThgcYiA0To"
+    },
     "ml1hyhqBEJE": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -1194,6 +1376,20 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "oLjUdRJ3LJo"
     },
+    "p4tmuxrx_8U": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T17:27:19.471867Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-18T22:32:14Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "Is this a set up spot for Vallejos or will he get the vet lesson?",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T17:27:19.471867Z",
+      "video_id": "p4tmuxrx_8U"
+    },
     "pU7khzKwYhk": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -1249,6 +1445,20 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:36:54.066046Z",
       "video_id": "s5uvuIn4ayE"
+    },
+    "sGEtWduR_lo": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-11-29T17:27:19.471867Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-15T23:30:38Z",
+      "retry_count": 0,
+      "status": "seeded",
+      "title": "Yet another big winning weekend for the Elite Zone at UFC 334 with +8.5 units of profit 💰",
+      "transcript_provider": null,
+      "updated_at": "2026-11-29T17:27:19.471867Z",
+      "video_id": "sGEtWduR_lo"
     },
     "stfWsRPiuoY": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",

@@ -60,3 +60,10 @@ channels:
     min_duration_minutes: 15
     languages:
       - en
+
+  - name: Lucrative James
+    channel_id: UCrxm8U7aEu18LW3YRFZSvNg
+    enabled: true
+    min_duration_minutes: 15
+    languages:
+      - en
