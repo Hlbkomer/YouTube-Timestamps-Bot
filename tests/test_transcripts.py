@@ -1,14 +1,17 @@
 """Tests for pluggable transcript fetcher fallback chain and Supadata parsing."""
 
+from datetime import UTC, datetime
+
 import httpx
 import pytest
 
-from better_chapters.models import TranscriptResult, TranscriptSegment
+from better_chapters.models import TranscriptResult, TranscriptSegment, VideoMetadata
 from better_chapters.transcripts import (
     ChainedTranscriptFetcher,
     SupadataTranscriptProvider,
     TranscriptBlockedError,
     TranscriptNotReadyError,
+    resolve_preferred_languages,
 )
 
 
@@ -73,3 +76,19 @@ def test_supadata_provider_converts_ms_to_seconds() -> None:
     assert res.segments[0].start == 1.5
     assert res.segments[0].duration == 3.0
     assert res.segments[1].start == 62.0
+
+
+def test_resolve_preferred_languages_prioritizes_native_audio() -> None:
+    video = VideoMetadata(
+        video_id="vid12345678",
+        channel_id="UC123",
+        channel_title="CzechChannel",
+        title="Test",
+        description="",
+        published_at=datetime(2026, 11, 29, tzinfo=UTC),
+        duration_seconds=900,
+        default_audio_language="cs-CZ",
+        default_language="cs",
+    )
+    assert resolve_preferred_languages(video, ["en"]) == ["cs-CZ", "cs", "en"]
+    assert resolve_preferred_languages(None, ["en"]) == ["en"]

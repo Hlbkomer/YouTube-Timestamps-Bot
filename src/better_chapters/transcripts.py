@@ -8,9 +8,38 @@ from typing import Protocol
 import httpx
 
 from better_chapters.config import Settings
-from better_chapters.models import TranscriptResult, TranscriptSegment
+from better_chapters.models import TranscriptResult, TranscriptSegment, VideoMetadata
 
 logger = logging.getLogger(__name__)
+
+
+def resolve_preferred_languages(
+    video: VideoMetadata | None,
+    fallback_languages: list[str] | None = None,
+) -> list[str]:
+    """Build ordered transcript language list prioritizing the video's native audio language."""
+    ordered: list[str] = []
+
+    def _add(code: str | None) -> None:
+        if not code:
+            return
+        cleaned = code.strip()
+        if not cleaned:
+            return
+        if cleaned not in ordered:
+            ordered.append(cleaned)
+        base = cleaned.split("-")[0].lower()
+        if base and base not in ordered:
+            ordered.append(base)
+
+    if video is not None:
+        _add(video.default_audio_language)
+        _add(video.default_language)
+
+    for lang in fallback_languages or ["en"]:
+        _add(lang)
+
+    return ordered or ["en"]
 
 
 class TranscriptError(Exception):
@@ -88,25 +117,53 @@ class DirectYouTubeTranscriptProvider:
             cls_name = type(exc).__name__
             msg = str(exc)
 
-            blocked_names = {"RequestBlocked", "IpBlocked", "TooManyRequests"}
-            not_ready_names = {"NoTranscriptFound", "TranscriptsDisabled"}
-            unavailable_names = {"VideoUnavailable", "InvalidVideoId", "AgeRestricted"}
+            # If preferred languages weren't found (e.g. non-English video without metadata),
+            # pick the first available original transcript track instead of failing over.
+            if cls_name == "NoTranscriptFound":
+                try:
+                    available = list(api.list(video_id))
+                    manual = [t for t in available if not getattr(t, "is_generated", False)]
+                    chosen = manual[0] if manual else (available[0] if available else None)
+                    if chosen is not None:
+                        logger.info(
+                            "Requested languages %s unavailable for %s; using native track '%s'.",
+                            langs,
+                            video_id,
+                            getattr(chosen, "language_code", "unknown"),
+                        )
+                        fetched = chosen.fetch()
+                    else:
+                        raise TranscriptNotReadyError(
+                            f"{self.name} found no transcript yet for {video_id}: {exc}"
+                        ) from exc
+                except TranscriptNotReadyError:
+                    raise
+                except Exception as list_exc:
+                    raise TranscriptNotReadyError(
+                        f"{self.name} found no transcript yet for {video_id}: {list_exc}"
+                    ) from list_exc
+            else:
+                blocked_names = {"RequestBlocked", "IpBlocked", "TooManyRequests"}
+                not_ready_names = {"TranscriptsDisabled"}
+                unavailable_names = {"VideoUnavailable", "InvalidVideoId", "AgeRestricted"}
 
-            if cls_name in blocked_names or "429" in msg or "blocking requests" in msg.lower():
-                raise TranscriptBlockedError(f"{self.name} blocked for {video_id}: {exc}") from exc
-            if cls_name in not_ready_names:
-                raise TranscriptNotReadyError(
-                    f"{self.name} found no transcript yet for {video_id}: {exc}"
-                ) from exc
-            if cls_name in unavailable_names:
-                raise TranscriptUnavailableError(
-                    f"{self.name} video unavailable {video_id}: {exc}"
-                ) from exc
+                if cls_name in blocked_names or "429" in msg or "blocking requests" in msg.lower():
+                    raise TranscriptBlockedError(
+                        f"{self.name} blocked for {video_id}: {exc}"
+                    ) from exc
+                if cls_name in not_ready_names:
+                    raise TranscriptNotReadyError(
+                        f"{self.name} found no transcript yet for {video_id}: {exc}"
+                    ) from exc
+                if cls_name in unavailable_names:
+                    raise TranscriptUnavailableError(
+                        f"{self.name} video unavailable {video_id}: {exc}"
+                    ) from exc
 
-            # Treat other youtube-transcript-api request failures as potentially IP/network blocks
-            if isinstance(exc, getattr(ytt_errors, "YouTubeTranscriptApiException", Exception)):
-                raise TranscriptBlockedError(f"{self.name} error for {video_id}: {exc}") from exc
-            raise
+                # Treat other youtube-transcript-api request failures as potentially IP/network blocks
+                if isinstance(exc, getattr(ytt_errors, "YouTubeTranscriptApiException", Exception)):
+                    raise TranscriptBlockedError(f"{self.name} error for {video_id}: {exc}") from exc
+                raise
 
         raw_snippets = fetched.to_raw_data() if hasattr(fetched, "to_raw_data") else list(fetched)
         segments = [

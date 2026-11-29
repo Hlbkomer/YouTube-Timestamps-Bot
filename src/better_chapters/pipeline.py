@@ -39,6 +39,7 @@ from better_chapters.transcripts import (
     TranscriptNotReadyError,
     TranscriptUnavailableError,
     build_transcript_fetcher,
+    resolve_preferred_languages,
 )
 from better_chapters.watcher import fetch_channel_feed
 from better_chapters.youtube_client import (
@@ -410,9 +411,10 @@ class ChapterPipeline:
 
             generated_at: datetime | None = None
             if chapters is None:
-                # Fetch transcript
+                # Fetch transcript (preferring the video's native audio language)
+                preferred_langs = resolve_preferred_languages(video, channel.languages)
                 try:
-                    transcript = self.transcripts.fetch(video.video_id, languages=channel.languages)
+                    transcript = self.transcripts.fetch(video.video_id, languages=preferred_langs)
                     transcript_provider_name = transcript.provider
                 except TranscriptNotReadyError as exc:
                     logger.info("Transcript not ready for %s (%s); will retry.", video.video_id, exc)
@@ -675,7 +677,10 @@ class ChapterPipeline:
             meta_map = self.youtube.get_videos_metadata([video_id])
             video = meta_map.get(video_id)
 
-        transcript = self.transcripts.fetch(video_id, languages=languages or ["en"])
+        preferred_langs = (
+            languages if languages else resolve_preferred_languages(video, ["en"])
+        )
+        transcript = self.transcripts.fetch(video_id, languages=preferred_langs)
 
         if video is None:
             est_duration = int(max((s.start + s.duration for s in transcript.segments), default=0))

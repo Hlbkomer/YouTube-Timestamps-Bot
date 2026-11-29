@@ -60,7 +60,7 @@ def _cmd_test_video(args: argparse.Namespace) -> int:
     settings = Settings()
     _configure_logging(settings.log_level)
     pipeline = ChapterPipeline(settings)
-    langs = [lang.strip() for lang in args.languages.split(",") if lang.strip()]
+    langs = [lang.strip() for lang in args.languages.split(",") if lang.strip()] if args.languages else None
     video, comment_text, comment_id, shared_ok = pipeline.preview_single_video(
         args.video,
         languages=langs,
@@ -171,8 +171,8 @@ def build_parser() -> argparse.ArgumentParser:
     test_p.add_argument("video", help="YouTube video ID or full URL.")
     test_p.add_argument(
         "--languages",
-        default="en",
-        help="Comma-separated preferred transcript languages (default: en).",
+        default="",
+        help="Optional comma-separated transcript language override (defaults to video's native audio language).",
     )
     test_p.add_argument(
         "--post",
