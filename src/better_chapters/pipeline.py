@@ -562,24 +562,16 @@ class ChapterPipeline:
                 summary.posted.append(video.video_id)
 
             # Build & publish shared chapters record (even if comments were disabled)
-            shared_published_ok = False
+            shared_published_ok = reused_shared_record is not None
             pending_record: SharedChaptersRecord | None = None
-            if self.shared_chapters is not None:
-                if reused_shared_record is not None:
-                    shared_record = reused_shared_record.model_copy(
-                        update={
-                            "sourceCommentId": comment_id or reused_shared_record.sourceCommentId
-                        }
-                    )
-                else:
-                    shared_record = build_shared_record(
-                        video_id=video.video_id,
-                        chapters=chapters,
-                        generated_at=generated_at or current_time,
-                        model=self.settings.gemini_model,
-                        search_grounded=self.settings.gemini_enable_search,
-                        source_comment_id=comment_id,
-                    )
+            if self.shared_chapters is not None and reused_shared_record is None:
+                shared_record = build_shared_record(
+                    video_id=video.video_id,
+                    chapters=chapters,
+                    generated_at=generated_at or current_time,
+                    model=self.settings.gemini_model,
+                    search_grounded=self.settings.gemini_enable_search,
+                )
 
                 try:
                     self.shared_chapters.publish(shared_record)
@@ -720,7 +712,6 @@ class ChapterPipeline:
                 generated_at=generated_at,
                 model=self.settings.gemini_model,
                 search_grounded=self.settings.gemini_enable_search,
-                source_comment_id=comment_id,
             )
             self.shared_chapters.publish(shared_record)
             shared_published = True

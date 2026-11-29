@@ -2,8 +2,8 @@ name: Better Chapters Bot
 
 on:
   schedule:
-    # Run every 15 minutes (~96 runs/day; well within GitHub Actions free tier)
-    - cron: "*/15 * * * *"
+    # Run every 15 minutes, offset from :00/:15/:30/:45 to avoid GitHub cron queue congestion
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
