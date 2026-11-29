@@ -1,9 +1,10 @@
 # Posted Comments
 
-Total posted: **9**
+Total posted: **10**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
+| 2026-11-29 21:57 | Lily Nova Starseed | [We Are Being Prepared! Ships Surround Earth \| Pleiadian Message](https://www.youtube.com/watch?v=MxpP4B5Olw8) | [View comment](https://www.youtube.com/watch?v=MxpP4B5Olw8&lc=Ugw0SIZDgRa-ZQ3v8r54AaABAg) | Posted 16 chapters. |
 | 2026-11-29 19:40 | The Woke Critic | [The Rings of Power Finale: An EPIC MASTERPIECE!](https://www.youtube.com/watch?v=TK225fTjM_c) | [View comment](https://www.youtube.com/watch?v=TK225fTjM_c&lc=UgzHFcZx4GrbikBOo0d4AaABAg) | Posted 15 chapters. |
 | 2026-11-29 19:26 | Životy slavných | [Jan Amos Komenský: Jeden z největších Čechů, který nikdy neztratil víru](https://www.youtube.com/watch?v=-FdDPFt5VMM) | [View comment](https://www.youtube.com/watch?v=-FdDPFt5VMM&lc=UgxiZtMAHFiznU9CfGN4AaABAg) | Posted 13 chapters. |
 | 2026-11-29 19:25 | Dr. Q | [Birdie Jaworski: 30 Years of Remote Viewing, the Grays and Our Future](https://www.youtube.com/watch?v=ZP_AJspYnMQ) | [View comment](https://www.youtube.com/watch?v=ZP_AJspYnMQ&lc=UgyYUpnQm531jS_ARRB4AaABAg) | Posted 32 chapters. |

@@ -81,3 +81,10 @@ channels:
     min_duration_minutes: 15
     languages:
       - en
+
+  - name: Lily Nova Starseed
+    channel_id: UCSM1TupMl-BlCpWJNvVCiFw
+    enabled: true
+    min_duration_minutes: 15
+    languages:
+      - en
