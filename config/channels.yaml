@@ -25,3 +25,10 @@ channels:
     min_duration_minutes: 15
     languages:
       - en
+
+  - name: Asmongold TV
+    channel_id: UCQeRaTukNYft1_6AZPACnog
+    enabled: true
+    min_duration_minutes: 15
+    languages:
+      - en
