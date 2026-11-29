@@ -3,6 +3,7 @@
 from datetime import UTC, datetime
 from pathlib import Path
 
+from better_chapters.config import append_channel_to_config, load_channels
 from better_chapters.models import VideoStatus
 from better_chapters.state import StateStore
 
@@ -72,3 +73,38 @@ def test_write_posted_markdown(tmp_path: Path) -> None:
     assert "Fight Breakdown \\| Part 1" in content
     assert "https://www.youtube.com/watch?v=Xq4QJm7zCZg&lc=Ugws1T7cccHV3iK1rn54AaABAg" in content
     assert "Skipped Short" not in content
+
+
+def test_append_channel_to_config_deduplicates_and_loads(tmp_path: Path) -> None:
+    cfg = tmp_path / "channels.yaml"
+    cfg.write_text(
+        "# Header comment\ndefaults:\n  min_duration_minutes: 15\n\nchannels:\n"
+        "  - name: Existing\n    channel_id: UC1111111111111111111111\n    enabled: true\n",
+        encoding="utf-8",
+    )
+
+    assert (
+        append_channel_to_config(
+            cfg,
+            name="Existing",
+            channel_id="UC1111111111111111111111",
+        )
+        is False
+    )
+    assert (
+        append_channel_to_config(
+            cfg,
+            name="New Channel",
+            channel_id="UC2222222222222222222222",
+            min_duration_minutes=30,
+        )
+        is True
+    )
+
+    loaded = load_channels(cfg)
+    assert [ch.channel_id for ch in loaded] == [
+        "UC1111111111111111111111",
+        "UC2222222222222222222222",
+    ]
+    assert loaded[1].min_duration_minutes == 30
+    assert "# Header comment" in cfg.read_text(encoding="utf-8")

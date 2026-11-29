@@ -104,3 +104,38 @@ def load_channels(path: Path, default_min_duration_minutes: int = 15) -> list[Ch
             )
         )
     return channels
+
+
+def append_channel_to_config(
+    path: Path,
+    *,
+    name: str,
+    channel_id: str,
+    min_duration_minutes: int = 15,
+    languages: list[str] | None = None,
+) -> bool:
+    """Append a channel entry to channels.yaml while preserving comments/formatting.
+
+    Returns True if added, False if channel_id is already present.
+    """
+    existing_text = path.read_text(encoding="utf-8") if path.exists() else ""
+    raw = yaml.safe_load(existing_text) or {}
+    parsed = ChannelsFile.model_validate(raw)
+    if any(ch.channel_id == channel_id for ch in parsed.channels):
+        return False
+
+    langs = languages or ["en"]
+    safe_name = name.strip()
+    langs_block = "\n".join(f"      - {lang}" for lang in langs)
+    entry = (
+        f"\n  - name: {safe_name}\n"
+        f"    channel_id: {channel_id}\n"
+        f"    enabled: true\n"
+        f"    min_duration_minutes: {min_duration_minutes}\n"
+        f"    languages:\n"
+        f"{langs_block}\n"
+    )
+
+    separator = "" if existing_text.endswith("\n") else "\n"
+    path.write_text(existing_text + separator + entry, encoding="utf-8")
+    return True

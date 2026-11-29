@@ -7,7 +7,8 @@ import logging
 import sys
 from pathlib import Path
 
-from better_chapters.config import Settings
+from better_chapters.config import Settings, append_channel_to_config
+from better_chapters.models import ChannelConfig
 from better_chapters.pipeline import ChapterPipeline
 from better_chapters.youtube_client import YouTubeClient, run_interactive_oauth_flow
 
@@ -79,22 +80,62 @@ def _cmd_test_video(args: argparse.Namespace) -> int:
     return 0
 
 
+def _resolve_channel_id_and_title(settings: Settings, channel_ref: str) -> tuple[str, str]:
+    if settings.has_youtube_oauth or settings.youtube_api_key:
+        client = YouTubeClient(settings)
+        return client.resolve_channel(channel_ref)
+    from better_chapters.watcher import resolve_channel_public
+
+    return resolve_channel_public(channel_ref)
+
+
 def _cmd_resolve_channel(args: argparse.Namespace) -> int:
     settings = Settings()
     _configure_logging(settings.log_level)
-    if settings.has_youtube_oauth or settings.youtube_api_key:
-        client = YouTubeClient(settings)
-        channel_id, title = client.resolve_channel(args.channel)
-    else:
-        from better_chapters.watcher import resolve_channel_public
-
-        channel_id, title = resolve_channel_public(args.channel)
+    channel_id, title = _resolve_channel_id_and_title(settings, args.channel)
     print(f"Channel: {title}")
     print(f"Channel ID: {channel_id}")
     print("\nPaste into config/channels.yaml:")
     print(f"  - name: {title}")
     print(f"    channel_id: {channel_id}")
     print("    enabled: true")
+    return 0
+
+
+def _cmd_add_channel(args: argparse.Namespace) -> int:
+    settings = Settings()
+    _configure_logging(settings.log_level)
+    channel_id, title = _resolve_channel_id_and_title(settings, args.channel)
+    langs = [lang.strip() for lang in args.languages.split(",") if lang.strip()] or ["en"]
+
+    added = append_channel_to_config(
+        settings.channels_config_path,
+        name=title,
+        channel_id=channel_id,
+        min_duration_minutes=args.min_duration,
+        languages=langs,
+    )
+    if not added:
+        print(f"Channel '{title}' ({channel_id}) is already in {settings.channels_config_path}.")
+        return 0
+
+    print(
+        f"Added '{title}' ({channel_id}, >= {args.min_duration} min) to "
+        f"{settings.channels_config_path}."
+    )
+    if not args.no_seed:
+        pipeline = ChapterPipeline(settings)
+        seeded = pipeline.seed_channels(
+            [
+                ChannelConfig(
+                    name=title,
+                    channel_id=channel_id,
+                    min_duration_minutes=args.min_duration,
+                    languages=langs,
+                )
+            ]
+        )
+        print(f"Seeded {seeded} existing videos for '{title}' into {settings.state_file_path}.")
     return 0
 
 
@@ -192,6 +233,29 @@ def build_parser() -> argparse.ArgumentParser:
     )
     resolve_p.add_argument("channel", help="YouTube @handle, channel URL, or UC... ID.")
     resolve_p.set_defaults(func=_cmd_resolve_channel)
+
+    add_p = sub.add_parser(
+        "add-channel",
+        help="Resolve a YouTube channel, append it to config/channels.yaml, and seed its existing videos.",
+    )
+    add_p.add_argument("channel", help="YouTube @handle, channel URL, video URL, or UC... ID.")
+    add_p.add_argument(
+        "--min-duration",
+        type=int,
+        default=15,
+        help="Minimum video duration in minutes (default: 15).",
+    )
+    add_p.add_argument(
+        "--languages",
+        default="en",
+        help="Comma-separated fallback transcript languages (default: en).",
+    )
+    add_p.add_argument(
+        "--no-seed",
+        action="store_true",
+        help="Do not seed existing RSS videos after adding the channel.",
+    )
+    add_p.set_defaults(func=_cmd_add_channel)
 
     auth_p = sub.add_parser(
         "auth",

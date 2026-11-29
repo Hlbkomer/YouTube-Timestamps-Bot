@@ -62,19 +62,15 @@ uv run better-chapters test-video "https://www.youtube.com/watch?v=VIDEO_ID" --p
 uv run better-chapters auth --client-secrets client_secret.json --write-env
 ```
 
-### 3. Configure watched channels
+### 3. Add watched channels
 
-Resolve any channel's `UC...` ID from a `@handle`, channel URL, or video URL (works with or without an API key):
-
-```bash
-uv run better-chapters resolve-channel @joerogan
-```
-
-Add channels to [`config/channels.yaml`](config/channels.yaml), then seed existing videos so the bot only comments on **future** uploads:
+Add any channel by `@handle`, channel URL, video URL, or `UC...` ID — resolves the ID, appends it to [`config/channels.yaml`](config/channels.yaml), and seeds **only** that channel's existing videos so the bot only comments on future uploads:
 
 ```bash
-uv run better-chapters seed
+uv run better-chapters add-channel @joerogan --min-duration 30
 ```
+
+*(You can also look up an ID without modifying config via `uv run better-chapters resolve-channel @joerogan`, or re-seed all channels via `uv run better-chapters seed`.)*
 
 ### 4. Run the full pipeline locally
 
