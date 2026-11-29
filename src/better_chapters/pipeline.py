@@ -20,9 +20,17 @@ from better_chapters.filters import check_video_eligibility
 from better_chapters.models import (
     TERMINAL_STATUSES,
     ChannelConfig,
+    Chapter,
     FeedEntry,
+    SharedChaptersRecord,
     VideoMetadata,
     VideoStatus,
+)
+from better_chapters.shared_chapters import (
+    SharedChaptersClient,
+    SharedChaptersError,
+    build_shared_record,
+    shared_record_to_chapters,
 )
 from better_chapters.state import StateStore, utc_now
 from better_chapters.transcripts import (
@@ -63,6 +71,7 @@ class RunSummary:
     feed_errors: int = 0
     candidates_evaluated: int = 0
     posted: list[str] = field(default_factory=list)
+    shared_published: list[str] = field(default_factory=list)
     dry_run_generated: list[str] = field(default_factory=list)
     pending_retry: list[str] = field(default_factory=list)
     skipped: list[str] = field(default_factory=list)
@@ -81,6 +90,7 @@ class ChapterPipeline:
         youtube_client: YouTubeClient | None = None,
         transcript_fetcher: ChainedTranscriptFetcher | None = None,
         chapter_generator: GeminiChapterGenerator | None = None,
+        shared_chapters_client: SharedChaptersClient | None = None,
         http_client: httpx.Client | None = None,
     ) -> None:
         self.settings = settings
@@ -88,6 +98,17 @@ class ChapterPipeline:
         self.youtube = youtube_client or YouTubeClient(settings)
         self.transcripts = transcript_fetcher or build_transcript_fetcher(settings)
         self._generator = chapter_generator
+        if shared_chapters_client is not None:
+            self.shared_chapters: SharedChaptersClient | None = shared_chapters_client
+        elif settings.has_shared_chapters:
+            self.shared_chapters = SharedChaptersClient(
+                token=settings.shared_chapters_token,
+                repo=settings.shared_chapters_repo,
+                branch=settings.shared_chapters_branch,
+                http_client=http_client,
+            )
+        else:
+            self.shared_chapters = None
         self.http_client = http_client
 
     @property
@@ -134,6 +155,58 @@ class ChapterPipeline:
         logger.info("Seeded %d existing videos across %d channels.", seeded_count, len(watched))
         return seeded_count
 
+    def _retry_pending_publishes(self, *, now: datetime, summary: RunSummary) -> None:
+        """Retry publishing saved chapter payloads without calling Gemini again."""
+        if self.settings.dry_run or self.shared_chapters is None:
+            return
+
+        pending_recs = [
+            rec
+            for rec in self.state.get_retryable_videos()
+            if rec.status == VideoStatus.PENDING_PUBLISH and rec.pending_publish is not None
+        ]
+        for rec in pending_recs:
+            assert rec.pending_publish is not None
+            try:
+                self.shared_chapters.publish(rec.pending_publish)
+            except (SharedChaptersError, httpx.HTTPError) as exc:
+                logger.warning(
+                    "Retry publish to shared chapters failed for %s: %s", rec.video_id, exc
+                )
+                self.state.upsert_video(
+                    video_id=rec.video_id,
+                    channel_id=rec.channel_id,
+                    channel_name=rec.channel_name,
+                    title=rec.title,
+                    published_at=rec.published_at,
+                    status=VideoStatus.PENDING_PUBLISH,
+                    note=f"Shared publish retry failed: {exc}",
+                    increment_retry=True,
+                    now=now,
+                )
+                summary.pending_retry.append(rec.video_id)
+                continue
+
+            final_status = (
+                VideoStatus.POSTED if rec.comment_id else VideoStatus.SKIPPED_COMMENTS_DISABLED
+            )
+            self.state.upsert_video(
+                video_id=rec.video_id,
+                channel_id=rec.channel_id,
+                channel_name=rec.channel_name,
+                title=rec.title,
+                published_at=rec.published_at,
+                status=final_status,
+                shared_published=True,
+                clear_pending_publish=True,
+                note=f"Posted {len(rec.pending_publish.chapters)} chapters (shared retry succeeded).",
+                now=now,
+            )
+            self.state.save()
+            if final_status == VideoStatus.POSTED:
+                self.state.write_posted_markdown(self.settings.posted_log_path)
+            summary.shared_published.append(rec.video_id)
+
     def run_once(
         self,
         *,
@@ -147,6 +220,9 @@ class ChapterPipeline:
         )
         channel_by_id = {ch.channel_id: ch for ch in watched}
         summary = RunSummary()
+
+        # 0. Retry any saved shared-library publishes without calling Gemini again
+        self._retry_pending_publishes(now=current_time, summary=summary)
 
         # 1. Discover new videos from Atom RSS feeds (0 YouTube API quota)
         candidate_entries: dict[str, tuple[FeedEntry, ChannelConfig]] = {}
@@ -194,6 +270,8 @@ class ChapterPipeline:
         # 2. Include previously pending videos (waiting for livestream end or auto-captions)
         max_wait = timedelta(hours=self.settings.max_transcript_wait_hours)
         for pending in self.state.get_retryable_videos():
+            if pending.status == VideoStatus.PENDING_PUBLISH:
+                continue
             ch = channel_by_id.get(pending.channel_id)
             if ch is None:
                 continue
@@ -303,65 +381,116 @@ class ChapterPipeline:
                     summary.cap_reached = True
                     break
 
-            # 4. Fetch transcript
-            try:
-                transcript = self.transcripts.fetch(video.video_id, languages=channel.languages)
-            except TranscriptNotReadyError as exc:
-                logger.info("Transcript not ready for %s (%s); will retry.", video.video_id, exc)
-                self.state.upsert_video(
-                    video_id=video.video_id,
-                    channel_id=channel.channel_id,
-                    channel_name=channel.name,
-                    title=video.title,
-                    published_at=video.published_at,
-                    status=VideoStatus.PENDING_TRANSCRIPT,
-                    note=str(exc),
-                    increment_retry=True,
-                    now=current_time,
-                )
-                summary.pending_retry.append(video.video_id)
-                continue
-            except TranscriptBlockedError as exc:
-                logger.error(
-                    "All transcript providers blocked for %s (%s). Consider configuring "
-                    "SUPADATA_API_KEY or TRANSCRIPT_PROXY_URL.",
-                    video.video_id,
-                    exc,
-                )
-                self.state.upsert_video(
-                    video_id=video.video_id,
-                    channel_id=channel.channel_id,
-                    channel_name=channel.name,
-                    title=video.title,
-                    published_at=video.published_at,
-                    status=VideoStatus.PENDING_TRANSCRIPT,
-                    note=f"Blocked: {exc}",
-                    increment_retry=True,
-                    now=current_time,
-                )
-                summary.pending_retry.append(video.video_id)
-                continue
-            except TranscriptUnavailableError as exc:
-                logger.warning("Transcript permanently unavailable for %s: %s", video.video_id, exc)
-                self.state.upsert_video(
-                    video_id=video.video_id,
-                    channel_id=channel.channel_id,
-                    channel_name=channel.name,
-                    title=video.title,
-                    published_at=video.published_at,
-                    status=VideoStatus.SKIPPED_NO_TRANSCRIPT,
-                    note=str(exc),
-                    now=current_time,
-                )
-                summary.skipped.append(video.video_id)
-                continue
+            # 4. Check shared chapters library first to avoid unnecessary transcript/Gemini calls
+            reused_shared_record: SharedChaptersRecord | None = None
+            chapters: list[Chapter] | None = None
+            transcript_provider_name: str | None = None
 
-            # 5. Generate and validate chapters via Gemini
+            if self.shared_chapters is not None:
+                try:
+                    existing_shared = self.shared_chapters.get_existing(video.video_id)
+                except (SharedChaptersError, httpx.HTTPError) as exc:
+                    logger.warning(
+                        "Failed checking shared chapters for %s (%s); falling back to generation.",
+                        video.video_id,
+                        exc,
+                    )
+                    existing_shared = None
+
+                if existing_shared is not None:
+                    reused_shared_record = existing_shared[0]
+                    chapters = shared_record_to_chapters(reused_shared_record)
+                    transcript_provider_name = "shared-chapters"
+                    logger.info(
+                        "Reusing %d existing shared chapters for %s from %s.",
+                        len(chapters),
+                        video.video_id,
+                        self.settings.shared_chapters_repo,
+                    )
+
+            generated_at: datetime | None = None
+            if chapters is None:
+                # Fetch transcript
+                try:
+                    transcript = self.transcripts.fetch(video.video_id, languages=channel.languages)
+                    transcript_provider_name = transcript.provider
+                except TranscriptNotReadyError as exc:
+                    logger.info("Transcript not ready for %s (%s); will retry.", video.video_id, exc)
+                    self.state.upsert_video(
+                        video_id=video.video_id,
+                        channel_id=channel.channel_id,
+                        channel_name=channel.name,
+                        title=video.title,
+                        published_at=video.published_at,
+                        status=VideoStatus.PENDING_TRANSCRIPT,
+                        note=str(exc),
+                        increment_retry=True,
+                        now=current_time,
+                    )
+                    summary.pending_retry.append(video.video_id)
+                    continue
+                except TranscriptBlockedError as exc:
+                    logger.error(
+                        "All transcript providers blocked for %s (%s). Consider configuring "
+                        "SUPADATA_API_KEY or TRANSCRIPT_PROXY_URL.",
+                        video.video_id,
+                        exc,
+                    )
+                    self.state.upsert_video(
+                        video_id=video.video_id,
+                        channel_id=channel.channel_id,
+                        channel_name=channel.name,
+                        title=video.title,
+                        published_at=video.published_at,
+                        status=VideoStatus.PENDING_TRANSCRIPT,
+                        note=f"Blocked: {exc}",
+                        increment_retry=True,
+                        now=current_time,
+                    )
+                    summary.pending_retry.append(video.video_id)
+                    continue
+                except TranscriptUnavailableError as exc:
+                    logger.warning(
+                        "Transcript permanently unavailable for %s: %s", video.video_id, exc
+                    )
+                    self.state.upsert_video(
+                        video_id=video.video_id,
+                        channel_id=channel.channel_id,
+                        channel_name=channel.name,
+                        title=video.title,
+                        published_at=video.published_at,
+                        status=VideoStatus.SKIPPED_NO_TRANSCRIPT,
+                        note=str(exc),
+                        now=current_time,
+                    )
+                    summary.skipped.append(video.video_id)
+                    continue
+
+                # 5. Generate and validate chapters via Gemini
+                try:
+                    chapters = self.generator.generate(video, transcript.segments)
+                    generated_at = utc_now()
+                except (ChapterGenerationError, Exception) as exc:
+                    logger.exception("Chapter generation failed for %s", video.video_id)
+                    self.state.upsert_video(
+                        video_id=video.video_id,
+                        channel_id=channel.channel_id,
+                        channel_name=channel.name,
+                        title=video.title,
+                        published_at=video.published_at,
+                        status=VideoStatus.FAILED,
+                        transcript_provider=transcript_provider_name,
+                        note=f"Generation failed: {exc}",
+                        increment_retry=True,
+                        now=current_time,
+                    )
+                    summary.failed.append(video.video_id)
+                    continue
+
             try:
-                chapters = self.generator.generate(video, transcript.segments)
                 comment_text = format_chapters_comment(chapters)
-            except (ChapterGenerationError, Exception) as exc:
-                logger.exception("Chapter generation failed for %s", video.video_id)
+            except ChapterGenerationError as exc:
+                logger.exception("Chapter formatting failed for %s", video.video_id)
                 self.state.upsert_video(
                     video_id=video.video_id,
                     channel_id=channel.channel_id,
@@ -369,21 +498,22 @@ class ChapterPipeline:
                     title=video.title,
                     published_at=video.published_at,
                     status=VideoStatus.FAILED,
-                    transcript_provider=transcript.provider,
-                    note=f"Generation failed: {exc}",
+                    transcript_provider=transcript_provider_name,
+                    note=f"Formatting failed: {exc}",
                     increment_retry=True,
                     now=current_time,
                 )
                 summary.failed.append(video.video_id)
                 continue
 
-            # 6. Post comment (or log in dry-run mode)
+            # 6. Post YouTube comment + publish to YouTube-Shared-Chapters (or log in dry-run mode)
             if self.settings.dry_run:
                 logger.info(
-                    "[DRY RUN] Would post %d chapters on %s (%s):\n%s",
+                    "[DRY RUN] Would post %d chapters on %s (%s) and publish to %s:\n%s",
                     len(chapters),
                     video.video_id,
                     video.title,
+                    self.settings.shared_chapters_repo if self.shared_chapters else "(disabled)",
                     comment_text,
                 )
                 self.state.upsert_video(
@@ -393,7 +523,7 @@ class ChapterPipeline:
                     title=video.title,
                     published_at=video.published_at,
                     status=VideoStatus.DRY_RUN,
-                    transcript_provider=transcript.provider,
+                    transcript_provider=transcript_provider_name,
                     note=f"Dry-run generated {len(chapters)} chapters.",
                     now=current_time,
                 )
@@ -404,24 +534,19 @@ class ChapterPipeline:
             if comments_this_run > 0 and self.settings.comment_delay_seconds > 0:
                 time.sleep(self.settings.comment_delay_seconds)
 
+            comment_id: str | None = None
+            comments_disabled = False
+            comment_failed_exc: Exception | None = None
+
             try:
                 comment_id = self.youtube.post_comment(video.video_id, comment_text)
             except CommentsDisabledError as exc:
-                logger.info("Comments disabled on %s: %s", video.video_id, exc)
-                self.state.upsert_video(
-                    video_id=video.video_id,
-                    channel_id=channel.channel_id,
-                    channel_name=channel.name,
-                    title=video.title,
-                    published_at=video.published_at,
-                    status=VideoStatus.SKIPPED_COMMENTS_DISABLED,
-                    transcript_provider=transcript.provider,
-                    note=str(exc),
-                    now=current_time,
+                logger.info(
+                    "Comments disabled on %s (%s); will still publish to shared chapters.",
+                    video.video_id,
+                    exc,
                 )
-                summary.skipped.append(video.video_id)
-                self.state.save()
-                continue
+                comments_disabled = True
             except QuotaExceededError as exc:
                 logger.error("YouTube API quota exceeded: %s", exc)
                 self.state.save()
@@ -429,6 +554,63 @@ class ChapterPipeline:
                 break
             except Exception as exc:
                 logger.exception("Failed posting comment on %s", video.video_id)
+                comment_failed_exc = exc
+
+            if comment_id is not None:
+                self.state.increment_daily_count(now=current_time)
+                comments_this_run += 1
+                summary.posted.append(video.video_id)
+
+            # Build & publish shared chapters record (even if comments were disabled)
+            shared_published_ok = False
+            pending_record: SharedChaptersRecord | None = None
+            if self.shared_chapters is not None:
+                if reused_shared_record is not None:
+                    shared_record = reused_shared_record.model_copy(
+                        update={
+                            "sourceCommentId": comment_id or reused_shared_record.sourceCommentId
+                        }
+                    )
+                else:
+                    shared_record = build_shared_record(
+                        video_id=video.video_id,
+                        chapters=chapters,
+                        generated_at=generated_at or current_time,
+                        model=self.settings.gemini_model,
+                        search_grounded=self.settings.gemini_enable_search,
+                        source_comment_id=comment_id,
+                    )
+
+                try:
+                    self.shared_chapters.publish(shared_record)
+                    shared_published_ok = True
+                    summary.shared_published.append(video.video_id)
+                except (SharedChaptersError, httpx.HTTPError) as exc:
+                    logger.error(
+                        "Failed publishing %s to shared chapters (%s); saving payload for retry.",
+                        video.video_id,
+                        exc,
+                    )
+                    pending_record = shared_record
+
+            if pending_record is not None:
+                self.state.upsert_video(
+                    video_id=video.video_id,
+                    channel_id=channel.channel_id,
+                    channel_name=channel.name,
+                    title=video.title,
+                    published_at=video.published_at,
+                    status=VideoStatus.PENDING_PUBLISH,
+                    comment_id=comment_id,
+                    transcript_provider=transcript_provider_name,
+                    shared_published=False,
+                    pending_publish=pending_record,
+                    note="Saved generated chapters for shared-library publish retry.",
+                    increment_retry=True,
+                    now=current_time,
+                )
+                summary.pending_retry.append(video.video_id)
+            elif comment_failed_exc is not None:
                 self.state.upsert_video(
                     video_id=video.video_id,
                     channel_id=channel.channel_id,
@@ -436,33 +618,51 @@ class ChapterPipeline:
                     title=video.title,
                     published_at=video.published_at,
                     status=VideoStatus.FAILED,
-                    transcript_provider=transcript.provider,
-                    note=f"Post failed: {exc}",
+                    transcript_provider=transcript_provider_name,
+                    shared_published=shared_published_ok,
+                    clear_pending_publish=True,
+                    note=f"Post failed: {comment_failed_exc}",
                     increment_retry=True,
                     now=current_time,
                 )
                 summary.failed.append(video.video_id)
-                self.state.save()
-                continue
+            elif comments_disabled:
+                self.state.upsert_video(
+                    video_id=video.video_id,
+                    channel_id=channel.channel_id,
+                    channel_name=channel.name,
+                    title=video.title,
+                    published_at=video.published_at,
+                    status=VideoStatus.SKIPPED_COMMENTS_DISABLED,
+                    transcript_provider=transcript_provider_name,
+                    shared_published=shared_published_ok,
+                    clear_pending_publish=True,
+                    note=(
+                        f"Published {len(chapters)} chapters to shared library; YouTube comments disabled."
+                        if shared_published_ok
+                        else "YouTube comments disabled."
+                    ),
+                    now=current_time,
+                )
+                summary.skipped.append(video.video_id)
+            else:
+                self.state.upsert_video(
+                    video_id=video.video_id,
+                    channel_id=channel.channel_id,
+                    channel_name=channel.name,
+                    title=video.title,
+                    published_at=video.published_at,
+                    status=VideoStatus.POSTED,
+                    comment_id=comment_id,
+                    transcript_provider=transcript_provider_name,
+                    shared_published=shared_published_ok,
+                    clear_pending_publish=True,
+                    note=f"Posted {len(chapters)} chapters.",
+                    now=current_time,
+                )
+                self.state.write_posted_markdown(self.settings.posted_log_path)
 
-            # Persist immediately after posting to prevent any duplicate comment on crash
-            self.state.increment_daily_count(now=current_time)
-            self.state.upsert_video(
-                video_id=video.video_id,
-                channel_id=channel.channel_id,
-                channel_name=channel.name,
-                title=video.title,
-                published_at=video.published_at,
-                status=VideoStatus.POSTED,
-                comment_id=comment_id,
-                transcript_provider=transcript.provider,
-                note=f"Posted {len(chapters)} chapters.",
-                now=current_time,
-            )
             self.state.save()
-            self.state.write_posted_markdown(self.settings.posted_log_path)
-            comments_this_run += 1
-            summary.posted.append(video.video_id)
 
         self.state.save()
         return summary
@@ -473,8 +673,9 @@ class ChapterPipeline:
         *,
         languages: list[str] | None = None,
         post: bool = False,
-    ) -> tuple[VideoMetadata, str, str | None]:
-        """Generate chapters for one video (works even without YouTube API key for local preview)."""
+        publish_shared: bool = False,
+    ) -> tuple[VideoMetadata, str, str | None, bool]:
+        """Generate chapters for one video (optionally posting to YouTube and/or shared chapters)."""
         video_id = extract_video_id(video_id_or_url)
         video: VideoMetadata | None = None
 
@@ -497,26 +698,50 @@ class ChapterPipeline:
             )
 
         chapters = self.generator.generate(video, transcript.segments)
+        generated_at = utc_now()
         comment_text = format_chapters_comment(chapters)
 
-        comment_id: str | None = None
+        existing_rec = self.state.get_video(video_id)
+        comment_id: str | None = existing_rec.comment_id if existing_rec else None
+
         if post:
             comment_id = self.youtube.post_comment(video_id, comment_text)
-            now = utc_now()
-            self.state.increment_daily_count(now=now)
+            self.state.increment_daily_count(now=generated_at)
+
+        shared_published = False
+        if publish_shared or (post and self.shared_chapters is not None):
+            if self.shared_chapters is None:
+                raise SharedChaptersError(
+                    "SHARED_CHAPTERS_TOKEN is not configured in environment/.env."
+                )
+            shared_record = build_shared_record(
+                video_id=video_id,
+                chapters=chapters,
+                generated_at=generated_at,
+                model=self.settings.gemini_model,
+                search_grounded=self.settings.gemini_enable_search,
+                source_comment_id=comment_id,
+            )
+            self.shared_chapters.publish(shared_record)
+            shared_published = True
+
+        if post or shared_published:
             self.state.upsert_video(
                 video_id=video.video_id,
                 channel_id=video.channel_id,
                 channel_name=video.channel_title,
                 title=video.title,
                 published_at=video.published_at,
-                status=VideoStatus.POSTED,
+                status=VideoStatus.POSTED if comment_id else (existing_rec.status if existing_rec else VideoStatus.DRY_RUN),
                 comment_id=comment_id,
                 transcript_provider=transcript.provider,
-                note=f"Posted {len(chapters)} chapters.",
-                now=now,
+                shared_published=shared_published,
+                clear_pending_publish=shared_published,
+                note=f"Posted {len(chapters)} chapters." if post else f"Published {len(chapters)} chapters to shared library.",
+                now=generated_at,
             )
             self.state.save()
-            self.state.write_posted_markdown(self.settings.posted_log_path)
+            if post:
+                self.state.write_posted_markdown(self.settings.posted_log_path)
 
-        return video, comment_text, comment_id
+        return video, comment_text, comment_id, shared_published

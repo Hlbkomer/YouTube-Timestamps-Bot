@@ -42,6 +42,11 @@ class Settings(BaseSettings):
     webshare_proxy_username: str = ""
     webshare_proxy_password: str = ""
 
+    # Shared chapters GitHub repository (for Safari extension instant lookup)
+    shared_chapters_token: str = ""
+    shared_chapters_repo: str = "Hlbkomer/YouTube-Shared-Chapters"
+    shared_chapters_branch: str = "main"
+
     # Timing & filtering
     min_duration_minutes: int = Field(default=15, ge=1)
     max_video_age_hours: int = Field(default=24, ge=1)
@@ -53,6 +58,11 @@ class Settings(BaseSettings):
     state_file_path: Path = Path("data/state.json")
     posted_log_path: Path = Path("POSTED_COMMENTS.md")
     log_level: str = "INFO"
+
+    @property
+    def has_shared_chapters(self) -> bool:
+        tok = self.shared_chapters_token.strip()
+        return bool(tok and not tok.startswith("your-") and self.shared_chapters_repo.strip())
 
     @property
     def has_youtube_oauth(self) -> bool:

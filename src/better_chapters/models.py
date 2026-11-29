@@ -14,6 +14,7 @@ class VideoStatus(StrEnum):
     SEEDED = "seeded"
     PENDING_LIVE = "pending_live"
     PENDING_TRANSCRIPT = "pending_transcript"
+    PENDING_PUBLISH = "pending_publish"
     POSTED = "posted"
     DRY_RUN = "dry_run"
     SKIPPED_TOO_OLD = "skipped_too_old"
@@ -110,6 +111,25 @@ class ChapterListResponse(BaseModel):
     chapters: list[Chapter] = Field(min_length=3)
 
 
+class SharedChapterEntry(BaseModel):
+    """Single chapter item matching YouTube-Shared-Chapters schemaVersion 1."""
+
+    startSeconds: int = Field(ge=0, le=359999)
+    title: str = Field(min_length=1, max_length=300)
+
+
+class SharedChaptersRecord(BaseModel):
+    """Record stored at chapters/<videoId>.json in YouTube-Shared-Chapters."""
+
+    schemaVersion: int = 1
+    videoId: str
+    chapters: list[SharedChapterEntry] = Field(min_length=2, max_length=300)
+    generatedAt: str | None = None
+    model: str | None = None
+    searchGrounded: bool | None = None
+    sourceCommentId: str | None = None
+
+
 class VideoRecord(BaseModel):
     """Persistent state record for a single video."""
 
@@ -124,6 +144,8 @@ class VideoRecord(BaseModel):
     retry_count: int = 0
     comment_id: str | None = None
     transcript_provider: str | None = None
+    shared_published: bool = False
+    pending_publish: SharedChaptersRecord | None = None
     note: str | None = None
 
 

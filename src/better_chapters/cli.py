@@ -39,6 +39,7 @@ def _cmd_run(args: argparse.Namespace) -> int:
     print(
         f"Run complete [{mode}] | channels={summary.channels_checked} "
         f"evaluated={summary.candidates_evaluated} posted={len(summary.posted)} "
+        f"shared={len(summary.shared_published)} "
         f"dry_run={len(summary.dry_run_generated)} pending={len(summary.pending_retry)} "
         f"skipped={len(summary.skipped)} failed={len(summary.failed)} "
         f"cap_reached={summary.cap_reached}"
@@ -60,18 +61,21 @@ def _cmd_test_video(args: argparse.Namespace) -> int:
     _configure_logging(settings.log_level)
     pipeline = ChapterPipeline(settings)
     langs = [lang.strip() for lang in args.languages.split(",") if lang.strip()]
-    video, comment_text, comment_id = pipeline.preview_single_video(
+    video, comment_text, comment_id, shared_ok = pipeline.preview_single_video(
         args.video,
         languages=langs,
         post=args.post,
+        publish_shared=args.publish_shared,
     )
     print(f"\n=== {video.title} ({video.video_id}) ===")
     print(comment_text)
     print("=" * 40)
-    if comment_id:
+    if args.post and comment_id:
         print(f"Posted comment ID: {comment_id}")
-    else:
-        print("(Dry-run preview only; pass --post to publish to YouTube)")
+    if shared_ok:
+        print(f"Published shared chapters to {settings.shared_chapters_repo} (chapters/{video.video_id}.json)")
+    if not args.post and not shared_ok:
+        print("(Dry-run preview only; pass --post and/or --publish-shared to publish)")
     return 0
 
 
@@ -174,6 +178,11 @@ def build_parser() -> argparse.ArgumentParser:
         "--post",
         action="store_true",
         help="Actually post the generated chapters comment to YouTube.",
+    )
+    test_p.add_argument(
+        "--publish-shared",
+        action="store_true",
+        help="Publish the generated chapters JSON to YouTube-Shared-Chapters.",
     )
     test_p.set_defaults(func=_cmd_test_video)
 

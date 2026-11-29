@@ -8,7 +8,7 @@ import tempfile
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
-from better_chapters.models import BotState, VideoRecord, VideoStatus
+from better_chapters.models import BotState, SharedChaptersRecord, VideoRecord, VideoStatus
 
 
 def utc_now() -> datetime:
@@ -84,6 +84,9 @@ class StateStore:
         note: str | None = None,
         comment_id: str | None = None,
         transcript_provider: str | None = None,
+        shared_published: bool | None = None,
+        pending_publish: SharedChaptersRecord | None = None,
+        clear_pending_publish: bool = False,
         increment_retry: bool = False,
         now: datetime | None = None,
     ) -> VideoRecord:
@@ -93,6 +96,18 @@ class StateStore:
         retry_count = existing.retry_count if existing else 0
         if increment_retry:
             retry_count += 1
+
+        resolved_shared = (
+            shared_published
+            if shared_published is not None
+            else (existing.shared_published if existing else False)
+        )
+        if clear_pending_publish:
+            resolved_pending = None
+        elif pending_publish is not None:
+            resolved_pending = pending_publish
+        else:
+            resolved_pending = existing.pending_publish if existing else None
 
         record = VideoRecord(
             video_id=video_id,
@@ -107,14 +122,20 @@ class StateStore:
             comment_id=comment_id or (existing.comment_id if existing else None),
             transcript_provider=transcript_provider
             or (existing.transcript_provider if existing else None),
+            shared_published=resolved_shared,
+            pending_publish=resolved_pending,
             note=note,
         )
         self.state.videos[video_id] = record
         return record
 
     def get_retryable_videos(self) -> list[VideoRecord]:
-        """Return videos waiting for a livestream to end or captions to appear."""
-        retryable = {VideoStatus.PENDING_LIVE, VideoStatus.PENDING_TRANSCRIPT}
+        """Return videos waiting for a livestream to end, captions to appear, or shared publish retry."""
+        retryable = {
+            VideoStatus.PENDING_LIVE,
+            VideoStatus.PENDING_TRANSCRIPT,
+            VideoStatus.PENDING_PUBLISH,
+        }
         return [rec for rec in self.state.videos.values() if rec.status in retryable]
 
     def write_posted_markdown(self, path: Path) -> None:

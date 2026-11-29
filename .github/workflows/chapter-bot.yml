@@ -65,6 +65,8 @@ jobs:
           TRANSCRIPT_PROXY_URL: ${{ secrets.TRANSCRIPT_PROXY_URL }}
           WEBSHARE_PROXY_USERNAME: ${{ secrets.WEBSHARE_PROXY_USERNAME }}
           WEBSHARE_PROXY_PASSWORD: ${{ secrets.WEBSHARE_PROXY_PASSWORD }}
+          SHARED_CHAPTERS_TOKEN: ${{ secrets.SHARED_CHAPTERS_TOKEN }}
+          SHARED_CHAPTERS_REPO: ${{ vars.SHARED_CHAPTERS_REPO || 'Hlbkomer/YouTube-Shared-Chapters' }}
         run: |
           if [ "${{ inputs.seed }}" = "true" ]; then
             uv run --python 3.12 better-chapters seed
