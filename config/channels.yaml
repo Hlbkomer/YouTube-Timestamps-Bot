@@ -74,3 +74,10 @@ channels:
     min_duration_minutes: 15
     languages:
       - en
+
+  - name: Post Disclosure World
+    channel_id: UC67hCZ36ZgD5M8Og72_SUkw
+    enabled: true
+    min_duration_minutes: 15
+    languages:
+      - en
