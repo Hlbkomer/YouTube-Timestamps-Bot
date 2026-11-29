@@ -1,9 +1,10 @@
 # Posted Comments
 
-Total posted: **10**
+Total posted: **11**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
+| 2026-11-29 22:01 | SKizzle | [Gamers WON... GTA 6 FIRES Woke Devs & MASS Refunds‼️😭 - Asmongold, xQC on GTA 6 Gameplay PS5 & Xbox](https://www.youtube.com/watch?v=7TNSLVv9RkI) | [View comment](https://www.youtube.com/watch?v=7TNSLVv9RkI&lc=UgzVISY1CbaT4WKwKjJ4AaABAg) | Posted 17 chapters. |
 | 2026-11-29 21:57 | Lily Nova Starseed | [We Are Being Prepared! Ships Surround Earth \| Pleiadian Message](https://www.youtube.com/watch?v=MxpP4B5Olw8) | [View comment](https://www.youtube.com/watch?v=MxpP4B5Olw8&lc=Ugw0SIZDgRa-ZQ3v8r54AaABAg) | Posted 16 chapters. |
 | 2026-11-29 19:40 | The Woke Critic | [The Rings of Power Finale: An EPIC MASTERPIECE!](https://www.youtube.com/watch?v=TK225fTjM_c) | [View comment](https://www.youtube.com/watch?v=TK225fTjM_c&lc=UgzHFcZx4GrbikBOo0d4AaABAg) | Posted 15 chapters. |
 | 2026-11-29 19:26 | Životy slavných | [Jan Amos Komenský: Jeden z největších Čechů, který nikdy neztratil víru](https://www.youtube.com/watch?v=-FdDPFt5VMM) | [View comment](https://www.youtube.com/watch?v=-FdDPFt5VMM&lc=UgxiZtMAHFiznU9CfGN4AaABAg) | Posted 13 chapters. |

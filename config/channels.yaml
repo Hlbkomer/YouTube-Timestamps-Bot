@@ -88,3 +88,10 @@ channels:
     min_duration_minutes: 15
     languages:
       - en
+
+  - name: SKizzle
+    channel_id: UCgiZs0J_0KaxmdccCUJuYdg
+    enabled: true
+    min_duration_minutes: 15
+    languages:
+      - en
