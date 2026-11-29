@@ -1,6 +1,6 @@
 {
   "daily_counts": {
-    "2026-11-29": 3
+    "2026-11-29": 4
   },
   "version": 1,
   "videos": {
@@ -2051,6 +2051,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "w8ZeVRjjXQE"
+    },
+    "x_iGXvD04KM": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV  ",
+      "comment_id": "UgzMAVGkgxtC9dSSpk14AaABAg",
+      "first_seen_at": "2026-11-29T19:09:48.003390Z",
+      "note": "Posted 18 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-11-29T18:00:09Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "Hollywood is beyond saving..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-11-29T19:09:48.003390Z",
+      "video_id": "x_iGXvD04KM"
     },
     "ypW-tllkq5g": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
