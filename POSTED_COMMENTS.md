@@ -1,11 +1,13 @@
 # Posted Comments
 
-Total posted: **18**
+Total posted: **20**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
-| 2026-11-30 13:24 | Asmongold TV | [It’s actually over..](https://www.youtube.com/watch?v=fFiGWddOs4M) | [View comment](https://www.youtube.com/watch?v=fFiGWddOs4M&lc=Ugxzdxy9OYWtnCpavrZ4AaABAg) | Posted 24 chapters. |
+| 2026-11-30 15:54 | MorePegasus | [Asmongold Daughter Situation Is Insane..](https://www.youtube.com/watch?v=sfmt_uEvLtY) | [View comment](https://www.youtube.com/watch?v=sfmt_uEvLtY&lc=Ugy6uahGlH_NCxohj7t4AaABAg) | Posted 11 chapters. |
+| 2026-11-30 15:54 | Nuxanor | [🚨 HOLY SH*T...  HE WON HE WON HE WON HE WON HE WON 🚨](https://www.youtube.com/watch?v=g2lWCYl8kQU) | [View comment](https://www.youtube.com/watch?v=g2lWCYl8kQU&lc=Ugz-_rqbl148r51xYOJ4AaABAg) | Posted 31 chapters. |
 | 2026-11-30 13:24 | SKizzle | [Everyone is Starting To See What's Happening in America... And It's Making People Angry](https://www.youtube.com/watch?v=NO_scIosBQ0) | [View comment](https://www.youtube.com/watch?v=NO_scIosBQ0&lc=Ugx2aR84Vpvh4T2YDxJ4AaABAg) | Posted 17 chapters. |
+| 2026-11-30 13:24 | Asmongold TV | [It’s actually over..](https://www.youtube.com/watch?v=fFiGWddOs4M) | [View comment](https://www.youtube.com/watch?v=fFiGWddOs4M&lc=Ugxzdxy9OYWtnCpavrZ4AaABAg) | Posted 24 chapters. |
 | 2026-11-29 22:28 | PowerfulJRE | [Joe Rogan Experience #2588 - Deric Poston & Ehsan Ahmad](https://www.youtube.com/watch?v=cf1n4m2TajQ) | [View comment](https://www.youtube.com/watch?v=cf1n4m2TajQ&lc=UgyuVeW5aEcNSGiUu3V4AaABAg) | Posted 61 chapters. |
 | 2026-11-29 22:27 | Nuxanor | [🚨 HOLY SH*T... THE LEAKS TELL THE WHOLE STORY 🚨](https://www.youtube.com/watch?v=RSZ2Apn4kL0) | [View comment](https://www.youtube.com/watch?v=RSZ2Apn4kL0&lc=Ugz6vdMA8TX1JVRKwJp4AaABAg) | Posted 44 chapters. |
 | 2026-11-29 22:26 | Bigelow Podcast | [Does Consciousness Survive Death? Chris Carter on the Case for the Afterlife \| Bigelow Podcast Ep.12](https://www.youtube.com/watch?v=SDTn_cgUdZw) | [View comment](https://www.youtube.com/watch?v=SDTn_cgUdZw&lc=Ugw9hkzqpurs8zAjNnB4AaABAg) | Posted 35 chapters. |

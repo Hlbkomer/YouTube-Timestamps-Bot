@@ -1,7 +1,7 @@
 {
   "daily_counts": {
     "2026-11-29": 16,
-    "2026-11-30": 2
+    "2026-11-30": 4
   },
   "version": 1,
   "videos": {
@@ -52,6 +52,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:54:53.373166Z",
       "video_id": "-XRxK5W6HTk"
+    },
+    "20hDdwJpTzM": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-11-30T15:54:33.880629Z",
+      "note": "Duration 150s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-11-30T14:00:00Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "BEST MUSIC VIDEO EVER MADE 😂😂",
+      "transcript_provider": null,
+      "updated_at": "2026-11-30T15:54:33.880629Z",
+      "video_id": "20hDdwJpTzM"
     },
     "2HwFguwpOXE": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -762,15 +778,15 @@
       "channel_name": "Michael Bisping Podcast",
       "comment_id": null,
       "first_seen_at": "2026-11-30T13:24:11.586696Z",
-      "note": "Video is currently 'live'; will re-check later.",
+      "note": "Video description already contains chapters/timestamps.",
       "pending_publish": null,
       "published_at": "2026-11-30T13:00:07Z",
       "retry_count": 1,
       "shared_published": false,
-      "status": "pending_live",
+      "status": "skipped_has_chapters",
       "title": "BISPING'S BELIEVE YOU ME Podcast: 711: Is This The End For Izzy?",
       "transcript_provider": null,
-      "updated_at": "2026-11-30T13:24:11.586696Z",
+      "updated_at": "2026-11-30T15:54:33.880629Z",
       "video_id": "FgtRUqK2W2g"
     },
     "Fk2nN-BaPLc": {
@@ -2085,6 +2101,22 @@
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "fnVd5hb14VQ"
     },
+    "g2lWCYl8kQU": {
+      "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
+      "channel_name": "Nuxanor",
+      "comment_id": "Ugz-_rqbl148r51xYOJ4AaABAg",
+      "first_seen_at": "2026-11-30T15:54:33.880629Z",
+      "note": "Posted 31 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-11-30T15:00:15Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "🚨 HOLY SH*T...  HE WON HE WON HE WON HE WON HE WON 🚨",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-11-30T15:54:33.880629Z",
+      "video_id": "g2lWCYl8kQU"
+    },
     "gIjV5Yy_hiA": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
       "channel_name": "Nuxanor",
@@ -2661,6 +2693,22 @@
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "sGEtWduR_lo"
     },
+    "sfmt_uEvLtY": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "comment_id": "Ugy6uahGlH_NCxohj7t4AaABAg",
+      "first_seen_at": "2026-11-30T15:54:33.880629Z",
+      "note": "Posted 11 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-11-30T15:30:08Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "Asmongold Daughter Situation Is Insane..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-11-30T15:54:33.880629Z",
+      "video_id": "sfmt_uEvLtY"
+    },
     "stfWsRPiuoY": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
       "channel_name": "MorePegasus",
@@ -2820,6 +2868,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T17:47:44.423748Z",
       "video_id": "uBipJjkFFRY"
+    },
+    "uEBKa_5tbA4": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-11-30T15:54:33.880629Z",
+      "note": "Video is currently 'upcoming'; will re-check later.",
+      "pending_publish": null,
+      "published_at": "2026-11-30T15:35:30Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_live",
+      "title": "Anthony Smith IN STUDIO, David Benavidez, Navajo Stirling, Joseph Parker, Weekend Recap | 11/30/26",
+      "transcript_provider": null,
+      "updated_at": "2026-11-30T15:54:33.880629Z",
+      "video_id": "uEBKa_5tbA4"
     },
     "uIB354Kppu0": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
