@@ -2890,15 +2890,15 @@
       "channel_name": "The Ariel Helwani Show",
       "comment_id": null,
       "first_seen_at": "2026-11-30T15:54:33.880629Z",
-      "note": "Video is currently 'upcoming'; will re-check later.",
+      "note": "Video is currently 'live'; will re-check later.",
       "pending_publish": null,
       "published_at": "2026-11-30T15:35:30Z",
-      "retry_count": 7,
+      "retry_count": 8,
       "shared_published": false,
       "status": "pending_live",
       "title": "Anthony Smith IN STUDIO, David Benavidez, Navajo Stirling, Joseph Parker, Weekend Recap | 11/30/26",
       "transcript_provider": null,
-      "updated_at": "2026-11-30T17:45:37.932078Z",
+      "updated_at": "2026-11-30T18:01:01.521914Z",
       "video_id": "uEBKa_5tbA4"
     },
     "uIB354Kppu0": {
