@@ -1,7 +1,7 @@
 {
   "daily_counts": {
     "2026-11-29": 16,
-    "2026-11-30": 7
+    "2026-11-30": 8
   },
   "version": 1,
   "videos": {
@@ -1125,6 +1125,22 @@
       "updated_at": "2026-11-30T13:24:11.586696Z",
       "video_id": "NO_scIosBQ0"
     },
+    "O3jcLRIZ5Y8": {
+      "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
+      "channel_name": "Lily Nova Starseed",
+      "comment_id": null,
+      "first_seen_at": "2026-11-30T20:15:36.620895Z",
+      "note": "Duration 38s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-11-30T20:08:05Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "UFOs surrounding Earth to prepare us for a major shift! #starseed #starseeds #awakening #ascension",
+      "transcript_provider": null,
+      "updated_at": "2026-11-30T20:15:36.620895Z",
+      "video_id": "O3jcLRIZ5Y8"
+    },
     "O8zkZUahTnk": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
       "channel_name": "Lucrative James",
@@ -2069,6 +2085,22 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "e2CTBOamMr4"
     },
+    "ePByFbSGPIc": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-11-30T20:15:36.620895Z",
+      "note": "Duration 87s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-11-30T20:00:07Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "TRUMP THE SNOW ENTITY 😂😂😂",
+      "transcript_provider": null,
+      "updated_at": "2026-11-30T20:15:36.620895Z",
+      "video_id": "ePByFbSGPIc"
+    },
     "eQbPxaj0SP0": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
       "channel_name": "MorePegasus",
@@ -2925,12 +2957,12 @@
       "note": "Video is currently 'live'; will re-check later.",
       "pending_publish": null,
       "published_at": "2026-11-30T15:35:30Z",
-      "retry_count": 9,
+      "retry_count": 10,
       "shared_published": false,
       "status": "pending_live",
       "title": "Anthony Smith IN STUDIO, Navajo Stirling, Joseph Parker, David Benavidez, Weekend Recap | 11/30/26",
       "transcript_provider": null,
-      "updated_at": "2026-11-30T18:15:42.525696Z",
+      "updated_at": "2026-11-30T20:15:36.620895Z",
       "video_id": "uEBKa_5tbA4"
     },
     "uIB354Kppu0": {
@@ -3012,6 +3044,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "uUwt9nVSIik"
+    },
+    "uWgcba6VTK4": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": "UgxCNUJS8IcpFkxXt394AaABAg",
+      "first_seen_at": "2026-11-30T20:15:36.620895Z",
+      "note": "Posted 18 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-11-30T18:00:38Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "ENTIRE GAMING WORLD JUST TURNED ON HASAN... BAHAHAHAHA.",
+      "transcript_provider": "shared-chapters",
+      "updated_at": "2026-11-30T20:15:36.620895Z",
+      "video_id": "uWgcba6VTK4"
     },
     "umjn_EPcvDI": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
