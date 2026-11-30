@@ -1797,6 +1797,22 @@
       "updated_at": "2026-11-29T21:58:16.917286Z",
       "video_id": "_DPv3yptKAs"
     },
+    "_TYUCJJpKBE": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-11-30T23:15:40.076575Z",
+      "note": "Duration 96s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-11-30T23:00:36Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "MUHAMMAD LORE IS INSANE 😂😂😂",
+      "transcript_provider": null,
+      "updated_at": "2026-11-30T23:15:40.076575Z",
+      "video_id": "_TYUCJJpKBE"
+    },
     "_k9l-Qx3YvY": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
