@@ -2893,12 +2893,12 @@
       "note": "Video is currently 'upcoming'; will re-check later.",
       "pending_publish": null,
       "published_at": "2026-11-30T15:35:30Z",
-      "retry_count": 5,
+      "retry_count": 6,
       "shared_published": false,
       "status": "pending_live",
       "title": "Anthony Smith IN STUDIO, David Benavidez, Navajo Stirling, Joseph Parker, Weekend Recap | 11/30/26",
       "transcript_provider": null,
-      "updated_at": "2026-11-30T17:15:37.714577Z",
+      "updated_at": "2026-11-30T17:30:58.573649Z",
       "video_id": "uEBKa_5tbA4"
     },
     "uIB354Kppu0": {
