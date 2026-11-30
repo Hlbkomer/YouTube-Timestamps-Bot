@@ -4,9 +4,9 @@ Total posted: **24**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
-| 2026-11-30 20:15 | Nux Taku | [ENTIRE GAMING WORLD JUST TURNED ON HASAN... BAHAHAHAHA.](https://www.youtube.com/watch?v=uWgcba6VTK4) | [View comment](https://www.youtube.com/watch?v=uWgcba6VTK4&lc=UgxCNUJS8IcpFkxXt394AaABAg) | Posted 18 chapters. |
-| 2026-11-30 20:00 | SKizzle | [CANCELLED.... GTA 6 FIRES Woke Devs‼️😭 - Asmongold, xQC, iShowSpeed on GTA 6 Gameplay PS5 & Xbox](https://www.youtube.com/watch?v=Jfv7t9SRcsY) | [View comment](https://www.youtube.com/watch?v=Jfv7t9SRcsY&lc=Ugydddx5YMeiB5qzG7Z4AaABAg) | Posted 19 chapters. |
-| 2026-11-30 20:00 | Asmongold TV | [This explains everything about voters..](https://www.youtube.com/watch?v=qlyXg6OBbrI) | [View comment](https://www.youtube.com/watch?v=qlyXg6OBbrI&lc=UgxgS-Y8bGZHRNGga6R4AaABAg) | Posted 16 chapters. |
+| 2026-11-30 20:15 | Nux Taku | [ENTIRE GAMING WORLD JUST TURNED ON HASAN... BAHAHAHAHA.](https://www.youtube.com/watch?v=uWgcba6VTK4) | [View comment](https://www.youtube.com/watch?v=uWgcba6VTK4&lc=Ugx3p80ZDhQX1OYOb9d4AaABAg) | Posted 18 chapters. |
+| 2026-11-30 20:00 | SKizzle | [CANCELLED.... GTA 6 FIRES Woke Devs‼️😭 - Asmongold, xQC, iShowSpeed on GTA 6 Gameplay PS5 & Xbox](https://www.youtube.com/watch?v=Jfv7t9SRcsY) | [View comment](https://www.youtube.com/watch?v=Jfv7t9SRcsY&lc=UgxoonQZV-UWO6-yPTt4AaABAg) | Posted 19 chapters. |
+| 2026-11-30 20:00 | Asmongold TV | [This explains everything about voters..](https://www.youtube.com/watch?v=qlyXg6OBbrI) | [View comment](https://www.youtube.com/watch?v=qlyXg6OBbrI&lc=UgwDk6IY23_5xBVlS_Z4AaABAg) | Posted 16 chapters. |
 | 2026-11-30 16:45 | Asmongold TV | [The UK just did the unthinkable..](https://www.youtube.com/watch?v=uKY8Ycy-40M) | [View comment](https://www.youtube.com/watch?v=uKY8Ycy-40M&lc=UgyZlqpQrU0SdxLNH914AaABAg) | Posted 14 chapters. |
 | 2026-11-30 15:54 | Nuxanor | [🚨 HOLY SH*T...  HE WON HE WON HE WON HE WON HE WON 🚨](https://www.youtube.com/watch?v=g2lWCYl8kQU) | [View comment](https://www.youtube.com/watch?v=g2lWCYl8kQU&lc=Ugz-_rqbl148r51xYOJ4AaABAg) | Posted 31 chapters. |
 | 2026-11-30 15:54 | MorePegasus | [Asmongold Daughter Situation Is Insane..](https://www.youtube.com/watch?v=sfmt_uEvLtY) | [View comment](https://www.youtube.com/watch?v=sfmt_uEvLtY&lc=Ugy6uahGlH_NCxohj7t4AaABAg) | Posted 11 chapters. |
