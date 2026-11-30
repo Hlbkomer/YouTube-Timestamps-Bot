@@ -45,10 +45,10 @@ Preview only (only requires `GEMINI_API_KEY` in `.env`):
 uv run better-chapters test-video "https://www.youtube.com/watch?v=VIDEO_ID"
 ```
 
-Generate, post the YouTube comment, **and** publish to `YouTube-Shared-Chapters`:
+Generate, post the YouTube comment, **and** publish to `YouTube-Shared-Chapters` (supports multiple video IDs/URLs with a polite delay between posts):
 
 ```bash
-uv run better-chapters test-video "https://www.youtube.com/watch?v=VIDEO_ID" --post --publish-shared
+uv run better-chapters test-video VIDEO_ID_1 VIDEO_ID_2 --post --publish-shared
 ```
 
 ### 2. Set up YouTube Data API v3 + OAuth2 (one-time)
@@ -80,7 +80,22 @@ uv run better-chapters run --dry-run
 
 ## Deploying to GitHub Actions
 
-The workflow at [`.github/workflows/chapter-bot.yml`](.github/workflows/chapter-bot.yml) runs every 15 minutes (`7,22,37,52 * * * *`, offset from `:00/:15` to avoid GitHub cron queue congestion) and supports manual `workflow_dispatch`.
+The workflow at [`.github/workflows/chapter-bot.yml`](.github/workflows/chapter-bot.yml) supports both a built-in fallback `schedule` (`7,22,37,52 * * * *`) and `workflow_dispatch`.
+
+### Reliable 15-Minute Trigger via cron-job.org (Recommended)
+GitHub Actions' native `schedule` is best-effort and frequently throttles sub-hourly crons to run hours apart. For reliable every-15-minute execution at $0:
+
+1. Create a fine-grained GitHub PAT scoped **only** to `Hlbkomer/YouTube-Timestamps-Bot` with **Actions: Read and write** (no other permissions).
+2. On [cron-job.org](https://console.cron-job.org/), create a job running **Every 15 minutes**:
+   - **URL:** `https://api.github.com/repos/Hlbkomer/YouTube-Timestamps-Bot/actions/workflows/chapter-bot.yml/dispatches`
+   - **Method:** `POST`
+   - **Headers:**
+     - `Accept: application/vnd.github+json`
+     - `Authorization: Bearer <TOKEN>`
+     - `X-GitHub-Api-Version: 2022-11-28`
+     - `Content-Type: application/json`
+   - **Body:** `{"ref":"main"}`
+   - Expected response: `204 No Content`.
 
 ### Required Repository Secrets
 Add these under **Settings -> Secrets and variables -> Actions -> Secrets**:
