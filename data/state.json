@@ -1733,6 +1733,22 @@
       "updated_at": "2026-11-29T19:25:47.548842Z",
       "video_id": "ZP_AJspYnMQ"
     },
+    "ZbL_aLAHQiw": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-11-30T17:15:37.714577Z",
+      "note": "Duration 79s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-11-30T17:00:32Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "INSANE SOLUTION 😂😂😂😂",
+      "transcript_provider": null,
+      "updated_at": "2026-11-30T17:15:37.714577Z",
+      "video_id": "ZbL_aLAHQiw"
+    },
     "_DPv3yptKAs": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
       "channel_name": "Lily Nova Starseed",
@@ -2877,12 +2893,12 @@
       "note": "Video is currently 'upcoming'; will re-check later.",
       "pending_publish": null,
       "published_at": "2026-11-30T15:35:30Z",
-      "retry_count": 4,
+      "retry_count": 5,
       "shared_published": false,
       "status": "pending_live",
       "title": "Anthony Smith IN STUDIO, David Benavidez, Navajo Stirling, Joseph Parker, Weekend Recap | 11/30/26",
       "transcript_provider": null,
-      "updated_at": "2026-11-30T17:01:06.270727Z",
+      "updated_at": "2026-11-30T17:15:37.714577Z",
       "video_id": "uEBKa_5tbA4"
     },
     "uIB354Kppu0": {
