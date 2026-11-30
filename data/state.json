@@ -1,7 +1,7 @@
 {
   "daily_counts": {
     "2026-11-29": 16,
-    "2026-11-30": 4
+    "2026-11-30": 5
   },
   "version": 1,
   "videos": {
@@ -2877,12 +2877,12 @@
       "note": "Video is currently 'upcoming'; will re-check later.",
       "pending_publish": null,
       "published_at": "2026-11-30T15:35:30Z",
-      "retry_count": 2,
+      "retry_count": 3,
       "shared_published": false,
       "status": "pending_live",
       "title": "Anthony Smith IN STUDIO, David Benavidez, Navajo Stirling, Joseph Parker, Weekend Recap | 11/30/26",
       "transcript_provider": null,
-      "updated_at": "2026-11-30T16:41:41.907961Z",
+      "updated_at": "2026-11-30T16:45:38.178315Z",
       "video_id": "uEBKa_5tbA4"
     },
     "uIB354Kppu0": {
@@ -2904,17 +2904,17 @@
     "uKY8Ycy-40M": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
-      "comment_id": null,
+      "comment_id": "UgyZlqpQrU0SdxLNH914AaABAg",
       "first_seen_at": "2026-11-30T16:41:41.907961Z",
-      "note": "Supadata transcript not ready for uKY8Ycy-40M (HTTP 206)",
+      "note": "Posted 14 chapters.",
       "pending_publish": null,
       "published_at": "2026-11-30T16:00:00Z",
       "retry_count": 1,
-      "shared_published": false,
-      "status": "pending_transcript",
+      "shared_published": true,
+      "status": "posted",
       "title": "The UK just did the unthinkable..",
-      "transcript_provider": null,
-      "updated_at": "2026-11-30T16:41:41.907961Z",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-11-30T16:45:38.178315Z",
       "video_id": "uKY8Ycy-40M"
     },
     "uL_3t3Dj4AI": {
