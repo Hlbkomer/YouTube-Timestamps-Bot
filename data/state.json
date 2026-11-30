@@ -645,6 +645,22 @@
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "CGyiYoNL7O4"
     },
+    "CUpdqilOHac": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-11-30T23:30:48.253426Z",
+      "note": "Video description already contains chapters/timestamps.",
+      "pending_publish": null,
+      "published_at": "2026-11-30T23:11:43Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_has_chapters",
+      "title": "Navajo Stirling Admits He WOULD Fight Teammate Carlos Ulberg If Coach Allows, Message to Hokit",
+      "transcript_provider": null,
+      "updated_at": "2026-11-30T23:30:48.253426Z",
+      "video_id": "CUpdqilOHac"
+    },
     "CyAB7ZAXbvk": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
@@ -2970,15 +2986,15 @@
       "channel_name": "The Ariel Helwani Show",
       "comment_id": null,
       "first_seen_at": "2026-11-30T15:54:33.880629Z",
-      "note": "Video is currently 'live'; will re-check later.",
+      "note": "Video description already contains chapters/timestamps.",
       "pending_publish": null,
-      "published_at": "2026-11-30T15:35:30Z",
+      "published_at": "2026-11-30T23:22:55Z",
       "retry_count": 12,
       "shared_published": false,
-      "status": "pending_live",
+      "status": "skipped_has_chapters",
       "title": "Anthony Smith IN STUDIO, Navajo Stirling, Joseph Parker, David Benavidez, Weekend Recap | 11/30/26",
       "transcript_provider": null,
-      "updated_at": "2026-11-30T20:45:37.135733Z",
+      "updated_at": "2026-11-30T23:30:48.253426Z",
       "video_id": "uEBKa_5tbA4"
     },
     "uIB354Kppu0": {
