@@ -1590,6 +1590,22 @@
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "S2Dbe9CcXQA"
     },
+    "SABXG8ZGgvg": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T21:15:33.692710Z",
+      "note": "Duration 28s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T21:06:56Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Don't be a square 🟥",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T21:15:33.692710Z",
+      "video_id": "SABXG8ZGgvg"
+    },
     "SDTn_cgUdZw": {
       "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
       "channel_name": "Bigelow Podcast",
