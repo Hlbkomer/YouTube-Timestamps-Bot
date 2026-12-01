@@ -166,6 +166,22 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "3Mb2hGM7WFk"
     },
+    "3TOAdE5xOig": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T21:01:03.383175Z",
+      "note": "Video description already contains chapters/timestamps.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T20:35:25Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_has_chapters",
+      "title": "Ian Garry Fires Back at Dana White, Blames Islam Makhachev for Not Fighting, Dismisses Interim Title",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T21:01:03.383175Z",
+      "video_id": "3TOAdE5xOig"
+    },
     "3tl9l8jHCRc": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -2283,15 +2299,15 @@
       "channel_name": "The Ariel Helwani Show",
       "comment_id": null,
       "first_seen_at": "2026-12-01T16:01:04.132101Z",
-      "note": "Video is currently 'live'; will re-check later.",
+      "note": "Video description already contains chapters/timestamps.",
       "pending_publish": null,
-      "published_at": "2026-12-01T15:31:54Z",
+      "published_at": "2026-12-01T20:26:16Z",
       "retry_count": 18,
       "shared_published": false,
-      "status": "pending_live",
+      "status": "skipped_has_chapters",
       "title": "Ian Machado Garry, Mirko Cro Cop, Liam Paro, Weekend Preview | The Ariel Helwani Show | 12/1/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-01T20:15:36.688650Z",
+      "updated_at": "2026-12-01T21:01:03.383175Z",
       "video_id": "bQWm2A2UN9w"
     },
     "bYTW6ZrLmyo": {
