@@ -1318,6 +1318,22 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "Q3j0E4eRF54"
     },
+    "QXF3tbYcRao": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T05:00:58.894113Z",
+      "note": "Duration 57s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T04:57:45Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Be careful betting on this fight ⚠️",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T05:00:58.894113Z",
+      "video_id": "QXF3tbYcRao"
+    },
     "Qya0JTDQzho": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
