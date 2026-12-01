@@ -1,9 +1,10 @@
 # Posted Comments
 
-Total posted: **30**
+Total posted: **31**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 05:30 | SKizzle | [UFO... Millions Are Starting To FREAK OUT❗😲 - Aliens, UFO, Why Files, Joe Rogan, Skinwalker, TikToks](https://www.youtube.com/watch?v=TdcqaWz07d0) | [View comment](https://www.youtube.com/watch?v=TdcqaWz07d0&lc=UgwmuKMg5-gAS3Nvvk54AaABAg) | Posted 12 chapters. |
 | 2026-12-01 01:45 | The Ariel Helwani Show | [Anthony Smith Breaks Silence After Charges Dismissed Following Arrest, Reveals Details & Struggles](https://www.youtube.com/watch?v=CIHNeymndJo) | [View comment](https://www.youtube.com/watch?v=CIHNeymndJo&lc=UgydMD_7ffECrz6JEr54AaABAg) | Posted 32 chapters. |
 | 2026-12-01 01:45 | The Ariel Helwani Show | [Eugene Bareman Stops UIberg vs. Stirling Fight From Happening: Is That Fair? Ariel Helwani Reacts](https://www.youtube.com/watch?v=goWvs7GeCyo) | [View comment](https://www.youtube.com/watch?v=goWvs7GeCyo&lc=UgzJCi_4rXUqDcSD5IZ4AaABAg) | Posted 13 chapters. |
 | 2026-12-01 00:45 | Post Disclosure World | [Top AI CEO Makes an INSANE 2027 Prediction](https://www.youtube.com/watch?v=Z_SK9pdYHS0) | [View comment](https://www.youtube.com/watch?v=Z_SK9pdYHS0&lc=UgyHPfdJhEbenbTg7A14AaABAg) | Posted 15 chapters. |

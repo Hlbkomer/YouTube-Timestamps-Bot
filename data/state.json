@@ -2,7 +2,7 @@
   "daily_counts": {
     "2026-11-29": 16,
     "2026-11-30": 8,
-    "2026-12-01": 6
+    "2026-12-01": 7
   },
   "version": 1,
   "videos": {
@@ -1493,6 +1493,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T22:01:47.279461Z",
       "video_id": "TOp0pfNoDXQ"
+    },
+    "TdcqaWz07d0": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "comment_id": "UgwmuKMg5-gAS3Nvvk54AaABAg",
+      "first_seen_at": "2026-12-01T05:30:49.714997Z",
+      "note": "Posted 12 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T05:00:07Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "UFO... Millions Are Starting To FREAK OUT❗😲 - Aliens, UFO, Why Files, Joe Rogan, Skinwalker, TikToks",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-01T05:30:49.714997Z",
+      "video_id": "TdcqaWz07d0"
     },
     "TkfBrj1Jrcg": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
