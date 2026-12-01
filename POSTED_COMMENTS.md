@@ -1,9 +1,12 @@
 # Posted Comments
 
-Total posted: **33**
+Total posted: **36**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 17:08 | Nuxanor | [🚨 THEY THOUGHT THEY WON... TODAY THE CRUSADES ARE OFFICIALLY BACK 🚨](https://www.youtube.com/watch?v=upqsTvTIqiA) | [View comment](https://www.youtube.com/watch?v=upqsTvTIqiA&lc=Ugx8YHZ8oHxlHw7XaX14AaABAg) | Posted 20 chapters. |
+| 2026-12-01 17:06 | Asmongold TV | [GTA cops do a BETTER job than this..](https://www.youtube.com/watch?v=4wEFKkTgeGM) | [View comment](https://www.youtube.com/watch?v=4wEFKkTgeGM&lc=UgxQm_UrwXbgiiOf3yp4AaABAg) | Posted 22 chapters. |
+| 2026-12-01 17:06 | MorePegasus | [Pokimane Just Got Exposed Bad…](https://www.youtube.com/watch?v=uluMrl0S5lU) | [View comment](https://www.youtube.com/watch?v=uluMrl0S5lU&lc=UgyThzod9KDSDWUfhF14AaABAg) | Posted 12 chapters. |
 | 2026-12-01 16:38 | BD BREAKDOWN | [Rozbor UFC Saudská Arábie: Adesanya vs Magomedov / Garry vs Amosov \| Breakdown Preview](https://www.youtube.com/watch?v=MhKtf5IyV7Q) | [View comment](https://www.youtube.com/watch?v=MhKtf5IyV7Q&lc=UgzV2mv7cclQvuGXbwt4AaABAg) | Posted 14 chapters. |
 | 2026-12-01 13:15 | Asmongold TV | [The biggest scandal in gaming right now](https://www.youtube.com/watch?v=rTkqGRLJU2c) | [View comment](https://www.youtube.com/watch?v=rTkqGRLJU2c&lc=UgxXkJz1U6WppvOeg0V4AaABAg) | Posted 24 chapters. |
 | 2026-12-01 05:30 | SKizzle | [UFO... Millions Are Starting To FREAK OUT❗😲 - Aliens, UFO, Why Files, Joe Rogan, Skinwalker, TikToks](https://www.youtube.com/watch?v=TdcqaWz07d0) | [View comment](https://www.youtube.com/watch?v=TdcqaWz07d0&lc=UgwmuKMg5-gAS3Nvvk54AaABAg) | Posted 12 chapters. |
