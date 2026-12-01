@@ -2,7 +2,7 @@
   "daily_counts": {
     "2026-11-29": 16,
     "2026-11-30": 8,
-    "2026-12-01": 2
+    "2026-12-01": 3
   },
   "version": 1,
   "videos": {
@@ -853,6 +853,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "GUJypvNsJEQ"
+    },
+    "G_ADouJs15I": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T00:30:48.087046Z",
+      "note": "Duration 97s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T00:04:39Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "4 losses in a row and Adesanya is still the betting favourite?",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T00:30:48.087046Z",
+      "video_id": "G_ADouJs15I"
     },
     "HJz7_NdSLMg": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
@@ -2981,6 +2997,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T17:47:44.423748Z",
       "video_id": "true9QgnaLY"
+    },
+    "txKPn-lkMZU": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": "UgyKLypDN_I1vXHYfOR4AaABAg",
+      "first_seen_at": "2026-12-01T00:30:48.087046Z",
+      "note": "Posted 28 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T00:15:17Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "Joseph Parker’s EMOTIONAL Reaction to Positive Drug Test, Nearly Losing Career, Nutritionist's Fault",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-01T00:30:48.087046Z",
+      "video_id": "txKPn-lkMZU"
     },
     "u67Hr9xISW0": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",

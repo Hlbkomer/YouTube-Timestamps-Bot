@@ -1,9 +1,10 @@
 # Posted Comments
 
-Total posted: **26**
+Total posted: **27**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 00:30 | The Ariel Helwani Show | [Joseph Parker’s EMOTIONAL Reaction to Positive Drug Test, Nearly Losing Career, Nutritionist's Fault](https://www.youtube.com/watch?v=txKPn-lkMZU) | [View comment](https://www.youtube.com/watch?v=txKPn-lkMZU&lc=UgyKLypDN_I1vXHYfOR4AaABAg) | Posted 28 chapters. |
 | 2026-12-01 00:00 | Asmongold TV | [I created a monster in GTA 6..](https://www.youtube.com/watch?v=e9UzRDyERh0) | [View comment](https://www.youtube.com/watch?v=e9UzRDyERh0&lc=UgxawXDNi_YMsa-ZfNt4AaABAg) | Posted 62 chapters. |
 | 2026-12-01 00:00 | Nux Taku | [MASSIVE LEAK... THEY ACTUALLY BELIEVE THIS... HAHAHAHA.](https://www.youtube.com/watch?v=gfbgmkM5ZEQ) | [View comment](https://www.youtube.com/watch?v=gfbgmkM5ZEQ&lc=UgwxczCdSBj2PkYBQVx4AaABAg) | Posted 14 chapters. |
 | 2026-11-30 20:15 | Nux Taku | [ENTIRE GAMING WORLD JUST TURNED ON HASAN... BAHAHAHAHA.](https://www.youtube.com/watch?v=uWgcba6VTK4) | [View comment](https://www.youtube.com/watch?v=uWgcba6VTK4&lc=Ugx3p80ZDhQX1OYOb9d4AaABAg) | Posted 18 chapters. |
