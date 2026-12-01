@@ -1702,6 +1702,22 @@
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "WJ4csY8Ua10"
     },
+    "WqJ9ykpWlso": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T02:30:48.137157Z",
+      "note": "Video description already contains chapters/timestamps.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T02:15:14Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_has_chapters",
+      "title": "David Benavidez Responds to Oleksandr Usyk, Believes Fight WILL Happen, Plus Opetaia & Beterbiev",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T02:30:48.137157Z",
+      "video_id": "WqJ9ykpWlso"
+    },
     "XKGIee1pAjc": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
       "channel_name": "Michael Bisping Podcast",
