@@ -662,6 +662,22 @@
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "CGyiYoNL7O4"
     },
+    "CIHNeymndJo": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T01:30:52.633962Z",
+      "note": "Supadata transcript not ready for CIHNeymndJo (HTTP 206)",
+      "pending_publish": null,
+      "published_at": "2026-12-01T01:15:30Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_transcript",
+      "title": "Anthony Smith Breaks Silence After Charges Dismissed Following Arrest, Reveals Details & Struggles",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T01:30:52.633962Z",
+      "video_id": "CIHNeymndJo"
+    },
     "CUpdqilOHac": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
