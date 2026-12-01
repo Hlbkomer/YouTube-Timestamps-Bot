@@ -774,6 +774,22 @@
       "updated_at": "2026-11-29T15:36:54.066046Z",
       "video_id": "D7_PP6vCiV0"
     },
+    "DYT0fqe6SyE": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T14:15:37.141487Z",
+      "note": "Duration 133s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T14:00:13Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "THIS JUST WENT INSANELY VIRAL 😂😂😂",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T14:15:37.141487Z",
+      "video_id": "DYT0fqe6SyE"
+    },
     "Ddir3NX2Ogg": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
       "channel_name": "Nuxanor",
