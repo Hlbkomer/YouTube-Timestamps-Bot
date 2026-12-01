@@ -95,3 +95,12 @@ channels:
     min_duration_minutes: 15
     languages:
       - en
+
+  - name: BD BREAKDOWN
+    channel_id: UCz3SOWhRElo3dh4qAEa5_Og
+    enabled: true
+    min_duration_minutes: 15
+    languages:
+      - cs
+      - sk
+      - en

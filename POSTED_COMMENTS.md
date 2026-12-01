@@ -1,9 +1,10 @@
 # Posted Comments
 
-Total posted: **32**
+Total posted: **33**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 16:38 | BD BREAKDOWN | [Rozbor UFC Saudská Arábie: Adesanya vs Magomedov / Garry vs Amosov \| Breakdown Preview](https://www.youtube.com/watch?v=MhKtf5IyV7Q) | [View comment](https://www.youtube.com/watch?v=MhKtf5IyV7Q&lc=UgzV2mv7cclQvuGXbwt4AaABAg) | Posted 14 chapters. |
 | 2026-12-01 13:15 | Asmongold TV | [The biggest scandal in gaming right now](https://www.youtube.com/watch?v=rTkqGRLJU2c) | [View comment](https://www.youtube.com/watch?v=rTkqGRLJU2c&lc=UgxXkJz1U6WppvOeg0V4AaABAg) | Posted 24 chapters. |
 | 2026-12-01 05:30 | SKizzle | [UFO... Millions Are Starting To FREAK OUT❗😲 - Aliens, UFO, Why Files, Joe Rogan, Skinwalker, TikToks](https://www.youtube.com/watch?v=TdcqaWz07d0) | [View comment](https://www.youtube.com/watch?v=TdcqaWz07d0&lc=UgwmuKMg5-gAS3Nvvk54AaABAg) | Posted 12 chapters. |
 | 2026-12-01 01:45 | The Ariel Helwani Show | [Anthony Smith Breaks Silence After Charges Dismissed Following Arrest, Reveals Details & Struggles](https://www.youtube.com/watch?v=CIHNeymndJo) | [View comment](https://www.youtube.com/watch?v=CIHNeymndJo&lc=UgydMD_7ffECrz6JEr54AaABAg) | Posted 32 chapters. |

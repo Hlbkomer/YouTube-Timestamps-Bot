@@ -2,7 +2,7 @@
   "daily_counts": {
     "2026-11-29": 16,
     "2026-11-30": 8,
-    "2026-12-01": 8
+    "2026-12-01": 9
   },
   "version": 1,
   "videos": {
@@ -53,6 +53,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:54:53.373166Z",
       "video_id": "-XRxK5W6HTk"
+    },
+    "-jOUO0KwD8I": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T16:39:34.079906Z",
+      "note": "Seeded existing feed entry.",
+      "pending_publish": null,
+      "published_at": "2026-11-23T14:41:04Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "OKTAGON 98 s Taborem a UFC Katar a BJP prohra s Mariánem Šustrem | BREAKDOWN 282",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T16:39:34.079906Z",
+      "video_id": "-jOUO0KwD8I"
     },
     "20hDdwJpTzM": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -278,6 +294,22 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "58aG4CrUVeg"
     },
+    "5IOELKXSF3g": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T16:39:34.079906Z",
+      "note": "Seeded existing feed entry.",
+      "pending_publish": null,
+      "published_at": "2026-11-20T16:54:40Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "PROCHÁZKA VS STIRLING Z OČÍ DO OČÍ! REAKCE NA FINÁLNÍ STAREDOWN | Breakdown Reakce",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T16:39:34.079906Z",
+      "video_id": "5IOELKXSF3g"
+    },
     "5PM-fDUzspA": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -390,6 +422,22 @@
       "updated_at": "2026-11-29T21:58:16.917286Z",
       "video_id": "6wlZQXy9i5g"
     },
+    "72ByOwIY81o": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T16:39:34.079906Z",
+      "note": "Seeded existing feed entry.",
+      "pending_publish": null,
+      "published_at": "2026-11-27T07:00:00Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Jak vidíme anketu toho nejlepšího za OKTAGON dekádu?  | Breakdown Reakce",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T16:39:34.079906Z",
+      "video_id": "72ByOwIY81o"
+    },
     "73J4tJhpYNM": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
       "channel_name": "Michael Bisping Podcast",
@@ -485,6 +533,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T17:47:44.423748Z",
       "video_id": "90B2WCPUrRo"
+    },
+    "99tFwJW1Afw": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T16:39:34.079906Z",
+      "note": "Seeded existing feed entry.",
+      "pending_publish": null,
+      "published_at": "2026-11-21T08:00:07Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Marián přímo z Kataru o Doha, smlouvání, UFC zákulisí a bitvě BJP vs Stirling | Breakdown Speciál",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T16:39:34.079906Z",
+      "video_id": "99tFwJW1Afw"
     },
     "9AKWL5iHcSA": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -1078,6 +1142,22 @@
       "updated_at": "2026-11-29T15:29:55.041546Z",
       "video_id": "KvlOR5Ljupk"
     },
+    "LOMP53QPQSs": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T16:39:34.079906Z",
+      "note": "Seeded existing feed entry.",
+      "pending_publish": null,
+      "published_at": "2026-11-18T13:53:58Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Marná Nunes, šílený Hokit, kritizovaný Peňáz, BJP vs Stirling a rozjetá Smolková | Breakdown NEWS",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T16:39:34.079906Z",
+      "video_id": "LOMP53QPQSs"
+    },
     "Lg735SHFudw": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -1125,6 +1205,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "M5D8_MxdrNA"
+    },
+    "MhKtf5IyV7Q": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": "UgzV2mv7cclQvuGXbwt4AaABAg",
+      "first_seen_at": "2026-12-01T16:38:41.214092Z",
+      "note": "Posted 14 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T09:34:20Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "Rozbor UFC Saudská Arábie: Adesanya vs Magomedov / Garry vs Amosov | Breakdown Preview",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-01T16:38:41.214092Z",
+      "video_id": "MhKtf5IyV7Q"
     },
     "MxpP4B5Olw8": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
@@ -1221,6 +1317,22 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-11-30T13:24:11.586696Z",
       "video_id": "NO_scIosBQ0"
+    },
+    "NP2OirROL6I": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T16:39:34.079906Z",
+      "note": "Seeded existing feed entry.",
+      "pending_publish": null,
+      "published_at": "2026-11-30T09:49:51Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "BREAKDOWN 283: RFA 35, PML 22 a Komentáře",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T16:39:34.079906Z",
+      "video_id": "NP2OirROL6I"
     },
     "O3jcLRIZ5Y8": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
@@ -1381,6 +1493,22 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-11-29T22:27:31.140609Z",
       "video_id": "RSZ2Apn4kL0"
+    },
+    "RX5pqI4OWW8": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T16:39:34.079906Z",
+      "note": "Seeded existing feed entry.",
+      "pending_publish": null,
+      "published_at": "2026-11-20T08:30:07Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Rozbor UFC Katar: Procházka vs Stirling | Breakdown Preview",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T16:39:34.079906Z",
+      "video_id": "RX5pqI4OWW8"
     },
     "S0DjaBur_C8": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
@@ -1685,6 +1813,22 @@
       "transcript_provider": null,
       "updated_at": "2026-12-01T00:00:58.178063Z",
       "video_id": "UxZNx4S1_OQ"
+    },
+    "V8zDa9rcLBk": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T16:39:34.079906Z",
+      "note": "Seeded existing feed entry.",
+      "pending_publish": null,
+      "published_at": "2026-11-28T08:26:51Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Kat Záděra, šokující prohra Vaška Siváka a drtivé KO Gelnarové | Breakdown Reakce",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T16:39:34.079906Z",
+      "video_id": "V8zDa9rcLBk"
     },
     "VEQjSNdMjGI": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
@@ -2022,6 +2166,22 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "_k9l-Qx3YvY"
     },
+    "_rbhwPb8FM8": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T16:39:34.079906Z",
+      "note": "Seeded existing feed entry.",
+      "pending_publish": null,
+      "published_at": "2026-11-29T15:12:41Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Plot twist Zambagy, drtivé KO Kohouta, precizní Valová a loučící se Marpo | Breakdown Reakce",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T16:39:34.079906Z",
+      "video_id": "_rbhwPb8FM8"
+    },
     "_ret5fxNmcI": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -2053,6 +2213,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "aBM85OSvDLs"
+    },
+    "aN7RnoyZXmQ": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T16:39:34.079906Z",
+      "note": "Seeded existing feed entry.",
+      "pending_publish": null,
+      "published_at": "2026-11-21T22:10:24Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Drtivé KO Navajo Stirlinga proti Procházkovi! BREAKDOWN Reakce s Robem Pukačem",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T16:39:34.079906Z",
+      "video_id": "aN7RnoyZXmQ"
     },
     "aUIfO-vZ_W8": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -2229,6 +2405,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "dWTj4vTt_Qo"
+    },
+    "dYWZWzY2Ykw": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T16:39:34.079906Z",
+      "note": "Seeded existing feed entry.",
+      "pending_publish": null,
+      "published_at": "2026-11-19T12:00:21Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Ostrá slova před bitvou Procházka vs Stirling! Reakce na media day | Breakdown Reakce",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T16:39:34.079906Z",
+      "video_id": "dYWZWzY2Ykw"
     },
     "dcCPy-4Zku4": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
@@ -2517,6 +2709,22 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-01T01:45:33.881036Z",
       "video_id": "goWvs7GeCyo"
+    },
+    "hApVay-lUZ4": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T16:39:34.079906Z",
+      "note": "Seeded existing feed entry.",
+      "pending_publish": null,
+      "published_at": "2026-11-24T16:32:18Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Dvojnásobný olympionik Klammert o kariéře, Krpálkovi a judu v MMA | BREAKDOWN Speciál",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T16:39:34.079906Z",
+      "video_id": "hApVay-lUZ4"
     },
     "hMVZ-bYD4lM": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -2869,6 +3077,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:54:53.373166Z",
       "video_id": "mxFCETB3hTs"
+    },
+    "n1Vb8j-UMeQ": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T16:39:34.079906Z",
+      "note": "Seeded existing feed entry.",
+      "pending_publish": null,
+      "published_at": "2026-11-25T13:14:19Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "BJP vs Janek?, rozchod Szabové, předpověď Rony vs Kozma, UFC bitvy Slováků | Breakdown NEWS s Robem",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T16:39:34.079906Z",
+      "video_id": "n1Vb8j-UMeQ"
     },
     "nwcK_uHah8Y": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
@@ -3509,6 +3733,22 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-11-29T19:09:48.003390Z",
       "video_id": "x_iGXvD04KM"
+    },
+    "yPVYQO51jGo": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T16:39:34.079906Z",
+      "note": "Seeded existing feed entry.",
+      "pending_publish": null,
+      "published_at": "2026-11-22T16:00:01Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "TAKHLE UŽ NE! Co teď po druhé KO prohře čeká Jiřího Procházku? | Breakdown Reakce",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T16:39:34.079906Z",
+      "video_id": "yPVYQO51jGo"
     },
     "yihaO0T-myI": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
