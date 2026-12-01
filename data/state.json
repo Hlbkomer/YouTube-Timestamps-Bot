@@ -3398,6 +3398,22 @@
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "wmesWoxDwyM"
     },
+    "xRfcSeGMbZw": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T04:30:51.066106Z",
+      "note": "Duration 38s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T04:08:40Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Alien Caught on Camera in Mexico‼️😲",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T04:30:51.066106Z",
+      "video_id": "xRfcSeGMbZw"
+    },
     "x_iGXvD04KM": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV  ",
@@ -3413,6 +3429,22 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-11-29T19:09:48.003390Z",
       "video_id": "x_iGXvD04KM"
+    },
+    "yihaO0T-myI": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T04:30:51.066106Z",
+      "note": "Duration 19s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T04:09:41Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "GTA 6 - Jason Throws Lucia from the Mountain ‼️😭",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T04:30:51.066106Z",
+      "video_id": "yihaO0T-myI"
     },
     "ypW-tllkq5g": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
