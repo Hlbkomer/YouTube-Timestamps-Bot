@@ -2246,6 +2246,22 @@
       "updated_at": "2026-11-30T13:24:11.586696Z",
       "video_id": "fFiGWddOs4M"
     },
+    "fKNxN2MkZcg": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T01:00:58.284279Z",
+      "note": "Duration 868s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T00:45:16Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "WWE Star Bronson Reed’s Shocking Death: What Happened, How Did WWE React? Ariel Helwani Weighs in",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T01:00:58.284279Z",
+      "video_id": "fKNxN2MkZcg"
+    },
     "fnVd5hb14VQ": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
       "channel_name": "Lucrative James",
