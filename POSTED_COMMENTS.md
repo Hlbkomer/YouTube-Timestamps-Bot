@@ -1,9 +1,10 @@
 # Posted Comments
 
-Total posted: **27**
+Total posted: **28**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 00:45 | Post Disclosure World | [Top AI CEO Makes an INSANE 2027 Prediction](https://www.youtube.com/watch?v=Z_SK9pdYHS0) | [View comment](https://www.youtube.com/watch?v=Z_SK9pdYHS0&lc=UgyHPfdJhEbenbTg7A14AaABAg) | Posted 15 chapters. |
 | 2026-12-01 00:30 | The Ariel Helwani Show | [Joseph Parker’s EMOTIONAL Reaction to Positive Drug Test, Nearly Losing Career, Nutritionist's Fault](https://www.youtube.com/watch?v=txKPn-lkMZU) | [View comment](https://www.youtube.com/watch?v=txKPn-lkMZU&lc=UgyKLypDN_I1vXHYfOR4AaABAg) | Posted 28 chapters. |
 | 2026-12-01 00:00 | Asmongold TV | [I created a monster in GTA 6..](https://www.youtube.com/watch?v=e9UzRDyERh0) | [View comment](https://www.youtube.com/watch?v=e9UzRDyERh0&lc=UgxawXDNi_YMsa-ZfNt4AaABAg) | Posted 62 chapters. |
 | 2026-12-01 00:00 | Nux Taku | [MASSIVE LEAK... THEY ACTUALLY BELIEVE THIS... HAHAHAHA.](https://www.youtube.com/watch?v=gfbgmkM5ZEQ) | [View comment](https://www.youtube.com/watch?v=gfbgmkM5ZEQ&lc=UgwxczCdSBj2PkYBQVx4AaABAg) | Posted 14 chapters. |
