@@ -2070,6 +2070,22 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "aUIfO-vZ_W8"
     },
+    "bQWm2A2UN9w": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T16:01:04.132101Z",
+      "note": "Video is currently 'upcoming'; will re-check later.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T15:31:54Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_live",
+      "title": "Ian Machado Garry, Mirko Cro Cop, Liam Paro, Weekend Preview | The Ariel Helwani Show | 12/1/26",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T16:01:04.132101Z",
+      "video_id": "bQWm2A2UN9w"
+    },
     "bYTW6ZrLmyo": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
       "channel_name": "Nuxanor",
