@@ -2,7 +2,7 @@
   "daily_counts": {
     "2026-11-29": 16,
     "2026-11-30": 8,
-    "2026-12-01": 4
+    "2026-12-01": 6
   },
   "version": 1,
   "videos": {
@@ -665,17 +665,17 @@
     "CIHNeymndJo": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
-      "comment_id": null,
+      "comment_id": "UgydMD_7ffECrz6JEr54AaABAg",
       "first_seen_at": "2026-12-01T01:30:52.633962Z",
-      "note": "Supadata transcript not ready for CIHNeymndJo (HTTP 206)",
+      "note": "Posted 32 chapters.",
       "pending_publish": null,
       "published_at": "2026-12-01T01:15:30Z",
       "retry_count": 1,
-      "shared_published": false,
-      "status": "pending_transcript",
+      "shared_published": true,
+      "status": "posted",
       "title": "Anthony Smith Breaks Silence After Charges Dismissed Following Arrest, Reveals Details & Struggles",
-      "transcript_provider": null,
-      "updated_at": "2026-12-01T01:30:52.633962Z",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-01T01:45:33.881036Z",
       "video_id": "CIHNeymndJo"
     },
     "CUpdqilOHac": {
@@ -2389,6 +2389,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "gijywbkWYQU"
+    },
+    "goWvs7GeCyo": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": "UgzJCi_4rXUqDcSD5IZ4AaABAg",
+      "first_seen_at": "2026-12-01T01:45:33.881036Z",
+      "note": "Posted 13 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T01:45:00Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "Eugene Bareman Stops UIberg vs. Stirling Fight From Happening: Is That Fair? Ariel Helwani Reacts",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-01T01:45:33.881036Z",
+      "video_id": "goWvs7GeCyo"
     },
     "hMVZ-bYD4lM": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",

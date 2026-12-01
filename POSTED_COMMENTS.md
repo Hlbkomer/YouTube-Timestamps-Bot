@@ -1,9 +1,11 @@
 # Posted Comments
 
-Total posted: **28**
+Total posted: **30**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 01:45 | The Ariel Helwani Show | [Anthony Smith Breaks Silence After Charges Dismissed Following Arrest, Reveals Details & Struggles](https://www.youtube.com/watch?v=CIHNeymndJo) | [View comment](https://www.youtube.com/watch?v=CIHNeymndJo&lc=UgydMD_7ffECrz6JEr54AaABAg) | Posted 32 chapters. |
+| 2026-12-01 01:45 | The Ariel Helwani Show | [Eugene Bareman Stops UIberg vs. Stirling Fight From Happening: Is That Fair? Ariel Helwani Reacts](https://www.youtube.com/watch?v=goWvs7GeCyo) | [View comment](https://www.youtube.com/watch?v=goWvs7GeCyo&lc=UgzJCi_4rXUqDcSD5IZ4AaABAg) | Posted 13 chapters. |
 | 2026-12-01 00:45 | Post Disclosure World | [Top AI CEO Makes an INSANE 2027 Prediction](https://www.youtube.com/watch?v=Z_SK9pdYHS0) | [View comment](https://www.youtube.com/watch?v=Z_SK9pdYHS0&lc=UgyHPfdJhEbenbTg7A14AaABAg) | Posted 15 chapters. |
 | 2026-12-01 00:30 | The Ariel Helwani Show | [Joseph Parker’s EMOTIONAL Reaction to Positive Drug Test, Nearly Losing Career, Nutritionist's Fault](https://www.youtube.com/watch?v=txKPn-lkMZU) | [View comment](https://www.youtube.com/watch?v=txKPn-lkMZU&lc=UgyKLypDN_I1vXHYfOR4AaABAg) | Posted 28 chapters. |
 | 2026-12-01 00:00 | Asmongold TV | [I created a monster in GTA 6..](https://www.youtube.com/watch?v=e9UzRDyERh0) | [View comment](https://www.youtube.com/watch?v=e9UzRDyERh0&lc=UgxawXDNi_YMsa-ZfNt4AaABAg) | Posted 62 chapters. |
