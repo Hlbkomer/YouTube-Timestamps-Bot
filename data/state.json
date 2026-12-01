@@ -742,6 +742,22 @@
       "updated_at": "2026-11-29T22:01:47.279461Z",
       "video_id": "B8xEx_g0jWM"
     },
+    "BBAT-YQqXVI": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T22:30:48.567876Z",
+      "note": "Duration 51s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T22:17:44Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Machado Garry vs Amosov",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T22:30:48.567876Z",
+      "video_id": "BBAT-YQqXVI"
+    },
     "BoGxWYnbPKM": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
       "channel_name": "Nuxanor",
