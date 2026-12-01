@@ -1078,6 +1078,22 @@
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "HJz7_NdSLMg"
     },
+    "HZ2mgrfC2Sc": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T23:15:35.506630Z",
+      "note": "Duration 59s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T23:03:26Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Ian Garry is Being PUNISHED by UFC? 🤔",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T23:15:35.506630Z",
+      "video_id": "HZ2mgrfC2Sc"
+    },
     "HyDsf1DFEKI": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
       "channel_name": "MorePegasus",
@@ -3749,6 +3765,22 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-01T17:08:51.924649Z",
       "video_id": "upqsTvTIqiA"
+    },
+    "uxBrIcO9N0A": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T23:15:35.506630Z",
+      "note": "Duration 136s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T23:00:21Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "HE COOKED I FEAR…",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T23:15:35.506630Z",
+      "video_id": "uxBrIcO9N0A"
     },
     "vabzzz6bgWY": {
       "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
