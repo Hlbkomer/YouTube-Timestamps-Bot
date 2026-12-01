@@ -150,6 +150,22 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "3Mb2hGM7WFk"
     },
+    "3tl9l8jHCRc": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T03:00:56.932990Z",
+      "note": "Duration 38s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T02:45:18Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Navajo Stirling VS Josh Hokit?! 👊",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T03:00:56.932990Z",
+      "video_id": "3tl9l8jHCRc"
+    },
     "48-88TXFLf0": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
