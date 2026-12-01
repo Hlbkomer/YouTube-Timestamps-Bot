@@ -1,9 +1,10 @@
 # Posted Comments
 
-Total posted: **36**
+Total posted: **37**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 18:15 | Nux Taku | [WOKE WOMEN JUST TRIED TO RUIN HIS LIFE... THEY FOUND OUT.](https://www.youtube.com/watch?v=fgBN4fGr7Nw) | [View comment](https://www.youtube.com/watch?v=fgBN4fGr7Nw&lc=Ugz9tMMUQMHw-jkUT3B4AaABAg) | Posted 17 chapters. |
 | 2026-12-01 17:08 | Nuxanor | [🚨 THEY THOUGHT THEY WON... TODAY THE CRUSADES ARE OFFICIALLY BACK 🚨](https://www.youtube.com/watch?v=upqsTvTIqiA) | [View comment](https://www.youtube.com/watch?v=upqsTvTIqiA&lc=Ugx8YHZ8oHxlHw7XaX14AaABAg) | Posted 20 chapters. |
 | 2026-12-01 17:06 | Asmongold TV | [GTA cops do a BETTER job than this..](https://www.youtube.com/watch?v=4wEFKkTgeGM) | [View comment](https://www.youtube.com/watch?v=4wEFKkTgeGM&lc=UgxQm_UrwXbgiiOf3yp4AaABAg) | Posted 22 chapters. |
 | 2026-12-01 17:06 | MorePegasus | [Pokimane Just Got Exposed Bad…](https://www.youtube.com/watch?v=uluMrl0S5lU) | [View comment](https://www.youtube.com/watch?v=uluMrl0S5lU&lc=UgyThzod9KDSDWUfhF14AaABAg) | Posted 12 chapters. |
