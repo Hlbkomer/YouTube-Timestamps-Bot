@@ -1,9 +1,11 @@
 # Posted Comments
 
-Total posted: **24**
+Total posted: **26**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 00:00 | Asmongold TV | [I created a monster in GTA 6..](https://www.youtube.com/watch?v=e9UzRDyERh0) | [View comment](https://www.youtube.com/watch?v=e9UzRDyERh0&lc=UgxawXDNi_YMsa-ZfNt4AaABAg) | Posted 62 chapters. |
+| 2026-12-01 00:00 | Nux Taku | [MASSIVE LEAK... THEY ACTUALLY BELIEVE THIS... HAHAHAHA.](https://www.youtube.com/watch?v=gfbgmkM5ZEQ) | [View comment](https://www.youtube.com/watch?v=gfbgmkM5ZEQ&lc=UgwxczCdSBj2PkYBQVx4AaABAg) | Posted 14 chapters. |
 | 2026-11-30 20:15 | Nux Taku | [ENTIRE GAMING WORLD JUST TURNED ON HASAN... BAHAHAHAHA.](https://www.youtube.com/watch?v=uWgcba6VTK4) | [View comment](https://www.youtube.com/watch?v=uWgcba6VTK4&lc=Ugx3p80ZDhQX1OYOb9d4AaABAg) | Posted 18 chapters. |
 | 2026-11-30 20:00 | SKizzle | [CANCELLED.... GTA 6 FIRES Woke Devs‼️😭 - Asmongold, xQC, iShowSpeed on GTA 6 Gameplay PS5 & Xbox](https://www.youtube.com/watch?v=Jfv7t9SRcsY) | [View comment](https://www.youtube.com/watch?v=Jfv7t9SRcsY&lc=UgxoonQZV-UWO6-yPTt4AaABAg) | Posted 19 chapters. |
 | 2026-11-30 20:00 | Asmongold TV | [This explains everything about voters..](https://www.youtube.com/watch?v=qlyXg6OBbrI) | [View comment](https://www.youtube.com/watch?v=qlyXg6OBbrI&lc=UgwDk6IY23_5xBVlS_Z4AaABAg) | Posted 16 chapters. |

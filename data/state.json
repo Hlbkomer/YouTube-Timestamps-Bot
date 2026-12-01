@@ -1,7 +1,8 @@
 {
   "daily_counts": {
     "2026-11-29": 16,
-    "2026-11-30": 8
+    "2026-11-30": 8,
+    "2026-12-01": 2
   },
   "version": 1,
   "videos": {
@@ -1541,6 +1542,22 @@
       "updated_at": "2026-11-29T17:47:44.423748Z",
       "video_id": "UdxX35SWZ4Y"
     },
+    "UxZNx4S1_OQ": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-01T00:00:58.178063Z",
+      "note": "Duration 579s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-11-30T23:45:30Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Justin Gaethje Favoring Alex Volkanovski Next, What Does This Mean For Arman Tsarukyan? Ariel Reacts",
+      "transcript_provider": null,
+      "updated_at": "2026-12-01T00:00:58.178063Z",
+      "video_id": "UxZNx4S1_OQ"
+    },
     "VEQjSNdMjGI": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
       "channel_name": "Lily Nova Starseed",
@@ -2117,6 +2134,22 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "e2CTBOamMr4"
     },
+    "e9UzRDyERh0": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "comment_id": "UgxawXDNi_YMsa-ZfNt4AaABAg",
+      "first_seen_at": "2026-12-01T00:00:58.178063Z",
+      "note": "Posted 62 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-11-30T22:15:05Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "I created a monster in GTA 6..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-01T00:00:58.178063Z",
+      "video_id": "e9UzRDyERh0"
+    },
     "ePByFbSGPIc": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -2244,6 +2277,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "gUn53Xk7xig"
+    },
+    "gfbgmkM5ZEQ": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": "UgwxczCdSBj2PkYBQVx4AaABAg",
+      "first_seen_at": "2026-12-01T00:00:58.178063Z",
+      "note": "Posted 14 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-11-30T21:00:23Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "MASSIVE LEAK... THEY ACTUALLY BELIEVE THIS... HAHAHAHA.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-01T00:00:58.178063Z",
+      "video_id": "gfbgmkM5ZEQ"
     },
     "gijywbkWYQU": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
