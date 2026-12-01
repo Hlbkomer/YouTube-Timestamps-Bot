@@ -2,7 +2,7 @@
   "daily_counts": {
     "2026-11-29": 16,
     "2026-11-30": 8,
-    "2026-12-01": 7
+    "2026-12-01": 8
   },
   "version": 1,
   "videos": {
@@ -2965,6 +2965,22 @@
       "transcript_provider": "shared-chapters",
       "updated_at": "2026-11-30T20:00:58.226083Z",
       "video_id": "qlyXg6OBbrI"
+    },
+    "rTkqGRLJU2c": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "comment_id": "UgxXkJz1U6WppvOeg0V4AaABAg",
+      "first_seen_at": "2026-12-01T13:15:36.648250Z",
+      "note": "Posted 24 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T13:00:35Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "The biggest scandal in gaming right now",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-01T13:15:36.648250Z",
+      "video_id": "rTkqGRLJU2c"
     },
     "rt9NaxDMqbM": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",

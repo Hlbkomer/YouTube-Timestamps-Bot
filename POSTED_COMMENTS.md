@@ -1,9 +1,10 @@
 # Posted Comments
 
-Total posted: **31**
+Total posted: **32**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 13:15 | Asmongold TV | [The biggest scandal in gaming right now](https://www.youtube.com/watch?v=rTkqGRLJU2c) | [View comment](https://www.youtube.com/watch?v=rTkqGRLJU2c&lc=UgxXkJz1U6WppvOeg0V4AaABAg) | Posted 24 chapters. |
 | 2026-12-01 05:30 | SKizzle | [UFO... Millions Are Starting To FREAK OUT❗😲 - Aliens, UFO, Why Files, Joe Rogan, Skinwalker, TikToks](https://www.youtube.com/watch?v=TdcqaWz07d0) | [View comment](https://www.youtube.com/watch?v=TdcqaWz07d0&lc=UgwmuKMg5-gAS3Nvvk54AaABAg) | Posted 12 chapters. |
 | 2026-12-01 01:45 | The Ariel Helwani Show | [Anthony Smith Breaks Silence After Charges Dismissed Following Arrest, Reveals Details & Struggles](https://www.youtube.com/watch?v=CIHNeymndJo) | [View comment](https://www.youtube.com/watch?v=CIHNeymndJo&lc=UgydMD_7ffECrz6JEr54AaABAg) | Posted 32 chapters. |
 | 2026-12-01 01:45 | The Ariel Helwani Show | [Eugene Bareman Stops UIberg vs. Stirling Fight From Happening: Is That Fair? Ariel Helwani Reacts](https://www.youtube.com/watch?v=goWvs7GeCyo) | [View comment](https://www.youtube.com/watch?v=goWvs7GeCyo&lc=UgzJCi_4rXUqDcSD5IZ4AaABAg) | Posted 13 chapters. |
