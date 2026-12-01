@@ -2,7 +2,7 @@
   "daily_counts": {
     "2026-11-29": 16,
     "2026-11-30": 8,
-    "2026-12-01": 13
+    "2026-12-01": 14
   },
   "version": 1,
   "videos": {
@@ -901,6 +901,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T22:01:47.279461Z",
       "video_id": "E63ATEKg3GU"
+    },
+    "E9SJdZ-Ke_M": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "comment_id": "UgyYM0vbCbCJ10wJqCB4AaABAg",
+      "first_seen_at": "2026-12-01T18:30:45.972365Z",
+      "note": "Posted 36 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T18:00:19Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "Joe Rogan Experience #2589 - Bobby Lee",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-01T18:30:45.972365Z",
+      "video_id": "E9SJdZ-Ke_M"
     },
     "EFBcnTyS370": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
@@ -2270,12 +2286,12 @@
       "note": "Video is currently 'live'; will re-check later.",
       "pending_publish": null,
       "published_at": "2026-12-01T15:31:54Z",
-      "retry_count": 10,
+      "retry_count": 11,
       "shared_published": false,
       "status": "pending_live",
       "title": "Ian Machado Garry, Mirko Cro Cop, Liam Paro, Weekend Preview | The Ariel Helwani Show | 12/1/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-01T18:15:35.114950Z",
+      "updated_at": "2026-12-01T18:30:45.972365Z",
       "video_id": "bQWm2A2UN9w"
     },
     "bYTW6ZrLmyo": {

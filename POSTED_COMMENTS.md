@@ -1,9 +1,10 @@
 # Posted Comments
 
-Total posted: **37**
+Total posted: **38**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 18:30 | PowerfulJRE | [Joe Rogan Experience #2589 - Bobby Lee](https://www.youtube.com/watch?v=E9SJdZ-Ke_M) | [View comment](https://www.youtube.com/watch?v=E9SJdZ-Ke_M&lc=UgyYM0vbCbCJ10wJqCB4AaABAg) | Posted 36 chapters. |
 | 2026-12-01 18:15 | Nux Taku | [WOKE WOMEN JUST TRIED TO RUIN HIS LIFE... THEY FOUND OUT.](https://www.youtube.com/watch?v=fgBN4fGr7Nw) | [View comment](https://www.youtube.com/watch?v=fgBN4fGr7Nw&lc=Ugz9tMMUQMHw-jkUT3B4AaABAg) | Posted 17 chapters. |
 | 2026-12-01 17:08 | Nuxanor | [🚨 THEY THOUGHT THEY WON... TODAY THE CRUSADES ARE OFFICIALLY BACK 🚨](https://www.youtube.com/watch?v=upqsTvTIqiA) | [View comment](https://www.youtube.com/watch?v=upqsTvTIqiA&lc=Ugx8YHZ8oHxlHw7XaX14AaABAg) | Posted 20 chapters. |
 | 2026-12-01 17:06 | Asmongold TV | [GTA cops do a BETTER job than this..](https://www.youtube.com/watch?v=4wEFKkTgeGM) | [View comment](https://www.youtube.com/watch?v=4wEFKkTgeGM&lc=UgxQm_UrwXbgiiOf3yp4AaABAg) | Posted 22 chapters. |
