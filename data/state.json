@@ -8,7 +8,7 @@
     }
   },
   "daily_chapter_counts": {
-    "2026-12-02": 4
+    "2026-12-02": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1085,6 +1085,26 @@
       "transcript_provider": null,
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "8EPO4JsrKH4"
+    },
+    "8KUS1fiohtk": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "comment_id": null,
+      "first_seen_at": "2026-12-02T17:45:36.602978Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 29 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-02T17:33:14Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "History is repeating itself right now..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-02T17:45:36.602978Z",
+      "video_id": "8KUS1fiohtk"
     },
     "8Ty0q1VKpWI": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -6098,12 +6118,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-02T15:15:28Z",
       "reply_count": null,
-      "retry_count": 9,
+      "retry_count": 10,
       "shared_published": false,
       "status": "pending_live",
       "title": "Yair Rodriguez, Sean Brady, Danny Sabatello, Ben Shalom, On The Nose, More | Helwani Show | 12/2/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-02T17:30:52.198819Z",
+      "updated_at": "2026-12-02T17:45:36.602978Z",
       "video_id": "sABFriSaruE"
     },
     "sGEtWduR_lo": {
