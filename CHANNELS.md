@@ -1,7 +1,7 @@
 # Watched Channels
 
 - **Added by You (`user`):** 13 (VIP — always gets comments)
-- **Added by El Chapo Boto (`el-chapo-boto`):** 0 (smart comment pool)
+- **Added by El Chapo Boto (`el-chapo-boto`):** 3 (smart comment pool)
 - **Rejected / blocked:** 0
 - **Comment Canary:** Healthy
 
@@ -25,4 +25,8 @@
 
 ## Added by El Chapo Boto (Smart Pool)
 
-_None yet._
+| Channel | Status | Mode | Category | Min Len | Posted | DB-Only | Avg Likes | Last Posted (UTC) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Lex Fridman](https://www.youtube.com/channel/UCSHZKyawb77ixDdsGog4iWA) | Active | `comment` | ai-dev | 15m | 0 | 0 | — | — |
+| [Gamers Nexus](https://www.youtube.com/channel/UChIs72whgZI9w6d6FhwGGHA) | Active | `comment` | tech-apple | 15m | 0 | 0 | — | — |
+| [Latent Space](https://www.youtube.com/channel/UCxBcwypKK-W3GHd_RZ9FZrQ) | Active | `comment` | ai-dev | 15m | 0 | 0 | — | — |

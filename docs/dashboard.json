@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:15:37.649829+00:00",
+  "generated_at": "2026-12-02T11:31:04.197870+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -19,7 +19,7 @@
     "shadowban_detected": false,
     "shadowban_note": "Healthy (oauth-visibility): 3/3 recent comments visible.",
     "shadowban_checked_at": "2026-12-02T10:53:09.366827+00:00",
-    "last_discovery_at": null
+    "last_discovery_at": "2026-12-02T11:27:16.867533+00:00"
   },
   "channels": [
     {
@@ -309,6 +309,72 @@
       "avg_likes": 2.0,
       "checked_comments": 2,
       "last_posted_at": "2026-12-02T09:45:34.993283+00:00"
+    },
+    {
+      "name": "Lex Fridman",
+      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
+      "url": "https://www.youtube.com/channel/UCSHZKyawb77ixDdsGog4iWA",
+      "enabled": true,
+      "added_by": "el-chapo-boto",
+      "is_bot_channel": true,
+      "added_at": "2026-12-02",
+      "comment_mode": "comment",
+      "category": "ai-dev",
+      "min_duration_minutes": 15,
+      "languages": [
+        "en"
+      ],
+      "comments_today": 0,
+      "posted_count": 0,
+      "db_only_count": 0,
+      "total_likes": 0,
+      "avg_likes": 0.0,
+      "checked_comments": 0,
+      "last_posted_at": null
+    },
+    {
+      "name": "Gamers Nexus",
+      "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
+      "url": "https://www.youtube.com/channel/UChIs72whgZI9w6d6FhwGGHA",
+      "enabled": true,
+      "added_by": "el-chapo-boto",
+      "is_bot_channel": true,
+      "added_at": "2026-12-02",
+      "comment_mode": "comment",
+      "category": "tech-apple",
+      "min_duration_minutes": 15,
+      "languages": [
+        "en"
+      ],
+      "comments_today": 0,
+      "posted_count": 0,
+      "db_only_count": 0,
+      "total_likes": 0,
+      "avg_likes": 0.0,
+      "checked_comments": 0,
+      "last_posted_at": null
+    },
+    {
+      "name": "Latent Space",
+      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "url": "https://www.youtube.com/channel/UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "enabled": true,
+      "added_by": "el-chapo-boto",
+      "is_bot_channel": true,
+      "added_at": "2026-12-02",
+      "comment_mode": "comment",
+      "category": "ai-dev",
+      "min_duration_minutes": 15,
+      "languages": [
+        "en"
+      ],
+      "comments_today": 0,
+      "posted_count": 0,
+      "db_only_count": 0,
+      "total_likes": 0,
+      "avg_likes": 0.0,
+      "checked_comments": 0,
+      "last_posted_at": null
     }
   ],
   "recent_videos": [
