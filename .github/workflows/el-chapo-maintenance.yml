@@ -68,10 +68,12 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           DISCOVERY_MAX_PER_WEEK: ${{ vars.DISCOVERY_MAX_PER_WEEK || '3' }}
-          MAX_COMMENTS_PER_DAY: ${{ vars.MAX_COMMENTS_PER_DAY || '20' }}
-          MAX_CHAPTERS_PER_DAY: ${{ vars.MAX_CHAPTERS_PER_DAY || '20' }}
-          MAX_BOT_POOL_COMMENTS_PER_DAY: ${{ vars.MAX_BOT_POOL_COMMENTS_PER_DAY || '10' }}
-          MAX_COMMENTS_PER_HOUR: ${{ vars.MAX_COMMENTS_PER_HOUR || '4' }}
+          MAX_BOT_POOL_CHANNELS: ${{ vars.MAX_BOT_POOL_CHANNELS || '30' }}
+          MAX_COMMENTS_PER_DAY: ${{ vars.MAX_COMMENTS_PER_DAY || '60' }}
+          MAX_CHAPTERS_PER_DAY: ${{ vars.MAX_CHAPTERS_PER_DAY || '60' }}
+          MAX_BOT_POOL_CHAPTERS_PER_DAY: ${{ vars.MAX_BOT_POOL_CHAPTERS_PER_DAY || '20' }}
+          MAX_BOT_POOL_COMMENTS_PER_DAY: ${{ vars.MAX_BOT_POOL_COMMENTS_PER_DAY || '20' }}
+          MAX_COMMENTS_PER_HOUR: ${{ vars.MAX_COMMENTS_PER_HOUR || '6' }}
         run: |
           DAY_OF_WEEK=$(date -u +%u)
           SHOULD_DISCOVER="false"

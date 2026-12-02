@@ -91,10 +91,12 @@ jobs:
           INPUT_ENABLED: ${{ inputs.enabled }}
           INPUT_ADDED_BY: ${{ inputs.added_by }}
           INPUT_VIDEO_URL: ${{ inputs.video_url }}
-          MAX_COMMENTS_PER_DAY: ${{ vars.MAX_COMMENTS_PER_DAY || '20' }}
-          MAX_CHAPTERS_PER_DAY: ${{ vars.MAX_CHAPTERS_PER_DAY || '20' }}
-          MAX_BOT_POOL_COMMENTS_PER_DAY: ${{ vars.MAX_BOT_POOL_COMMENTS_PER_DAY || '10' }}
-          MAX_COMMENTS_PER_HOUR: ${{ vars.MAX_COMMENTS_PER_HOUR || '4' }}
+          MAX_BOT_POOL_CHANNELS: ${{ vars.MAX_BOT_POOL_CHANNELS || '30' }}
+          MAX_COMMENTS_PER_DAY: ${{ vars.MAX_COMMENTS_PER_DAY || '60' }}
+          MAX_CHAPTERS_PER_DAY: ${{ vars.MAX_CHAPTERS_PER_DAY || '60' }}
+          MAX_BOT_POOL_CHAPTERS_PER_DAY: ${{ vars.MAX_BOT_POOL_CHAPTERS_PER_DAY || '20' }}
+          MAX_BOT_POOL_COMMENTS_PER_DAY: ${{ vars.MAX_BOT_POOL_COMMENTS_PER_DAY || '20' }}
+          MAX_COMMENTS_PER_HOUR: ${{ vars.MAX_COMMENTS_PER_HOUR || '6' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
           GEMINI_ENABLE_SEARCH: ${{ vars.GEMINI_ENABLE_SEARCH || 'true' }}

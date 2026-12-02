@@ -102,6 +102,9 @@ def build_dashboard_payload(settings: Settings) -> dict[str, Any]:
         r.like_count for r in state.state.videos.values() if r.like_count is not None
     )
 
+    vip_channels_count = sum(1 for ch in channels_file.channels if not ch.is_bot_channel)
+    bot_pool_channels_count = sum(1 for ch in channels_file.channels if ch.is_bot_channel)
+
     return {
         "generated_at": now.isoformat(),
         "bot_name": BOT_NAME,
@@ -109,12 +112,17 @@ def build_dashboard_payload(settings: Settings) -> dict[str, Any]:
         "repo": "Hlbkomer/YouTube-Timestamps-Bot",
         "shared_repo": settings.shared_chapters_repo,
         "status": {
+            "vip_channels_count": vip_channels_count,
+            "bot_pool_channels_count": bot_pool_channels_count,
+            "max_bot_pool_channels": settings.max_bot_pool_channels,
             "comments_today": state.comments_posted_today(now),
             "max_comments_per_day": settings.max_comments_per_day,
             "chapters_today": state.chapters_generated_today(now),
             "max_chapters_per_day": settings.max_chapters_per_day,
             "bot_pool_today": state.bot_pool_comments_today(now),
             "max_bot_pool_comments_per_day": settings.max_bot_pool_comments_per_day,
+            "bot_pool_chapters_today": state.bot_pool_chapters_today(now),
+            "max_bot_pool_chapters_per_day": settings.max_bot_pool_chapters_per_day,
             "comments_this_hour": state.comments_posted_this_hour(now),
             "max_comments_per_hour": settings.max_comments_per_hour,
             "total_posted": total_posted,

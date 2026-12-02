@@ -39,15 +39,19 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    # Safety guardrails & decoupled budgets
+    # Safety guardrails & separated VIP vs El Chapo Boto pool budgets
     dry_run: bool = True
-    max_comments_per_day: int = Field(default=20, ge=0)
-    max_chapters_per_day: int = Field(default=20, ge=0)
+    # Global emergency safety fuses (high so user-added VIP channels always run)
+    max_comments_per_day: int = Field(default=60, ge=0)
+    max_chapters_per_day: int = Field(default=60, ge=0)
     max_comments_per_run: int = Field(default=2, ge=1)
     max_chapters_per_run: int = Field(default=4, ge=1)
-    max_bot_pool_comments_per_day: int = Field(default=10, ge=0)
+    # Independent El Chapo Boto pool limits
+    max_bot_pool_channels: int = Field(default=30, ge=1)
+    max_bot_pool_chapters_per_day: int = Field(default=20, ge=0)
+    max_bot_pool_comments_per_day: int = Field(default=20, ge=0)
     max_bot_channel_comments_per_day: int = Field(default=1, ge=1)
-    max_comments_per_hour: int = Field(default=4, ge=1)
+    max_comments_per_hour: int = Field(default=6, ge=1)
     comment_delay_seconds: float = Field(default=15.0, ge=0.0)
     comment_jitter_seconds: float = Field(default=15.0, ge=0.0)
 
@@ -81,6 +85,8 @@ class Settings(BaseSettings):
     # Automated channel discovery (El Chapo Boto)
     discovery_max_per_week: int = Field(default=3, ge=1)
     discovery_min_subscribers: int = Field(default=50_000, ge=0)
+    discovery_sweet_spot_min_subscribers: int = Field(default=100_000, ge=0)
+    discovery_mega_min_subscribers: int = Field(default=2_000_000, ge=0)
     discovery_min_avg_duration_minutes: int = Field(default=15, ge=1)
     discovery_active_days: int = Field(default=14, ge=1)
 

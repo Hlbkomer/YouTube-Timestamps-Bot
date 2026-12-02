@@ -489,16 +489,17 @@ class ChapterPipeline:
                     summary.skipped.append(video.video_id)
                 continue
 
-            # Guardrail: evaluate decoupled chapter & comment budgets before spending Gemini/YouTube quota
+            # Guardrail: evaluate separated VIP vs El Chapo Boto pool budgets
             should_comment = True
             comment_skip_reason: str | None = None
             if not self.settings.dry_run:
+                # Global emergency fuse (protects against runaway loops; high so VIP always runs)
                 remaining_chapters = self.state.remaining_daily_chapters(
                     self.settings.max_chapters_per_day, now=current_time
                 )
                 if remaining_chapters <= 0:
                     logger.warning(
-                        "Daily chapter generation cap reached (%d/%d). Deferring remaining videos.",
+                        "Global daily chapter safety fuse reached (%d/%d). Deferring remaining videos.",
                         self.state.chapters_generated_today(current_time),
                         self.settings.max_chapters_per_day,
                     )
@@ -511,6 +512,23 @@ class ChapterPipeline:
                     )
                     summary.cap_reached = True
                     break
+
+                # Independent El Chapo Boto pool chapter budget (never blocks VIP user channels!)
+                if channel.is_bot_channel and (
+                    self.state.remaining_bot_pool_chapters(
+                        self.settings.max_bot_pool_chapters_per_day, now=current_time
+                    )
+                    <= 0
+                ):
+                    logger.info(
+                        "El Chapo Boto daily chapter pool reached (%d/%d); deferring %s (%s).",
+                        self.state.bot_pool_chapters_today(current_time),
+                        self.settings.max_bot_pool_chapters_per_day,
+                        video.video_id,
+                        channel.name,
+                    )
+                    summary.cap_reached = True
+                    continue
 
                 should_comment, comment_skip_reason, defer_comment = (
                     self._evaluate_comment_eligibility(
@@ -704,6 +722,8 @@ class ChapterPipeline:
 
             if reused_shared_record is None:
                 self.state.increment_daily_chapter_count(now=current_time)
+                if channel.is_bot_channel:
+                    self.state.increment_bot_pool_chapter_count(now=current_time)
                 chapters_this_run += 1
 
             comment_id: str | None = None

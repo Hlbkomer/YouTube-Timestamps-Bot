@@ -100,6 +100,9 @@ class DiscoveryReport:
     added: list[DiscoveredChannel] = field(default_factory=list)
     seeded_videos: int = 0
     rejected_reasons: dict[str, int] = field(default_factory=dict)
+    pool_cap_reached: bool = False
+    current_pool_size: int = 0
+    max_pool_size: int = 30
 
 
 def load_discovery_config(path: Path) -> DiscoveryConfig:
@@ -185,9 +188,15 @@ def evaluate_candidate_channel(
     if sum(1 for m in long_videos if _has_blocked_keywords(m.title)) >= len(long_videos) // 2:
         return None, "blocked_video_titles"
 
-    # Composite score: favors long-form ratio, sweet-spot sub count (50k-5M), and active uploads
+    # Composite score: favors sweet-spot 100k-2M subs for top-comment visibility,
+    # while still keeping 2M+ mega-channels competitive for the dedicated mega slot.
     long_ratio = len(long_videos) / max(1, len(non_live))
-    sub_score = min(subs / 500_000.0, 4.0)  # caps out around 2M+ subs
+    if 100_000 <= subs < 2_000_000:
+        sub_score = 3.8
+    elif subs >= 2_000_000:
+        sub_score = 3.0
+    else:
+        sub_score = 2.0 + (subs / 100_000.0)
     length_score = min(avg_long_min / 30.0, 3.0)
     activity_score = min(recent_count / 4.0, 2.0)
     score = round(long_ratio * 4.0 + sub_score + length_score + activity_score, 3)
@@ -275,8 +284,15 @@ def pick_diverse_winners(
     limit: int,
     *,
     wildcard_category: str = "wildcard",
+    sweet_spot_min_subs: int = 100_000,
+    mega_min_subs: int = 2_000_000,
 ) -> list[DiscoveredChannel]:
-    """Select up to `limit` top channels while guaranteeing 1 wildcard (if >=3) and category diversity."""
+    """Select up to `limit` channels as a balanced 3-pack:
+    1. Targeted niche sweet-spot (100k-2M subs) — highest comment ROI
+    2. Wildcard sweet-spot (any category) — broad discovery
+    3. Mega-channel (2M+ subs, any category) — flagship Shared DB reach (starts in comment mode)
+    Falls back cleanly by distinct category and highest score if any bucket is empty.
+    """
     if limit <= 0 or not vetted:
         return []
 
@@ -285,33 +301,69 @@ def pick_diverse_winners(
     chosen_ids: set[str] = set()
     used_categories: set[str] = set()
 
-    # Reserve 1 slot for a wildcard (any-category) pick whenever selecting 3+ channels
+    def _add(cand: DiscoveredChannel) -> None:
+        chosen.append(cand)
+        chosen_ids.add(cand.channel_id)
+        used_categories.add(cand.category)
+
+    def _is_sweet_spot(cand: DiscoveredChannel) -> bool:
+        return sweet_spot_min_subs <= cand.subscriber_count < mega_min_subs
+
     if limit >= 3:
+        # Slot A: Wildcard (prefer sweet-spot wildcard first, else any wildcard)
         for cand in ranked:
-            if cand.category == wildcard_category:
-                chosen.append(cand)
-                chosen_ids.add(cand.channel_id)
-                used_categories.add(cand.category)
+            if cand.category == wildcard_category and _is_sweet_spot(cand):
+                _add(cand)
+                break
+        else:
+            for cand in ranked:
+                if cand.category == wildcard_category:
+                    _add(cand)
+                    break
+
+        # Slot B: Mega-channel (2M+ subs, any category — prefers unused category)
+        for cand in ranked:
+            if (
+                cand.channel_id not in chosen_ids
+                and cand.subscriber_count >= mega_min_subs
+                and cand.category not in used_categories
+            ):
+                _add(cand)
+                break
+        else:
+            for cand in ranked:
+                if cand.channel_id not in chosen_ids and cand.subscriber_count >= mega_min_subs:
+                    _add(cand)
+                    break
+
+        # Slot C: Targeted niche sweet-spot (100k-2M subs, distinct non-wildcard category)
+        for cand in ranked:
+            if len(chosen) >= limit:
+                break
+            if (
+                cand.channel_id not in chosen_ids
+                and cand.category != wildcard_category
+                and cand.category not in used_categories
+                and _is_sweet_spot(cand)
+            ):
+                _add(cand)
                 break
 
-    # Next, prefer 1 top winner per distinct non-wildcard category for broad coverage
+    # Fill any remaining slots preferring distinct categories first
     for cand in ranked:
         if len(chosen) >= limit:
             break
         if cand.channel_id in chosen_ids or cand.category in used_categories:
             continue
-        chosen.append(cand)
-        chosen_ids.add(cand.channel_id)
-        used_categories.add(cand.category)
+        _add(cand)
 
-    # Backfill any remaining slots by highest overall score
+    # Backfill by highest overall score
     for cand in ranked:
         if len(chosen) >= limit:
             break
         if cand.channel_id in chosen_ids:
             continue
-        chosen.append(cand)
-        chosen_ids.add(cand.channel_id)
+        _add(cand)
 
     return sorted(chosen, key=lambda c: c.score, reverse=True)
 
@@ -374,6 +426,25 @@ class ChannelDiscoverer:
         current_time = now or utc_now()
         target_limit = limit if limit is not None else self.settings.discovery_max_per_week
         channels_file = load_channels_file(self.settings.channels_config_path)
+        current_bot_count = sum(1 for ch in channels_file.channels if ch.is_bot_channel)
+        max_pool = self.settings.max_bot_pool_channels
+        remaining_slots = max(0, max_pool - current_bot_count)
+
+        if not dry_run and remaining_slots <= 0:
+            logger.info(
+                "El Chapo Boto pool is full (%d/%d channels); weekly discovery auto-paused.",
+                current_bot_count,
+                max_pool,
+            )
+            return DiscoveryReport(
+                pool_cap_reached=True,
+                current_pool_size=current_bot_count,
+                max_pool_size=max_pool,
+            )
+
+        if not dry_run:
+            target_limit = min(target_limit, remaining_slots)
+
         existing_ids = {ch.channel_id for ch in channels_file.channels}
         rejected_ids = set(channels_file.rejected_channels)
         blocked_ids = existing_ids | rejected_ids
@@ -384,7 +455,11 @@ class ChannelDiscoverer:
             disc_config, category_filter=category_filter, niches_per_run=2, now=current_time
         )
 
-        report = DiscoveryReport(niches_checked=[n.name for n in niches])
+        report = DiscoveryReport(
+            niches_checked=[n.name for n in niches],
+            current_pool_size=current_bot_count,
+            max_pool_size=max_pool,
+        )
         # Map channel_id -> (niche, source)
         candidates: dict[str, tuple[DiscoveryNiche, str]] = {}
         published_after = current_time - timedelta(days=7)
@@ -500,7 +575,12 @@ class ChannelDiscoverer:
         vetted.sort(key=lambda c: c.score, reverse=True)
         report.vetted_candidates = vetted
 
-        chosen = pick_diverse_winners(vetted, target_limit)
+        chosen = pick_diverse_winners(
+            vetted,
+            target_limit,
+            sweet_spot_min_subs=self.settings.discovery_sweet_spot_min_subscribers,
+            mega_min_subs=self.settings.discovery_mega_min_subscribers,
+        )
         if dry_run or not chosen:
             return report
 
@@ -545,5 +625,7 @@ class ChannelDiscoverer:
         self.state.state.last_discovery_at = current_time
         self.state.save()
         updated_file = load_channels_file(self.settings.channels_config_path)
+        report.current_pool_size = sum(1 for ch in updated_file.channels if ch.is_bot_channel)
+        report.pool_cap_reached = report.current_pool_size >= max_pool
         self.state.write_channels_markdown(self.settings.channels_log_path, updated_file)
         return report

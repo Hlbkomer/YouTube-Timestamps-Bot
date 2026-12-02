@@ -18,6 +18,7 @@ from better_chapters.config import (
 )
 from better_chapters.dashboard import build_dashboard_payload
 from better_chapters.discovery import (
+    ChannelDiscoverer,
     DiscoveredChannel,
     evaluate_candidate_channel,
     pick_diverse_winners,
@@ -394,14 +395,14 @@ def test_config_management_and_dashboard_payload(tmp_path: Path) -> None:
     assert load_channels_file(cfg_path).rejected_channels == []
 
 
-def test_pick_diverse_winners_guarantees_wildcard_and_category_spread() -> None:
-    def _cand(cid: str, cat: str, score: float) -> DiscoveredChannel:
+def test_pick_diverse_winners_guarantees_balanced_three_pack() -> None:
+    def _cand(cid: str, cat: str, subs: int, score: float) -> DiscoveredChannel:
         return DiscoveredChannel(
             channel_id=cid,
             name=cid,
             category=cat,
             languages=["en"],
-            subscriber_count=500_000,
+            subscriber_count=subs,
             recent_uploads_count=4,
             long_videos_count=5,
             avg_long_duration_minutes=40.0,
@@ -410,13 +411,42 @@ def test_pick_diverse_winners_guarantees_wildcard_and_category_spread() -> None:
         )
 
     vetted = [
-        _cand("tech1", "tech-apple", 11.5),
-        _cand("tech2", "tech-apple", 11.2),
-        _cand("tech3", "tech-apple", 10.9),
-        _cand("hist1", "science-history", 9.8),
-        _cand("wild1", "wildcard", 9.1),
+        _cand("tech_sweet", "tech-apple", 450_000, 11.5),
+        _cand("tech_sweet2", "tech-apple", 800_000, 11.2),
+        _cand("mega_show", "science-history", 4_500_000, 10.6),
+        _cand("wild_sweet", "wildcard", 320_000, 9.9),
+        _cand("hist_sweet", "science-history", 500_000, 10.9),
     ]
 
     winners = pick_diverse_winners(vetted, limit=3)
-    assert [w.channel_id for w in winners] == ["tech1", "hist1", "wild1"]
+    assert [w.channel_id for w in winners] == ["tech_sweet", "mega_show", "wild_sweet"]
+
+
+def test_discovery_auto_pauses_when_pool_reaches_cap(tmp_path: Path) -> None:
+    cfg_path = tmp_path / "channels.yaml"
+    state_path = tmp_path / "state.json"
+    for idx in range(2):
+        append_channel_to_config(
+            cfg_path,
+            name=f"Bot Show {idx}",
+            channel_id=f"UC_BOT_CAP_00000000000{idx}",
+            added_by=BOT_NAME,
+        )
+
+    settings = Settings(
+        max_bot_pool_channels=2,
+        channels_config_path=cfg_path,
+        state_file_path=state_path,
+        channels_log_path=tmp_path / "CHANNELS.md",
+    )
+    discoverer = ChannelDiscoverer(
+        settings,
+        youtube_client=_FakeYouTube({}),  # type: ignore[arg-type]
+        state_store=StateStore(state_path),
+    )
+    report = discoverer.discover_and_add(limit=3, dry_run=False)
+    assert report.pool_cap_reached is True
+    assert report.current_pool_size == 2
+    assert report.added == []
+
 

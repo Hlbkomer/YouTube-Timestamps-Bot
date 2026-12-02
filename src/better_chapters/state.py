@@ -94,6 +94,11 @@ class StateStore:
             for day, count in self.state.daily_bot_pool_counts.items()
             if day >= cutoff
         }
+        self.state.daily_bot_pool_chapter_counts = {
+            day: count
+            for day, count in self.state.daily_bot_pool_chapter_counts.items()
+            if day >= cutoff
+        }
         self.state.daily_channel_comment_counts = {
             day: counts
             for day, counts in self.state.daily_channel_comment_counts.items()
@@ -179,6 +184,20 @@ class StateStore:
         key = utc_date_key(now)
         new_count = self.state.daily_chapter_counts.get(key, 0) + 1
         self.state.daily_chapter_counts[key] = new_count
+        return new_count
+
+    def bot_pool_chapters_today(self, now: datetime | None = None) -> int:
+        return self.state.daily_bot_pool_chapter_counts.get(utc_date_key(now), 0)
+
+    def remaining_bot_pool_chapters(
+        self, max_per_day: int, now: datetime | None = None
+    ) -> int:
+        return max(0, max_per_day - self.bot_pool_chapters_today(now))
+
+    def increment_bot_pool_chapter_count(self, now: datetime | None = None) -> int:
+        key = utc_date_key(now)
+        new_count = self.state.daily_bot_pool_chapter_counts.get(key, 0) + 1
+        self.state.daily_bot_pool_chapter_counts[key] = new_count
         return new_count
 
     # --- Shadowban & engagement analytics ---

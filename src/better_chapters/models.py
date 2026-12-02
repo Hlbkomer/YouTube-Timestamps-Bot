@@ -183,6 +183,7 @@ class BotState(BaseModel):
     daily_counts: dict[str, int] = Field(default_factory=dict)
     daily_chapter_counts: dict[str, int] = Field(default_factory=dict)
     daily_bot_pool_counts: dict[str, int] = Field(default_factory=dict)
+    daily_bot_pool_chapter_counts: dict[str, int] = Field(default_factory=dict)
     daily_channel_comment_counts: dict[str, dict[str, int]] = Field(default_factory=dict)
     hourly_comment_counts: dict[str, int] = Field(default_factory=dict)
     shadowban_detected: bool = False

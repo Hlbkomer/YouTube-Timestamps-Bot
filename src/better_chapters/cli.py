@@ -292,8 +292,15 @@ def _cmd_discover(args: argparse.Namespace) -> int:
         dry_run=args.dry_run,
         use_gemini=not args.no_gemini,
     )
+    if report.pool_cap_reached and not report.added:
+        print(
+            f"El Chapo Boto pool is full ({report.current_pool_size}/{report.max_pool_size}); "
+            "weekly discovery auto-paused."
+        )
+        return 0
     print(
         f"El Chapo Boto discovery [{'DRY RUN' if args.dry_run else 'LIVE'}] | "
+        f"pool={report.current_pool_size}/{report.max_pool_size} "
         f"niches={','.join(report.niches_checked)} "
         f"raw={report.raw_candidates} "
         f"vetted={len(report.vetted_candidates)} "
