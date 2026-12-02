@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:45:43.882838+00:00",
+  "generated_at": "2026-12-02T13:01:05.871684+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -16,7 +16,7 @@
     "max_bot_pool_comments_per_day": 20,
     "bot_pool_chapters_today": 0,
     "max_bot_pool_chapters_per_day": 20,
-    "comments_this_hour": 1,
+    "comments_this_hour": 0,
     "max_comments_per_hour": 6,
     "total_posted": 47,
     "total_db_only": 0,
