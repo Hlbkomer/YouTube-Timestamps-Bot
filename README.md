@@ -6,7 +6,7 @@ Automated YouTube chapter generator and comment bot powered by **Gemini 3.8 Flas
 - **[YouTube-Shared-Chapters](https://github.com/Hlbkomer/YouTube-Shared-Chapters)** — public shared chapter library read instantly by the Safari extension
 - **[POSTED_COMMENTS.md](POSTED_COMMENTS.md)** — auto-updated log of every comment posted by the bot
 
-Watches selected YouTube channels (long-form podcasts, interviews, and commentary without chapters), fetches transcripts in each video's native language, generates verified clickable chapters, posts clean chapter-only YouTube comments, and publishes validated `schemaVersion: 1` JSON records to `YouTube-Shared-Chapters`.
+Watches selected YouTube channels (long-form podcasts, interviews, and commentary), fetches transcripts in each video's native language, generates verified clickable chapters, posts clean chapter-only YouTube comments, and publishes validated `schemaVersion: 1` JSON records to `YouTube-Shared-Chapters`.
 
 ## How It Works
 
@@ -14,7 +14,6 @@ Watches selected YouTube channels (long-form podcasts, interviews, and commentar
 2. **Smart filtering**: Batches new videos through `videos.list` (`1` quota unit per 50 videos) and automatically skips:
    - Shorts and short clips (below `min_duration_minutes`)
    - Active/upcoming livestreams (marked `pending_live` and re-checked automatically once finished)
-   - Videos that already have chapters/timestamps in the description
    - Old videos outside `MAX_VIDEO_AGE_HOURS`
 3. **Shared-library check first**: Checks `chapters/<videoId>.json` in `Hlbkomer/YouTube-Shared-Chapters` via the GitHub Contents API before fetching transcripts or calling Gemini, reusing existing chapters whenever available.
 4. **Native-language pluggable transcript fetcher**:

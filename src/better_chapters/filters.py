@@ -126,11 +126,4 @@ def check_video_eligibility(
             f"Duration {video.duration_seconds}s is below minimum {min_seconds}s.",
         )
 
-    if description_has_chapters(video.description):
-        return (
-            False,
-            VideoStatus.SKIPPED_HAS_CHAPTERS,
-            "Video description already contains chapters/timestamps.",
-        )
-
     return True, None, "Eligible for chapter generation."

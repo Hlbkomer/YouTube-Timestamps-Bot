@@ -102,11 +102,12 @@ def test_check_video_eligibility() -> None:
     assert ok is False
     assert status == VideoStatus.SKIPPED_TOO_OLD
 
+    # Videos that already have creator chapters in the description should still be processed
     ok, status, _ = check_video_eligibility(
         _make_video(description="00:00 Start\n10:00 Mid\n25:00 End"),
         min_duration_minutes=15,
         max_age_hours=24,
         now=now,
     )
-    assert ok is False
-    assert status == VideoStatus.SKIPPED_HAS_CHAPTERS
+    assert ok is True
+    assert status is None
