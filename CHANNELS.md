@@ -1,8 +1,8 @@
 # Watched Channels
 
 - **Added by You (`user`):** 13 (VIP — always gets comments)
-- **Added by El Chapo Boto (`el-chapo-boto`):** 6 (smart comment pool)
-- **Rejected / blocked:** 0
+- **Added by El Chapo Boto (`el-chapo-boto`):** 5 (smart comment pool)
+- **Rejected / blocked:** 1
 - **Comment Canary:** Healthy
 
 ## Added by You (VIP Priority)
@@ -30,6 +30,5 @@
 | [Lex Fridman](https://www.youtube.com/channel/UCSHZKyawb77ixDdsGog4iWA) | Active | `comment` | ai-dev | 15m | 0 | 0 | — | — |
 | [Gamers Nexus](https://www.youtube.com/channel/UChIs72whgZI9w6d6FhwGGHA) | Active | `comment` | tech-apple | 15m | 0 | 0 | — | — |
 | [Latent Space](https://www.youtube.com/channel/UCxBcwypKK-W3GHd_RZ9FZrQ) | Active | `comment` | ai-dev | 15m | 0 | 0 | — | — |
-| [Raj Shamani](https://www.youtube.com/channel/UCzwCEE_PchiBULMnAJqhGVg) | Active | `comment` | wildcard | 15m | 0 | 0 | — | — |
 | [Siva Bharani Udaya Selvan](https://www.youtube.com/channel/UC4aJMVRrycBeOVEuidU4XVQ) | Active | `comment` | tech-apple | 15m | 0 | 0 | — | — |
 | [STANDASHOW](https://www.youtube.com/channel/UCeDNCzyWtX6Y1ThbVuxbrtw) | Active | `comment` | cz-sk-podcasts | 15m | 1 | 0 | — | 2026-12-02 12:09 |
