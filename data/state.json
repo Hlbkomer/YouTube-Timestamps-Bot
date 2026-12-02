@@ -2,7 +2,8 @@
   "daily_counts": {
     "2026-11-29": 16,
     "2026-11-30": 8,
-    "2026-12-01": 15
+    "2026-12-01": 15,
+    "2026-12-02": 2
   },
   "version": 1,
   "videos": {
@@ -69,6 +70,22 @@
       "transcript_provider": null,
       "updated_at": "2026-12-01T16:39:34.079906Z",
       "video_id": "-jOUO0KwD8I"
+    },
+    "-vrdnVWvCW8": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": "UgzUJJYsyP3gNgH9ol54AaABAg",
+      "first_seen_at": "2026-12-02T00:00:57.813692Z",
+      "note": "Posted 26 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T22:15:09Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "Mirko Cro Cop Explains Decision to Return to MMA at 52, Emotional Reminiscing About PRIDE Glory Days",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-02T00:00:57.813692Z",
+      "video_id": "-vrdnVWvCW8"
     },
     "20hDdwJpTzM": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -2965,6 +2982,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "jB-LGQEm43w"
+    },
+    "jMw7lVHwtIs": {
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "comment_id": "UgzMmdhBh_55cnED4XN4AaABAg",
+      "first_seen_at": "2026-12-02T00:00:57.813692Z",
+      "note": "Posted 15 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-12-01T23:47:05Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "New UFO Report Drops MASSIVE BOMBSHELL",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-02T00:00:57.813692Z",
+      "video_id": "jMw7lVHwtIs"
     },
     "jv92XSW5NQE": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
