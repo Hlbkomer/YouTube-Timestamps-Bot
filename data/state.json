@@ -8,7 +8,7 @@
     }
   },
   "daily_chapter_counts": {
-    "2026-12-02": 2
+    "2026-12-02": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -26,6 +26,26 @@
   "shadowban_note": "48h cooldown pause active (Shared DB publishing continues). Click Resume on dashboard after YouTube Studio verification & cooldown.",
   "version": 1,
   "videos": {
+    "-1EzKHYEGfA": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-02T15:15:41.183018Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 10 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-02T15:00:16Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "SPAIN IS IN OPEN REBELLION...WTF.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-02T15:15:41.183018Z",
+      "video_id": "-1EzKHYEGfA"
+    },
     "-1WPtWvXPmU": {
       "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
       "channel_name": "Raj Shamani",
