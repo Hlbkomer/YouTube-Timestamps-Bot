@@ -58,6 +58,7 @@ class DiscoveryNiche(BaseModel):
     """Single target niche configured in config/discovery.yaml."""
 
     name: str
+    wildcard: bool = False
     languages: list[str] = Field(default_factory=lambda: ["en"])
     queries: list[str] = Field(default_factory=list)
     gemini_hint: str = ""
@@ -238,6 +239,7 @@ def _suggest_handles_with_gemini(
     config = types.GenerateContentConfig(
         response_mime_type="application/json",
         response_schema=_GeminiCandidateList,
+        thinking_config=types.ThinkingConfig(thinking_level=types.ThinkingLevel.LOW),
         tools=[types.Tool(google_search=types.GoogleSearch())],
     )
     try:
@@ -266,6 +268,52 @@ def _suggest_handles_with_gemini(
         if val not in cleaned:
             cleaned.append(val)
     return cleaned[:count]
+
+
+def pick_diverse_winners(
+    vetted: list[DiscoveredChannel],
+    limit: int,
+    *,
+    wildcard_category: str = "wildcard",
+) -> list[DiscoveredChannel]:
+    """Select up to `limit` top channels while guaranteeing 1 wildcard (if >=3) and category diversity."""
+    if limit <= 0 or not vetted:
+        return []
+
+    ranked = sorted(vetted, key=lambda c: c.score, reverse=True)
+    chosen: list[DiscoveredChannel] = []
+    chosen_ids: set[str] = set()
+    used_categories: set[str] = set()
+
+    # Reserve 1 slot for a wildcard (any-category) pick whenever selecting 3+ channels
+    if limit >= 3:
+        for cand in ranked:
+            if cand.category == wildcard_category:
+                chosen.append(cand)
+                chosen_ids.add(cand.channel_id)
+                used_categories.add(cand.category)
+                break
+
+    # Next, prefer 1 top winner per distinct non-wildcard category for broad coverage
+    for cand in ranked:
+        if len(chosen) >= limit:
+            break
+        if cand.channel_id in chosen_ids or cand.category in used_categories:
+            continue
+        chosen.append(cand)
+        chosen_ids.add(cand.channel_id)
+        used_categories.add(cand.category)
+
+    # Backfill any remaining slots by highest overall score
+    for cand in ranked:
+        if len(chosen) >= limit:
+            break
+        if cand.channel_id in chosen_ids:
+            continue
+        chosen.append(cand)
+        chosen_ids.add(cand.channel_id)
+
+    return sorted(chosen, key=lambda c: c.score, reverse=True)
 
 
 class ChannelDiscoverer:
@@ -298,13 +346,20 @@ class ChannelDiscoverer:
             matched = [n for n in config.niches if n.name.lower() == category_filter.lower()]
             return matched or config.niches[:1]
 
-        current = now or utc_now()
-        week_idx = current.isocalendar().week
-        total = len(config.niches)
-        start = (week_idx * niches_per_run) % total
+        themed = [n for n in config.niches if not n.wildcard]
+        wildcards = [n for n in config.niches if n.wildcard]
+
         selected: list[DiscoveryNiche] = []
-        for offset in range(min(niches_per_run, total)):
-            selected.append(config.niches[(start + offset) % total])
+        if themed:
+            current = now or utc_now()
+            week_idx = current.isocalendar().week
+            total = len(themed)
+            start = (week_idx * niches_per_run) % total
+            for offset in range(min(niches_per_run, total)):
+                selected.append(themed[(start + offset) % total])
+
+        if wildcards:
+            selected.append(wildcards[0])
         return selected
 
     def discover_and_add(
@@ -445,7 +500,7 @@ class ChannelDiscoverer:
         vetted.sort(key=lambda c: c.score, reverse=True)
         report.vetted_candidates = vetted
 
-        chosen = vetted[:target_limit]
+        chosen = pick_diverse_winners(vetted, target_limit)
         if dry_run or not chosen:
             return report
 

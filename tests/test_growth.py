@@ -17,7 +17,11 @@ from better_chapters.config import (
     update_channel_in_config,
 )
 from better_chapters.dashboard import build_dashboard_payload
-from better_chapters.discovery import evaluate_candidate_channel
+from better_chapters.discovery import (
+    DiscoveredChannel,
+    evaluate_candidate_channel,
+    pick_diverse_winners,
+)
 from better_chapters.models import (
     BOT_NAME,
     USER_OWNER,
@@ -388,3 +392,31 @@ def test_config_management_and_dashboard_payload(tmp_path: Path) -> None:
 
     assert unblock_rejected_channel(cfg_path, "UC_BOT_0000000000000001") is True
     assert load_channels_file(cfg_path).rejected_channels == []
+
+
+def test_pick_diverse_winners_guarantees_wildcard_and_category_spread() -> None:
+    def _cand(cid: str, cat: str, score: float) -> DiscoveredChannel:
+        return DiscoveredChannel(
+            channel_id=cid,
+            name=cid,
+            category=cat,
+            languages=["en"],
+            subscriber_count=500_000,
+            recent_uploads_count=4,
+            long_videos_count=5,
+            avg_long_duration_minutes=40.0,
+            score=score,
+            source="gemini-search",
+        )
+
+    vetted = [
+        _cand("tech1", "tech-apple", 11.5),
+        _cand("tech2", "tech-apple", 11.2),
+        _cand("tech3", "tech-apple", 10.9),
+        _cand("hist1", "science-history", 9.8),
+        _cand("wild1", "wildcard", 9.1),
+    ]
+
+    winners = pick_diverse_winners(vetted, limit=3)
+    assert [w.channel_id for w in winners] == ["tech1", "hist1", "wild1"]
+

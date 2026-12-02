@@ -1,6 +1,6 @@
 # Discovery niches for El Chapo Boto (`better-chapters discover`).
-# Each weekly run rotates through these niches to discover active long-form channels
-# with high macOS/Safari user affinity and strong engagement for timestamp comments.
+# Each weekly run picks 2 rotating themed niches + 1 guaranteed wildcard (any category)
+# so the roster grows broadly across YouTube instead of staying narrow.
 
 niches:
   - name: tech-apple
@@ -35,8 +35,8 @@ niches:
     languages: [en]
     queries:
       - "UFC breakdown podcast full episode"
-      - "MMA interview show"
-    gemini_hint: "Popular English-language UFC, MMA, and boxing breakdown or interview podcast channels with 20+ minute videos."
+      - "MMA boxing sports podcast"
+    gemini_hint: "Popular English-language UFC, MMA, boxing, and sports breakdown or interview podcast channels with 20+ minute videos."
 
   - name: gaming-commentary
     languages: [en]
@@ -45,9 +45,45 @@ niches:
       - "gaming news podcast discussion"
     gemini_hint: "Popular English-language gaming commentary, video essay, and industry podcast channels with 20+ minute videos."
 
+  - name: comedy-interviews
+    languages: [en]
+    queries:
+      - "comedy podcast full episode guest"
+      - "long form interview podcast show"
+    gemini_hint: "Popular English-language comedy, storytelling, and long-form celebrity or creator interview podcasts with 45+ minute episodes."
+
+  - name: film-essays-culture
+    languages: [en]
+    queries:
+      - "movie analysis video essay deep dive"
+      - "internet culture documentary breakdown"
+    gemini_hint: "Popular English-language film/TV analysis, internet culture, music history, and pop-culture video essay channels with 20+ minute videos."
+
+  - name: health-psychology
+    languages: [en]
+    queries:
+      - "neuroscience health podcast full episode"
+      - "psychology human behavior deep dive"
+    gemini_hint: "Popular English-language health, neuroscience, fitness, philosophy, and psychology long-form podcast channels with 30+ minute episodes."
+
+  - name: true-crime-docs
+    languages: [en]
+    queries:
+      - "investigative documentary full episode"
+      - "true crime deep dive analysis"
+    gemini_hint: "Popular English-language investigative journalism, true crime, geopolitics, and long-form documentary channels with 25+ minute videos."
+
   - name: cz-sk-podcasts
     languages: [cs, sk, en]
     queries:
       - "rozhovor podcast cela epizoda"
       - "UFC MMA rozbor podcast"
-    gemini_hint: "Popular Czech and Slovak long-form interview, tech, science, or MMA podcast channels on YouTube with 25+ minute videos."
+    gemini_hint: "Popular Czech and Slovak long-form interview, tech, science, true crime, or MMA podcast channels on YouTube with 25+ minute videos."
+
+  - name: wildcard
+    wildcard: true
+    languages: [en]
+    queries:
+      - "full podcast episode interview"
+      - "deep dive documentary breakdown"
+    gemini_hint: "Popular, high-engagement English-language long-form YouTube channels or podcasts from ANY category (storytelling, geopolitics, outdoors/survival, cars, cooking/food documentaries, architecture, sports, comedy, culture, mysteries, economics, or anything else viewers binge for 25+ minutes) — deliberately pick diverse, non-tech topics."
