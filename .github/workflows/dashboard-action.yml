@@ -1,0 +1,155 @@
+name: El Chapo Boto Dashboard Action
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Dashboard action to run"
+        required: true
+        type: choice
+        options:
+          - add_channel
+          - remove_channel
+          - toggle_mode
+          - toggle_enabled
+          - set_owner
+          - unblock_channel
+          - process_video
+          - reset_canary
+      channel:
+        description: "Channel @handle, URL, or video URL (for add_channel)"
+        required: false
+        default: ""
+      channel_id:
+        description: "Channel UC... ID"
+        required: false
+        default: ""
+      category:
+        description: "Optional category tag"
+        required: false
+        default: ""
+      min_duration:
+        description: "Minimum video duration in minutes"
+        required: false
+        default: "15"
+      languages:
+        description: "Comma-separated transcript languages"
+        required: false
+        default: "en"
+      comment_mode:
+        description: "comment or db_only"
+        required: false
+        default: ""
+      enabled:
+        description: "true or false"
+        required: false
+        default: ""
+      added_by:
+        description: "user or el-chapo-boto"
+        required: false
+        default: ""
+      video_url:
+        description: "YouTube video URL or ID (for process_video)"
+        required: false
+        default: ""
+
+concurrency:
+  group: better-chapters-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  dashboard-action:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          version: "latest"
+
+      - name: Set up Python 3.12
+        run: uv python install 3.12
+
+      - name: Install dependencies
+        run: uv sync --python 3.12
+
+      - name: Execute dashboard action
+        env:
+          ACTION: ${{ inputs.action }}
+          INPUT_CHANNEL: ${{ inputs.channel }}
+          INPUT_CHANNEL_ID: ${{ inputs.channel_id }}
+          INPUT_CATEGORY: ${{ inputs.category }}
+          INPUT_MIN_DURATION: ${{ inputs.min_duration }}
+          INPUT_LANGUAGES: ${{ inputs.languages }}
+          INPUT_COMMENT_MODE: ${{ inputs.comment_mode }}
+          INPUT_ENABLED: ${{ inputs.enabled }}
+          INPUT_ADDED_BY: ${{ inputs.added_by }}
+          INPUT_VIDEO_URL: ${{ inputs.video_url }}
+          MAX_COMMENTS_PER_DAY: ${{ vars.MAX_COMMENTS_PER_DAY || '20' }}
+          MAX_CHAPTERS_PER_DAY: ${{ vars.MAX_CHAPTERS_PER_DAY || '20' }}
+          MAX_BOT_POOL_COMMENTS_PER_DAY: ${{ vars.MAX_BOT_POOL_COMMENTS_PER_DAY || '10' }}
+          MAX_COMMENTS_PER_HOUR: ${{ vars.MAX_COMMENTS_PER_HOUR || '4' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_ENABLE_SEARCH: ${{ vars.GEMINI_ENABLE_SEARCH || 'true' }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          SUPADATA_API_KEY: ${{ secrets.SUPADATA_API_KEY }}
+          SHARED_CHAPTERS_TOKEN: ${{ secrets.SHARED_CHAPTERS_TOKEN }}
+          SHARED_CHAPTERS_REPO: ${{ vars.SHARED_CHAPTERS_REPO || 'Hlbkomer/YouTube-Shared-Chapters' }}
+        run: |
+          case "$ACTION" in
+            add_channel)
+              uv run --python 3.12 better-chapters add-channel "$INPUT_CHANNEL" \
+                --min-duration "${INPUT_MIN_DURATION:-15}" \
+                --languages "${INPUT_LANGUAGES:-en}" \
+                --category "$INPUT_CATEGORY"
+              ;;
+            remove_channel)
+              uv run --python 3.12 better-chapters remove-channel "$INPUT_CHANNEL_ID"
+              ;;
+            toggle_mode)
+              uv run --python 3.12 better-chapters update-channel "$INPUT_CHANNEL_ID" --mode "$INPUT_COMMENT_MODE"
+              ;;
+            toggle_enabled)
+              uv run --python 3.12 better-chapters update-channel "$INPUT_CHANNEL_ID" --enabled "$INPUT_ENABLED"
+              ;;
+            set_owner)
+              uv run --python 3.12 better-chapters update-channel "$INPUT_CHANNEL_ID" --added-by "$INPUT_ADDED_BY"
+              ;;
+            unblock_channel)
+              uv run --python 3.12 better-chapters unblock-channel "$INPUT_CHANNEL_ID"
+              ;;
+            process_video)
+              uv run --python 3.12 better-chapters test-video "$INPUT_VIDEO_URL" --post --publish-shared
+              ;;
+            reset_canary)
+              uv run --python 3.12 better-chapters health --reset-shadowban
+              ;;
+            *)
+              echo "Unknown action: $ACTION"
+              exit 1
+              ;;
+          esac
+          uv run --python 3.12 better-chapters export-dashboard
+
+      - name: Commit dashboard changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain config/channels.yaml data/state.json POSTED_COMMENTS.md CHANNELS.md docs/dashboard.json)" ]; then
+            git add config/channels.yaml data/state.json POSTED_COMMENTS.md CHANNELS.md docs/dashboard.json
+            git commit -m "chore(dashboard): ${{ inputs.action }} [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          else
+            echo "No changes to commit."
+          fi

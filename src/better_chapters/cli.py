@@ -14,8 +14,10 @@ from better_chapters.config import (
     append_channel_to_config,
     load_channels_file,
     remove_channel_from_config,
+    unblock_rejected_channel,
+    update_channel_in_config,
 )
-from better_chapters.dashboard import serve_dashboard
+from better_chapters.dashboard import export_dashboard_json, serve_dashboard
 from better_chapters.discovery import ChannelDiscoverer
 from better_chapters.models import (
     BOT_NAME,
@@ -321,6 +323,65 @@ def _cmd_dashboard(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_update_channel(args: argparse.Namespace) -> int:
+    settings = Settings()
+    _configure_logging(settings.log_level)
+    enabled_val: bool | None = None
+    if args.enabled == "true":
+        enabled_val = True
+    elif args.enabled == "false":
+        enabled_val = False
+    mode_val = CommentMode(args.mode) if args.mode else None
+    updated = update_channel_in_config(
+        settings.channels_config_path,
+        args.channel_id,
+        enabled=enabled_val,
+        comment_mode=mode_val,
+        added_by=args.added_by or None,
+        min_duration_minutes=args.min_duration,
+        category=args.category,
+    )
+    if updated is None:
+        print(f"Channel '{args.channel_id}' not found.")
+        return 1
+    state = StateStore(settings.state_file_path)
+    state.write_channels_markdown(
+        settings.channels_log_path, load_channels_file(settings.channels_config_path)
+    )
+    export_dashboard_json(settings)
+    print(f"Updated '{updated.name}' ({updated.channel_id}).")
+    return 0
+
+
+def _cmd_unblock_channel(args: argparse.Namespace) -> int:
+    settings = Settings()
+    _configure_logging(settings.log_level)
+    ok = unblock_rejected_channel(settings.channels_config_path, args.channel_id)
+    if not ok:
+        print(f"Channel '{args.channel_id}' was not in rejected_channels.")
+        return 1
+    state = StateStore(settings.state_file_path)
+    state.write_channels_markdown(
+        settings.channels_log_path, load_channels_file(settings.channels_config_path)
+    )
+    export_dashboard_json(settings)
+    print(f"Unblocked '{args.channel_id}'.")
+    return 0
+
+
+def _cmd_export_dashboard(_args: argparse.Namespace) -> int:
+    settings = Settings()
+    _configure_logging(settings.log_level)
+    state = StateStore(settings.state_file_path)
+    if settings.channels_config_path.exists():
+        state.write_channels_markdown(
+            settings.channels_log_path, load_channels_file(settings.channels_config_path)
+        )
+    export_dashboard_json(settings)
+    print(f"Exported dashboard data to {settings.dashboard_json_path}.")
+    return 0
+
+
 def _upsert_env_file(env_path: Path, updates: dict[str, str]) -> None:
     lines = env_path.read_text(encoding="utf-8").splitlines() if env_path.exists() else []
     remaining = dict(updates)
@@ -537,6 +598,31 @@ def build_parser() -> argparse.ArgumentParser:
     dash_p.add_argument("--port", type=int, default=8765, help="Port (default: 8765).")
     dash_p.add_argument("--no-open", action="store_true", help="Do not auto-open browser.")
     dash_p.set_defaults(func=_cmd_dashboard)
+
+    upd_p = sub.add_parser(
+        "update-channel",
+        help="Update a watched channel's mode, enabled status, owner, or category.",
+    )
+    upd_p.add_argument("channel_id", help="Channel UC... ID.")
+    upd_p.add_argument("--mode", choices=["comment", "db_only"], default=None)
+    upd_p.add_argument("--enabled", choices=["true", "false"], default=None)
+    upd_p.add_argument("--added-by", choices=[USER_OWNER, BOT_NAME], default=None)
+    upd_p.add_argument("--min-duration", type=int, default=None)
+    upd_p.add_argument("--category", default=None)
+    upd_p.set_defaults(func=_cmd_update_channel)
+
+    unb_p = sub.add_parser(
+        "unblock-channel",
+        help="Remove a channel ID from rejected_channels.",
+    )
+    unb_p.add_argument("channel_id", help="Channel UC... ID.")
+    unb_p.set_defaults(func=_cmd_unblock_channel)
+
+    exp_p = sub.add_parser(
+        "export-dashboard",
+        help="Export static docs/dashboard.json and CHANNELS.md for the hosted site.",
+    )
+    exp_p.set_defaults(func=_cmd_export_dashboard)
 
     auth_p = sub.add_parser(
         "auth",

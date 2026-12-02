@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>El Chapo Boto — Dashboard</title>
+<style>
+  :root {
+    --bg: #0b0e14; --surface: #131823; --surface2: #1b2232;
+    --border: #263044; --text: #edf2f9; --muted: #8e9cb5;
+    --amber: #f59e0b; --green: #22c55e; --blue: #3b82f6;
+    --red: #ef4444; --purple: #a855f7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg); color: var(--text); padding: 20px; line-height: 1.45;
+  }
+  .wrap { max-width: 1200px; margin: 0 auto; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 20px; }
+  .brand h1 { margin: 0; font-size: 24px; display: flex; align-items: center; gap: 10px; letter-spacing: -0.02em; }
+  .subtitle { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  .head-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+  .card .label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+  .card .val { font-size: 23px; font-weight: 700; margin-top: 4px; }
+  .card .sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+  .badge { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 600; white-space: nowrap; }
+  .b-user { background: rgba(59,130,246,.16); color: #93c5fd; border: 1px solid rgba(59,130,246,.35); }
+  .b-bot { background: rgba(245,158,11,.16); color: #fcd34d; border: 1px solid rgba(245,158,11,.35); }
+  .b-green { background: rgba(34,197,94,.16); color: #86efac; border: 1px solid rgba(34,197,94,.3); }
+  .b-purple { background: rgba(168,85,247,.16); color: #d8b4fe; border: 1px solid rgba(168,85,247,.3); }
+  .b-muted { background: rgba(148,160,184,.14); color: var(--muted); border: 1px solid rgba(148,160,184,.25); }
+  .b-red { background: rgba(239,68,68,.18); color: #fca5a5; border: 1px solid rgba(239,68,68,.4); }
+
+  button {
+    cursor: pointer; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--surface2); color: var(--text); padding: 8px 13px; font-size: 13px; font-weight: 500;
+    transition: border-color .15s, background .15s;
+  }
+  button:hover:not(:disabled) { border-color: #4b5d82; background: #232c40; }
+  button:disabled { opacity: .5; cursor: not-allowed; }
+  button.active { background: var(--amber); color: #111; border-color: var(--amber); font-weight: 700; }
+  button.primary { background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 600; }
+  button.primary:hover:not(:disabled) { background: #2563eb; border-color: #2563eb; }
+  button.amber { background: rgba(245,158,11,.16); border-color: rgba(245,158,11,.45); color: #fcd34d; font-weight: 600; }
+  button.danger { background: rgba(239,68,68,.12); border-color: rgba(239,68,68,.35); color: #fca5a5; }
+  button.sm { padding: 5px 9px; font-size: 12px; }
+
+  input, select {
+    background: var(--bg); border: 1px solid var(--border); color: var(--text);
+    border-radius: 8px; padding: 8px 11px; font-size: 13px; outline: none;
+  }
+  input:focus { border-color: var(--blue); }
+
+  .panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .panel-title { font-size: 13px; font-weight: 600; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; }
+  .form-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .form-row input.grow { flex: 1 1 200px; }
+
+  .job-banner {
+    display: none; align-items: center; justify-content: space-between; gap: 12px;
+    background: rgba(59,130,246,.14); border: 1px solid rgba(59,130,246,.4);
+    border-radius: 10px; padding: 11px 14px; margin-bottom: 16px; font-size: 13px;
+  }
+  .job-banner.show { display: flex; }
+
+  .tabs { display: flex; gap: 8px; border-bottom: 1px solid var(--border); margin-bottom: 16px; padding-bottom: 10px; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 6px; }
+
+  .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; }
+  table { width: 100%; border-collapse: collapse; min-width: 760px; }
+  th, td { padding: 11px 13px; text-align: left; border-bottom: 1px solid var(--border); font-size: 13px; vertical-align: middle; }
+  th { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; background: var(--surface2); }
+  tr:last-child td { border-bottom: none; }
+  a { color: #93c5fd; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .actions { display: flex; flex-wrap: wrap; gap: 6px; }
+
+  .rejected { margin-top: 18px; }
+  .rej-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .rej-chip { background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 5px 10px; font-size: 12px; display: inline-flex; align-items: center; gap: 8px; }
+
+  .modal-bg {
+    display: none; position: fixed; inset: 0; background: rgba(0,0,0,.68);
+    align-items: center; justify-content: center; padding: 16px; z-index: 100;
+  }
+  .modal-bg.open { display: flex; }
+  .modal { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px; max-width: 480px; width: 100%; }
+  .modal h2 { margin: 0 0 8px; font-size: 18px; }
+  .modal p { margin: 0 0 12px; color: var(--muted); font-size: 13px; }
+  .modal code { background: var(--surface2); padding: 2px 5px; border-radius: 4px; font-size: 12px; color: #fcd34d; }
+
+  .toast {
+    position: fixed; bottom: 20px; right: 20px; background: var(--surface2);
+    border: 1px solid var(--amber); color: var(--text); padding: 11px 15px;
+    border-radius: 10px; display: none; z-index: 120; max-width: 360px; font-size: 13px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.45);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <h1>El Chapo Boto <span class="badge b-bot">Control Panel</span></h1>
+      <div class="subtitle" id="updatedLabel">Loading live data from Hlbkomer/YouTube-Timestamps-Bot…</div>
+    </div>
+    <div class="head-actions">
+      <button id="connectBtn" onclick="openTokenModal()">Connect GitHub</button>
+      <button onclick="loadData(true)">Refresh</button>
+    </div>
+  </header>
+
+  <div class="job-banner" id="jobBanner">
+    <div id="jobText">Running action on GitHub Actions…</div>
+    <a id="jobLink" href="https://github.com/Hlbkomer/YouTube-Timestamps-Bot/actions" target="_blank" rel="noopener">View Run →</a>
+  </div>
+
+  <section class="stats" id="stats"></section>
+
+  <section class="panels">
+    <div class="card">
+      <div class="panel-title"><span>Add VIP Channel (Always Gets Comments)</span></div>
+      <form class="form-row" onsubmit="handleAddChannel(event)">
+        <input class="grow" name="channel" placeholder="@handle, channel URL, or video URL" required />
+        <input name="category" placeholder="category" style="width:105px" />
+        <input name="min_duration" type="number" min="1" value="15" style="width:72px" title="Min minutes" />
+        <input name="languages" value="en" style="width:75px" title="Languages" />
+        <button type="submit" class="primary">+ Add</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <div class="panel-title"><span>Process Any Video Now (Comment + Shared DB)</span></div>
+      <form class="form-row" onsubmit="handleProcessVideo(event)">
+        <input class="grow" name="video_url" placeholder="Paste YouTube video URL or 11-char ID" required />
+        <button type="submit" class="amber">Generate &amp; Post</button>
+      </form>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;">
+        <button class="sm" onclick="triggerDiscovery()">Run El Chapo Discovery (+3)</button>
+        <button class="sm" onclick="triggerHealth()">Refresh Likes &amp; Canary</button>
+        <button class="sm" onclick="triggerBotRun()">Run Bot Cycle Now</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="tabs">
+    <button id="tabChannels" class="active" onclick="switchTab('channels')">Channels</button>
+    <button id="tabVideos" onclick="switchTab('videos')">Recent Posts &amp; Likes</button>
+  </div>
+
+  <div id="channelsView">
+    <div class="toolbar">
+      <div class="filters" id="filterBar">
+        <button class="active" data-filter="all" onclick="setFilter('all')">All</button>
+        <button data-filter="user" onclick="setFilter('user')">Added by Me (VIP)</button>
+        <button data-filter="bot" onclick="setFilter('bot')">Added by El Chapo Boto</button>
+        <button data-filter="comment" onclick="setFilter('comment')">Comment Mode</button>
+        <button data-filter="db_only" onclick="setFilter('db_only')">DB Only</button>
+        <button data-filter="paused" onclick="setFilter('paused')">Paused</button>
+      </div>
+      <input id="searchBox" placeholder="Search channels…" oninput="render()" style="width:210px" />
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Channel</th>
+            <th>Added By</th>
+            <th>Mode</th>
+            <th>Category</th>
+            <th>Posted / DB</th>
+            <th>Avg Likes</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="channelsBody"></tbody>
+      </table>
+    </div>
+
+    <section class="card rejected" id="rejectedSection" style="display:none;">
+      <div style="font-weight:600;font-size:14px;">Blocked / Rejected Channels (El Chapo Boto never re-adds these)</div>
+      <div class="rej-list" id="rejectedList"></div>
+    </section>
+  </div>
+
+  <div id="videosView" style="display:none;">
+    <div class="toolbar">
+      <div class="subtitle">Latest 60 posted comments &amp; DB-only chapters</div>
+      <input id="videoSearchBox" placeholder="Search videos or channels…" oninput="renderVideos()" style="width:230px" />
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>When (UTC)</th>
+            <th>Channel</th>
+            <th>Video</th>
+            <th>Status</th>
+            <th>Likes</th>
+            <th>Links</th>
+          </tr>
+        </thead>
+        <tbody id="videosBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- One-time GitHub Token Modal -->
+<div class="modal-bg" id="tokenModal">
+  <div class="modal">
+    <h2>Connect GitHub (One-Time Setup)</h2>
+    <p>
+      To click Add, Remove, Toggle, Process Video, or Discover right from this website, paste a
+      <strong>fine-grained GitHub PAT</strong> scoped ONLY to
+      <code>Hlbkomer/YouTube-Timestamps-Bot</code> with <code>Actions: Read and write</code> and <code>Contents: Read-only</code>.
+    </p>
+    <p>Stored <strong>only in your browser's localStorage</strong> — never sent anywhere except GitHub's API.</p>
+    <div class="form-row" style="margin-bottom:14px;">
+      <input id="tokenInput" type="password" class="grow" placeholder="github_pat_..." />
+    </div>
+    <div style="display:flex;justify-content:space-between;gap:8px;">
+      <button class="danger sm" onclick="clearToken()">Disconnect</button>
+      <div style="display:flex;gap:8px;">
+        <button onclick="closeTokenModal()">Cancel</button>
+        <button class="primary" onclick="saveToken()">Save Token</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const OWNER = "Hlbkomer";
+const REPO = "YouTube-Timestamps-Bot";
+const TOKEN_KEY = "el_chapo_boto_gh_pat";
+
+let DATA = null;
+let TAB = "channels";
+let FILTER = "all";
+
+function getToken() { return localStorage.getItem(TOKEN_KEY) || ""; }
+
+function updateConnectBtn() {
+  const btn = document.getElementById("connectBtn");
+  if (getToken()) {
+    btn.textContent = "GitHub Connected ✓";
+    btn.className = "amber";
+  } else {
+    btn.textContent = "Connect GitHub";
+    btn.className = "";
+  }
+}
+
+function openTokenModal() {
+  document.getElementById("tokenInput").value = getToken();
+  document.getElementById("tokenModal").classList.add("open");
+}
+function closeTokenModal() { document.getElementById("tokenModal").classList.remove("open"); }
+function saveToken() {
+  const v = document.getElementById("tokenInput").value.trim();
+  if (!v) return showToast("Paste a GitHub token first.");
+  localStorage.setItem(TOKEN_KEY, v);
+  updateConnectBtn();
+  closeTokenModal();
+  showToast("GitHub connected! Loading live data…");
+  loadData(true);
+}
+function clearToken() {
+  localStorage.removeItem(TOKEN_KEY);
+  updateConnectBtn();
+  closeTokenModal();
+  showToast("Disconnected (read-only mode).");
+}
+
+function showToast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.style.display = "block";
+  clearTimeout(el._t);
+  el._t = setTimeout(() => { el.style.display = "none"; }, 4000);
+}
+
+function switchTab(tab) {
+  TAB = tab;
+  document.getElementById("tabChannels").classList.toggle("active", tab === "channels");
+  document.getElementById("tabVideos").classList.toggle("active", tab === "videos");
+  document.getElementById("channelsView").style.display = tab === "channels" ? "block" : "none";
+  document.getElementById("videosView").style.display = tab === "videos" ? "block" : "none";
+  if (tab === "videos") renderVideos();
+}
+
+function setFilter(f) {
+  FILTER = f;
+  document.querySelectorAll("#filterBar button").forEach(b => b.classList.toggle("active", b.dataset.filter === f));
+  render();
+}
+
+async function loadData(bustCache = false) {
+  const tok = getToken();
+  try {
+    if (tok) {
+      const res = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/docs/dashboard.json?ref=main`, {
+        headers: {
+          "Authorization": `Bearer ${tok}`,
+          "Accept": "application/vnd.github.raw+json",
+          "X-GitHub-Api-Version": "2022-11-28",
+        },
+        cache: "no-store",
+      });
+      if (res.ok) {
+        DATA = await res.json();
+        render();
+        return;
+      }
+    }
+    const url = "./dashboard.json" + (bustCache ? "?t=" + Date.now() : "");
+    const res = await fetch(url, { cache: "no-store" });
+    if (!res.ok) throw new Error("Could not load dashboard.json");
+    DATA = await res.json();
+    render();
+  } catch (err) {
+    document.getElementById("updatedLabel").textContent = "Failed loading data: " + err.message;
+  }
+}
+
+function escapeHtml(s) {
+  return String(s ?? "").replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+}
+function escapeJs(s) { return String(s ?? "").replace(/['\\]/g, "\\$&"); }
+
+function formatUtc(iso) {
+  if (!iso) return "—";
+  return iso.replace("T", " ").slice(0, 16);
+}
+
+function render() {
+  if (!DATA) return;
+  const s = DATA.status;
+  document.getElementById("updatedLabel").textContent =
+    `Last synced: ${formatUtc(DATA.generated_at)} UTC · ${DATA.channels.length} watched channels`;
+
+  const canaryHtml = s.shadowban_detected
+    ? `<span class="badge b-red">PAUSED</span> <button class="sm" style="margin-top:6px;" onclick="dispatchDashboardAction({action:'reset_canary'})">Resume</button>`
+    : `<span class="badge b-green">Healthy</span>`;
+
+  document.getElementById("stats").innerHTML = `
+    <div class="card"><div class="label">Comments Today</div><div class="val">${s.comments_today} / ${s.max_comments_per_day}</div><div class="sub">This hour: ${s.comments_this_hour} / ${s.max_comments_per_hour}</div></div>
+    <div class="card"><div class="label">Chapters Today</div><div class="val">${s.chapters_today} / ${s.max_chapters_per_day}</div><div class="sub">Shared DB + comments</div></div>
+    <div class="card"><div class="label">El Chapo Pool Today</div><div class="val">${s.bot_pool_today} / ${s.max_bot_pool_comments_per_day}</div><div class="sub">Max 1/channel/day</div></div>
+    <div class="card"><div class="label">All-Time Posted</div><div class="val">${s.total_posted}</div><div class="sub">DB-only: ${s.total_db_only}</div></div>
+    <div class="card"><div class="label">Total Likes</div><div class="val">${s.total_likes}</div><div class="sub">Refreshed daily</div></div>
+    <div class="card"><div class="label">Shadowban Canary</div><div style="margin-top:8px;">${canaryHtml}</div><div class="sub">${escapeHtml(s.shadowban_note || "")}</div></div>
+  `;
+
+  const q = document.getElementById("searchBox").value.trim().toLowerCase();
+  const rows = DATA.channels.filter(ch => {
+    if (FILTER === "user" && ch.is_bot_channel) return false;
+    if (FILTER === "bot" && !ch.is_bot_channel) return false;
+    if (FILTER === "comment" && ch.comment_mode !== "comment") return false;
+    if (FILTER === "db_only" && ch.comment_mode !== "db_only") return false;
+    if (FILTER === "paused" && ch.enabled) return false;
+    if (q && !(ch.name.toLowerCase().includes(q) || (ch.category || "").toLowerCase().includes(q) || ch.channel_id.toLowerCase().includes(q))) return false;
+    return true;
+  });
+
+  const tbody = document.getElementById("channelsBody");
+  if (!rows.length) {
+    tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:var(--muted);padding:26px;">No channels match this filter.</td></tr>`;
+  } else {
+    tbody.innerHTML = rows.map(ch => `
+      <tr>
+        <td>
+          <a href="${ch.url}" target="_blank" rel="noopener"><strong>${escapeHtml(ch.name)}</strong></a>
+          ${ch.enabled ? "" : ' <span class="badge b-muted">Paused</span>'}
+          <div style="font-size:11px;color:var(--muted);">${ch.channel_id} · >=${ch.min_duration_minutes}m · ${(ch.languages || []).join(", ")}</div>
+        </td>
+        <td>${ch.is_bot_channel ? '<span class="badge b-bot">El Chapo Boto</span>' : '<span class="badge b-user">Added by Me</span>'}</td>
+        <td>${ch.comment_mode === "comment" ? '<span class="badge b-green">comment</span>' : '<span class="badge b-purple">db_only</span>'}</td>
+        <td>${escapeHtml(ch.category || "—")}</td>
+        <td>${ch.posted_count} / ${ch.db_only_count}</td>
+        <td>${ch.checked_comments ? ch.avg_likes.toFixed(1) + " (" + ch.total_likes + ")" : "—"}</td>
+        <td>
+          <div class="actions">
+            <button class="sm" onclick="dispatchDashboardAction({action:'toggle_mode', channel_id:'${ch.channel_id}', comment_mode:'${ch.comment_mode === "comment" ? "db_only" : "comment"}'})">
+              ${ch.comment_mode === "comment" ? "DB-Only" : "Comments"}
+            </button>
+            <button class="sm" onclick="dispatchDashboardAction({action:'toggle_enabled', channel_id:'${ch.channel_id}', enabled:'${!ch.enabled}'})">
+              ${ch.enabled ? "Pause" : "Resume"}
+            </button>
+            ${ch.is_bot_channel
+              ? `<button class="sm" onclick="dispatchDashboardAction({action:'set_owner', channel_id:'${ch.channel_id}', added_by:'user'})">Make VIP</button>`
+              : `<button class="sm" onclick="dispatchDashboardAction({action:'set_owner', channel_id:'${ch.channel_id}', added_by:'el-chapo-boto'})">To Pool</button>`
+            }
+            <button class="sm danger" onclick="confirmRemove('${ch.channel_id}', '${escapeJs(ch.name)}')">Remove</button>
+          </div>
+        </td>
+      </tr>
+    `).join("");
+  }
+
+  const rejSec = document.getElementById("rejectedSection");
+  if ((DATA.rejected_channels || []).length) {
+    rejSec.style.display = "block";
+    document.getElementById("rejectedList").innerHTML = DATA.rejected_channels.map(cid => `
+      <span class="rej-chip">
+        <a href="https://www.youtube.com/channel/${cid}" target="_blank" rel="noopener">${cid}</a>
+        <button class="sm" onclick="dispatchDashboardAction({action:'unblock_channel', channel_id:'${cid}'})">Unblock</button>
+      </span>
+    `).join("");
+  } else {
+    rejSec.style.display = "none";
+  }
+
+  if (TAB === "videos") renderVideos();
+}
+
+function renderVideos() {
+  if (!DATA) return;
+  const q = document.getElementById("videoSearchBox").value.trim().toLowerCase();
+  const vids = (DATA.recent_videos || []).filter(v =>
+    !q || v.title.toLowerCase().includes(q) || v.channel_name.toLowerCase().includes(q) || v.video_id.toLowerCase().includes(q)
+  );
+  const tbody = document.getElementById("videosBody");
+  if (!vids.length) {
+    tbody.innerHTML = `<tr><td colspan="6" style="text-align:center;color:var(--muted);padding:24px;">No videos found.</td></tr>`;
+    return;
+  }
+  tbody.innerHTML = vids.map(v => {
+    const vUrl = `https://www.youtube.com/watch?v=${v.video_id}`;
+    const cUrl = v.comment_id ? `${vUrl}&lc=${v.comment_id}` : null;
+    const sUrl = `https://hlbkomer.github.io/YouTube-Shared-Chapters/chapters/${v.video_id}.json`;
+    return `
+      <tr>
+        <td style="white-space:nowrap;color:var(--muted);">${formatUtc(v.updated_at)}</td>
+        <td>${escapeHtml(v.channel_name)}</td>
+        <td><a href="${vUrl}" target="_blank" rel="noopener">${escapeHtml(v.title)}</a></td>
+        <td>${v.status === "posted" ? '<span class="badge b-green">posted</span>' : '<span class="badge b-purple">db_only</span>'}</td>
+        <td><strong>${v.like_count !== null && v.like_count !== undefined ? v.like_count : "—"}</strong></td>
+        <td style="white-space:nowrap;">
+          ${cUrl ? `<a href="${cUrl}" target="_blank" rel="noopener">Comment</a> · ` : ""}
+          ${v.shared_published ? `<a href="${sUrl}" target="_blank" rel="noopener">JSON</a>` : ""}
+        </td>
+      </tr>
+    `;
+  }).join("");
+}
+
+function requireToken() {
+  const tok = getToken();
+  if (!tok) {
+    openTokenModal();
+    showToast("Connect your GitHub token once to run actions from the site.");
+    return null;
+  }
+  return tok;
+}
+
+async function dispatchWorkflow(workflowFile, inputs, label) {
+  const tok = requireToken();
+  if (!tok) return;
+
+  const startedAt = Date.now();
+  const banner = document.getElementById("jobBanner");
+  const text = document.getElementById("jobText");
+  const link = document.getElementById("jobLink");
+  banner.classList.add("show");
+  text.textContent = `Triggering "${label}" on GitHub Actions…`;
+  link.href = `https://github.com/${OWNER}/${REPO}/actions/workflows/${workflowFile}`;
+
+  const res = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${workflowFile}/dispatches`, {
+    method: "POST",
+    headers: {
+      "Authorization": `Bearer ${tok}`,
+      "Accept": "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28",
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({ ref: "main", inputs }),
+  });
+
+  if (!res.ok) {
+    const errText = await res.text();
+    banner.classList.remove("show");
+    showToast("GitHub error: " + res.status + " " + errText.slice(0, 120));
+    return;
+  }
+
+  showToast(`Started: ${label}`);
+  pollWorkflowCompletion(tok, workflowFile, startedAt, label);
+}
+
+async function pollWorkflowCompletion(tok, workflowFile, startedAt, label) {
+  const banner = document.getElementById("jobBanner");
+  const text = document.getElementById("jobText");
+  const link = document.getElementById("jobLink");
+
+  for (let attempt = 0; attempt < 45; attempt++) {
+    await new Promise(r => setTimeout(r, 4000));
+    try {
+      const res = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${workflowFile}/runs?per_page=3`, {
+        headers: {
+          "Authorization": `Bearer ${tok}`,
+          "Accept": "application/vnd.github+json",
+          "X-GitHub-Api-Version": "2022-11-28",
+        },
+        cache: "no-store",
+      });
+      if (!res.ok) continue;
+      const data = await res.json();
+      const run = (data.workflow_runs || []).find(r => new Date(r.created_at).getTime() >= startedAt - 15000);
+      if (!run) continue;
+      link.href = run.html_url;
+      if (run.status !== "completed") {
+        text.textContent = `Running "${label}" (${run.status})…`;
+        continue;
+      }
+      if (run.conclusion === "success") {
+        text.textContent = `Finished "${label}" ✓ — refreshing dashboard…`;
+        await loadData(true);
+        setTimeout(() => banner.classList.remove("show"), 3500);
+        showToast(`Done: ${label}`);
+      } else {
+        text.textContent = `"${label}" ended with ${run.conclusion}. Click View Run for logs.`;
+      }
+      return;
+    } catch (_) {}
+  }
+  text.textContent = `Still running "${label}" — click Refresh in a moment.`;
+}
+
+function dispatchDashboardAction(inputs) {
+  const labels = {
+    add_channel: "Add VIP Channel",
+    remove_channel: "Remove & Block Channel",
+    toggle_mode: "Update Comment Mode",
+    toggle_enabled: "Pause / Resume Channel",
+    set_owner: "Change VIP / Pool Tier",
+    unblock_channel: "Unblock Channel",
+    process_video: "Process Video",
+    reset_canary: "Resume Commenting",
+  };
+  dispatchWorkflow("dashboard-action.yml", inputs, labels[inputs.action] || inputs.action);
+}
+
+function handleAddChannel(e) {
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  dispatchDashboardAction({
+    action: "add_channel",
+    channel: String(fd.get("channel") || "").trim(),
+    category: String(fd.get("category") || "").trim(),
+    min_duration: String(fd.get("min_duration") || "15"),
+    languages: String(fd.get("languages") || "en").trim(),
+  });
+  e.target.reset();
+}
+
+function handleProcessVideo(e) {
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  dispatchDashboardAction({
+    action: "process_video",
+    video_url: String(fd.get("video_url") || "").trim(),
+  });
+  e.target.reset();
+}
+
+function confirmRemove(cid, name) {
+  if (!confirm(`Remove "${name}" and block El Chapo Boto from re-adding it?`)) return;
+  dispatchDashboardAction({ action: "remove_channel", channel_id: cid });
+}
+
+function triggerDiscovery() {
+  dispatchWorkflow("el-chapo-maintenance.yml", { run_health: "false", run_discovery: "true", discovery_limit: "3", discovery_dry_run: "false" }, "El Chapo Boto Discovery (+3)");
+}
+
+function triggerHealth() {
+  dispatchWorkflow("el-chapo-maintenance.yml", { run_health: "true", run_discovery: "false" }, "Refresh Likes & Canary");
+}
+
+function triggerBotRun() {
+  dispatchWorkflow("chapter-bot.yml", { dry_run: "default", seed: "false" }, "Run Bot Cycle");
+}
+
+updateConnectBtn();
+loadData();
+</script>
+</body>
+</html>

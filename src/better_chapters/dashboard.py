@@ -71,9 +71,43 @@ def build_dashboard_payload(settings: Settings) -> dict[str, Any]:
             }
         )
 
+    recent_posted = [
+        rec
+        for rec in state.state.videos.values()
+        if rec.status.value in ("posted", "published_db_only")
+    ]
+    recent_posted.sort(key=lambda r: r.updated_at, reverse=True)
+    recent_rows = [
+        {
+            "video_id": rec.video_id,
+            "channel_id": rec.channel_id,
+            "channel_name": rec.channel_name,
+            "title": rec.title,
+            "status": rec.status.value,
+            "updated_at": rec.updated_at.isoformat(),
+            "comment_id": rec.comment_id,
+            "like_count": rec.like_count,
+            "reply_count": rec.reply_count,
+            "shared_published": rec.shared_published,
+            "note": rec.note or "",
+        }
+        for rec in recent_posted[:60]
+    ]
+
+    total_posted = sum(1 for r in state.state.videos.values() if r.status.value == "posted")
+    total_db_only = sum(
+        1 for r in state.state.videos.values() if r.status.value == "published_db_only"
+    )
+    total_likes = sum(
+        r.like_count for r in state.state.videos.values() if r.like_count is not None
+    )
+
     return {
+        "generated_at": now.isoformat(),
         "bot_name": BOT_NAME,
         "user_owner": USER_OWNER,
+        "repo": "Hlbkomer/YouTube-Timestamps-Bot",
+        "shared_repo": settings.shared_chapters_repo,
         "status": {
             "comments_today": state.comments_posted_today(now),
             "max_comments_per_day": settings.max_comments_per_day,
@@ -83,6 +117,9 @@ def build_dashboard_payload(settings: Settings) -> dict[str, Any]:
             "max_bot_pool_comments_per_day": settings.max_bot_pool_comments_per_day,
             "comments_this_hour": state.comments_posted_this_hour(now),
             "max_comments_per_hour": settings.max_comments_per_hour,
+            "total_posted": total_posted,
+            "total_db_only": total_db_only,
+            "total_likes": total_likes,
             "shadowban_detected": state.state.shadowban_detected,
             "shadowban_note": state.state.shadowban_note or "Not checked yet",
             "shadowban_checked_at": (
@@ -97,14 +134,28 @@ def build_dashboard_payload(settings: Settings) -> dict[str, Any]:
             ),
         },
         "channels": channel_rows,
+        "recent_videos": recent_rows,
         "rejected_channels": channels_file.rejected_channels,
     }
+
+
+def export_dashboard_json(settings: Settings) -> dict[str, Any]:
+    """Export static docs/dashboard.json for the hosted GitHub Pages dashboard."""
+    payload = build_dashboard_payload(settings)
+    out_path = settings.dashboard_json_path
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(
+        json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+    return payload
 
 
 def _sync_channels_markdown(settings: Settings) -> None:
     channels_file = load_channels_file(settings.channels_config_path)
     state = StateStore(settings.state_file_path)
     state.write_channels_markdown(settings.channels_log_path, channels_file)
+    export_dashboard_json(settings)
 
 
 _DASHBOARD_HTML = """\

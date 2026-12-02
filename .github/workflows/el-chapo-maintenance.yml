@@ -68,6 +68,10 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           DISCOVERY_MAX_PER_WEEK: ${{ vars.DISCOVERY_MAX_PER_WEEK || '3' }}
+          MAX_COMMENTS_PER_DAY: ${{ vars.MAX_COMMENTS_PER_DAY || '20' }}
+          MAX_CHAPTERS_PER_DAY: ${{ vars.MAX_CHAPTERS_PER_DAY || '20' }}
+          MAX_BOT_POOL_COMMENTS_PER_DAY: ${{ vars.MAX_BOT_POOL_COMMENTS_PER_DAY || '10' }}
+          MAX_COMMENTS_PER_HOUR: ${{ vars.MAX_COMMENTS_PER_HOUR || '4' }}
         run: |
           DAY_OF_WEEK=$(date -u +%u)
           SHOULD_DISCOVER="false"
@@ -87,13 +91,14 @@ jobs:
           else
             echo "Skipping weekly discovery (runs Mondays UTC or via manual dispatch)."
           fi
+          uv run --python 3.12 better-chapters export-dashboard
 
       - name: Persist updated channels and analytics
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain config/channels.yaml data/state.json POSTED_COMMENTS.md CHANNELS.md)" ]; then
-            git add config/channels.yaml data/state.json POSTED_COMMENTS.md CHANNELS.md
+          if [ -n "$(git status --porcelain config/channels.yaml data/state.json POSTED_COMMENTS.md CHANNELS.md docs/dashboard.json)" ]; then
+            git add config/channels.yaml data/state.json POSTED_COMMENTS.md CHANNELS.md docs/dashboard.json
             git commit -m "chore(el-chapo-boto): update channel discovery & analytics [skip ci]"
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"
