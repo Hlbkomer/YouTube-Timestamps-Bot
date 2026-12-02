@@ -90,13 +90,28 @@ def run_health_and_analytics(
                     now=current_time,
                 )
 
-        if report.canary_checked >= 2 and report.canary_visible == 0:
+        newest_two_hidden = (
+            report.canary_checked >= 2
+            and canary_records[0].video_id in report.missing_video_ids
+            and canary_records[1].video_id in report.missing_video_ids
+        )
+        already_paused = state.state.shadowban_detected
+
+        if (report.canary_checked >= 2 and report.canary_visible == 0) or newest_two_hidden:
             report.shadowban_detected = True
             report.note = (
-                f"ALERT ({mode}): 0/{report.canary_checked} recent comments visible! "
-                "Commenting automatically paused."
+                f"ALERT ({mode}): {report.canary_visible}/{report.canary_checked} recent comments "
+                "publicly visible (newest 2 hidden). Commenting paused; Shared DB stays active."
             )
             logger.error(report.note)
+        elif already_paused:
+            # Never silently unpause once paused; require explicit Resume in dashboard or CLI
+            report.shadowban_detected = True
+            report.note = (
+                f"Paused ({mode}): {report.canary_visible}/{report.canary_checked} recent comments "
+                "visible. Click Resume on dashboard when ready."
+            )
+            logger.info(report.note)
         else:
             report.shadowban_detected = False
             report.note = (

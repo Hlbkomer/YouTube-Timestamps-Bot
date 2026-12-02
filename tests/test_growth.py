@@ -266,7 +266,7 @@ def test_shadowban_canary_pauses_commenting_and_updates_likes(tmp_path: Path) ->
     assert store.state.shadowban_detected is True
     assert store.get_video("vidCANARY001").like_count == 5  # type: ignore[union-attr]
 
-    # Case 2: Comments visible again -> automatically clears shadowban pause!
+    # Case 2: Already paused stays paused until explicitly resumed (even if visible again)
     yt_healthy = _FakeYouTube(
         {},
         comment_metrics={
@@ -277,9 +277,17 @@ def test_shadowban_canary_pauses_commenting_and_updates_likes(tmp_path: Path) ->
     rep2 = run_health_and_analytics(
         settings, state_store=store, youtube_client=yt_healthy, now=now  # type: ignore[arg-type]
     )
-    assert rep2.shadowban_detected is False
+    assert rep2.shadowban_detected is True
     assert rep2.canary_visible == 2
     assert store.channel_engagement_stats("UC_TEST_000000000000001").avg_likes == 8.0
+
+    # Case 3: After explicit manual resume, healthy canary stays healthy
+    store.set_shadowban_status(detected=False, note="Resumed", now=now)
+    rep3 = run_health_and_analytics(
+        settings, state_store=store, youtube_client=yt_healthy, now=now  # type: ignore[arg-type]
+    )
+    assert rep3.shadowban_detected is False
+    assert rep3.canary_visible == 2
 
 
 def test_discovery_quality_gate_accepts_good_and_rejects_bad() -> None:
