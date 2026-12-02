@@ -8,7 +8,7 @@
     }
   },
   "daily_chapter_counts": {
-    "2026-12-02": 10
+    "2026-12-02": 11
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6905,6 +6905,26 @@
       "transcript_provider": null,
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "v5IJwVnTxzg"
+    },
+    "v6zFvIpgaio": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-02T22:45:38.838238Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-02T22:30:31Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "Yair Rodriguez Says Diego Lopes Fight MUST Happen, Returning vs Steve Garcia After Nearly 2 Years",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-02T22:45:38.838238Z",
+      "video_id": "v6zFvIpgaio"
     },
     "vP7HmS8DwYU": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
