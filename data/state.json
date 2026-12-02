@@ -87,6 +87,22 @@
       "updated_at": "2026-12-02T00:00:57.813692Z",
       "video_id": "-vrdnVWvCW8"
     },
+    "1746R3I8NbI": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "comment_id": null,
+      "first_seen_at": "2026-12-02T04:30:49.090842Z",
+      "note": "Duration 43s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-12-02T04:09:12Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "AI Nora sees herself through mirror‼️☠️",
+      "transcript_provider": null,
+      "updated_at": "2026-12-02T04:30:49.090842Z",
+      "video_id": "1746R3I8NbI"
+    },
     "20hDdwJpTzM": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -1238,6 +1254,22 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:29:55.041546Z",
       "video_id": "KvlOR5Ljupk"
+    },
+    "LIxQa1i-_Po": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "comment_id": null,
+      "first_seen_at": "2026-12-02T04:30:49.090842Z",
+      "note": "Duration 29s is below minimum 900s.",
+      "pending_publish": null,
+      "published_at": "2026-12-02T04:11:07Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Alien UFO abduction caught on camera? ‼️☠️",
+      "transcript_provider": null,
+      "updated_at": "2026-12-02T04:30:49.090842Z",
+      "video_id": "LIxQa1i-_Po"
     },
     "LOMP53QPQSs": {
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
