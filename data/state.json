@@ -21,9 +21,9 @@
     "2026-12-02T13": 1
   },
   "last_discovery_at": "2026-12-02T11:47:27.808078Z",
-  "shadowban_checked_at": "2026-12-02T10:53:09.366827Z",
-  "shadowban_detected": false,
-  "shadowban_note": "Healthy (oauth-visibility): 3/3 recent comments visible.",
+  "shadowban_checked_at": "2026-12-02T14:41:16.915255Z",
+  "shadowban_detected": true,
+  "shadowban_note": "48h cooldown pause active (Shared DB publishing continues). Click Resume on dashboard after YouTube Studio verification & cooldown.",
   "version": 1,
   "videos": {
     "-1WPtWvXPmU": {

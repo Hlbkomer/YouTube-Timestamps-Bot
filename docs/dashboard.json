@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:30:57.112762+00:00",
+  "generated_at": "2026-12-02T14:41:18.553572+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -21,9 +21,9 @@
     "total_posted": 48,
     "total_db_only": 0,
     "total_likes": 146,
-    "shadowban_detected": false,
-    "shadowban_note": "Healthy (oauth-visibility): 3/3 recent comments visible.",
-    "shadowban_checked_at": "2026-12-02T10:53:09.366827+00:00",
+    "shadowban_detected": true,
+    "shadowban_note": "48h cooldown pause active (Shared DB publishing continues). Click Resume on dashboard after YouTube Studio verification & cooldown.",
+    "shadowban_checked_at": "2026-12-02T14:41:16.915255+00:00",
     "last_discovery_at": "2026-12-02T11:47:27.808078+00:00"
   },
   "channels": [

@@ -3,7 +3,7 @@
 - **Added by You (`user`):** 13 (VIP — always gets comments)
 - **Added by El Chapo Boto (`el-chapo-boto`):** 4 (smart comment pool)
 - **Rejected / blocked:** 2
-- **Comment Canary:** Healthy
+- **Comment Canary:** PAUSED (shadowban alert)
 
 ## Added by You (VIP Priority)
 
