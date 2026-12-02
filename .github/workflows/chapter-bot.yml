@@ -49,8 +49,14 @@ jobs:
       - name: Run Better Chapters
         env:
           DRY_RUN: ${{ inputs.dry_run != '' && inputs.dry_run != 'default' && inputs.dry_run || vars.DRY_RUN || 'true' }}
-          MAX_COMMENTS_PER_DAY: ${{ vars.MAX_COMMENTS_PER_DAY || '5' }}
+          MAX_COMMENTS_PER_DAY: ${{ vars.MAX_COMMENTS_PER_DAY || '20' }}
+          MAX_CHAPTERS_PER_DAY: ${{ vars.MAX_CHAPTERS_PER_DAY || '20' }}
           MAX_COMMENTS_PER_RUN: ${{ vars.MAX_COMMENTS_PER_RUN || '2' }}
+          MAX_CHAPTERS_PER_RUN: ${{ vars.MAX_CHAPTERS_PER_RUN || '4' }}
+          MAX_BOT_POOL_COMMENTS_PER_DAY: ${{ vars.MAX_BOT_POOL_COMMENTS_PER_DAY || '10' }}
+          MAX_BOT_CHANNEL_COMMENTS_PER_DAY: ${{ vars.MAX_BOT_CHANNEL_COMMENTS_PER_DAY || '1' }}
+          MAX_COMMENTS_PER_HOUR: ${{ vars.MAX_COMMENTS_PER_HOUR || '4' }}
+          COMMENT_JITTER_SECONDS: ${{ vars.COMMENT_JITTER_SECONDS || '15' }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
           GEMINI_ENABLE_SEARCH: ${{ vars.GEMINI_ENABLE_SEARCH || 'true' }}
           MIN_DURATION_MINUTES: ${{ vars.MIN_DURATION_MINUTES || '15' }}
@@ -78,8 +84,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain data/state.json POSTED_COMMENTS.md)" ]; then
-            git add data/state.json POSTED_COMMENTS.md
+          if [ -n "$(git status --porcelain data/state.json POSTED_COMMENTS.md CHANNELS.md)" ]; then
+            git add data/state.json POSTED_COMMENTS.md CHANNELS.md
             git commit -m "chore(state): update processed videos [skip ci]"
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"

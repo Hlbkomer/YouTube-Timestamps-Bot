@@ -1,4 +1,4 @@
-"""YouTube Data API v3 client for video metadata, channel resolution, and comment posting."""
+"""YouTube Data API v3 client for video metadata, channel resolution, analytics, discovery, and posting."""
 
 from __future__ import annotations
 
@@ -38,6 +38,7 @@ class YouTubeClient:
         self.settings = settings
         self._oauth_service: Any | None = None
         self._read_service: Any | None = None
+        self._api_key_service: Any | None = None
 
     def _get_oauth_service(self) -> Any:
         if self._oauth_service is not None:
@@ -65,6 +66,22 @@ class YouTubeClient:
         self._oauth_service = build("youtube", "v3", credentials=creds, cache_discovery=False)
         return self._oauth_service
 
+    def _get_api_key_service(self) -> Any | None:
+        if not self.settings.has_youtube_api_key:
+            return None
+        if self._api_key_service is not None:
+            return self._api_key_service
+
+        from googleapiclient.discovery import build
+
+        self._api_key_service = build(
+            "youtube",
+            "v3",
+            developerKey=self.settings.youtube_api_key.strip(),
+            cache_discovery=False,
+        )
+        return self._api_key_service
+
     def _get_read_service(self) -> Any:
         """Prefer OAuth service if available; fall back to read-only API key."""
         if self._read_service is not None:
@@ -74,15 +91,9 @@ class YouTubeClient:
             self._read_service = self._get_oauth_service()
             return self._read_service
 
-        if self.settings.youtube_api_key:
-            from googleapiclient.discovery import build
-
-            self._read_service = build(
-                "youtube",
-                "v3",
-                developerKey=self.settings.youtube_api_key,
-                cache_discovery=False,
-            )
+        api_key_svc = self._get_api_key_service()
+        if api_key_svc is not None:
+            self._read_service = api_key_svc
             return self._read_service
 
         raise YouTubeClientError(
@@ -97,7 +108,6 @@ class YouTubeClient:
         service = self._get_read_service()
         results: dict[str, VideoMetadata] = {}
 
-        # Deduplicate while preserving order
         unique_ids = list(dict.fromkeys(video_ids))
         for start in range(0, len(unique_ids), 50):
             batch = unique_ids[start : start + 50]
@@ -137,7 +147,139 @@ class YouTubeClient:
                     live_broadcast_content=snippet.get("liveBroadcastContent", "none"),
                     default_language=snippet.get("defaultLanguage"),
                     default_audio_language=snippet.get("defaultAudioLanguage"),
+                    category_id=snippet.get("categoryId"),
                 )
+
+        return results
+
+    def get_comment_threads_metrics(
+        self,
+        comment_ids: list[str],
+        *,
+        public_only: bool = False,
+    ) -> tuple[dict[str, dict[str, int]], str]:
+        """Fetch like_count and reply_count for comment IDs (1 quota unit per 50 IDs).
+
+        When public_only=True and YOUTUBE_API_KEY is set, queries unauthenticated so
+        shadowbanned comments are excluded from the returned map.
+        Returns (metrics_by_comment_id, mode_label).
+        """
+        if not comment_ids:
+            return {}, "none"
+
+        mode = "oauth-visibility"
+        if public_only:
+            api_key_svc = self._get_api_key_service()
+            if api_key_svc is not None:
+                service = api_key_svc
+                mode = "anonymous-api-key"
+            else:
+                service = self._get_read_service()
+        else:
+            service = self._get_read_service()
+
+        results: dict[str, dict[str, int]] = {}
+        unique_ids = list(dict.fromkeys(cid for cid in comment_ids if cid))
+        for start in range(0, len(unique_ids), 50):
+            batch = unique_ids[start : start + 50]
+            try:
+                response = (
+                    service.commentThreads()
+                    .list(
+                        part="snippet",
+                        id=",".join(batch),
+                    )
+                    .execute()
+                )
+            except Exception as exc:  # noqa: BLE001
+                self._raise_classified_error(exc, context="commentThreads.list")
+
+            for item in response.get("items", []):
+                cid = str(item.get("id", ""))
+                snippet = item.get("snippet", {})
+                top = snippet.get("topLevelComment", {}).get("snippet", {})
+                if cid:
+                    results[cid] = {
+                        "like_count": int(top.get("likeCount", 0)),
+                        "reply_count": int(snippet.get("totalReplyCount", 0)),
+                    }
+
+        return results, mode
+
+    def search_long_videos(
+        self,
+        query: str,
+        *,
+        published_after: datetime,
+        max_results: int = 15,
+        relevance_language: str | None = None,
+    ) -> list[str]:
+        """Search YouTube for long-form (>20m) videos and return unique channel IDs (100 units)."""
+        service = self._get_read_service()
+        params: dict[str, Any] = {
+            "part": "snippet",
+            "type": "video",
+            "videoDuration": "long",
+            "order": "viewCount",
+            "q": query,
+            "publishedAfter": published_after.astimezone(UTC).isoformat().replace("+00:00", "Z"),
+            "maxResults": min(max(1, max_results), 50),
+        }
+        if relevance_language:
+            params["relevanceLanguage"] = relevance_language
+
+        try:
+            response = service.search().list(**params).execute()
+        except Exception as exc:  # noqa: BLE001
+            self._raise_classified_error(exc, context=f"search.list({query})")
+
+        channel_ids: list[str] = []
+        for item in response.get("items", []):
+            cid = item.get("snippet", {}).get("channelId")
+            if cid and cid not in channel_ids:
+                channel_ids.append(str(cid))
+        return channel_ids
+
+    def get_channels_details(self, channel_ids: list[str]) -> dict[str, dict[str, Any]]:
+        """Batch-fetch channel titles and statistics (1 quota unit per 50 channels)."""
+        if not channel_ids:
+            return {}
+
+        service = self._get_read_service()
+        results: dict[str, dict[str, Any]] = {}
+        unique_ids = list(dict.fromkeys(channel_ids))
+
+        for start in range(0, len(unique_ids), 50):
+            batch = unique_ids[start : start + 50]
+            try:
+                response = (
+                    service.channels()
+                    .list(
+                        part="snippet,statistics",
+                        id=",".join(batch),
+                        maxResults=50,
+                    )
+                    .execute()
+                )
+            except Exception as exc:  # noqa: BLE001
+                self._raise_classified_error(exc, context="channels.list")
+
+            for item in response.get("items", []):
+                cid = str(item.get("id", ""))
+                snippet = item.get("snippet", {})
+                stats = item.get("statistics", {})
+                if not cid:
+                    continue
+                results[cid] = {
+                    "channel_id": cid,
+                    "title": str(snippet.get("title", "")).strip(),
+                    "description": str(snippet.get("description", "")),
+                    "default_language": snippet.get("defaultLanguage"),
+                    "country": snippet.get("country"),
+                    "subscriber_count": int(stats.get("subscriberCount", 0) or 0),
+                    "hidden_subscriber_count": bool(stats.get("hiddenSubscriberCount", False)),
+                    "video_count": int(stats.get("videoCount", 0) or 0),
+                }
 
         return results
 

@@ -1,0 +1,142 @@
+"""Shadowban canary check and comment engagement (likes/replies) analytics."""
+
+from __future__ import annotations
+
+import logging
+from dataclasses import dataclass, field
+from datetime import UTC, datetime, timedelta
+
+from better_chapters.config import Settings, load_channels_file
+from better_chapters.models import VideoStatus
+from better_chapters.state import StateStore, utc_now
+from better_chapters.youtube_client import YouTubeClient
+
+logger = logging.getLogger(__name__)
+
+
+@dataclass
+class HealthCheckReport:
+    """Result of running shadowban visibility canary and engagement metrics refresh."""
+
+    mode: str = "none"
+    canary_checked: int = 0
+    canary_visible: int = 0
+    missing_video_ids: list[str] = field(default_factory=list)
+    shadowban_detected: bool = False
+    metrics_refreshed: int = 0
+    total_likes_observed: int = 0
+    note: str = ""
+
+
+def run_health_and_analytics(
+    settings: Settings,
+    *,
+    state_store: StateStore | None = None,
+    youtube_client: YouTubeClient | None = None,
+    check_limit: int = 3,
+    refresh_metrics: bool = True,
+    metrics_limit: int = 50,
+    min_age_minutes: int = 20,
+    now: datetime | None = None,
+) -> HealthCheckReport:
+    """Verify recent comments are still publicly visible and refresh like/reply counts."""
+    current_time = now or utc_now()
+    state = state_store or StateStore(settings.state_file_path)
+    youtube = youtube_client or YouTubeClient(settings)
+    report = HealthCheckReport()
+
+    posted = [
+        rec
+        for rec in state.state.videos.values()
+        if rec.status == VideoStatus.POSTED and rec.comment_id
+    ]
+    posted.sort(key=lambda r: r.updated_at, reverse=True)
+
+    # 1. Shadowban Canary on recent comments older than min_age_minutes
+    age_cutoff = current_time - timedelta(minutes=min_age_minutes)
+    canary_records = []
+    for rec in posted:
+        ts = rec.updated_at
+        if ts.tzinfo is None:
+            ts = ts.replace(tzinfo=UTC)
+        if ts <= age_cutoff:
+            canary_records.append(rec)
+        if len(canary_records) >= check_limit:
+            break
+
+    if canary_records:
+        canary_ids = [rec.comment_id for rec in canary_records if rec.comment_id]
+        found_map, mode = youtube.get_comment_threads_metrics(canary_ids, public_only=True)
+        report.mode = mode
+        report.canary_checked = len(canary_records)
+
+        for rec in canary_records:
+            assert rec.comment_id is not None
+            metrics = found_map.get(rec.comment_id)
+            if metrics is not None:
+                report.canary_visible += 1
+                state.update_comment_metrics(
+                    rec.video_id,
+                    like_count=metrics["like_count"],
+                    reply_count=metrics["reply_count"],
+                    publicly_visible=True,
+                    now=current_time,
+                )
+            else:
+                report.missing_video_ids.append(rec.video_id)
+                state.update_comment_metrics(
+                    rec.video_id,
+                    publicly_visible=False,
+                    now=current_time,
+                )
+
+        if report.canary_checked >= 2 and report.canary_visible == 0:
+            report.shadowban_detected = True
+            report.note = (
+                f"ALERT ({mode}): 0/{report.canary_checked} recent comments visible! "
+                "Commenting automatically paused."
+            )
+            logger.error(report.note)
+        else:
+            report.shadowban_detected = False
+            report.note = (
+                f"Healthy ({mode}): {report.canary_visible}/{report.canary_checked} "
+                "recent comments visible."
+            )
+            logger.info(report.note)
+
+        state.set_shadowban_status(
+            detected=report.shadowban_detected,
+            note=report.note,
+            now=current_time,
+        )
+    else:
+        report.note = "No posted comments old enough for canary check yet."
+        logger.info(report.note)
+
+    # 2. Refresh likes & replies for up to 50 recent posted comments (1 quota unit)
+    if refresh_metrics and posted:
+        batch_recs = posted[:metrics_limit]
+        batch_ids = [rec.comment_id for rec in batch_recs if rec.comment_id]
+        metrics_map, _ = youtube.get_comment_threads_metrics(batch_ids, public_only=False)
+        for rec in batch_recs:
+            assert rec.comment_id is not None
+            metrics = metrics_map.get(rec.comment_id)
+            if metrics is None:
+                continue
+            state.update_comment_metrics(
+                rec.video_id,
+                like_count=metrics["like_count"],
+                reply_count=metrics["reply_count"],
+                now=current_time,
+            )
+            report.metrics_refreshed += 1
+            report.total_likes_observed += metrics["like_count"]
+
+    state.save()
+    state.write_posted_markdown(settings.posted_log_path)
+    if settings.channels_config_path.exists():
+        channels_file = load_channels_file(settings.channels_config_path)
+        state.write_channels_markdown(settings.channels_log_path, channels_file)
+
+    return report

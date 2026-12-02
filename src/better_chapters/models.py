@@ -7,6 +7,16 @@ from enum import StrEnum
 
 from pydantic import BaseModel, Field
 
+USER_OWNER = "user"
+BOT_NAME = "el-chapo-boto"
+
+
+class CommentMode(StrEnum):
+    """Whether a channel receives both Shared DB chapters and YouTube comments, or DB only."""
+
+    COMMENT = "comment"
+    DB_ONLY = "db_only"
+
 
 class VideoStatus(StrEnum):
     """Lifecycle states for a tracked YouTube video."""
@@ -16,6 +26,7 @@ class VideoStatus(StrEnum):
     PENDING_TRANSCRIPT = "pending_transcript"
     PENDING_PUBLISH = "pending_publish"
     POSTED = "posted"
+    PUBLISHED_DB_ONLY = "published_db_only"
     DRY_RUN = "dry_run"
     SKIPPED_TOO_OLD = "skipped_too_old"
     SKIPPED_TOO_SHORT = "skipped_too_short"
@@ -29,6 +40,7 @@ TERMINAL_STATUSES: frozenset[VideoStatus] = frozenset(
     {
         VideoStatus.SEEDED,
         VideoStatus.POSTED,
+        VideoStatus.PUBLISHED_DB_ONLY,
         VideoStatus.SKIPPED_TOO_OLD,
         VideoStatus.SKIPPED_TOO_SHORT,
         VideoStatus.SKIPPED_HAS_CHAPTERS,
@@ -44,8 +56,17 @@ class ChannelConfig(BaseModel):
     name: str
     channel_id: str
     enabled: bool = True
+    added_by: str = USER_OWNER
+    added_at: str | None = None
+    comment_mode: CommentMode = CommentMode.COMMENT
+    category: str | None = None
     min_duration_minutes: int | None = None
+    max_comments_per_day: int | None = None
     languages: list[str] = Field(default_factory=lambda: ["en"])
+
+    @property
+    def is_bot_channel(self) -> bool:
+        return self.added_by.strip().lower() != USER_OWNER
 
 
 class ChannelsFile(BaseModel):
@@ -53,6 +74,7 @@ class ChannelsFile(BaseModel):
 
     defaults: dict[str, object] = Field(default_factory=dict)
     channels: list[ChannelConfig] = Field(default_factory=list)
+    rejected_channels: list[str] = Field(default_factory=list)
 
 
 class FeedEntry(BaseModel):
@@ -79,6 +101,7 @@ class VideoMetadata(BaseModel):
     live_broadcast_content: str = "none"  # "none", "live", "upcoming"
     default_language: str | None = None
     default_audio_language: str | None = None
+    category_id: str | None = None
 
 
 class TranscriptSegment(BaseModel):
@@ -146,6 +169,10 @@ class VideoRecord(BaseModel):
     transcript_provider: str | None = None
     shared_published: bool = False
     pending_publish: SharedChaptersRecord | None = None
+    like_count: int | None = None
+    reply_count: int | None = None
+    metrics_updated_at: datetime | None = None
+    publicly_visible: bool | None = None
     note: str | None = None
 
 
@@ -154,4 +181,12 @@ class BotState(BaseModel):
 
     version: int = 1
     daily_counts: dict[str, int] = Field(default_factory=dict)
+    daily_chapter_counts: dict[str, int] = Field(default_factory=dict)
+    daily_bot_pool_counts: dict[str, int] = Field(default_factory=dict)
+    daily_channel_comment_counts: dict[str, dict[str, int]] = Field(default_factory=dict)
+    hourly_comment_counts: dict[str, int] = Field(default_factory=dict)
+    shadowban_detected: bool = False
+    shadowban_checked_at: datetime | None = None
+    shadowban_note: str | None = None
+    last_discovery_at: datetime | None = None
     videos: dict[str, VideoRecord] = Field(default_factory=dict)

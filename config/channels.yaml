@@ -1,8 +1,11 @@
-# Channels watched by Better Chapters.
-# Use `uv run better-chapters resolve-channel @handle` to look up a channel's UC... ID.
+# Channels watched by Better Chapters (managed by you + El Chapo Boto).
+# Use `uv run better-chapters dashboard` to filter, add, remove, or toggle channels.
 #
-# Per-channel overrides are optional:
+# Per-channel options:
+#   - added_by: "user" (VIP: always gets comments) or "el-chapo-boto" (smart comment pool)
+#   - comment_mode: "comment" (Shared DB + YouTube comment) or "db_only" (Shared DB only)
 #   - min_duration_minutes: override global minimum length
+#   - max_comments_per_day: optional per-channel daily comment cap
 #   - languages: preferred transcript languages (defaults to ["en"])
 #   - enabled: set to false to pause a channel without removing it
 
@@ -15,6 +18,10 @@ channels:
   - name: PowerfulJRE
     channel_id: UCzQUP1qoWDoEbmsQxvdjxgQ
     enabled: true
+    added_by: user
+    added_at: "2026-11-29"
+    comment_mode: comment
+    category: podcast
     min_duration_minutes: 30
     languages:
       - en
@@ -22,6 +29,10 @@ channels:
   - name: The Ariel Helwani Show
     channel_id: UCVOdVp54jLrFhRUm4S29HeA
     enabled: true
+    added_by: user
+    added_at: "2026-11-29"
+    comment_mode: comment
+    category: mma-sports
     min_duration_minutes: 15
     languages:
       - en
@@ -29,6 +40,10 @@ channels:
   - name: Asmongold TV
     channel_id: UCQeRaTukNYft1_6AZPACnog
     enabled: true
+    added_by: user
+    added_at: "2026-11-29"
+    comment_mode: comment
+    category: gaming-commentary
     min_duration_minutes: 15
     languages:
       - en
@@ -36,6 +51,10 @@ channels:
   - name: Nux Taku
     channel_id: UCBBU7zUOhR_qShfMV26UUCA
     enabled: true
+    added_by: user
+    added_at: "2026-11-29"
+    comment_mode: comment
+    category: gaming-commentary
     min_duration_minutes: 15
     languages:
       - en
@@ -43,6 +62,10 @@ channels:
   - name: Nuxanor
     channel_id: UCNgWKYz-_O0ji11BG9crjLA
     enabled: true
+    added_by: user
+    added_at: "2026-11-29"
+    comment_mode: comment
+    category: gaming-commentary
     min_duration_minutes: 15
     languages:
       - en
@@ -50,6 +73,10 @@ channels:
   - name: Bigelow Podcast
     channel_id: UCsVcWJzbROaYDCM4fKSJ68w
     enabled: true
+    added_by: user
+    added_at: "2026-11-29"
+    comment_mode: comment
+    category: podcast
     min_duration_minutes: 15
     languages:
       - en
@@ -57,6 +84,10 @@ channels:
   - name: MorePegasus
     channel_id: UCjuKQCmKlCtrPL2wl1uIphQ
     enabled: true
+    added_by: user
+    added_at: "2026-11-29"
+    comment_mode: comment
+    category: gaming-commentary
     min_duration_minutes: 15
     languages:
       - en
@@ -64,6 +95,10 @@ channels:
   - name: Lucrative James
     channel_id: UCrxm8U7aEu18LW3YRFZSvNg
     enabled: true
+    added_by: user
+    added_at: "2026-11-29"
+    comment_mode: comment
+    category: mma-sports
     min_duration_minutes: 15
     languages:
       - en
@@ -71,6 +106,10 @@ channels:
   - name: Michael Bisping Podcast
     channel_id: UCMTmbsnNJ8zj7E0UZfsoS7A
     enabled: true
+    added_by: user
+    added_at: "2026-11-29"
+    comment_mode: comment
+    category: mma-sports
     min_duration_minutes: 15
     languages:
       - en
@@ -78,6 +117,10 @@ channels:
   - name: Post Disclosure World
     channel_id: UC67hCZ36ZgD5M8Og72_SUkw
     enabled: true
+    added_by: user
+    added_at: "2026-11-29"
+    comment_mode: comment
+    category: podcast
     min_duration_minutes: 15
     languages:
       - en
@@ -85,6 +128,10 @@ channels:
   - name: Lily Nova Starseed
     channel_id: UCSM1TupMl-BlCpWJNvVCiFw
     enabled: true
+    added_by: user
+    added_at: "2026-11-29"
+    comment_mode: comment
+    category: podcast
     min_duration_minutes: 15
     languages:
       - en
@@ -92,6 +139,10 @@ channels:
   - name: SKizzle
     channel_id: UCgiZs0J_0KaxmdccCUJuYdg
     enabled: true
+    added_by: user
+    added_at: "2026-11-29"
+    comment_mode: comment
+    category: gaming-commentary
     min_duration_minutes: 15
     languages:
       - en
@@ -99,8 +150,14 @@ channels:
   - name: BD BREAKDOWN
     channel_id: UCz3SOWhRElo3dh4qAEa5_Og
     enabled: true
+    added_by: user
+    added_at: "2026-12-01"
+    comment_mode: comment
+    category: cz-sk-podcasts
     min_duration_minutes: 15
     languages:
       - cs
       - sk
       - en
+
+rejected_channels: []

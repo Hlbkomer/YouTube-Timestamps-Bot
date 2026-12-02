@@ -1,0 +1,580 @@
+"""Lightweight local web dashboard for reviewing and managing El Chapo Boto channels."""
+
+from __future__ import annotations
+
+import json
+import logging
+import webbrowser
+from http import HTTPStatus
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from typing import Any
+from urllib.parse import urlparse
+
+from better_chapters.config import (
+    Settings,
+    append_channel_to_config,
+    load_channels_file,
+    remove_channel_from_config,
+    unblock_rejected_channel,
+    update_channel_in_config,
+)
+from better_chapters.models import BOT_NAME, USER_OWNER, ChannelConfig, CommentMode
+from better_chapters.pipeline import ChapterPipeline
+from better_chapters.state import StateStore, utc_now
+from better_chapters.watcher import resolve_channel_public
+from better_chapters.youtube_client import YouTubeClient
+
+logger = logging.getLogger(__name__)
+
+
+def _resolve_channel_reference(settings: Settings, ref: str) -> tuple[str, str]:
+    cleaned = ref.strip()
+    if settings.has_youtube_oauth or settings.has_youtube_api_key:
+        if "watch?v=" in cleaned or "youtu.be/" in cleaned or "/shorts/" in cleaned:
+            return resolve_channel_public(cleaned)
+        try:
+            return YouTubeClient(settings).resolve_channel(cleaned)
+        except Exception as exc:  # noqa: BLE001
+            logger.debug("API channel resolution failed for %s (%s); falling back to public", cleaned, exc)
+    return resolve_channel_public(cleaned)
+
+
+def build_dashboard_payload(settings: Settings) -> dict[str, Any]:
+    """Assemble full JSON payload of status, channels, stats, and rejected IDs."""
+    channels_file = load_channels_file(settings.channels_config_path)
+    state = StateStore(settings.state_file_path)
+    now = utc_now()
+
+    channel_rows: list[dict[str, Any]] = []
+    for ch in channels_file.channels:
+        stats = state.channel_engagement_stats(ch.channel_id)
+        channel_rows.append(
+            {
+                "name": ch.name,
+                "channel_id": ch.channel_id,
+                "url": f"https://www.youtube.com/channel/{ch.channel_id}",
+                "enabled": ch.enabled,
+                "added_by": ch.added_by,
+                "is_bot_channel": ch.is_bot_channel,
+                "added_at": ch.added_at,
+                "comment_mode": str(ch.comment_mode),
+                "category": ch.category or "",
+                "min_duration_minutes": ch.min_duration_minutes or settings.min_duration_minutes,
+                "languages": ch.languages,
+                "comments_today": state.channel_comments_today(ch.channel_id, now=now),
+                "posted_count": stats.posted_count,
+                "db_only_count": stats.db_only_count,
+                "total_likes": stats.total_likes,
+                "avg_likes": stats.avg_likes,
+                "checked_comments": stats.checked_comments,
+                "last_posted_at": stats.last_posted_at.isoformat() if stats.last_posted_at else None,
+            }
+        )
+
+    return {
+        "bot_name": BOT_NAME,
+        "user_owner": USER_OWNER,
+        "status": {
+            "comments_today": state.comments_posted_today(now),
+            "max_comments_per_day": settings.max_comments_per_day,
+            "chapters_today": state.chapters_generated_today(now),
+            "max_chapters_per_day": settings.max_chapters_per_day,
+            "bot_pool_today": state.bot_pool_comments_today(now),
+            "max_bot_pool_comments_per_day": settings.max_bot_pool_comments_per_day,
+            "comments_this_hour": state.comments_posted_this_hour(now),
+            "max_comments_per_hour": settings.max_comments_per_hour,
+            "shadowban_detected": state.state.shadowban_detected,
+            "shadowban_note": state.state.shadowban_note or "Not checked yet",
+            "shadowban_checked_at": (
+                state.state.shadowban_checked_at.isoformat()
+                if state.state.shadowban_checked_at
+                else None
+            ),
+            "last_discovery_at": (
+                state.state.last_discovery_at.isoformat()
+                if state.state.last_discovery_at
+                else None
+            ),
+        },
+        "channels": channel_rows,
+        "rejected_channels": channels_file.rejected_channels,
+    }
+
+
+def _sync_channels_markdown(settings: Settings) -> None:
+    channels_file = load_channels_file(settings.channels_config_path)
+    state = StateStore(settings.state_file_path)
+    state.write_channels_markdown(settings.channels_log_path, channels_file)
+
+
+_DASHBOARD_HTML = """\
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>El Chapo Boto — Channel Manager</title>
+<style>
+  :root {
+    --bg: #0f1117; --surface: #171a23; --surface2: #1f2430;
+    --border: #2a3040; --text: #e8ecf4; --muted: #94a0b8;
+    --accent: #f59e0b; --green: #22c55e; --blue: #3b82f6;
+    --red: #ef4444; --purple: #a855f7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg); color: var(--text); padding: 24px; line-height: 1.45;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 20px; }
+  h1 { margin: 0; font-size: 24px; display: flex; align-items: center; gap: 10px; }
+  .subtitle { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 12px; margin-bottom: 20px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+  .card .label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .card .val { font-size: 22px; font-weight: 700; margin-top: 4px; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; }
+  .b-user { background: rgba(59,130,246,.18); color: #93c5fd; border: 1px solid rgba(59,130,246,.35); }
+  .b-bot { background: rgba(245,158,11,.18); color: #fcd34d; border: 1px solid rgba(245,158,11,.35); }
+  .b-comment { background: rgba(34,197,94,.16); color: #86efac; }
+  .b-db { background: rgba(168,85,247,.18); color: #d8b4fe; }
+  .b-paused { background: rgba(148,160,184,.16); color: var(--muted); }
+  .b-alert { background: rgba(239,68,68,.2); color: #fca5a5; border: 1px solid rgba(239,68,68,.4); }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+  button {
+    cursor: pointer; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--surface2); color: var(--text); padding: 7px 12px; font-size: 13px; font-weight: 500;
+  }
+  button:hover { border-color: #46506a; }
+  button.active { background: var(--accent); color: #111; border-color: var(--accent); font-weight: 700; }
+  button.primary { background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 600; }
+  button.danger { background: rgba(239,68,68,.12); border-color: rgba(239,68,68,.35); color: #fca5a5; }
+  button.sm { padding: 4px 8px; font-size: 12px; }
+  input, select {
+    background: var(--surface); border: 1px solid var(--border); color: var(--text);
+    border-radius: 8px; padding: 8px 10px; font-size: 13px;
+  }
+  .add-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 20px; }
+  .add-form input[name="channel"] { flex: 1 1 280px; }
+  table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  th, td { padding: 11px 12px; text-align: left; border-bottom: 1px solid var(--border); font-size: 13px; }
+  th { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .04em; background: var(--surface2); }
+  tr:last-child td { border-bottom: none; }
+  a { color: #93c5fd; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .actions { display: flex; flex-wrap: wrap; gap: 6px; }
+  .toast { position: fixed; bottom: 20px; right: 20px; background: var(--surface2); border: 1px solid var(--accent); color: var(--text); padding: 10px 14px; border-radius: 8px; display: none; z-index: 99; }
+  .rejected { margin-top: 22px; }
+  .rej-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .rej-chip { background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 5px 10px; font-size: 12px; display: flex; align-items: center; gap: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>El Chapo Boto <span class="badge b-bot">Channel Manager</span></h1>
+      <div class="subtitle">VIP channels (added by you) always get comments. El Chapo Boto channels share the smart comment pool.</div>
+    </div>
+    <div>
+      <button onclick="loadData()">Refresh</button>
+    </div>
+  </header>
+
+  <section class="stats" id="stats"></section>
+
+  <section class="card" style="margin-bottom: 18px;">
+    <form class="add-form" id="addForm" onsubmit="addChannel(event)">
+      <input name="channel" placeholder="Add channel: @handle, channel URL, video URL, or UC... ID" required />
+      <input name="category" placeholder="Category (optional)" style="width:140px" />
+      <input name="min_duration" type="number" min="1" value="15" style="width:85px" title="Min duration (min)" />
+      <input name="languages" value="en" style="width:95px" title="Languages (comma separated)" />
+      <button type="submit" class="primary">+ Add as VIP</button>
+    </form>
+  </section>
+
+  <div class="toolbar">
+    <div class="filters" id="filterBar">
+      <button class="active" data-filter="all" onclick="setFilter('all')">All</button>
+      <button data-filter="user" onclick="setFilter('user')">Added by Me (VIP)</button>
+      <button data-filter="bot" onclick="setFilter('bot')">Added by El Chapo Boto</button>
+      <button data-filter="comment" onclick="setFilter('comment')">Comment Mode</button>
+      <button data-filter="db_only" onclick="setFilter('db_only')">DB Only</button>
+      <button data-filter="paused" onclick="setFilter('paused')">Paused</button>
+    </div>
+    <input id="searchBox" placeholder="Search channels..." oninput="render()" style="width:220px" />
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Channel</th>
+        <th>Source</th>
+        <th>Mode</th>
+        <th>Category</th>
+        <th>Posted / DB</th>
+        <th>Avg Likes</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="tbody"></tbody>
+  </table>
+
+  <section class="card rejected" id="rejectedSection" style="display:none;">
+    <div style="font-weight:600; font-size:14px;">Blocked / Rejected Channels (El Chapo Boto will never re-add these)</div>
+    <div class="rej-list" id="rejectedList"></div>
+  </section>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+let DATA = null;
+let FILTER = 'all';
+
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.style.display = 'block';
+  clearTimeout(el._t);
+  el._t = setTimeout(() => { el.style.display = 'none'; }, 3500);
+}
+
+function setFilter(f) {
+  FILTER = f;
+  document.querySelectorAll('#filterBar button').forEach(b => b.classList.toggle('active', b.dataset.filter === f));
+  render();
+}
+
+async function api(path, method='GET', body=null) {
+  const opts = { method, headers: {} };
+  if (body) { opts.headers['Content-Type'] = 'application/json'; opts.body = JSON.stringify(body); }
+  const res = await fetch(path, opts);
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Request failed');
+  return data;
+}
+
+async function loadData() {
+  DATA = await api('/api/state');
+  render();
+}
+
+function render() {
+  if (!DATA) return;
+  const s = DATA.status;
+  const canaryBadge = s.shadowban_detected
+    ? `<span class="badge b-alert">PAUSED (Shadowban Alert)</span> <button class="sm" onclick="resetCanary()">Resume</button>`
+    : `<span class="badge b-comment">Healthy</span>`;
+  document.getElementById('stats').innerHTML = `
+    <div class="card"><div class="label">Comments Today</div><div class="val">${s.comments_today} / ${s.max_comments_per_day}</div></div>
+    <div class="card"><div class="label">Chapters Today</div><div class="val">${s.chapters_today} / ${s.max_chapters_per_day}</div></div>
+    <div class="card"><div class="label">El Chapo Pool Today</div><div class="val">${s.bot_pool_today} / ${s.max_bot_pool_comments_per_day}</div></div>
+    <div class="card"><div class="label">Canary Status</div><div style="margin-top:8px;">${canaryBadge}</div></div>
+  `;
+
+  const q = document.getElementById('searchBox').value.trim().toLowerCase();
+  const rows = DATA.channels.filter(ch => {
+    if (FILTER === 'user' && ch.is_bot_channel) return false;
+    if (FILTER === 'bot' && !ch.is_bot_channel) return false;
+    if (FILTER === 'comment' && ch.comment_mode !== 'comment') return false;
+    if (FILTER === 'db_only' && ch.comment_mode !== 'db_only') return false;
+    if (FILTER === 'paused' && ch.enabled) return false;
+    if (q && !(ch.name.toLowerCase().includes(q) || ch.category.toLowerCase().includes(q) || ch.channel_id.toLowerCase().includes(q))) return false;
+    return true;
+  });
+
+  const tbody = document.getElementById('tbody');
+  if (!rows.length) {
+    tbody.innerHTML = `<tr><td colspan="7" style="color:var(--muted);text-align:center;padding:24px;">No channels match this filter.</td></tr>`;
+  } else {
+    tbody.innerHTML = rows.map(ch => `
+      <tr>
+        <td>
+          <a href="${ch.url}" target="_blank" rel="noopener"><strong>${escapeHtml(ch.name)}</strong></a>
+          ${ch.enabled ? '' : ' <span class="badge b-paused">Paused</span>'}
+          <div style="font-size:11px;color:var(--muted);">${ch.channel_id} · >=${ch.min_duration_minutes}m · ${ch.languages.join(', ')}</div>
+        </td>
+        <td>${ch.is_bot_channel ? '<span class="badge b-bot">El Chapo Boto</span>' : '<span class="badge b-user">Added by Me</span>'}</td>
+        <td>${ch.comment_mode === 'comment' ? '<span class="badge b-comment">comment</span>' : '<span class="badge b-db">db_only</span>'}</td>
+        <td>${escapeHtml(ch.category || '—')}</td>
+        <td>${ch.posted_count} / ${ch.db_only_count}</td>
+        <td>${ch.checked_comments ? ch.avg_likes.toFixed(1) + ' (' + ch.total_likes + ')' : '—'}</td>
+        <td>
+          <div class="actions">
+            <button class="sm" onclick="patchChannel('${ch.channel_id}', {comment_mode: '${ch.comment_mode === 'comment' ? 'db_only' : 'comment'}'})">
+              ${ch.comment_mode === 'comment' ? 'Switch DB-Only' : 'Enable Comments'}
+            </button>
+            <button class="sm" onclick="patchChannel('${ch.channel_id}', {enabled: ${!ch.enabled}})">
+              ${ch.enabled ? 'Pause' : 'Resume'}
+            </button>
+            ${ch.is_bot_channel
+              ? `<button class="sm" onclick="patchChannel('${ch.channel_id}', {added_by: '${DATA.user_owner}'})">Promote VIP</button>`
+              : `<button class="sm" onclick="patchChannel('${ch.channel_id}', {added_by: '${DATA.bot_name}'})">Move to Pool</button>`
+            }
+            <button class="sm danger" onclick="removeChannel('${ch.channel_id}', '${escapeJs(ch.name)}')">Remove</button>
+          </div>
+        </td>
+      </tr>
+    `).join('');
+  }
+
+  const rejSec = document.getElementById('rejectedSection');
+  if (DATA.rejected_channels.length) {
+    rejSec.style.display = 'block';
+    document.getElementById('rejectedList').innerHTML = DATA.rejected_channels.map(cid => `
+      <span class="rej-chip">
+        <a href="https://www.youtube.com/channel/${cid}" target="_blank" rel="noopener">${cid}</a>
+        <button class="sm" onclick="unblockChannel('${cid}')">Unblock</button>
+      </span>
+    `).join('');
+  } else {
+    rejSec.style.display = 'none';
+  }
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+function escapeJs(s) { return String(s).replace(/['\\\\]/g, '\\\\$&'); }
+
+async function addChannel(e) {
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  try {
+    showToast('Resolving & seeding channel...');
+    const res = await api('/api/channels', 'POST', {
+      channel: fd.get('channel'),
+      category: fd.get('category') || null,
+      min_duration: Number(fd.get('min_duration') || 15),
+      languages: String(fd.get('languages') || 'en').split(',').map(x => x.trim()).filter(Boolean),
+    });
+    e.target.reset();
+    showToast(`Added ${res.name} (seeded ${res.seeded} videos)`);
+    await loadData();
+  } catch (err) { showToast('Error: ' + err.message); }
+}
+
+async function patchChannel(cid, patch) {
+  try {
+    await api('/api/channels/' + encodeURIComponent(cid), 'PATCH', patch);
+    showToast('Channel updated');
+    await loadData();
+  } catch (err) { showToast('Error: ' + err.message); }
+}
+
+async function removeChannel(cid, name) {
+  if (!confirm(`Remove "${name}" and block El Chapo Boto from re-adding it?`)) return;
+  try {
+    await api('/api/channels/' + encodeURIComponent(cid), 'DELETE');
+    showToast(`Removed & blocked ${name}`);
+    await loadData();
+  } catch (err) { showToast('Error: ' + err.message); }
+}
+
+async function unblockChannel(cid) {
+  try {
+    await api('/api/rejected/' + encodeURIComponent(cid), 'DELETE');
+    showToast(`Unblocked ${cid}`);
+    await loadData();
+  } catch (err) { showToast('Error: ' + err.message); }
+}
+
+async function resetCanary() {
+  try {
+    await api('/api/canary/reset', 'POST', {});
+    showToast('Shadowban pause cleared');
+    await loadData();
+  } catch (err) { showToast('Error: ' + err.message); }
+}
+
+loadData();
+</script>
+</body>
+</html>
+"""
+
+
+def create_dashboard_server(
+    settings: Settings,
+    *,
+    host: str = "127.0.0.1",
+    port: int = 8765,
+) -> ThreadingHTTPServer:
+    """Create the local HTTP dashboard server without starting its loop."""
+
+    class DashboardHandler(BaseHTTPRequestHandler):
+        def log_message(self, format: str, *args: object) -> None:
+            logger.debug(format, *args)
+
+        def _send_json(self, payload: dict[str, Any], status: int = HTTPStatus.OK) -> None:
+            raw = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+            self.send_response(status)
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.send_header("Content-Length", str(len(raw)))
+            self.end_headers()
+            self.wfile.write(raw)
+
+        def _read_json(self) -> dict[str, Any]:
+            length = int(self.headers.get("Content-Length", "0") or "0")
+            if length <= 0:
+                return {}
+            body = self.rfile.read(length).decode("utf-8")
+            return json.loads(body) if body.strip() else {}
+
+        def do_GET(self) -> None:
+            parsed = urlparse(self.path)
+            if parsed.path in ("/", "/index.html"):
+                raw = _DASHBOARD_HTML.encode("utf-8")
+                self.send_response(HTTPStatus.OK)
+                self.send_header("Content-Type", "text/html; charset=utf-8")
+                self.send_header("Content-Length", str(len(raw)))
+                self.end_headers()
+                self.wfile.write(raw)
+                return
+
+            if parsed.path == "/api/state":
+                try:
+                    self._send_json(build_dashboard_payload(settings))
+                except Exception as exc:  # noqa: BLE001
+                    self._send_json({"error": str(exc)}, status=HTTPStatus.INTERNAL_SERVER_ERROR)
+                return
+
+            self._send_json({"error": "Not found"}, status=HTTPStatus.NOT_FOUND)
+
+        def do_POST(self) -> None:
+            parsed = urlparse(self.path)
+            if parsed.path == "/api/channels":
+                try:
+                    body = self._read_json()
+                    ref = str(body.get("channel", "")).strip()
+                    if not ref:
+                        self._send_json({"error": "Channel reference is required"}, status=400)
+                        return
+                    channel_id, title = _resolve_channel_reference(settings, ref)
+                    min_dur = int(body.get("min_duration", settings.min_duration_minutes))
+                    langs = body.get("languages") or ["en"]
+                    category = body.get("category") or None
+                    added = append_channel_to_config(
+                        settings.channels_config_path,
+                        name=title,
+                        channel_id=channel_id,
+                        min_duration_minutes=min_dur,
+                        languages=langs,
+                        added_by=USER_OWNER,
+                        comment_mode=CommentMode.COMMENT,
+                        category=category,
+                    )
+                    seeded = 0
+                    if added:
+                        pipeline = ChapterPipeline(settings)
+                        seeded = pipeline.seed_channels(
+                            [
+                                ChannelConfig(
+                                    name=title,
+                                    channel_id=channel_id,
+                                    added_by=USER_OWNER,
+                                    min_duration_minutes=min_dur,
+                                    languages=langs,
+                                    category=category,
+                                )
+                            ]
+                        )
+                    _sync_channels_markdown(settings)
+                    self._send_json(
+                        {"added": added, "channel_id": channel_id, "name": title, "seeded": seeded}
+                    )
+                except Exception as exc:  # noqa: BLE001
+                    self._send_json({"error": str(exc)}, status=HTTPStatus.BAD_REQUEST)
+                return
+
+            if parsed.path == "/api/canary/reset":
+                state = StateStore(settings.state_file_path)
+                state.set_shadowban_status(
+                    detected=False,
+                    note="Manually resumed from dashboard.",
+                )
+                state.save()
+                _sync_channels_markdown(settings)
+                self._send_json({"ok": True})
+                return
+
+            self._send_json({"error": "Not found"}, status=HTTPStatus.NOT_FOUND)
+
+        def do_PATCH(self) -> None:
+            parsed = urlparse(self.path)
+            if parsed.path.startswith("/api/channels/"):
+                channel_id = parsed.path.split("/api/channels/", 1)[1]
+                try:
+                    body = self._read_json()
+                    mode_raw = body.get("comment_mode")
+                    mode = CommentMode(mode_raw) if mode_raw else None
+                    updated = update_channel_in_config(
+                        settings.channels_config_path,
+                        channel_id,
+                        enabled=body.get("enabled"),
+                        comment_mode=mode,
+                        added_by=body.get("added_by"),
+                        min_duration_minutes=body.get("min_duration_minutes"),
+                        category=body.get("category"),
+                    )
+                    if updated is None:
+                        self._send_json({"error": "Channel not found"}, status=404)
+                        return
+                    _sync_channels_markdown(settings)
+                    self._send_json({"ok": True, "channel_id": updated.channel_id})
+                except Exception as exc:  # noqa: BLE001
+                    self._send_json({"error": str(exc)}, status=HTTPStatus.BAD_REQUEST)
+                return
+
+            self._send_json({"error": "Not found"}, status=HTTPStatus.NOT_FOUND)
+
+        def do_DELETE(self) -> None:
+            parsed = urlparse(self.path)
+            if parsed.path.startswith("/api/channels/"):
+                channel_id = parsed.path.split("/api/channels/", 1)[1]
+                removed = remove_channel_from_config(
+                    settings.channels_config_path, channel_id, record_rejection=True
+                )
+                if removed is None:
+                    self._send_json({"error": "Channel not found"}, status=404)
+                    return
+                _sync_channels_markdown(settings)
+                self._send_json({"ok": True, "removed": removed.name})
+                return
+
+            if parsed.path.startswith("/api/rejected/"):
+                channel_id = parsed.path.split("/api/rejected/", 1)[1]
+                ok = unblock_rejected_channel(settings.channels_config_path, channel_id)
+                if not ok:
+                    self._send_json({"error": "Channel ID not in rejected list"}, status=404)
+                    return
+                _sync_channels_markdown(settings)
+                self._send_json({"ok": True})
+                return
+
+            self._send_json({"error": "Not found"}, status=HTTPStatus.NOT_FOUND)
+
+    return ThreadingHTTPServer((host, port), DashboardHandler)
+
+
+def serve_dashboard(
+    settings: Settings,
+    *,
+    host: str = "127.0.0.1",
+    port: int = 8765,
+    open_browser: bool = True,
+) -> None:
+    """Start the local El Chapo Boto dashboard web server until Ctrl+C."""
+    server = create_dashboard_server(settings, host=host, port=port)
+    url = f"http://{host}:{port}"
+    print(f"El Chapo Boto Dashboard running at {url} (Press Ctrl+C to stop)")
+    if open_browser:
+        webbrowser.open(url)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        print("\nDashboard stopped.")
+    finally:
+        server.server_close()

@@ -1,0 +1,53 @@
+# Discovery niches for El Chapo Boto (`better-chapters discover`).
+# Each weekly run rotates through these niches to discover active long-form channels
+# with high macOS/Safari user affinity and strong engagement for timestamp comments.
+
+niches:
+  - name: tech-apple
+    languages: [en]
+    queries:
+      - "Apple Mac podcast review deep dive"
+      - "tech podcast weekly roundup"
+    gemini_hint: "Popular English-language Apple, Mac, consumer tech, and hardware podcasts or deep-dive review channels with 20+ minute videos."
+
+  - name: ai-dev
+    languages: [en]
+    queries:
+      - "AI podcast interview LLM"
+      - "software engineering podcast deep dive"
+    gemini_hint: "Popular English-language AI, machine learning, and software engineering interview/podcast channels with 20+ minute videos."
+
+  - name: science-history
+    languages: [en]
+    queries:
+      - "science documentary deep dive explained"
+      - "history documentary full episode"
+    gemini_hint: "Popular English-language science, physics, space, and history long-form explainer or documentary channels with 20+ minute videos."
+
+  - name: business-finance
+    languages: [en]
+    queries:
+      - "tech startup founder interview podcast"
+      - "investing markets podcast episode"
+    gemini_hint: "Popular English-language business, startup, economics, and investing podcast channels with 30+ minute videos."
+
+  - name: mma-sports
+    languages: [en]
+    queries:
+      - "UFC breakdown podcast full episode"
+      - "MMA interview show"
+    gemini_hint: "Popular English-language UFC, MMA, and boxing breakdown or interview podcast channels with 20+ minute videos."
+
+  - name: gaming-commentary
+    languages: [en]
+    queries:
+      - "gaming industry essay deep dive"
+      - "gaming news podcast discussion"
+    gemini_hint: "Popular English-language gaming commentary, video essay, and industry podcast channels with 20+ minute videos."
+
+  - name: cz-sk-podcasts
+    languages: [cs, sk, en]
+    queries:
+      - "rozhovor podcast cela epizoda"
+      - "UFC MMA rozbor podcast"
+    gemini_hint: "Popular Czech and Slovak long-form interview, tech, science, or MMA podcast channels on YouTube with 25+ minute videos."

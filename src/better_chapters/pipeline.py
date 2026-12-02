@@ -1,8 +1,9 @@
-"""End-to-end Better Chapters pipeline orchestrator."""
+"""End-to-end Better Chapters pipeline orchestrator with VIP vs El Chapo Boto pool scheduling."""
 
 from __future__ import annotations
 
 import logging
+import random
 import re
 import time
 from dataclasses import dataclass, field
@@ -15,12 +16,13 @@ from better_chapters.chapters import (
     GeminiChapterGenerator,
     format_chapters_comment,
 )
-from better_chapters.config import Settings, load_channels
+from better_chapters.config import Settings, load_channels, load_channels_file
 from better_chapters.filters import check_video_eligibility
 from better_chapters.models import (
     TERMINAL_STATUSES,
     ChannelConfig,
     Chapter,
+    CommentMode,
     FeedEntry,
     SharedChaptersRecord,
     VideoMetadata,
@@ -51,6 +53,7 @@ from better_chapters.youtube_client import (
 logger = logging.getLogger(__name__)
 
 _VIDEO_ID_RE = re.compile(r"(?:v=|youtu\.be/|shorts/|live/)?([A-Za-z0-9_-]{11})(?:[?&/#]|$)")
+_EPOCH = datetime(1970, 1, 1, tzinfo=UTC)
 
 
 def extract_video_id(video_id_or_url: str) -> str:
@@ -72,6 +75,7 @@ class RunSummary:
     feed_errors: int = 0
     candidates_evaluated: int = 0
     posted: list[str] = field(default_factory=list)
+    db_only_published: list[str] = field(default_factory=list)
     shared_published: list[str] = field(default_factory=list)
     dry_run_generated: list[str] = field(default_factory=list)
     pending_retry: list[str] = field(default_factory=list)
@@ -81,7 +85,7 @@ class RunSummary:
 
 
 class ChapterPipeline:
-    """Coordinates RSS watching, filtering, transcript fetching, Gemini generation, and posting."""
+    """Coordinates RSS watching, filtering, fair scheduling, Gemini generation, and publishing."""
 
     def __init__(
         self,
@@ -122,6 +126,16 @@ class ChapterPipeline:
             )
         return self._generator
 
+    def _refresh_channels_markdown_if_present(self) -> None:
+        if self.settings.channels_config_path.exists():
+            try:
+                channels_file = load_channels_file(self.settings.channels_config_path)
+                self.state.write_channels_markdown(
+                    self.settings.channels_log_path, channels_file
+                )
+            except Exception as exc:  # noqa: BLE001
+                logger.warning("Failed updating %s: %s", self.settings.channels_log_path, exc)
+
     def seed_channels(self, channels: list[ChannelConfig] | None = None) -> int:
         """Mark all current RSS videos as SEEDED so new channels don't get old comments."""
         watched = channels if channels is not None else load_channels(
@@ -153,6 +167,7 @@ class ChapterPipeline:
                 seeded_count += 1
 
         self.state.save()
+        self._refresh_channels_markdown_if_present()
         logger.info("Seeded %d existing videos across %d channels.", seeded_count, len(watched))
         return seeded_count
 
@@ -188,9 +203,13 @@ class ChapterPipeline:
                 summary.pending_retry.append(rec.video_id)
                 continue
 
-            final_status = (
-                VideoStatus.POSTED if rec.comment_id else VideoStatus.SKIPPED_COMMENTS_DISABLED
-            )
+            if rec.comment_id:
+                final_status = VideoStatus.POSTED
+            elif rec.note and "db-only" in rec.note.lower():
+                final_status = VideoStatus.PUBLISHED_DB_ONLY
+            else:
+                final_status = VideoStatus.SKIPPED_COMMENTS_DISABLED
+
             self.state.upsert_video(
                 video_id=rec.video_id,
                 channel_id=rec.channel_id,
@@ -200,13 +219,122 @@ class ChapterPipeline:
                 status=final_status,
                 shared_published=True,
                 clear_pending_publish=True,
-                note=f"Posted {len(rec.pending_publish.chapters)} chapters (shared retry succeeded).",
+                note=f"Published {len(rec.pending_publish.chapters)} chapters (shared retry succeeded).",
                 now=now,
             )
             self.state.save()
             if final_status == VideoStatus.POSTED:
                 self.state.write_posted_markdown(self.settings.posted_log_path)
             summary.shared_published.append(rec.video_id)
+
+    def _rank_candidates(
+        self,
+        candidates: list[tuple[FeedEntry, ChannelConfig]],
+        *,
+        now: datetime,
+    ) -> list[tuple[FeedEntry, ChannelConfig]]:
+        """Order candidates: VIP user channels first (newest), then El Chapo Boto pool (fair spread)."""
+        stats_cache: dict[str, tuple[int, int, float, float]] = {}
+
+        def _channel_spread_metrics(ch: ChannelConfig) -> tuple[int, int, float, float]:
+            cached = stats_cache.get(ch.channel_id)
+            if cached is not None:
+                return cached
+            today_count = self.state.channel_comments_today(ch.channel_id, now=now)
+            eng = self.state.channel_engagement_stats(ch.channel_id)
+            cooldown_penalty = 1 if eng.zero_like_checked else 0
+            last_ts = (eng.last_posted_at or _EPOCH).timestamp()
+            result = (today_count, cooldown_penalty, last_ts, -eng.avg_likes)
+            stats_cache[ch.channel_id] = result
+            return result
+
+        def _sort_key(pair: tuple[FeedEntry, ChannelConfig]) -> tuple:
+            entry, ch = pair
+            pub = entry.published_at
+            if pub.tzinfo is None:
+                pub = pub.replace(tzinfo=UTC)
+            pub_ts = pub.timestamp()
+
+            if not ch.is_bot_channel:
+                # Tier 0: user-added VIP channels always run first, newest upload first
+                return (0, 0, 0, 0.0, 0.0, -pub_ts)
+
+            # Tier 1: El Chapo Boto pool — spread evenly across channels by today's count,
+            # cooldown penalty, oldest last-comment timestamp, engagement likes, then freshness
+            today_count, cooldown_penalty, last_ts, neg_avg_likes = _channel_spread_metrics(ch)
+            return (1, today_count, cooldown_penalty, last_ts, neg_avg_likes, -pub_ts)
+
+        return sorted(candidates, key=_sort_key)
+
+    def _evaluate_comment_eligibility(
+        self,
+        channel: ChannelConfig,
+        *,
+        comments_this_run: int,
+        now: datetime,
+    ) -> tuple[bool, str | None, bool]:
+        """Decide if this video should get a YouTube comment right now.
+
+        Returns (should_comment, reason_if_not, defer_for_later_run).
+        """
+        if self.state.state.shadowban_detected:
+            return False, "Shadowban canary paused commenting.", False
+
+        if channel.comment_mode == CommentMode.DB_ONLY:
+            return False, "Channel is in db_only mode.", False
+
+        # Overall daily safety ceiling
+        if self.state.remaining_daily_quota(self.settings.max_comments_per_day, now=now) <= 0:
+            return (
+                False,
+                f"Daily comment cap reached ({self.state.comments_posted_today(now)}/{self.settings.max_comments_per_day}).",
+                True,
+            )
+
+        # Per-run cap (defer remaining VIP videos to the next 15-min run!)
+        if comments_this_run >= self.settings.max_comments_per_run:
+            return (
+                False,
+                f"Per-run comment cap reached ({self.settings.max_comments_per_run}).",
+                True,
+            )
+
+        # Hourly pacing cap (prevents bursting all comments in one hour)
+        if self.state.comments_posted_this_hour(now) >= self.settings.max_comments_per_hour:
+            return (
+                False,
+                f"Hourly comment pacing cap reached ({self.settings.max_comments_per_hour}/hr).",
+                True,
+            )
+
+        # Optional per-channel override
+        if channel.max_comments_per_day is not None:
+            ch_today = self.state.channel_comments_today(channel.channel_id, now=now)
+            if ch_today >= channel.max_comments_per_day:
+                return (
+                    False,
+                    f"Per-channel daily comment cap reached ({ch_today}/{channel.max_comments_per_day}).",
+                    False,
+                )
+
+        # El Chapo Boto smart pool limits (never restrict user-added VIP channels!)
+        if channel.is_bot_channel:
+            pool_today = self.state.bot_pool_comments_today(now)
+            if pool_today >= self.settings.max_bot_pool_comments_per_day:
+                return (
+                    False,
+                    f"El Chapo Boto daily comment pool reached ({pool_today}/{self.settings.max_bot_pool_comments_per_day}).",
+                    False,
+                )
+            ch_today = self.state.channel_comments_today(channel.channel_id, now=now)
+            if ch_today >= self.settings.max_bot_channel_comments_per_day:
+                return (
+                    False,
+                    f"Bot-pool per-channel cap reached ({ch_today}/{self.settings.max_bot_channel_comments_per_day}).",
+                    False,
+                )
+
+        return True, None, False
 
     def run_once(
         self,
@@ -311,6 +439,7 @@ class ChapterPipeline:
         if not candidate_entries:
             logger.info("No new or pending videos to process.")
             self.state.save()
+            self._refresh_channels_markdown_if_present()
             return summary
 
         # 3. Batch-fetch video metadata via YouTube Data API (1 quota unit per 50 videos)
@@ -318,14 +447,13 @@ class ChapterPipeline:
         logger.info("Fetching metadata for %d candidate video(s).", len(candidate_ids))
         metadata_map = self.youtube.get_videos_metadata(candidate_ids)
 
-        # Process newest uploads first for maximum visibility
-        ordered_candidates = sorted(
-            candidate_entries.values(),
-            key=lambda pair: pair[0].published_at,
-            reverse=True,
+        # Order candidates: user-added VIP channels first, then El Chapo Boto fair spread
+        ordered_candidates = self._rank_candidates(
+            list(candidate_entries.values()), now=current_time
         )
 
         comments_this_run = 0
+        chapters_this_run = 0
 
         for entry, channel in ordered_candidates:
             summary.candidates_evaluated += 1
@@ -361,26 +489,67 @@ class ChapterPipeline:
                     summary.skipped.append(video.video_id)
                 continue
 
-            # Guardrail: enforce daily and per-run comment caps before spending Gemini/YouTube quota
+            # Guardrail: evaluate decoupled chapter & comment budgets before spending Gemini/YouTube quota
+            should_comment = True
+            comment_skip_reason: str | None = None
             if not self.settings.dry_run:
-                remaining_today = self.state.remaining_daily_quota(
-                    self.settings.max_comments_per_day, now=current_time
+                remaining_chapters = self.state.remaining_daily_chapters(
+                    self.settings.max_chapters_per_day, now=current_time
                 )
-                if remaining_today <= 0:
+                if remaining_chapters <= 0:
                     logger.warning(
-                        "Daily comment cap reached (%d/%d). Deferring remaining videos.",
-                        self.state.comments_posted_today(current_time),
-                        self.settings.max_comments_per_day,
+                        "Daily chapter generation cap reached (%d/%d). Deferring remaining videos.",
+                        self.state.chapters_generated_today(current_time),
+                        self.settings.max_chapters_per_day,
                     )
                     summary.cap_reached = True
                     break
-                if comments_this_run >= self.settings.max_comments_per_run:
+                if chapters_this_run >= self.settings.max_chapters_per_run:
                     logger.info(
-                        "Per-run comment cap reached (%d). Deferring remaining videos to next run.",
-                        self.settings.max_comments_per_run,
+                        "Per-run chapter cap reached (%d). Deferring remaining videos to next run.",
+                        self.settings.max_chapters_per_run,
                     )
                     summary.cap_reached = True
                     break
+
+                should_comment, comment_skip_reason, defer_comment = (
+                    self._evaluate_comment_eligibility(
+                        channel, comments_this_run=comments_this_run, now=current_time
+                    )
+                )
+
+                # For VIP user channels that only hit per-run/hourly pacing, defer to next run
+                # so they still get their guaranteed YouTube comment instead of becoming DB-only!
+                if (
+                    not should_comment
+                    and not channel.is_bot_channel
+                    and defer_comment
+                    and self.state.remaining_daily_quota(
+                        self.settings.max_comments_per_day, now=current_time
+                    )
+                    > 0
+                ):
+                    logger.info(
+                        "Deferring VIP user channel video %s (%s): %s",
+                        video.video_id,
+                        channel.name,
+                        comment_skip_reason,
+                    )
+                    summary.cap_reached = True
+                    continue
+
+                # If commenting is off/capped AND shared library isn't configured, stop/defer
+                if not should_comment and self.shared_chapters is None:
+                    logger.info(
+                        "Deferring %s (%s): %s (shared chapters disabled).",
+                        video.video_id,
+                        channel.name,
+                        comment_skip_reason,
+                    )
+                    summary.cap_reached = True
+                    if defer_comment:
+                        break
+                    continue
 
             # 4. Check shared chapters library first to avoid unnecessary transcript/Gemini calls
             reused_shared_record: SharedChaptersRecord | None = None
@@ -411,7 +580,6 @@ class ChapterPipeline:
 
             generated_at: datetime | None = None
             if chapters is None:
-                # Fetch transcript (preferring the video's native audio language)
                 preferred_langs = resolve_preferred_languages(video, channel.languages)
                 try:
                     transcript = self.transcripts.fetch(video.video_id, languages=preferred_langs)
@@ -508,13 +676,14 @@ class ChapterPipeline:
                 summary.failed.append(video.video_id)
                 continue
 
-            # 6. Post YouTube comment + publish to YouTube-Shared-Chapters (or log in dry-run mode)
+            # 6. Post YouTube comment (if allowed) + publish to YouTube-Shared-Chapters
             if self.settings.dry_run:
                 logger.info(
-                    "[DRY RUN] Would post %d chapters on %s (%s) and publish to %s:\n%s",
+                    "[DRY RUN] Would process %d chapters on %s (%s) [comment=%s] and publish to %s:\n%s",
                     len(chapters),
                     video.video_id,
                     video.title,
+                    should_comment,
                     self.settings.shared_chapters_repo if self.shared_chapters else "(disabled)",
                     comment_text,
                 )
@@ -533,37 +702,58 @@ class ChapterPipeline:
                 self.state.save()
                 continue
 
-            if comments_this_run > 0 and self.settings.comment_delay_seconds > 0:
-                time.sleep(self.settings.comment_delay_seconds)
+            if reused_shared_record is None:
+                self.state.increment_daily_chapter_count(now=current_time)
+                chapters_this_run += 1
 
             comment_id: str | None = None
             comments_disabled = False
             comment_failed_exc: Exception | None = None
 
-            try:
-                comment_id = self.youtube.post_comment(video.video_id, comment_text)
-            except CommentsDisabledError as exc:
+            if should_comment:
+                if comments_this_run > 0 and self.settings.comment_delay_seconds > 0:
+                    jitter = (
+                        random.uniform(0.0, self.settings.comment_jitter_seconds)
+                        if self.settings.comment_jitter_seconds > 0
+                        else 0.0
+                    )
+                    time.sleep(self.settings.comment_delay_seconds + jitter)
+
+                try:
+                    comment_id = self.youtube.post_comment(video.video_id, comment_text)
+                except CommentsDisabledError as exc:
+                    logger.info(
+                        "Comments disabled on %s (%s); will still publish to shared chapters.",
+                        video.video_id,
+                        exc,
+                    )
+                    comments_disabled = True
+                except QuotaExceededError as exc:
+                    logger.error("YouTube API quota exceeded: %s", exc)
+                    self.state.save()
+                    summary.cap_reached = True
+                    break
+                except Exception as exc:
+                    logger.exception("Failed posting comment on %s", video.video_id)
+                    comment_failed_exc = exc
+
+                if comment_id is not None:
+                    self.state.record_comment_posted(
+                        channel_id=channel.channel_id,
+                        is_bot_channel=channel.is_bot_channel,
+                        now=current_time,
+                    )
+                    comments_this_run += 1
+                    summary.posted.append(video.video_id)
+            else:
                 logger.info(
-                    "Comments disabled on %s (%s); will still publish to shared chapters.",
+                    "Publishing %s (%s) to shared chapters only (DB-only): %s",
                     video.video_id,
-                    exc,
+                    channel.name,
+                    comment_skip_reason,
                 )
-                comments_disabled = True
-            except QuotaExceededError as exc:
-                logger.error("YouTube API quota exceeded: %s", exc)
-                self.state.save()
-                summary.cap_reached = True
-                break
-            except Exception as exc:
-                logger.exception("Failed posting comment on %s", video.video_id)
-                comment_failed_exc = exc
 
-            if comment_id is not None:
-                self.state.increment_daily_count(now=current_time)
-                comments_this_run += 1
-                summary.posted.append(video.video_id)
-
-            # Build & publish shared chapters record (even if comments were disabled)
+            # Build & publish shared chapters record (even if comments were disabled or throttled)
             shared_published_ok = reused_shared_record is not None
             pending_record: SharedChaptersRecord | None = None
             if self.shared_chapters is not None and reused_shared_record is None:
@@ -588,6 +778,11 @@ class ChapterPipeline:
                     pending_record = shared_record
 
             if pending_record is not None:
+                pending_note = (
+                    f"Saved DB-only chapters for shared-library publish retry ({comment_skip_reason})."
+                    if not should_comment
+                    else "Saved generated chapters for shared-library publish retry."
+                )
                 self.state.upsert_video(
                     video_id=video.video_id,
                     channel_id=channel.channel_id,
@@ -599,7 +794,7 @@ class ChapterPipeline:
                     transcript_provider=transcript_provider_name,
                     shared_published=False,
                     pending_publish=pending_record,
-                    note="Saved generated chapters for shared-library publish retry.",
+                    note=pending_note,
                     increment_retry=True,
                     now=current_time,
                 )
@@ -620,6 +815,21 @@ class ChapterPipeline:
                     now=current_time,
                 )
                 summary.failed.append(video.video_id)
+            elif not should_comment:
+                self.state.upsert_video(
+                    video_id=video.video_id,
+                    channel_id=channel.channel_id,
+                    channel_name=channel.name,
+                    title=video.title,
+                    published_at=video.published_at,
+                    status=VideoStatus.PUBLISHED_DB_ONLY,
+                    transcript_provider=transcript_provider_name,
+                    shared_published=shared_published_ok,
+                    clear_pending_publish=True,
+                    note=f"Published {len(chapters)} chapters to shared DB only ({comment_skip_reason}).",
+                    now=current_time,
+                )
+                summary.db_only_published.append(video.video_id)
             elif comments_disabled:
                 self.state.upsert_video(
                     video_id=video.video_id,
@@ -659,6 +869,7 @@ class ChapterPipeline:
             self.state.save()
 
         self.state.save()
+        self._refresh_channels_markdown_if_present()
         return summary
 
     def preview_single_video(
@@ -673,7 +884,7 @@ class ChapterPipeline:
         video_id = extract_video_id(video_id_or_url)
         video: VideoMetadata | None = None
 
-        if self.settings.has_youtube_oauth or self.settings.youtube_api_key:
+        if self.settings.has_youtube_oauth or self.settings.has_youtube_api_key:
             meta_map = self.youtube.get_videos_metadata([video_id])
             video = meta_map.get(video_id)
 
@@ -703,7 +914,11 @@ class ChapterPipeline:
 
         if post:
             comment_id = self.youtube.post_comment(video_id, comment_text)
-            self.state.increment_daily_count(now=generated_at)
+            self.state.record_comment_posted(
+                channel_id=video.channel_id,
+                is_bot_channel=False,
+                now=generated_at,
+            )
 
         shared_published = False
         if publish_shared or (post and self.shared_chapters is not None):
@@ -722,22 +937,28 @@ class ChapterPipeline:
             shared_published = True
 
         if post or shared_published:
+            self.state.increment_daily_chapter_count(now=generated_at)
+            status = VideoStatus.POSTED if (post or comment_id) else VideoStatus.PUBLISHED_DB_ONLY
             self.state.upsert_video(
                 video_id=video.video_id,
                 channel_id=video.channel_id,
                 channel_name=video.channel_title,
                 title=video.title,
                 published_at=video.published_at,
-                status=VideoStatus.POSTED if comment_id else (existing_rec.status if existing_rec else VideoStatus.DRY_RUN),
+                status=status,
                 comment_id=comment_id,
                 transcript_provider=transcript.provider,
                 shared_published=shared_published,
                 clear_pending_publish=shared_published,
-                note=f"Posted {len(chapters)} chapters." if post else f"Published {len(chapters)} chapters to shared library.",
+                note=(
+                    f"Posted {len(chapters)} chapters."
+                    if post
+                    else f"Published {len(chapters)} chapters to shared library."
+                ),
                 now=generated_at,
             )
             self.state.save()
-            if post:
-                self.state.write_posted_markdown(self.settings.posted_log_path)
+            self.state.write_posted_markdown(self.settings.posted_log_path)
+            self._refresh_channels_markdown_if_present()
 
         return video, comment_text, comment_id, shared_published

@@ -1,4 +1,4 @@
-"""Command-line interface for Better Chapters."""
+"""Command-line interface for Better Chapters & El Chapo Boto."""
 
 from __future__ import annotations
 
@@ -8,15 +8,31 @@ import sys
 import time
 from pathlib import Path
 
-from better_chapters.config import Settings, append_channel_to_config
-from better_chapters.models import ChannelConfig
+from better_chapters.analytics import run_health_and_analytics
+from better_chapters.config import (
+    Settings,
+    append_channel_to_config,
+    load_channels_file,
+    remove_channel_from_config,
+)
+from better_chapters.dashboard import serve_dashboard
+from better_chapters.discovery import ChannelDiscoverer
+from better_chapters.models import (
+    BOT_NAME,
+    USER_OWNER,
+    ChannelConfig,
+    CommentMode,
+)
 from better_chapters.pipeline import ChapterPipeline
+from better_chapters.state import StateStore
+from better_chapters.watcher import resolve_channel_public
 from better_chapters.youtube_client import YouTubeClient, run_interactive_oauth_flow
 
 
-def _configure_logging(level: str) -> None:
+def _configure_logging(level_name: str) -> None:
+    level = getattr(logging, level_name.upper(), logging.INFO)
     logging.basicConfig(
-        level=getattr(logging, level.upper(), logging.INFO),
+        level=level,
         format="%(asctime)s | %(levelname)-7s | %(name)s | %(message)s",
         datefmt="%Y-%m-%d %H:%M:%S",
     )
@@ -30,20 +46,27 @@ def _cmd_run(args: argparse.Namespace) -> int:
 
     mode = "DRY RUN" if settings.dry_run else "LIVE"
     logging.getLogger(__name__).info(
-        "Starting Better Chapters run [%s] (daily cap=%d, run cap=%d)",
+        "Starting Better Chapters run [%s] (comments_day=%d, chapters_day=%d, bot_pool=%d, run_cap=%d)",
         mode,
         settings.max_comments_per_day,
+        settings.max_chapters_per_day,
+        settings.max_bot_pool_comments_per_day,
         settings.max_comments_per_run,
     )
 
     pipeline = ChapterPipeline(settings)
     summary = pipeline.run_once()
     print(
-        f"Run complete [{mode}] | channels={summary.channels_checked} "
-        f"evaluated={summary.candidates_evaluated} posted={len(summary.posted)} "
+        f"Run complete [{mode}] | "
+        f"channels={summary.channels_checked} "
+        f"evaluated={summary.candidates_evaluated} "
+        f"posted={len(summary.posted)} "
+        f"db_only={len(summary.db_only_published)} "
         f"shared={len(summary.shared_published)} "
-        f"dry_run={len(summary.dry_run_generated)} pending={len(summary.pending_retry)} "
-        f"skipped={len(summary.skipped)} failed={len(summary.failed)} "
+        f"dry_run={len(summary.dry_run_generated)} "
+        f"pending={len(summary.pending_retry)} "
+        f"skipped={len(summary.skipped)} "
+        f"failed={len(summary.failed)} "
         f"cap_reached={summary.cap_reached}"
     )
     return 0
@@ -53,17 +76,18 @@ def _cmd_seed(_args: argparse.Namespace) -> int:
     settings = Settings()
     _configure_logging(settings.log_level)
     pipeline = ChapterPipeline(settings)
-    count = pipeline.seed_channels()
-    print(f"Seeded {count} existing videos into {settings.state_file_path}.")
+    seeded = pipeline.seed_channels()
+    print(f"Seeded {seeded} existing videos into {settings.state_file_path}.")
     return 0
 
 
 def _cmd_test_video(args: argparse.Namespace) -> int:
     settings = Settings()
     _configure_logging(settings.log_level)
+    langs = [lang.strip() for lang in args.languages.split(",") if lang.strip()] or None
     pipeline = ChapterPipeline(settings)
-    langs = [lang.strip() for lang in args.languages.split(",") if lang.strip()] if args.languages else None
-    failed = 0
+
+    exit_code = 0
     for idx, video_ref in enumerate(args.videos):
         if idx > 0 and args.post and args.delay > 0:
             time.sleep(args.delay)
@@ -77,30 +101,29 @@ def _cmd_test_video(args: argparse.Namespace) -> int:
         except Exception as exc:
             logging.getLogger(__name__).exception("Failed processing %s", video_ref)
             print(f"\n=== FAILED: {video_ref} ({type(exc).__name__}: {exc}) ===")
-            failed += 1
+            exit_code = 1
             continue
 
         print(f"\n=== {video.title} ({video.video_id}) ===")
         print(comment_text)
         print("=" * 40)
-        if args.post and comment_id:
+        if comment_id:
             print(f"Posted comment ID: {comment_id}")
         if shared_ok:
             print(
                 f"Published shared chapters to {settings.shared_chapters_repo} "
                 f"(chapters/{video.video_id}.json)"
             )
-        if not args.post and not shared_ok:
-            print("(Dry-run preview only; pass --post and/or --publish-shared to publish)")
-    return 1 if failed == len(args.videos) else 0
+    return exit_code
 
 
 def _resolve_channel_id_and_title(settings: Settings, channel_ref: str) -> tuple[str, str]:
-    if settings.has_youtube_oauth or settings.youtube_api_key:
+    cleaned = channel_ref.strip()
+    if settings.has_youtube_oauth or settings.has_youtube_api_key:
+        if "watch?v=" in cleaned or "youtu.be/" in cleaned or "/shorts/" in cleaned:
+            return resolve_channel_public(cleaned)
         client = YouTubeClient(settings)
         return client.resolve_channel(channel_ref)
-    from better_chapters.watcher import resolve_channel_public
-
     return resolve_channel_public(channel_ref)
 
 
@@ -108,12 +131,7 @@ def _cmd_resolve_channel(args: argparse.Namespace) -> int:
     settings = Settings()
     _configure_logging(settings.log_level)
     channel_id, title = _resolve_channel_id_and_title(settings, args.channel)
-    print(f"Channel: {title}")
-    print(f"Channel ID: {channel_id}")
-    print("\nPaste into config/channels.yaml:")
-    print(f"  - name: {title}")
-    print(f"    channel_id: {channel_id}")
-    print("    enabled: true")
+    print(f"Channel: {title}\nchannel_id: {channel_id}")
     return 0
 
 
@@ -122,6 +140,8 @@ def _cmd_add_channel(args: argparse.Namespace) -> int:
     _configure_logging(settings.log_level)
     channel_id, title = _resolve_channel_id_and_title(settings, args.channel)
     langs = [lang.strip() for lang in args.languages.split(",") if lang.strip()] or ["en"]
+    mode = CommentMode(args.mode)
+    owner = BOT_NAME if args.bot else USER_OWNER
 
     added = append_channel_to_config(
         settings.channels_config_path,
@@ -129,14 +149,17 @@ def _cmd_add_channel(args: argparse.Namespace) -> int:
         channel_id=channel_id,
         min_duration_minutes=args.min_duration,
         languages=langs,
+        added_by=owner,
+        comment_mode=mode,
+        category=args.category or None,
     )
     if not added:
         print(f"Channel '{title}' ({channel_id}) is already in {settings.channels_config_path}.")
         return 0
 
     print(
-        f"Added '{title}' ({channel_id}, >= {args.min_duration} min) to "
-        f"{settings.channels_config_path}."
+        f"Added '{title}' ({channel_id}, added_by={owner}, mode={mode}, >= {args.min_duration} min) "
+        f"to {settings.channels_config_path}."
     )
     if not args.no_seed:
         pipeline = ChapterPipeline(settings)
@@ -145,12 +168,156 @@ def _cmd_add_channel(args: argparse.Namespace) -> int:
                 ChannelConfig(
                     name=title,
                     channel_id=channel_id,
+                    added_by=owner,
+                    comment_mode=mode,
+                    category=args.category or None,
                     min_duration_minutes=args.min_duration,
                     languages=langs,
                 )
             ]
         )
         print(f"Seeded {seeded} existing videos for '{title}' into {settings.state_file_path}.")
+    else:
+        state = StateStore(settings.state_file_path)
+        state.write_channels_markdown(
+            settings.channels_log_path, load_channels_file(settings.channels_config_path)
+        )
+    return 0
+
+
+def _cmd_remove_channel(args: argparse.Namespace) -> int:
+    settings = Settings()
+    _configure_logging(settings.log_level)
+    channels_file = load_channels_file(settings.channels_config_path)
+    target = args.channel.strip()
+
+    matched_id: str | None = None
+    for ch in channels_file.channels:
+        if ch.channel_id == target or ch.name.lower() == target.lower():
+            matched_id = ch.channel_id
+            break
+
+    if matched_id is None:
+        print(f"Channel '{target}' not found in {settings.channels_config_path}.")
+        return 1
+
+    removed = remove_channel_from_config(
+        settings.channels_config_path,
+        matched_id,
+        record_rejection=not args.no_reject,
+    )
+    if removed is None:
+        return 1
+
+    state = StateStore(settings.state_file_path)
+    state.write_channels_markdown(
+        settings.channels_log_path, load_channels_file(settings.channels_config_path)
+    )
+    suffix = "" if args.no_reject else " (blocked from future El Chapo Boto discovery)"
+    print(f"Removed '{removed.name}' ({removed.channel_id}){suffix}.")
+    return 0
+
+
+def _cmd_channels(args: argparse.Namespace) -> int:
+    settings = Settings()
+    channels_file = load_channels_file(settings.channels_config_path)
+    state = StateStore(settings.state_file_path)
+
+    rows = channels_file.channels
+    if args.added_by == "user":
+        rows = [ch for ch in rows if not ch.is_bot_channel]
+    elif args.added_by in ("bot", BOT_NAME):
+        rows = [ch for ch in rows if ch.is_bot_channel]
+    if args.mode:
+        rows = [ch for ch in rows if str(ch.comment_mode) == args.mode]
+
+    print(f"Showing {len(rows)} / {len(channels_file.channels)} channels:")
+    for ch in rows:
+        stats = state.channel_engagement_stats(ch.channel_id)
+        likes = f"avg_likes={stats.avg_likes:.1f}" if stats.checked_comments else "avg_likes=-"
+        status = "active" if ch.enabled else "paused"
+        print(
+            f"  - {ch.name} ({ch.channel_id}) | by={ch.added_by} | mode={ch.comment_mode} "
+            f"| {status} | cat={ch.category or '-'} | posted={stats.posted_count} "
+            f"db_only={stats.db_only_count} | {likes}"
+        )
+    if channels_file.rejected_channels:
+        print(f"Rejected channels: {len(channels_file.rejected_channels)}")
+    return 0
+
+
+def _cmd_health(args: argparse.Namespace) -> int:
+    settings = Settings()
+    _configure_logging(settings.log_level)
+    state = StateStore(settings.state_file_path)
+
+    if args.reset_shadowban:
+        state.set_shadowban_status(detected=False, note="Manually reset via CLI.")
+        state.save()
+        if settings.channels_config_path.exists():
+            state.write_channels_markdown(
+                settings.channels_log_path, load_channels_file(settings.channels_config_path)
+            )
+        print("Shadowban flag cleared; commenting resumed.")
+        return 0
+
+    report = run_health_and_analytics(
+        settings,
+        state_store=state,
+        check_limit=args.check_limit,
+        refresh_metrics=not args.no_metrics,
+        min_age_minutes=args.min_age_minutes,
+    )
+    print(
+        f"Health check complete | mode={report.mode} "
+        f"canary={report.canary_visible}/{report.canary_checked} "
+        f"shadowban_detected={report.shadowban_detected} "
+        f"metrics_refreshed={report.metrics_refreshed} "
+        f"total_likes={report.total_likes_observed}"
+    )
+    if report.note:
+        print(f"Note: {report.note}")
+    return 0
+
+
+def _cmd_discover(args: argparse.Namespace) -> int:
+    settings = Settings()
+    _configure_logging(settings.log_level)
+    discoverer = ChannelDiscoverer(settings)
+    report = discoverer.discover_and_add(
+        limit=args.limit,
+        category_filter=args.category or None,
+        dry_run=args.dry_run,
+        use_gemini=not args.no_gemini,
+    )
+    print(
+        f"El Chapo Boto discovery [{'DRY RUN' if args.dry_run else 'LIVE'}] | "
+        f"niches={','.join(report.niches_checked)} "
+        f"raw={report.raw_candidates} "
+        f"vetted={len(report.vetted_candidates)} "
+        f"added={len(report.added)} "
+        f"seeded={report.seeded_videos}"
+    )
+    for cand in (report.vetted_candidates[: args.limit] if args.dry_run else report.added):
+        print(
+            f"  + {cand.name} ({cand.channel_id}) | cat={cand.category} | "
+            f"subs={cand.subscriber_count:,} | avg={cand.avg_long_duration_minutes}m | "
+            f"score={cand.score} | src={cand.source}"
+        )
+    if report.rejected_reasons:
+        print(f"Filtered out: {report.rejected_reasons}")
+    return 0
+
+
+def _cmd_dashboard(args: argparse.Namespace) -> int:
+    settings = Settings()
+    _configure_logging(settings.log_level)
+    serve_dashboard(
+        settings,
+        host=args.host,
+        port=args.port,
+        open_browser=not args.no_open,
+    )
     return 0
 
 
@@ -193,7 +360,7 @@ def _cmd_auth(args: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="better-chapters",
-        description="Automated YouTube chapter comment bot powered by Gemini.",
+        description="Automated YouTube chapter comment bot & El Chapo Boto discovery engine.",
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
@@ -228,7 +395,7 @@ def build_parser() -> argparse.ArgumentParser:
     test_p.add_argument(
         "--languages",
         default="",
-        help="Optional comma-separated transcript language override (defaults to video's native audio language).",
+        help="Optional comma-separated transcript language override.",
     )
     test_p.add_argument(
         "--post",
@@ -272,11 +439,104 @@ def build_parser() -> argparse.ArgumentParser:
         help="Comma-separated fallback transcript languages (default: en).",
     )
     add_p.add_argument(
+        "--category",
+        default="",
+        help="Optional category tag (e.g. tech-apple, mma, podcast).",
+    )
+    add_p.add_argument(
+        "--mode",
+        choices=["comment", "db_only"],
+        default="comment",
+        help="Comment mode (default: comment).",
+    )
+    add_p.add_argument(
+        "--bot",
+        action="store_true",
+        help=f"Tag channel as added_by={BOT_NAME} (smart comment pool) instead of VIP user.",
+    )
+    add_p.add_argument(
         "--no-seed",
         action="store_true",
         help="Do not seed existing RSS videos after adding the channel.",
     )
     add_p.set_defaults(func=_cmd_add_channel)
+
+    rem_p = sub.add_parser(
+        "remove-channel",
+        help="Remove a channel from config/channels.yaml and block El Chapo Boto from re-adding it.",
+    )
+    rem_p.add_argument("channel", help="Channel ID (UC...) or exact channel name.")
+    rem_p.add_argument(
+        "--no-reject",
+        action="store_true",
+        help="Remove without adding to rejected_channels blocklist.",
+    )
+    rem_p.set_defaults(func=_cmd_remove_channel)
+
+    ch_p = sub.add_parser("channels", help="List and filter watched channels.")
+    ch_p.add_argument(
+        "--added-by",
+        choices=["all", "user", "bot", BOT_NAME],
+        default="all",
+        help="Filter by who added the channel.",
+    )
+    ch_p.add_argument(
+        "--mode",
+        choices=["comment", "db_only"],
+        default=None,
+        help="Filter by comment mode.",
+    )
+    ch_p.set_defaults(func=_cmd_channels)
+
+    health_p = sub.add_parser(
+        "health",
+        help="Run shadowban visibility canary and refresh comment likes/replies.",
+    )
+    health_p.add_argument("--check-limit", type=int, default=3, help="Recent comments to check.")
+    health_p.add_argument(
+        "--min-age-minutes",
+        type=int,
+        default=20,
+        help="Minimum comment age before canary check (default: 20).",
+    )
+    health_p.add_argument(
+        "--no-metrics",
+        action="store_true",
+        help="Skip refreshing like/reply counts for recent posted comments.",
+    )
+    health_p.add_argument(
+        "--reset-shadowban",
+        action="store_true",
+        help="Clear shadowban pause flag and resume commenting.",
+    )
+    health_p.set_defaults(func=_cmd_health)
+
+    disc_p = sub.add_parser(
+        "discover",
+        help="Run El Chapo Boto automated channel discovery and add top vetted channels.",
+    )
+    disc_p.add_argument("--limit", type=int, default=3, help="Max channels to add (default: 3).")
+    disc_p.add_argument("--category", default="", help="Optional specific niche from discovery.yaml.")
+    disc_p.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Audit and display candidates without modifying channels.yaml.",
+    )
+    disc_p.add_argument(
+        "--no-gemini",
+        action="store_true",
+        help="Skip Gemini Search suggestions and use YouTube long-form search only.",
+    )
+    disc_p.set_defaults(func=_cmd_discover)
+
+    dash_p = sub.add_parser(
+        "dashboard",
+        help="Launch the local El Chapo Boto Channel Manager web dashboard.",
+    )
+    dash_p.add_argument("--host", default="127.0.0.1", help="Bind host (default: 127.0.0.1).")
+    dash_p.add_argument("--port", type=int, default=8765, help="Port (default: 8765).")
+    dash_p.add_argument("--no-open", action="store_true", help="Do not auto-open browser.")
+    dash_p.set_defaults(func=_cmd_dashboard)
 
     auth_p = sub.add_parser(
         "auth",

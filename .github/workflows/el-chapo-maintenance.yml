@@ -1,0 +1,102 @@
+name: El Chapo Boto Maintenance & Discovery
+
+on:
+  schedule:
+    # Daily at 06:12 UTC: shadowban canary + likes analytics (and weekly discovery on Mondays)
+    - cron: "12 6 * * *"
+  workflow_dispatch:
+    inputs:
+      run_health:
+        description: "Run shadowban canary + comment likes refresh"
+        type: boolean
+        default: true
+      run_discovery:
+        description: "Run El Chapo Boto weekly channel discovery (+3 channels)"
+        type: boolean
+        default: false
+      discovery_limit:
+        description: "Max new channels to add when discovery runs"
+        type: string
+        default: "3"
+      discovery_dry_run:
+        description: "Preview discovered channels without modifying channels.yaml"
+        type: boolean
+        default: false
+
+# Share concurrency group with main bot so state.json commits never collide
+concurrency:
+  group: better-chapters-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  maintenance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          version: "latest"
+
+      - name: Set up Python 3.12
+        run: uv python install 3.12
+
+      - name: Install dependencies
+        run: uv sync --python 3.12
+
+      - name: Run Daily Health Canary & Likes Refresh
+        if: github.event_name == 'schedule' || inputs.run_health == true
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: uv run --python 3.12 better-chapters health
+
+      - name: Run Weekly El Chapo Boto Channel Discovery
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          DISCOVERY_MAX_PER_WEEK: ${{ vars.DISCOVERY_MAX_PER_WEEK || '3' }}
+        run: |
+          DAY_OF_WEEK=$(date -u +%u)
+          SHOULD_DISCOVER="false"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.run_discovery }}" = "true" ]; then
+            SHOULD_DISCOVER="true"
+          elif [ "${{ github.event_name }}" = "schedule" ] && [ "$DAY_OF_WEEK" = "1" ]; then
+            SHOULD_DISCOVER="true"
+          fi
+
+          if [ "$SHOULD_DISCOVER" = "true" ]; then
+            LIMIT="${{ inputs.discovery_limit || vars.DISCOVERY_MAX_PER_WEEK || '3' }}"
+            if [ "${{ inputs.discovery_dry_run }}" = "true" ]; then
+              uv run --python 3.12 better-chapters discover --limit "$LIMIT" --dry-run
+            else
+              uv run --python 3.12 better-chapters discover --limit "$LIMIT"
+            fi
+          else
+            echo "Skipping weekly discovery (runs Mondays UTC or via manual dispatch)."
+          fi
+
+      - name: Persist updated channels and analytics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain config/channels.yaml data/state.json POSTED_COMMENTS.md CHANNELS.md)" ]; then
+            git add config/channels.yaml data/state.json POSTED_COMMENTS.md CHANNELS.md
+            git commit -m "chore(el-chapo-boto): update channel discovery & analytics [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          else
+            echo "No maintenance changes to commit."
+          fi
