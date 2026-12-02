@@ -86,6 +86,26 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "-V8jDI2-qgw"
     },
+    "-Wf-NBkeaME": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-02T14:15:38.019651Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 51s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-02T14:00:23Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "KAYA THE THUNDER GOD 😂😂😂😂",
+      "transcript_provider": null,
+      "updated_at": "2026-12-02T14:15:38.019651Z",
+      "video_id": "-Wf-NBkeaME"
+    },
     "-XRxK5W6HTk": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
       "channel_name": "MorePegasus",
