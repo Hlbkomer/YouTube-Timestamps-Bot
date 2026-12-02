@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:45:42.235501+00:00",
+  "generated_at": "2026-12-02T11:51:51.855061+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -19,7 +19,7 @@
     "shadowban_detected": false,
     "shadowban_note": "Healthy (oauth-visibility): 3/3 recent comments visible.",
     "shadowban_checked_at": "2026-12-02T10:53:09.366827+00:00",
-    "last_discovery_at": "2026-12-02T11:27:16.867533+00:00"
+    "last_discovery_at": "2026-12-02T11:47:27.808078+00:00"
   },
   "channels": [
     {
@@ -366,6 +366,74 @@
       "category": "ai-dev",
       "min_duration_minutes": 15,
       "languages": [
+        "en"
+      ],
+      "comments_today": 0,
+      "posted_count": 0,
+      "db_only_count": 0,
+      "total_likes": 0,
+      "avg_likes": 0.0,
+      "checked_comments": 0,
+      "last_posted_at": null
+    },
+    {
+      "name": "Raj Shamani",
+      "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
+      "url": "https://www.youtube.com/channel/UCzwCEE_PchiBULMnAJqhGVg",
+      "enabled": true,
+      "added_by": "el-chapo-boto",
+      "is_bot_channel": true,
+      "added_at": "2026-12-02",
+      "comment_mode": "comment",
+      "category": "wildcard",
+      "min_duration_minutes": 15,
+      "languages": [
+        "en"
+      ],
+      "comments_today": 0,
+      "posted_count": 0,
+      "db_only_count": 0,
+      "total_likes": 0,
+      "avg_likes": 0.0,
+      "checked_comments": 0,
+      "last_posted_at": null
+    },
+    {
+      "name": "Siva Bharani Udaya Selvan",
+      "channel_id": "UC4aJMVRrycBeOVEuidU4XVQ",
+      "url": "https://www.youtube.com/channel/UC4aJMVRrycBeOVEuidU4XVQ",
+      "enabled": true,
+      "added_by": "el-chapo-boto",
+      "is_bot_channel": true,
+      "added_at": "2026-12-02",
+      "comment_mode": "comment",
+      "category": "tech-apple",
+      "min_duration_minutes": 15,
+      "languages": [
+        "en"
+      ],
+      "comments_today": 0,
+      "posted_count": 0,
+      "db_only_count": 0,
+      "total_likes": 0,
+      "avg_likes": 0.0,
+      "checked_comments": 0,
+      "last_posted_at": null
+    },
+    {
+      "name": "STANDASHOW",
+      "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
+      "url": "https://www.youtube.com/channel/UCeDNCzyWtX6Y1ThbVuxbrtw",
+      "enabled": true,
+      "added_by": "el-chapo-boto",
+      "is_bot_channel": true,
+      "added_at": "2026-12-02",
+      "comment_mode": "comment",
+      "category": "cz-sk-podcasts",
+      "min_duration_minutes": 15,
+      "languages": [
+        "cs",
+        "sk",
         "en"
       ],
       "comments_today": 0,

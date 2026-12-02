@@ -176,4 +176,36 @@ channels:
   min_duration_minutes: 15
   languages:
   - en
+- name: Raj Shamani
+  channel_id: UCzwCEE_PchiBULMnAJqhGVg
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-02'
+  comment_mode: comment
+  category: wildcard
+  min_duration_minutes: 15
+  languages:
+  - en
+- name: Siva Bharani Udaya Selvan
+  channel_id: UC4aJMVRrycBeOVEuidU4XVQ
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-02'
+  comment_mode: comment
+  category: tech-apple
+  min_duration_minutes: 15
+  languages:
+  - en
+- name: STANDASHOW
+  channel_id: UCeDNCzyWtX6Y1ThbVuxbrtw
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-02'
+  comment_mode: comment
+  category: cz-sk-podcasts
+  min_duration_minutes: 15
+  languages:
+  - cs
+  - sk
+  - en
 rejected_channels: []
