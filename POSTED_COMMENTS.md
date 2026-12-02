@@ -1,9 +1,10 @@
 # Posted Comments
 
-Total posted: **47**
+Total posted: **48**
 
 | Posted (UTC) | Channel | Video | Comment | Likes | Details |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-02 13:45 | Asmongold TV | [The US is about to SNAP..](https://www.youtube.com/watch?v=LD8Anyb4jZU) | [View comment](https://www.youtube.com/watch?v=LD8Anyb4jZU&lc=UgyRTImK9rB8pwZhm154AaABAg) | — | Posted 10 chapters. |
 | 2026-12-02 12:09 | STANDASHOW | [ÚNIKY ZE SPISŮ NEJSOU INVESTIGATIVA. Zlámalová rozjela válku s Deníkem N](https://www.youtube.com/watch?v=QhyJdBSlfTM) | [View comment](https://www.youtube.com/watch?v=QhyJdBSlfTM&lc=Ugye_Qxkq9deqbYmk8V4AaABAg) | — | Posted 15 chapters. |
 | 2026-12-02 09:45 | BD BREAKDOWN | [OKTAGON ruší PPV a přesouvá se na Primu! Kolik prý práva stála a co to přinese? \| Breakdown Reakce](https://www.youtube.com/watch?v=uef2wLMFuY4) | [View comment](https://www.youtube.com/watch?v=uef2wLMFuY4&lc=UgwnuwkGfL0pRX71jZt4AaABAg) | 0 | Posted 23 chapters. |
 | 2026-12-02 05:15 | SKizzle | [The World Is About to Get Hit With Something... MASSIVE❗😲 - The GTA6 Conspiracy & GTA 6 Simulation](https://www.youtube.com/watch?v=q89QnSONR9Y) | [View comment](https://www.youtube.com/watch?v=q89QnSONR9Y&lc=UgzPl7o8Yp2VXIIVrWR4AaABAg) | 0 | Posted 19 chapters. |

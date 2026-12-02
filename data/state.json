@@ -3,20 +3,22 @@
   "daily_bot_pool_counts": {},
   "daily_channel_comment_counts": {
     "2026-12-02": {
+      "UCQeRaTukNYft1_6AZPACnog": 1,
       "UCeDNCzyWtX6Y1ThbVuxbrtw": 1
     }
   },
   "daily_chapter_counts": {
-    "2026-12-02": 1
+    "2026-12-02": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
     "2026-11-30": 8,
     "2026-12-01": 15,
-    "2026-12-02": 8
+    "2026-12-02": 9
   },
   "hourly_comment_counts": {
-    "2026-12-02T12": 1
+    "2026-12-02T12": 1,
+    "2026-12-02T13": 1
   },
   "last_discovery_at": "2026-12-02T11:47:27.808078Z",
   "shadowban_checked_at": "2026-12-02T10:53:09.366827Z",
@@ -2223,6 +2225,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:29:55.041546Z",
       "video_id": "KvlOR5Ljupk"
+    },
+    "LD8Anyb4jZU": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "comment_id": "UgyRTImK9rB8pwZhm154AaABAg",
+      "first_seen_at": "2026-12-02T13:45:37.854823Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Posted 10 chapters.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-02T13:40:13Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "The US is about to SNAP..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-02T13:45:37.854823Z",
+      "video_id": "LD8Anyb4jZU"
     },
     "LIxQa1i-_Po": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
