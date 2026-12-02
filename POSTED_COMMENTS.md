@@ -1,9 +1,10 @@
 # Posted Comments
 
-Total posted: **43**
+Total posted: **44**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
+| 2026-12-02 00:30 | Nux Taku | [HE DIDN'T BELIEVE IT... UNTIL I SHOWED HIM.](https://www.youtube.com/watch?v=baPp2K_MQT0) | [View comment](https://www.youtube.com/watch?v=baPp2K_MQT0&lc=UgzOfs1PRCapXQxldoZ4AaABAg) | Posted 18 chapters. |
 | 2026-12-02 00:15 | The Ariel Helwani Show | [Liam Paro EXPOSES Devin Haney For Avoiding Drug Testing, Praises Alex Volkanovski for Being ‘GOAT’](https://www.youtube.com/watch?v=vP7HmS8DwYU) | [View comment](https://www.youtube.com/watch?v=vP7HmS8DwYU&lc=UgyAcMcwfIqADQ7s_CR4AaABAg) | Posted 18 chapters. |
 | 2026-12-02 00:15 | The Ariel Helwani Show | [WWE Fails In Honoring Bronson Reed’s Life & Legacy After Tragic Death; Ariel Helwani Reacts](https://www.youtube.com/watch?v=z5lVTQyXOFc) | [View comment](https://www.youtube.com/watch?v=z5lVTQyXOFc&lc=UgxRAeV-UR4VoGcytk94AaABAg) | Posted 12 chapters. |
 | 2026-12-02 00:00 | The Ariel Helwani Show | [Mirko Cro Cop Explains Decision to Return to MMA at 52, Emotional Reminiscing About PRIDE Glory Days](https://www.youtube.com/watch?v=-vrdnVWvCW8) | [View comment](https://www.youtube.com/watch?v=-vrdnVWvCW8&lc=UgzUJJYsyP3gNgH9ol54AaABAg) | Posted 26 chapters. |
