@@ -5966,6 +5966,26 @@
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "p4tmuxrx_8U"
     },
+    "pQKqoMBLeUQ": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-02T23:15:41.332039Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 244s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-02T23:00:15Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Anthony Joshua vs Tyson Fury LACKING HYPE Despite Long Wait? Ariel Helwani Breakdown",
+      "transcript_provider": null,
+      "updated_at": "2026-12-02T23:15:41.332039Z",
+      "video_id": "pQKqoMBLeUQ"
+    },
     "pU7khzKwYhk": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
