@@ -9,7 +9,7 @@
 
 | Channel | Status | Mode | Category | Min Len | Posted | DB-Only | Avg Likes | Last Posted (UTC) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [PowerfulJRE](https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ) | Active | `comment` | podcast | 30m | 2 | 0 | 0.0 | 2026-12-01 18:30 |
+| [PowerfulJRE](https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ) | Active | `comment` | podcast | 30m | 2 | 1 | 0.0 | 2026-12-01 18:30 |
 | [The Ariel Helwani Show](https://www.youtube.com/channel/UCVOdVp54jLrFhRUm4S29HeA) | Active | `comment` | mma-sports | 15m | 8 | 0 | 2.9 | 2026-12-02 00:15 |
 | [Asmongold TV](https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog) | Active | `comment` | gaming-commentary | 15m | 9 | 1 | 10.4 | 2026-12-02 13:45 |
 | [Nux Taku](https://www.youtube.com/channel/UCBBU7zUOhR_qShfMV26UUCA) | Active | `comment` | gaming-commentary | 15m | 4 | 1 | 1.5 | 2026-12-02 00:30 |
