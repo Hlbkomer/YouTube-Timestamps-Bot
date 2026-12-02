@@ -8,7 +8,7 @@
     }
   },
   "daily_chapter_counts": {
-    "2026-12-02": 8
+    "2026-12-02": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4126,6 +4126,26 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "ZyPjOU9SHbU"
     },
+    "_BF0dqcOWzw": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "comment_id": null,
+      "first_seen_at": "2026-12-02T21:45:39.356525Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-02T21:16:03Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "It's all crashing down..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-02T21:45:39.356525Z",
+      "video_id": "_BF0dqcOWzw"
+    },
     "_DPv3yptKAs": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
       "channel_name": "Lily Nova Starseed",
@@ -6253,17 +6273,17 @@
       "first_seen_at": "2026-12-02T15:30:52.279186Z",
       "like_count": null,
       "metrics_updated_at": null,
-      "note": "Video is currently 'live'; will re-check later.",
+      "note": "Published 55 chapters to shared DB only (Shadowban canary paused commenting.).",
       "pending_publish": null,
       "publicly_visible": null,
       "published_at": "2026-12-02T15:15:28Z",
       "reply_count": null,
       "retry_count": 26,
-      "shared_published": false,
-      "status": "pending_live",
+      "shared_published": true,
+      "status": "published_db_only",
       "title": "Yair Rodriguez, Sean Brady, Danny Sabatello, Ben Shalom, On The Nose, More | Helwani Show | 12/2/26",
-      "transcript_provider": null,
-      "updated_at": "2026-12-02T21:30:48.968150Z",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-02T21:45:39.356525Z",
       "video_id": "sABFriSaruE"
     },
     "sGEtWduR_lo": {
