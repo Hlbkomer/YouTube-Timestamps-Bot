@@ -18,7 +18,7 @@
 | [MorePegasus](https://www.youtube.com/channel/UCjuKQCmKlCtrPL2wl1uIphQ) | Active | `comment` | gaming-commentary | 15m | 3 | 1 | 0.3 | 2026-12-01 17:06 |
 | [Lucrative James](https://www.youtube.com/channel/UCrxm8U7aEu18LW3YRFZSvNg) | Active | `comment` | mma-sports | 15m | 1 | 0 | 7.0 | 2026-11-29 18:43 |
 | [Michael Bisping Podcast](https://www.youtube.com/channel/UCMTmbsnNJ8zj7E0UZfsoS7A) | Active | `comment` | mma-sports | 15m | 0 | 0 | — | — |
-| [Post Disclosure World](https://www.youtube.com/channel/UC67hCZ36ZgD5M8Og72_SUkw) | Active | `comment` | podcast | 15m | 3 | 0 | 2.7 | 2026-12-02 00:00 |
+| [Post Disclosure World](https://www.youtube.com/channel/UC67hCZ36ZgD5M8Og72_SUkw) | Active | `comment` | podcast | 15m | 3 | 1 | 2.7 | 2026-12-02 00:00 |
 | [Lily Nova Starseed](https://www.youtube.com/channel/UCSM1TupMl-BlCpWJNvVCiFw) | Active | `comment` | podcast | 15m | 1 | 0 | 3.0 | 2026-11-29 21:57 |
 | [SKizzle](https://www.youtube.com/channel/UCgiZs0J_0KaxmdccCUJuYdg) | Active | `comment` | gaming-commentary | 15m | 6 | 1 | 0.3 | 2026-12-02 05:15 |
 | [BD BREAKDOWN](https://www.youtube.com/channel/UCz3SOWhRElo3dh4qAEa5_Og) | Active | `comment` | cz-sk-podcasts | 15m | 2 | 0 | 2.0 | 2026-12-02 09:45 |
