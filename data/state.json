@@ -846,6 +846,26 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "69lmLakvDdE"
     },
+    "6JYM3TFoqyk": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-02T20:01:09.058858Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 46s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-02T20:00:35Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "GTA NPCs BE LIKE 😂😂😂",
+      "transcript_provider": null,
+      "updated_at": "2026-12-02T20:01:09.058858Z",
+      "video_id": "6JYM3TFoqyk"
+    },
     "6STwEw8G6ng": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
@@ -6178,12 +6198,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-02T15:15:28Z",
       "reply_count": null,
-      "retry_count": 19,
+      "retry_count": 20,
       "shared_published": false,
       "status": "pending_live",
       "title": "Yair Rodriguez, Sean Brady, Danny Sabatello, Ben Shalom, On The Nose, More | Helwani Show | 12/2/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-02T19:45:38.379325Z",
+      "updated_at": "2026-12-02T20:01:09.058858Z",
       "video_id": "sABFriSaruE"
     },
     "sGEtWduR_lo": {
