@@ -1,9 +1,10 @@
 # Posted Comments
 
-Total posted: **45**
+Total posted: **46**
 
 | Posted (UTC) | Channel | Video | Comment | Details |
 | --- | --- | --- | --- | --- |
+| 2026-12-02 09:45 | BD BREAKDOWN | [OKTAGON ruší PPV a přesouvá se na Primu! Kolik prý práva stála a co to přinese? \| Breakdown Reakce](https://www.youtube.com/watch?v=uef2wLMFuY4) | [View comment](https://www.youtube.com/watch?v=uef2wLMFuY4&lc=UgwnuwkGfL0pRX71jZt4AaABAg) | Posted 23 chapters. |
 | 2026-12-02 05:15 | SKizzle | [The World Is About to Get Hit With Something... MASSIVE❗😲 - The GTA6 Conspiracy & GTA 6 Simulation](https://www.youtube.com/watch?v=q89QnSONR9Y) | [View comment](https://www.youtube.com/watch?v=q89QnSONR9Y&lc=UgzPl7o8Yp2VXIIVrWR4AaABAg) | Posted 19 chapters. |
 | 2026-12-02 00:30 | Nux Taku | [HE DIDN'T BELIEVE IT... UNTIL I SHOWED HIM.](https://www.youtube.com/watch?v=baPp2K_MQT0) | [View comment](https://www.youtube.com/watch?v=baPp2K_MQT0&lc=UgzOfs1PRCapXQxldoZ4AaABAg) | Posted 18 chapters. |
 | 2026-12-02 00:15 | The Ariel Helwani Show | [Liam Paro EXPOSES Devin Haney For Avoiding Drug Testing, Praises Alex Volkanovski for Being ‘GOAT’](https://www.youtube.com/watch?v=vP7HmS8DwYU) | [View comment](https://www.youtube.com/watch?v=vP7HmS8DwYU&lc=UgyAcMcwfIqADQ7s_CR4AaABAg) | Posted 18 chapters. |

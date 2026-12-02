@@ -3,7 +3,7 @@
     "2026-11-29": 16,
     "2026-11-30": 8,
     "2026-12-01": 15,
-    "2026-12-02": 6
+    "2026-12-02": 7
   },
   "version": 1,
   "videos": {
@@ -3862,6 +3862,22 @@
       "transcript_provider": "shared-chapters",
       "updated_at": "2026-11-30T20:15:36.620895Z",
       "video_id": "uWgcba6VTK4"
+    },
+    "uef2wLMFuY4": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": "UgwnuwkGfL0pRX71jZt4AaABAg",
+      "first_seen_at": "2026-12-02T09:45:34.993283Z",
+      "note": "Posted 23 chapters.",
+      "pending_publish": null,
+      "published_at": "2026-12-02T09:42:55Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "OKTAGON ruší PPV a přesouvá se na Primu! Kolik prý práva stála a co to přinese? | Breakdown Reakce",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-02T09:45:34.993283Z",
+      "video_id": "uef2wLMFuY4"
     },
     "uluMrl0S5lU": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
