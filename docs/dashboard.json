@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-02T12:01:08.076599+00:00",
+  "generated_at": "2026-12-02T12:09:14.382575+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "comments_today": 7,
+    "comments_today": 8,
     "max_comments_per_day": 20,
-    "chapters_today": 0,
+    "chapters_today": 1,
     "max_chapters_per_day": 20,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 10,
-    "comments_this_hour": 0,
+    "comments_this_hour": 1,
     "max_comments_per_hour": 4,
-    "total_posted": 46,
+    "total_posted": 47,
     "total_db_only": 0,
     "total_likes": 146,
     "shadowban_detected": false,
@@ -436,16 +436,29 @@
         "sk",
         "en"
       ],
-      "comments_today": 0,
-      "posted_count": 0,
+      "comments_today": 1,
+      "posted_count": 1,
       "db_only_count": 0,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 0,
-      "last_posted_at": null
+      "last_posted_at": "2026-12-02T12:09:11.995088+00:00"
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "QhyJdBSlfTM",
+      "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
+      "channel_name": "STANDASHOW",
+      "title": "ÚNIKY ZE SPISŮ NEJSOU INVESTIGATIVA. Zlámalová rozjela válku s Deníkem N",
+      "status": "posted",
+      "updated_at": "2026-12-02T12:09:11.995088+00:00",
+      "comment_id": "Ugye_Qxkq9deqbYmk8V4AaABAg",
+      "like_count": null,
+      "reply_count": null,
+      "shared_published": true,
+      "note": "Posted 15 chapters."
+    },
     {
       "video_id": "uef2wLMFuY4",
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",

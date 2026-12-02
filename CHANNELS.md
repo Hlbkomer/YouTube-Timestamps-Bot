@@ -32,4 +32,4 @@
 | [Latent Space](https://www.youtube.com/channel/UCxBcwypKK-W3GHd_RZ9FZrQ) | Active | `comment` | ai-dev | 15m | 0 | 0 | — | — |
 | [Raj Shamani](https://www.youtube.com/channel/UCzwCEE_PchiBULMnAJqhGVg) | Active | `comment` | wildcard | 15m | 0 | 0 | — | — |
 | [Siva Bharani Udaya Selvan](https://www.youtube.com/channel/UC4aJMVRrycBeOVEuidU4XVQ) | Active | `comment` | tech-apple | 15m | 0 | 0 | — | — |
-| [STANDASHOW](https://www.youtube.com/channel/UCeDNCzyWtX6Y1ThbVuxbrtw) | Active | `comment` | cz-sk-podcasts | 15m | 0 | 0 | — | — |
+| [STANDASHOW](https://www.youtube.com/channel/UCeDNCzyWtX6Y1ThbVuxbrtw) | Active | `comment` | cz-sk-podcasts | 15m | 1 | 0 | — | 2026-12-02 12:09 |
