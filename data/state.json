@@ -646,6 +646,26 @@
       "updated_at": "2026-11-29T21:58:16.917286Z",
       "video_id": "4tMxiCEog-4"
     },
+    "4vC2gBEZcAo": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-12-02T23:30:54.553315Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 68s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-02T23:21:37Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Uran Satybaldiev vs. Ivan Gnizditskiy",
+      "transcript_provider": null,
+      "updated_at": "2026-12-02T23:30:54.553315Z",
+      "video_id": "4vC2gBEZcAo"
+    },
     "4wEFKkTgeGM": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
