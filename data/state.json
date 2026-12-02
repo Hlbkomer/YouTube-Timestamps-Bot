@@ -6098,12 +6098,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-02T15:15:28Z",
       "reply_count": null,
-      "retry_count": 7,
+      "retry_count": 8,
       "shared_published": false,
       "status": "pending_live",
       "title": "Yair Rodriguez, Sean Brady, Danny Sabatello, Ben Shalom, On The Nose, More | Helwani Show | 12/2/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-02T17:01:03.605888Z",
+      "updated_at": "2026-12-02T17:15:36.077501Z",
       "video_id": "sABFriSaruE"
     },
     "sGEtWduR_lo": {
@@ -6825,6 +6825,26 @@
       "transcript_provider": null,
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "wCoyIYSikJ8"
+    },
+    "wGyhDzqHxQM": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-02T17:15:36.077501Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 127s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-02T17:00:19Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "JOE BIDEN IN EGYPT 😂😂😂",
+      "transcript_provider": null,
+      "updated_at": "2026-12-02T17:15:36.077501Z",
+      "video_id": "wGyhDzqHxQM"
     },
     "wX8nDtGIfYA": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
