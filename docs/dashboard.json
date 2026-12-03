@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:46:53.277370+00:00",
+  "generated_at": "2026-12-03T16:01:33.175768+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -10,16 +10,16 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 11,
+    "chapters_today": 12,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
-    "bot_pool_chapters_today": 2,
+    "bot_pool_chapters_today": 3,
     "max_bot_pool_chapters_per_day": 20,
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 48,
-    "total_db_only": 21,
+    "total_db_only": 22,
     "total_likes": 146,
     "shadowban_detected": true,
     "shadowban_note": "48h cooldown pause active (Shared DB publishing continues). Click Resume on dashboard after YouTube Studio verification & cooldown.",
@@ -399,7 +399,7 @@
       ],
       "comments_today": 0,
       "posted_count": 1,
-      "db_only_count": 0,
+      "db_only_count": 1,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 0,
@@ -407,6 +407,19 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "2CmrycAERgY",
+      "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
+      "channel_name": "STANDASHOW",
+      "title": "STŘÍLÍ NA DUHU V GTA. A za tohle jí hrozí trestní stíhání...",
+      "status": "published_db_only",
+      "updated_at": "2026-12-03T16:01:02.330258+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "shared_published": true,
+      "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "NyktjYEO2W8",
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -1173,19 +1186,6 @@
       "reply_count": 0,
       "shared_published": true,
       "note": "Posted 17 chapters."
-    },
-    {
-      "video_id": "MxpP4B5Olw8",
-      "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
-      "channel_name": "Lily Nova Starseed",
-      "title": "We Are Being Prepared! Ships Surround Earth | Pleiadian Message",
-      "status": "posted",
-      "updated_at": "2026-11-29T21:57:10.220884+00:00",
-      "comment_id": "Ugw0SIZDgRa-ZQ3v8r54AaABAg",
-      "like_count": 3,
-      "reply_count": 0,
-      "shared_published": true,
-      "note": "Posted 16 chapters."
     }
   ],
   "rejected_channels": [

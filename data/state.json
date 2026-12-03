@@ -1,6 +1,6 @@
 {
   "daily_bot_pool_chapter_counts": {
-    "2026-12-03": 2
+    "2026-12-03": 3
   },
   "daily_bot_pool_counts": {},
   "daily_channel_comment_counts": {
@@ -11,7 +11,7 @@
   },
   "daily_chapter_counts": {
     "2026-12-02": 12,
-    "2026-12-03": 11
+    "2026-12-03": 12
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -289,6 +289,26 @@
       "updated_at": "2026-11-30T15:54:33.880629Z",
       "video_id": "20hDdwJpTzM"
     },
+    "2CmrycAERgY": {
+      "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
+      "channel_name": "STANDASHOW",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T16:01:02.330258Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T16:00:33Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "STŘÍLÍ NA DUHU V GTA. A za tohle jí hrozí trestní stíhání...",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T16:01:02.330258Z",
+      "video_id": "2CmrycAERgY"
+    },
     "2HwFguwpOXE": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -461,12 +481,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-03T15:34:11Z",
       "reply_count": null,
-      "retry_count": 1,
+      "retry_count": 2,
       "shared_published": false,
       "status": "pending_live",
       "title": "UFC Saudi Arabia Preview: Adesanya Must Win, No Americans, Garry Being Punished? | BITB | 12/3/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-03T15:45:34.382706Z",
+      "updated_at": "2026-12-03T16:01:02.330258Z",
       "video_id": "3LWbk6iNEmg"
     },
     "3Mb2hGM7WFk": {
