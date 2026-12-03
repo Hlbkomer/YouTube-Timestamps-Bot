@@ -5467,6 +5467,26 @@
       "updated_at": "2026-12-02T00:00:57.813692Z",
       "video_id": "jMw7lVHwtIs"
     },
+    "js_vk2MOvXE": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T00:15:36.510236Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 341s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T00:00:38Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "UFC Selling BMF Title Opportunity to Fans for… 800k?! Ariel Helwani Reacts",
+      "transcript_provider": null,
+      "updated_at": "2026-12-03T00:15:36.510236Z",
+      "video_id": "js_vk2MOvXE"
+    },
     "jv92XSW5NQE": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
