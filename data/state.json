@@ -1709,6 +1709,26 @@
       "updated_at": "2026-11-30T02:59:46.366350Z",
       "video_id": "AUh4_19Qdh8"
     },
+    "AY1SxYmLq20": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T23:15:35.779298Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 135s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T23:10:02Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "AEW CHALLENGING WWE 🤯",
+      "transcript_provider": null,
+      "updated_at": "2026-12-03T23:15:35.779298Z",
+      "video_id": "AY1SxYmLq20"
+    },
     "AbYRnY4y_BU": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
@@ -4548,6 +4568,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-30T17:15:37.714577Z",
       "video_id": "ZbL_aLAHQiw"
+    },
+    "ZqysU26sEng": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T23:15:35.779298Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 145s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T23:00:11Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "THEY DO NOT UNDERSTAND MORALITY 😂😂😂",
+      "transcript_provider": null,
+      "updated_at": "2026-12-03T23:15:35.779298Z",
+      "video_id": "ZqysU26sEng"
     },
     "ZyPjOU9SHbU": {
       "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
