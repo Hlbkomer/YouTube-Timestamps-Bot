@@ -11,7 +11,7 @@
   },
   "daily_chapter_counts": {
     "2026-12-02": 12,
-    "2026-12-03": 16
+    "2026-12-03": 17
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -269,6 +269,26 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "1M3Vdl6DRkU"
     },
+    "1ufzB3nB98Y": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T19:30:46.804141Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T19:15:01Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "This Just Happened In Atlanta Georgia DON'T IGNORE THIS‼️😲 - He Thought He Was Playing GTA 6, Memes",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T19:30:46.804141Z",
+      "video_id": "1ufzB3nB98Y"
+    },
     "20hDdwJpTzM": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -481,12 +501,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-03T15:34:11Z",
       "reply_count": null,
-      "retry_count": 15,
+      "retry_count": 16,
       "shared_published": false,
       "status": "pending_live",
       "title": "UFC Saudi Arabia Preview: Adesanya Must Win, No Americans, Garry Being Punished? | BITB | 12/3/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-03T19:15:41.557905Z",
+      "updated_at": "2026-12-03T19:30:46.804141Z",
       "video_id": "3LWbk6iNEmg"
     },
     "3Mb2hGM7WFk": {
