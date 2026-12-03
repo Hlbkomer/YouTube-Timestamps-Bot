@@ -1,6 +1,6 @@
 {
   "daily_bot_pool_chapter_counts": {
-    "2026-12-03": 1
+    "2026-12-03": 2
   },
   "daily_bot_pool_counts": {},
   "daily_channel_comment_counts": {
@@ -11,7 +11,7 @@
   },
   "daily_chapter_counts": {
     "2026-12-02": 12,
-    "2026-12-03": 4
+    "2026-12-03": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5788,6 +5788,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:36:54.066046Z",
       "video_id": "lJ9M3Uk8D1s"
+    },
+    "lOqm7UGEbwo": {
+      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "channel_name": "Latent Space",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T02:30:48.166298Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 35 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T02:14:34Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "Why You Can't Simulate Depression in a Dish — Sri Kosuri, Octant",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T02:30:48.166298Z",
+      "video_id": "lOqm7UGEbwo"
     },
     "lROjgv_ofNs": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
