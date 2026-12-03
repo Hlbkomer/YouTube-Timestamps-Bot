@@ -11,7 +11,7 @@
   },
   "daily_chapter_counts": {
     "2026-12-02": 12,
-    "2026-12-03": 5
+    "2026-12-03": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1268,6 +1268,26 @@
       "transcript_provider": null,
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "8cGfJOU3AlQ"
+    },
+    "8qbuGDKMsu8": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T05:15:36.917261Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T05:00:12Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "UFO... Something VERY Dark Is Happening❗😲 - Aliens, UFO, Why Files, Joe Rogan, Skinwalker, TikToks",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T05:15:36.917261Z",
+      "video_id": "8qbuGDKMsu8"
     },
     "90B2WCPUrRo": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
