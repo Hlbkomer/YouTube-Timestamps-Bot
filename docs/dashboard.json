@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:45:42.018988+00:00",
+  "generated_at": "2026-12-03T19:01:33.505417+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -10,7 +10,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 15,
+    "chapters_today": 16,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -19,7 +19,7 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 48,
-    "total_db_only": 25,
+    "total_db_only": 26,
     "total_likes": 146,
     "shadowban_detected": true,
     "shadowban_note": "48h cooldown pause active (Shared DB publishing continues). Click Resume on dashboard after YouTube Studio verification & cooldown.",
@@ -65,7 +65,7 @@
       ],
       "comments_today": 0,
       "posted_count": 8,
-      "db_only_count": 5,
+      "db_only_count": 6,
       "total_likes": 23,
       "avg_likes": 2.88,
       "checked_comments": 8,
@@ -407,6 +407,19 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "CEZuLUtU9Ag",
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "title": "Shara Bullet OUT of Israel Adesanya Fight at UFC Saudi Arabia, Kopylov Steps In; Instant Reaction",
+      "status": "published_db_only",
+      "updated_at": "2026-12-03T19:01:02.537051+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "shared_published": true,
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "ffeQ-82vDyk",
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -1173,19 +1186,6 @@
       "reply_count": 0,
       "shared_published": true,
       "note": "Posted 44 chapters."
-    },
-    {
-      "video_id": "SDTn_cgUdZw",
-      "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
-      "channel_name": "Bigelow Podcast",
-      "title": "Does Consciousness Survive Death? Chris Carter on the Case for the Afterlife | Bigelow Podcast Ep.12",
-      "status": "posted",
-      "updated_at": "2026-11-29T22:26:40.250697+00:00",
-      "comment_id": "Ugw9hkzqpurs8zAjNnB4AaABAg",
-      "like_count": 0,
-      "reply_count": 0,
-      "shared_published": true,
-      "note": "Posted 35 chapters."
     }
   ],
   "rejected_channels": [
