@@ -501,12 +501,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-03T15:34:11Z",
       "reply_count": null,
-      "retry_count": 19,
+      "retry_count": 20,
       "shared_published": false,
       "status": "pending_live",
       "title": "UFC Saudi Arabia Preview: Adesanya Must Win, No Americans, Garry Being Punished? | BITB | 12/3/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-03T20:01:02.216537Z",
+      "updated_at": "2026-12-03T20:15:39.345662Z",
       "video_id": "3LWbk6iNEmg"
     },
     "3Mb2hGM7WFk": {
@@ -1228,6 +1228,26 @@
       "transcript_provider": null,
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "7AR1KDNIkbE"
+    },
+    "7G6VY74nZ2I": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T20:15:39.345662Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 9s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T19:56:07Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "😂💰",
+      "transcript_provider": null,
+      "updated_at": "2026-12-03T20:15:39.345662Z",
+      "video_id": "7G6VY74nZ2I"
     },
     "7TNSLVv9RkI": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
@@ -6468,6 +6488,26 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-03T01:45:34.623392Z",
       "video_id": "ou2hxM9-zIE"
+    },
+    "p0gZMktjkwo": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T20:15:39.345662Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 57s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T20:00:18Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "HASAN SUMMONS THOR 😂😂😂",
+      "transcript_provider": null,
+      "updated_at": "2026-12-03T20:15:39.345662Z",
+      "video_id": "p0gZMktjkwo"
     },
     "p2rPyeIVhPI": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
