@@ -481,12 +481,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-03T15:34:11Z",
       "reply_count": null,
-      "retry_count": 6,
+      "retry_count": 7,
       "shared_published": false,
       "status": "pending_live",
       "title": "UFC Saudi Arabia Preview: Adesanya Must Win, No Americans, Garry Being Punished? | BITB | 12/3/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-03T17:01:00.492673Z",
+      "updated_at": "2026-12-03T17:15:40.745249Z",
       "video_id": "3LWbk6iNEmg"
     },
     "3Mb2hGM7WFk": {
@@ -888,6 +888,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "5iM0qNBE27o"
+    },
+    "5t6zobwFV9A": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T17:15:40.745249Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 46s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T17:00:36Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "LIBERALS ARE MENTALLY ILL 😂😂😂",
+      "transcript_provider": null,
+      "updated_at": "2026-12-03T17:15:40.745249Z",
+      "video_id": "5t6zobwFV9A"
     },
     "5tcxTzHZdME": {
       "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
