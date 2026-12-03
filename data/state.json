@@ -1,5 +1,7 @@
 {
-  "daily_bot_pool_chapter_counts": {},
+  "daily_bot_pool_chapter_counts": {
+    "2026-12-03": 1
+  },
   "daily_bot_pool_counts": {},
   "daily_channel_comment_counts": {
     "2026-12-02": {
@@ -9,7 +11,7 @@
   },
   "daily_chapter_counts": {
     "2026-12-02": 12,
-    "2026-12-03": 2
+    "2026-12-03": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -426,6 +428,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "3B2HRPuwylE"
+    },
+    "3HojQX0Vy08": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T01:45:34.623392Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 26 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T01:30:32Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "Danny Sabatello GOES OFF on American MMA Fans, LOVES Rizin/Japan, Wants Aljamain Sterling in RAF",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T01:45:34.623392Z",
+      "video_id": "3HojQX0Vy08"
     },
     "3Mb2hGM7WFk": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -6026,6 +6048,26 @@
       "transcript_provider": null,
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "ob5rMm-JLMc"
+    },
+    "ou2hxM9-zIE": {
+      "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
+      "channel_name": "Gamers Nexus",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T01:45:34.623392Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T01:23:15Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "HW News - NVIDIA \"is Compromised,\" Mainstream Media Fumbles Jensen Story, ASUS: 8GB RAM \"Enough\"",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T01:45:34.623392Z",
+      "video_id": "ou2hxM9-zIE"
     },
     "p2rPyeIVhPI": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
