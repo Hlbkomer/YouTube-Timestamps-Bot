@@ -489,6 +489,26 @@
       "updated_at": "2026-12-01T21:01:03.383175Z",
       "video_id": "3TOAdE5xOig"
     },
+    "3sE2xC2FxHc": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T02:45:38.592201Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 134s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T02:30:15Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Why Didn't WWE Properly Honor Bronson Reed? 🤔",
+      "transcript_provider": null,
+      "updated_at": "2026-12-03T02:45:38.592201Z",
+      "video_id": "3sE2xC2FxHc"
+    },
     "3tl9l8jHCRc": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
