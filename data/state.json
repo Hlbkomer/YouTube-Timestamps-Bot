@@ -11,7 +11,7 @@
   },
   "daily_chapter_counts": {
     "2026-12-02": 12,
-    "2026-12-03": 8
+    "2026-12-03": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2068,6 +2068,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-30T02:59:46.366350Z",
       "video_id": "FzORY5uknFU"
+    },
+    "G1pEjNJunc8": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T13:30:50.197584Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T13:22:16Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "Souboj kamarádů?, Sivákova prohra, tvrdé KO Kohouta, návrat legendy a tragédie | Breakdown NEWS",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T13:30:50.197584Z",
+      "video_id": "G1pEjNJunc8"
     },
     "GUJypvNsJEQ": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
