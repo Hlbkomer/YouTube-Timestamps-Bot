@@ -989,6 +989,26 @@
       "updated_at": "2026-11-29T21:58:16.917286Z",
       "video_id": "6wlZQXy9i5g"
     },
+    "70KmZbbGKVo": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T02:15:37.369597Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 422s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T02:00:22Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "AEW Announces SoFI Stadium Mega Show to Counter WWE WrestleMania Weekend in Riyhad; Helwani Reacts",
+      "transcript_provider": null,
+      "updated_at": "2026-12-03T02:15:37.369597Z",
+      "video_id": "70KmZbbGKVo"
+    },
     "72ByOwIY81o": {
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
       "channel_name": "BD BREAKDOWN",
