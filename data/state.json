@@ -11,7 +11,7 @@
   },
   "daily_chapter_counts": {
     "2026-12-02": 12,
-    "2026-12-03": 9
+    "2026-12-03": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1108,6 +1108,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:54:53.373166Z",
       "video_id": "7A5pQae8L3I"
+    },
+    "7AMpaV3Vt-Y": {
+      "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
+      "channel_name": "Nuxanor",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T15:15:37.949232Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 32 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T15:00:10Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "🚨 MASSIVE LEAK... PATRIOTS ARE IN CONTROL 🚨",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T15:15:37.949232Z",
+      "video_id": "7AMpaV3Vt-Y"
     },
     "7AR1KDNIkbE": {
       "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",

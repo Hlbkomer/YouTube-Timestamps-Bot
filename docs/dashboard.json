@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:01:03.886117+00:00",
+  "generated_at": "2026-12-03T15:16:41.576712+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -10,7 +10,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 9,
+    "chapters_today": 10,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -19,7 +19,7 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 48,
-    "total_db_only": 19,
+    "total_db_only": 20,
     "total_likes": 146,
     "shadowban_detected": true,
     "shadowban_note": "48h cooldown pause active (Shared DB publishing continues). Click Resume on dashboard after YouTube Studio verification & cooldown.",
@@ -131,7 +131,7 @@
       ],
       "comments_today": 0,
       "posted_count": 3,
-      "db_only_count": 0,
+      "db_only_count": 1,
       "total_likes": 2,
       "avg_likes": 0.67,
       "checked_comments": 3,
@@ -407,6 +407,19 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "7AMpaV3Vt-Y",
+      "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
+      "channel_name": "Nuxanor",
+      "title": "🚨 MASSIVE LEAK... PATRIOTS ARE IN CONTROL 🚨",
+      "status": "published_db_only",
+      "updated_at": "2026-12-03T15:15:37.949232+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "shared_published": true,
+      "note": "Published 32 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "G1pEjNJunc8",
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
@@ -1173,19 +1186,6 @@
       "reply_count": 0,
       "shared_published": true,
       "note": "Posted 15 chapters."
-    },
-    {
-      "video_id": "-FdDPFt5VMM",
-      "channel_id": "UCRIhV3w6H2i_NmnYrovWo5g",
-      "channel_name": "Životy slavných",
-      "title": "Jan Amos Komenský: Jeden z největších Čechů, který nikdy neztratil víru",
-      "status": "posted",
-      "updated_at": "2026-11-29T19:26:11.924130+00:00",
-      "comment_id": "UgxiZtMAHFiznU9CfGN4AaABAg",
-      "like_count": 0,
-      "reply_count": 0,
-      "shared_published": true,
-      "note": "Posted 13 chapters."
     }
   ],
   "rejected_channels": [
