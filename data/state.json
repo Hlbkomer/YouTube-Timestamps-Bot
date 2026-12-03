@@ -7509,6 +7509,26 @@
       "updated_at": "2026-11-29T19:09:48.003390Z",
       "video_id": "x_iGXvD04KM"
     },
+    "yM9W8TpqXJo": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T04:30:46.208245Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 71s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T04:19:11Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Akbar Abdullaev vs Mairon Santos",
+      "transcript_provider": null,
+      "updated_at": "2026-12-03T04:30:46.208245Z",
+      "video_id": "yM9W8TpqXJo"
+    },
     "yPVYQO51jGo": {
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
       "channel_name": "BD BREAKDOWN",
