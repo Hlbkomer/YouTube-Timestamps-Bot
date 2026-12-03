@@ -11,7 +11,7 @@
   },
   "daily_chapter_counts": {
     "2026-12-02": 12,
-    "2026-12-03": 6
+    "2026-12-03": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2468,6 +2468,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:29:55.041546Z",
       "video_id": "KvlOR5Ljupk"
+    },
+    "L4zDcvwV7Fk": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T13:15:37.778798Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 47 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T13:00:00Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "We will never get this back..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T13:15:37.778798Z",
+      "video_id": "L4zDcvwV7Fk"
     },
     "LD8Anyb4jZU": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -5448,6 +5468,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:29:55.041546Z",
       "video_id": "iBA1btP3LHk"
+    },
+    "iCj1eOmtLfY": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T13:15:37.778798Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T13:00:29Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "The internet made him public enemy #1..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T13:15:37.778798Z",
+      "video_id": "iCj1eOmtLfY"
     },
     "iKx3gAODybU": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
