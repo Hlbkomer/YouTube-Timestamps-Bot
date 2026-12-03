@@ -11,7 +11,7 @@
   },
   "daily_chapter_counts": {
     "2026-12-02": 12,
-    "2026-12-03": 17
+    "2026-12-03": 18
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -501,12 +501,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-03T15:34:11Z",
       "reply_count": null,
-      "retry_count": 23,
+      "retry_count": 24,
       "shared_published": false,
       "status": "pending_live",
       "title": "UFC Saudi Arabia Preview: Adesanya Must Win, No Americans, Garry Being Punished? | BITB | 12/3/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-03T21:01:00.388889Z",
+      "updated_at": "2026-12-03T21:15:40.212995Z",
       "video_id": "3LWbk6iNEmg"
     },
     "3Mb2hGM7WFk": {
@@ -4648,6 +4648,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "_ret5fxNmcI"
+    },
+    "a5yKarOTx0A": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T21:15:40.212995Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 18 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T21:00:05Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "VIRAL FEMINIST COMPLETELY MELTS DOWN IN DEBATE... HAHAHAHA.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T21:15:40.212995Z",
+      "video_id": "a5yKarOTx0A"
     },
     "aBM85OSvDLs": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
