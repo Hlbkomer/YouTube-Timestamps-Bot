@@ -8,7 +8,8 @@
     }
   },
   "daily_chapter_counts": {
-    "2026-12-02": 12
+    "2026-12-02": 12,
+    "2026-12-03": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4945,6 +4946,26 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-01T18:15:35.114950Z",
       "video_id": "fgBN4fGr7Nw"
+    },
+    "fkjBgcI2JSc": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T00:01:01.788760Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-02T23:30:34Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "Sean Brady Predicts Yaroslav Amosov Subs Ian Garry, Reacts to Morales Getting Interim Title Shot",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T00:01:01.788760Z",
+      "video_id": "fkjBgcI2JSc"
     },
     "fnVd5hb14VQ": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
