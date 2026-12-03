@@ -809,6 +809,26 @@
       "updated_at": "2026-12-01T17:06:38.473547Z",
       "video_id": "4wEFKkTgeGM"
     },
+    "4y5dZYmeBX8": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T22:30:51.495187Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 70s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T22:21:54Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Abdul Hussein vs Hecher Sosa",
+      "transcript_provider": null,
+      "updated_at": "2026-12-03T22:30:51.495187Z",
+      "video_id": "4y5dZYmeBX8"
+    },
     "58aG4CrUVeg": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
