@@ -11,7 +11,7 @@
   },
   "daily_chapter_counts": {
     "2026-12-02": 12,
-    "2026-12-03": 13
+    "2026-12-03": 15
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -481,12 +481,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-03T15:34:11Z",
       "reply_count": null,
-      "retry_count": 10,
+      "retry_count": 11,
       "shared_published": false,
       "status": "pending_live",
       "title": "UFC Saudi Arabia Preview: Adesanya Must Win, No Americans, Garry Being Punished? | BITB | 12/3/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-03T18:01:01.640580Z",
+      "updated_at": "2026-12-03T18:15:36.034195Z",
       "video_id": "3LWbk6iNEmg"
     },
     "3Mb2hGM7WFk": {
@@ -5249,6 +5249,26 @@
       "updated_at": "2026-12-01T01:00:58.284279Z",
       "video_id": "fKNxN2MkZcg"
     },
+    "ffeQ-82vDyk": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T18:15:36.034195Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 29 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T18:00:00Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "Joe Rogan Experience #2591 - Derek, More Plates More Dates",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T18:15:36.034195Z",
+      "video_id": "ffeQ-82vDyk"
+    },
     "fgBN4fGr7Nw": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -6348,6 +6368,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "oLjUdRJ3LJo"
+    },
+    "o_GCLFAVk-Y": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T18:15:36.034195Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T18:00:30Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "IT INSTANTLY BACKFIRED... BAHAHAHAHAHAHA.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T18:15:36.034195Z",
+      "video_id": "o_GCLFAVk-Y"
     },
     "ob5rMm-JLMc": {
       "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
