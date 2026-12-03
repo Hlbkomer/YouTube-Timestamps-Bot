@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:01:33.175768+00:00",
+  "generated_at": "2026-12-03T16:16:20.301534+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -10,7 +10,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 12,
+    "chapters_today": 13,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -19,7 +19,7 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 48,
-    "total_db_only": 22,
+    "total_db_only": 23,
     "total_likes": 146,
     "shadowban_detected": true,
     "shadowban_note": "48h cooldown pause active (Shared DB publishing continues). Click Resume on dashboard after YouTube Studio verification & cooldown.",
@@ -87,7 +87,7 @@
       ],
       "comments_today": 0,
       "posted_count": 9,
-      "db_only_count": 4,
+      "db_only_count": 5,
       "total_likes": 83,
       "avg_likes": 10.38,
       "checked_comments": 8,
@@ -407,6 +407,19 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "8vZEy71xyoU",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "He thought he could arrest the cops..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-03T16:15:40.533810+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "shared_published": true,
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "2CmrycAERgY",
       "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
@@ -1173,19 +1186,6 @@
       "reply_count": 0,
       "shared_published": true,
       "note": "Posted 13 chapters."
-    },
-    {
-      "video_id": "7TNSLVv9RkI",
-      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
-      "channel_name": "SKizzle",
-      "title": "Gamers WON... GTA 6 FIRES Woke Devs & MASS Refunds‼️😭 - Asmongold, xQC on GTA 6 Gameplay PS5 & Xbox",
-      "status": "posted",
-      "updated_at": "2026-11-29T22:01:08.434161+00:00",
-      "comment_id": "UgzVISY1CbaT4WKwKjJ4AaABAg",
-      "like_count": 0,
-      "reply_count": 0,
-      "shared_published": true,
-      "note": "Posted 17 chapters."
     }
   ],
   "rejected_channels": [

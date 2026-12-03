@@ -11,7 +11,7 @@
   },
   "daily_chapter_counts": {
     "2026-12-02": 12,
-    "2026-12-03": 12
+    "2026-12-03": 13
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -481,12 +481,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-03T15:34:11Z",
       "reply_count": null,
-      "retry_count": 2,
+      "retry_count": 3,
       "shared_published": false,
       "status": "pending_live",
       "title": "UFC Saudi Arabia Preview: Adesanya Must Win, No Americans, Garry Being Punished? | BITB | 12/3/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-03T16:01:02.330258Z",
+      "updated_at": "2026-12-03T16:15:40.533810Z",
       "video_id": "3LWbk6iNEmg"
     },
     "3Mb2hGM7WFk": {
@@ -1348,6 +1348,26 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-03T05:15:36.917261Z",
       "video_id": "8qbuGDKMsu8"
+    },
+    "8vZEy71xyoU": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T16:15:40.533810Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T16:00:20Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "He thought he could arrest the cops..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T16:15:40.533810Z",
+      "video_id": "8vZEy71xyoU"
     },
     "90B2WCPUrRo": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
