@@ -11,7 +11,7 @@
   },
   "daily_chapter_counts": {
     "2026-12-02": 12,
-    "2026-12-03": 10
+    "2026-12-03": 11
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -448,6 +448,26 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-03T01:45:34.623392Z",
       "video_id": "3HojQX0Vy08"
+    },
+    "3LWbk6iNEmg": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T15:45:34.382706Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Video is currently 'upcoming'; will re-check later.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T15:34:11Z",
+      "reply_count": null,
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_live",
+      "title": "UFC Saudi Arabia Preview: Adesanya Must Win, No Americans, Garry Being Punished? | BITB | 12/3/26",
+      "transcript_provider": null,
+      "updated_at": "2026-12-03T15:45:34.382706Z",
+      "video_id": "3LWbk6iNEmg"
     },
     "3Mb2hGM7WFk": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -2888,6 +2908,26 @@
       "transcript_provider": null,
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "NYFGCESmikA"
+    },
+    "NyktjYEO2W8": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T15:45:34.382706Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T15:30:30Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "Twitch Just Got F**king Destroyed…",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T15:45:34.382706Z",
+      "video_id": "NyktjYEO2W8"
     },
     "O3jcLRIZ5Y8": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
