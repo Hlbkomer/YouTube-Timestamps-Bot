@@ -11,7 +11,7 @@
   },
   "daily_chapter_counts": {
     "2026-12-02": 12,
-    "2026-12-03": 18
+    "2026-12-03": 19
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -88,6 +88,26 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-11-29T19:26:11.924130Z",
       "video_id": "-FdDPFt5VMM"
+    },
+    "-PKs_3D5kRU": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T21:30:46.727671Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 58s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T21:18:35Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Modestino Rodrigues vs Mateus Duclos",
+      "transcript_provider": null,
+      "updated_at": "2026-12-03T21:30:46.727671Z",
+      "video_id": "-PKs_3D5kRU"
     },
     "-V8jDI2-qgw": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -496,17 +516,17 @@
       "first_seen_at": "2026-12-03T15:45:34.382706Z",
       "like_count": null,
       "metrics_updated_at": null,
-      "note": "Video is currently 'live'; will re-check later.",
+      "note": "Published 51 chapters to shared DB only (Shadowban canary paused commenting.).",
       "pending_publish": null,
       "publicly_visible": null,
-      "published_at": "2026-12-03T15:34:11Z",
+      "published_at": "2026-12-03T21:27:11Z",
       "reply_count": null,
       "retry_count": 24,
-      "shared_published": false,
-      "status": "pending_live",
+      "shared_published": true,
+      "status": "published_db_only",
       "title": "UFC Saudi Arabia Preview: Adesanya Must Win, No Americans, Garry Being Punished? | BITB | 12/3/26",
-      "transcript_provider": null,
-      "updated_at": "2026-12-03T21:15:40.212995Z",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-03T21:30:46.727671Z",
       "video_id": "3LWbk6iNEmg"
     },
     "3Mb2hGM7WFk": {
