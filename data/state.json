@@ -2329,6 +2329,26 @@
       "updated_at": "2026-11-29T15:36:54.066046Z",
       "video_id": "J9ZC0dfmOGo"
     },
+    "JGZgaVsB1iM": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-03T14:15:38.482930Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 158s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-03T14:00:14Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "IF GTA WAS IN INDIA 😭😭😭",
+      "transcript_provider": null,
+      "updated_at": "2026-12-03T14:15:38.482930Z",
+      "video_id": "JGZgaVsB1iM"
+    },
     "Jfv7t9SRcsY": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
