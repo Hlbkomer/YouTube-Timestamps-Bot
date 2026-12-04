@@ -6390,6 +6390,26 @@
       "updated_at": "2026-11-29T21:58:16.917286Z",
       "video_id": "mOWIzd-n9do"
     },
+    "mYh1JGnMRH4": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T02:30:55.141822Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 66s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T02:00:39Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "HE’S 100% CORRECT 😂😂😂",
+      "transcript_provider": null,
+      "updated_at": "2026-12-04T02:30:55.141822Z",
+      "video_id": "mYh1JGnMRH4"
+    },
     "ml1hyhqBEJE": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
