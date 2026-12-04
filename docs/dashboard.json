@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:45:45.804017+00:00",
+  "generated_at": "2026-12-04T01:02:27.124981+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -10,7 +10,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 1,
+    "chapters_today": 2,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -19,7 +19,7 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 48,
-    "total_db_only": 30,
+    "total_db_only": 31,
     "total_likes": 146,
     "shadowban_detected": true,
     "shadowban_note": "48h cooldown pause active (Shared DB publishing continues). Click Resume on dashboard after YouTube Studio verification & cooldown.",
@@ -87,7 +87,7 @@
       ],
       "comments_today": 0,
       "posted_count": 9,
-      "db_only_count": 5,
+      "db_only_count": 6,
       "total_likes": 83,
       "avg_likes": 10.38,
       "checked_comments": 8,
@@ -407,6 +407,19 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "--PCQPyGJLM",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "The unthinkable just happened..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-04T01:01:48.888300+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "shared_published": true,
+      "note": "Published 23 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "5mqE7UOgofo",
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
@@ -1173,19 +1186,6 @@
       "reply_count": 0,
       "shared_published": true,
       "note": "Posted 31 chapters."
-    },
-    {
-      "video_id": "sfmt_uEvLtY",
-      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
-      "channel_name": "MorePegasus",
-      "title": "Asmongold Daughter Situation Is Insane..",
-      "status": "posted",
-      "updated_at": "2026-11-30T15:54:33.880629+00:00",
-      "comment_id": "Ugy6uahGlH_NCxohj7t4AaABAg",
-      "like_count": 1,
-      "reply_count": 0,
-      "shared_published": true,
-      "note": "Posted 11 chapters."
     }
   ],
   "rejected_channels": [

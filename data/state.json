@@ -12,7 +12,7 @@
   "daily_chapter_counts": {
     "2026-12-02": 12,
     "2026-12-03": 19,
-    "2026-12-04": 1
+    "2026-12-04": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -30,6 +30,26 @@
   "shadowban_note": "48h cooldown pause active (Shared DB publishing continues). Click Resume on dashboard after YouTube Studio verification & cooldown.",
   "version": 1,
   "videos": {
+    "--PCQPyGJLM": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T01:01:48.888300Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 23 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T00:58:41Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "The unthinkable just happened..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-04T01:01:48.888300Z",
+      "video_id": "--PCQPyGJLM"
+    },
     "-1EzKHYEGfA": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
