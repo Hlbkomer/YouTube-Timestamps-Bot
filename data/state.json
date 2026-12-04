@@ -13,7 +13,7 @@
   "daily_chapter_counts": {
     "2026-12-02": 12,
     "2026-12-03": 19,
-    "2026-12-04": 4
+    "2026-12-04": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4670,6 +4670,26 @@
       "transcript_provider": null,
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "ZyPjOU9SHbU"
+    },
+    "_7w-fd6GSNo": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T12:00:57.558955Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 28 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T12:00:33Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "Cro Cop vs Moeil, schovaný Dulatov a OKTAGON 99 s expertem na německé MMA | Breakdown Speciál",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-04T12:00:57.558955Z",
+      "video_id": "_7w-fd6GSNo"
     },
     "_BF0dqcOWzw": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
