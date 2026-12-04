@@ -763,12 +763,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-04T18:56:25Z",
       "reply_count": null,
-      "retry_count": 11,
+      "retry_count": 12,
       "shared_published": false,
       "status": "pending_live",
       "title": "KOMUNITNÍ STREAM: Jak bude vypadat STANDASHOW?",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T21:15:36.943721Z",
+      "updated_at": "2026-12-04T21:30:48.626768Z",
       "video_id": "4bnVkssIJnc"
     },
     "4hTsFu8ndp4": {
@@ -3690,6 +3690,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T22:01:47.279461Z",
       "video_id": "Qya0JTDQzho"
+    },
+    "R32aocL5qko": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T21:30:48.626768Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 61s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T21:19:26Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Should Oblique Kicks Be BANNED? Ian Garry Weighs in 👀",
+      "transcript_provider": null,
+      "updated_at": "2026-12-04T21:30:48.626768Z",
+      "video_id": "R32aocL5qko"
     },
     "R3a6Ds5fjbw": {
       "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
