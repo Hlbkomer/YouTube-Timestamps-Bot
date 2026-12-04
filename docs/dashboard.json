@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:16:55.490553+00:00",
+  "generated_at": "2026-12-04T19:31:39.309126+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -10,7 +10,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 11,
+    "chapters_today": 12,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -19,7 +19,7 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 48,
-    "total_db_only": 40,
+    "total_db_only": 41,
     "total_likes": 147,
     "shadowban_detected": true,
     "shadowban_note": "ALERT (anonymous-api-key): 0/3 recent comments publicly visible (newest 2 hidden). Commenting paused; Shared DB stays active.",
@@ -285,7 +285,7 @@
       ],
       "comments_today": 0,
       "posted_count": 6,
-      "db_only_count": 4,
+      "db_only_count": 5,
       "total_likes": 3,
       "avg_likes": 0.5,
       "checked_comments": 6,
@@ -407,6 +407,19 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "OZxaIh5t7vw",
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "title": "Gamers WON... GTA 6 Boycott & PlayStation CANCELS‼️😭 - Asmongold, xQC on GTA 6 Gameplay PS5 & Xbox",
+      "status": "published_db_only",
+      "updated_at": "2026-12-04T19:30:46.929192+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "shared_published": true,
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "oBAYs-pM4qg",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -1173,19 +1186,6 @@
       "reply_count": 0,
       "shared_published": true,
       "note": "Posted 32 chapters."
-    },
-    {
-      "video_id": "goWvs7GeCyo",
-      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "Eugene Bareman Stops UIberg vs. Stirling Fight From Happening: Is That Fair? Ariel Helwani Reacts",
-      "status": "posted",
-      "updated_at": "2026-12-01T01:45:33.881036+00:00",
-      "comment_id": "UgzJCi_4rXUqDcSD5IZ4AaABAg",
-      "like_count": 5,
-      "reply_count": 0,
-      "shared_published": true,
-      "note": "Posted 13 chapters."
     }
   ],
   "rejected_channels": [

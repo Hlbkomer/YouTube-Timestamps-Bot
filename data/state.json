@@ -13,7 +13,7 @@
   "daily_chapter_counts": {
     "2026-12-02": 12,
     "2026-12-03": 19,
-    "2026-12-04": 11
+    "2026-12-04": 12
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -763,12 +763,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-04T18:56:25Z",
       "reply_count": null,
-      "retry_count": 3,
+      "retry_count": 4,
       "shared_published": false,
       "status": "pending_live",
       "title": "KOMUNITNÍ STREAM: Jak bude vypadat STANDASHOW?",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T19:15:33.696994Z",
+      "updated_at": "2026-12-04T19:30:46.929192Z",
       "video_id": "4bnVkssIJnc"
     },
     "4hTsFu8ndp4": {
@@ -3371,6 +3371,26 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "OXdGzv7aLh8"
     },
+    "OZxaIh5t7vw": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T19:30:46.929192Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T19:15:31Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "Gamers WON... GTA 6 Boycott & PlayStation CANCELS‼️😭 - Asmongold, xQC on GTA 6 Gameplay PS5 & Xbox",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-04T19:30:46.929192Z",
+      "video_id": "OZxaIh5t7vw"
+    },
     "OkqjB0Q-mV4": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
       "channel_name": "Lily Nova Starseed",
@@ -5663,12 +5683,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-04T18:58:54Z",
       "reply_count": null,
-      "retry_count": 1,
+      "retry_count": 2,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T19:15:33.696994Z",
+      "updated_at": "2026-12-04T19:30:46.929192Z",
       "video_id": "fJ9ikum0zaA"
     },
     "fKNxN2MkZcg": {
@@ -6418,17 +6438,17 @@
       "first_seen_at": "2026-12-04T14:45:40.804129Z",
       "like_count": null,
       "metrics_updated_at": null,
-      "note": "Video is currently 'live'; will re-check later.",
+      "note": "Supadata transcript not ready for l-ysxkzIjSs (HTTP 206)",
       "pending_publish": null,
       "publicly_visible": null,
-      "published_at": "2026-12-04T14:37:34Z",
+      "published_at": "2026-12-04T19:23:54Z",
       "reply_count": null,
-      "retry_count": 20,
+      "retry_count": 21,
       "shared_published": false,
-      "status": "pending_live",
+      "status": "pending_transcript",
       "title": "Ian Garry's Tough Test, Israel Adesanya's New Opponent, Saudi Arabia Attacks | The Craic | 12/4/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T19:15:33.696994Z",
+      "updated_at": "2026-12-04T19:30:46.929192Z",
       "video_id": "l-ysxkzIjSs"
     },
     "l2KRrJhjaOc": {
