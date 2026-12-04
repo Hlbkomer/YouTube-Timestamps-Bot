@@ -13,7 +13,7 @@
   "daily_chapter_counts": {
     "2026-12-02": 12,
     "2026-12-03": 19,
-    "2026-12-04": 9
+    "2026-12-04": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2130,6 +2130,26 @@
       "transcript_provider": null,
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "DoClosH_W2M"
+    },
+    "DvsrZqYxJBM": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T18:30:47.126196Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 42 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T18:00:16Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "Joe Rogan Experience #2592 - Taylor McMahon",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-04T18:30:47.126196Z",
+      "video_id": "DvsrZqYxJBM"
     },
     "E63ATEKg3GU": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
@@ -6343,12 +6363,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-04T14:37:34Z",
       "reply_count": null,
-      "retry_count": 15,
+      "retry_count": 16,
       "shared_published": false,
       "status": "pending_live",
       "title": "Ian Garry's Tough Test, Israel Adesanya's New Opponent, Saudi Arabia Attacks | The Craic | 12/4/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T18:15:37.218626Z",
+      "updated_at": "2026-12-04T18:30:47.126196Z",
       "video_id": "l-ysxkzIjSs"
     },
     "l2KRrJhjaOc": {
