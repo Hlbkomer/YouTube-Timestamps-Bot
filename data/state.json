@@ -2791,6 +2791,26 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "KmZKA_DG4-0"
     },
+    "KpqDOP3YoTo": {
+      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "channel_name": "Latent Space",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T17:45:35.136959Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Supadata transcript not ready for KpqDOP3YoTo (HTTP 206)",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T17:34:33Z",
+      "reply_count": null,
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_transcript",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "transcript_provider": null,
+      "updated_at": "2026-12-04T17:45:35.136959Z",
+      "video_id": "KpqDOP3YoTo"
+    },
     "KvlOR5Ljupk": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -6323,12 +6343,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-04T14:37:34Z",
       "reply_count": null,
-      "retry_count": 12,
+      "retry_count": 13,
       "shared_published": false,
       "status": "pending_live",
       "title": "Ian Garry's Tough Test, Israel Adesanya's New Opponent, Saudi Arabia Attacks | The Craic | 12/4/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T17:30:47.559281Z",
+      "updated_at": "2026-12-04T17:45:35.136959Z",
       "video_id": "l-ysxkzIjSs"
     },
     "l2KRrJhjaOc": {
