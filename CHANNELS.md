@@ -12,7 +12,7 @@
 | [PowerfulJRE](https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ) | Active | `comment` | podcast | 30m | 2 | 3 | 0.0 | 2026-12-01 18:30 |
 | [The Ariel Helwani Show](https://www.youtube.com/channel/UCVOdVp54jLrFhRUm4S29HeA) | Active | `comment` | mma-sports | 15m | 8 | 8 | 2.9 | 2026-12-02 00:15 |
 | [Asmongold TV](https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog) | Active | `comment` | gaming-commentary | 15m | 9 | 8 | 10.0 | 2026-12-02 13:45 |
-| [Nux Taku](https://www.youtube.com/channel/UCBBU7zUOhR_qShfMV26UUCA) | Active | `comment` | gaming-commentary | 15m | 4 | 5 | 1.8 | 2026-12-02 00:30 |
+| [Nux Taku](https://www.youtube.com/channel/UCBBU7zUOhR_qShfMV26UUCA) | Active | `comment` | gaming-commentary | 15m | 4 | 6 | 1.8 | 2026-12-02 00:30 |
 | [Nuxanor](https://www.youtube.com/channel/UCNgWKYz-_O0ji11BG9crjLA) | Active | `comment` | gaming-commentary | 15m | 3 | 1 | 0.7 | 2026-12-01 17:08 |
 | [Bigelow Podcast](https://www.youtube.com/channel/UCsVcWJzbROaYDCM4fKSJ68w) | Active | `comment` | podcast | 15m | 1 | 0 | 0.0 | 2026-11-29 22:26 |
 | [MorePegasus](https://www.youtube.com/channel/UCjuKQCmKlCtrPL2wl1uIphQ) | Active | `comment` | gaming-commentary | 15m | 3 | 3 | 0.3 | 2026-12-01 17:06 |

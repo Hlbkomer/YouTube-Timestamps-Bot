@@ -13,7 +13,7 @@
   "daily_chapter_counts": {
     "2026-12-02": 12,
     "2026-12-03": 19,
-    "2026-12-04": 14
+    "2026-12-04": 15
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -763,12 +763,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-04T18:56:25Z",
       "reply_count": null,
-      "retry_count": 10,
+      "retry_count": 11,
       "shared_published": false,
       "status": "pending_live",
       "title": "KOMUNITNÍ STREAM: Jak bude vypadat STANDASHOW?",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T21:00:57.468858Z",
+      "updated_at": "2026-12-04T21:15:36.943721Z",
       "video_id": "4bnVkssIJnc"
     },
     "4hTsFu8ndp4": {
@@ -7190,6 +7190,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T22:01:47.279461Z",
       "video_id": "q8AXU3fODQk"
+    },
+    "qEspKpIxArw": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T21:15:36.943721Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T21:00:30Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "THE 'BLACK FOOD' SITUATION IS DIABOLICAL... BAHAHAHAHA.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-04T21:15:36.943721Z",
+      "video_id": "qEspKpIxArw"
     },
     "qHIuk6xxqxs": {
       "channel_id": "UC4aJMVRrycBeOVEuidU4XVQ",
