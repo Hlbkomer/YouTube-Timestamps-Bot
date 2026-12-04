@@ -8,6 +8,11 @@
     "2026-12-02": {
       "UCQeRaTukNYft1_6AZPACnog": 1,
       "UCeDNCzyWtX6Y1ThbVuxbrtw": 1
+    },
+    "2026-12-04": {
+      "UCQeRaTukNYft1_6AZPACnog": 1,
+      "UCVOdVp54jLrFhRUm4S29HeA": 1,
+      "UCxBcwypKK-W3GHd_RZ9FZrQ": 1
     }
   },
   "daily_chapter_counts": {
@@ -19,11 +24,13 @@
     "2026-11-29": 16,
     "2026-11-30": 8,
     "2026-12-01": 15,
-    "2026-12-02": 9
+    "2026-12-02": 9,
+    "2026-12-04": 3
   },
   "hourly_comment_counts": {
     "2026-12-02T12": 1,
-    "2026-12-02T13": 1
+    "2026-12-02T13": 1,
+    "2026-12-04T23": 3
   },
   "last_discovery_at": "2026-12-02T11:47:27.808078Z",
   "shadowban_checked_at": "2026-12-04T06:42:17.976542Z",
@@ -5714,21 +5721,21 @@
     "fJ9ikum0zaA": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "channel_name": "Latent Space",
-      "comment_id": null,
+      "comment_id": "Ugzb_Gk-R9XKmf1xJsl4AaABAg",
       "first_seen_at": "2026-12-04T19:15:33.696994Z",
       "like_count": null,
       "metrics_updated_at": null,
-      "note": "Published 38 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "note": "Posted 38 chapters.",
       "pending_publish": null,
       "publicly_visible": null,
       "published_at": "2026-12-04T18:58:54Z",
       "reply_count": null,
       "retry_count": 2,
       "shared_published": true,
-      "status": "published_db_only",
+      "status": "posted",
       "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "transcript_provider": "supadata",
-      "updated_at": "2026-12-04T19:45:34.807520Z",
+      "transcript_provider": "shared-chapters",
+      "updated_at": "2026-12-04T23:06:35.703618Z",
       "video_id": "fJ9ikum0zaA"
     },
     "fKNxN2MkZcg": {
@@ -6494,21 +6501,21 @@
     "l-ysxkzIjSs": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
-      "comment_id": null,
+      "comment_id": "Ugy8lyN7jG8EM-6YZth4AaABAg",
       "first_seen_at": "2026-12-04T14:45:40.804129Z",
       "like_count": null,
       "metrics_updated_at": null,
-      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "note": "Posted 16 chapters.",
       "pending_publish": null,
       "publicly_visible": null,
       "published_at": "2026-12-04T19:23:54Z",
       "reply_count": null,
       "retry_count": 26,
       "shared_published": true,
-      "status": "published_db_only",
+      "status": "posted",
       "title": "Ian Garry's Tough Test, Israel Adesanya's New Opponent, Saudi Arabia Attacks | The Craic | 12/4/26",
-      "transcript_provider": "supadata",
-      "updated_at": "2026-12-04T21:00:57.468858Z",
+      "transcript_provider": "shared-chapters",
+      "updated_at": "2026-12-04T23:06:09.226041Z",
       "video_id": "l-ysxkzIjSs"
     },
     "l2KRrJhjaOc": {
@@ -6933,22 +6940,22 @@
     },
     "oBAYs-pM4qg": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
-      "channel_name": "Asmongold TV",
-      "comment_id": null,
+      "channel_name": "Asmongold TV  ",
+      "comment_id": "Ugz0glDp1HHNxGlf0iJ4AaABAg",
       "first_seen_at": "2026-12-04T19:15:33.696994Z",
       "like_count": null,
       "metrics_updated_at": null,
-      "note": "Published 74 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "note": "Posted 74 chapters.",
       "pending_publish": null,
       "publicly_visible": null,
       "published_at": "2026-12-04T19:01:24Z",
       "reply_count": null,
       "retry_count": 0,
       "shared_published": true,
-      "status": "published_db_only",
+      "status": "posted",
       "title": "Millennials keep ruining everything..",
-      "transcript_provider": "supadata",
-      "updated_at": "2026-12-04T19:15:33.696994Z",
+      "transcript_provider": "shared-chapters",
+      "updated_at": "2026-12-04T23:05:09.475060Z",
       "video_id": "oBAYs-pM4qg"
     },
     "oLjUdRJ3LJo": {

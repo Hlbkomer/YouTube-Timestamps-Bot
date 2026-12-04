@@ -99,6 +99,7 @@ def _cmd_test_video(args: argparse.Namespace) -> int:
                 languages=langs,
                 post=args.post,
                 publish_shared=args.publish_shared,
+                reuse_shared=args.reuse_shared,
             )
         except Exception as exc:
             logging.getLogger(__name__).exception("Failed processing %s", video_ref)
@@ -474,6 +475,11 @@ def build_parser() -> argparse.ArgumentParser:
         "--publish-shared",
         action="store_true",
         help="Publish the generated chapters JSON to YouTube-Shared-Chapters.",
+    )
+    test_p.add_argument(
+        "--reuse-shared",
+        action="store_true",
+        help="Reuse existing chapters from YouTube-Shared-Chapters (0 transcript/Gemini cost).",
     )
     test_p.add_argument(
         "--delay",

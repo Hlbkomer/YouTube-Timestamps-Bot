@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:01:46.994683+00:00",
+  "generated_at": "2026-12-04T23:07:40.670370+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -8,18 +8,18 @@
     "vip_channels_count": 13,
     "bot_pool_channels_count": 4,
     "max_bot_pool_channels": 30,
-    "comments_today": 0,
-    "max_comments_per_day": 8,
+    "comments_today": 3,
+    "max_comments_per_day": 60,
     "chapters_today": 16,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
-    "max_bot_pool_comments_per_day": 5,
+    "max_bot_pool_comments_per_day": 20,
     "bot_pool_chapters_today": 4,
     "max_bot_pool_chapters_per_day": 20,
-    "comments_this_hour": 0,
-    "max_comments_per_hour": 1,
-    "total_posted": 48,
-    "total_db_only": 45,
+    "comments_this_hour": 3,
+    "max_comments_per_hour": 6,
+    "total_posted": 51,
+    "total_db_only": 42,
     "total_likes": 147,
     "shadowban_detected": true,
     "shadowban_note": "ALERT (anonymous-api-key): 0/3 recent comments publicly visible (newest 2 hidden). Commenting paused; Shared DB stays active.",
@@ -63,13 +63,13 @@
       "languages": [
         "en"
       ],
-      "comments_today": 0,
-      "posted_count": 8,
-      "db_only_count": 8,
+      "comments_today": 1,
+      "posted_count": 9,
+      "db_only_count": 7,
       "total_likes": 23,
       "avg_likes": 2.88,
       "checked_comments": 8,
-      "last_posted_at": "2026-12-02T00:15:35.270385+00:00"
+      "last_posted_at": "2026-12-04T23:06:09.226041+00:00"
     },
     {
       "name": "Asmongold TV",
@@ -85,13 +85,13 @@
       "languages": [
         "en"
       ],
-      "comments_today": 0,
-      "posted_count": 9,
-      "db_only_count": 8,
+      "comments_today": 1,
+      "posted_count": 10,
+      "db_only_count": 7,
       "total_likes": 80,
       "avg_likes": 10.0,
       "checked_comments": 8,
-      "last_posted_at": "2026-12-02T13:45:37.854823+00:00"
+      "last_posted_at": "2026-12-04T23:05:09.475060+00:00"
     },
     {
       "name": "Nux Taku",
@@ -373,13 +373,13 @@
       "languages": [
         "en"
       ],
-      "comments_today": 0,
-      "posted_count": 0,
-      "db_only_count": 4,
+      "comments_today": 1,
+      "posted_count": 1,
+      "db_only_count": 3,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 0,
-      "last_posted_at": null
+      "last_posted_at": "2026-12-04T23:06:35.703618+00:00"
     },
     {
       "name": "STANDASHOW",
@@ -408,6 +408,45 @@
   ],
   "recent_videos": [
     {
+      "video_id": "fJ9ikum0zaA",
+      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "channel_name": "Latent Space",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "status": "posted",
+      "updated_at": "2026-12-04T23:06:35.703618+00:00",
+      "comment_id": "Ugzb_Gk-R9XKmf1xJsl4AaABAg",
+      "like_count": null,
+      "reply_count": null,
+      "shared_published": true,
+      "note": "Posted 38 chapters."
+    },
+    {
+      "video_id": "l-ysxkzIjSs",
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "title": "Ian Garry's Tough Test, Israel Adesanya's New Opponent, Saudi Arabia Attacks | The Craic | 12/4/26",
+      "status": "posted",
+      "updated_at": "2026-12-04T23:06:09.226041+00:00",
+      "comment_id": "Ugy8lyN7jG8EM-6YZth4AaABAg",
+      "like_count": null,
+      "reply_count": null,
+      "shared_published": true,
+      "note": "Posted 16 chapters."
+    },
+    {
+      "video_id": "oBAYs-pM4qg",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV  ",
+      "title": "Millennials keep ruining everything..",
+      "status": "posted",
+      "updated_at": "2026-12-04T23:05:09.475060+00:00",
+      "comment_id": "Ugz0glDp1HHNxGlf0iJ4AaABAg",
+      "like_count": null,
+      "reply_count": null,
+      "shared_published": true,
+      "note": "Posted 74 chapters."
+    },
+    {
       "video_id": "4bnVkssIJnc",
       "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
       "channel_name": "STANDASHOW",
@@ -434,32 +473,6 @@
       "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.)."
     },
     {
-      "video_id": "l-ysxkzIjSs",
-      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "Ian Garry's Tough Test, Israel Adesanya's New Opponent, Saudi Arabia Attacks | The Craic | 12/4/26",
-      "status": "published_db_only",
-      "updated_at": "2026-12-04T21:00:57.468858+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "shared_published": true,
-      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "fJ9ikum0zaA",
-      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
-      "channel_name": "Latent Space",
-      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "status": "published_db_only",
-      "updated_at": "2026-12-04T19:45:34.807520+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "shared_published": true,
-      "note": "Published 38 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
       "video_id": "OZxaIh5t7vw",
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
@@ -471,19 +484,6 @@
       "reply_count": null,
       "shared_published": true,
       "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "oBAYs-pM4qg",
-      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
-      "channel_name": "Asmongold TV",
-      "title": "Millennials keep ruining everything..",
-      "status": "published_db_only",
-      "updated_at": "2026-12-04T19:15:33.696994+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "shared_published": true,
-      "note": "Published 74 chapters to shared DB only (Shadowban canary paused commenting.)."
     },
     {
       "video_id": "DvsrZqYxJBM",

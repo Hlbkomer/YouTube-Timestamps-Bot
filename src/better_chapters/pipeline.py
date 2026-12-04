@@ -899,8 +899,9 @@ class ChapterPipeline:
         languages: list[str] | None = None,
         post: bool = False,
         publish_shared: bool = False,
+        reuse_shared: bool = False,
     ) -> tuple[VideoMetadata, str, str | None, bool]:
-        """Generate chapters for one video (optionally posting to YouTube and/or shared chapters)."""
+        """Generate (or reuse shared) chapters for one video and optionally post/publish."""
         video_id = extract_video_id(video_id_or_url)
         video: VideoMetadata | None = None
 
@@ -908,24 +909,56 @@ class ChapterPipeline:
             meta_map = self.youtube.get_videos_metadata([video_id])
             video = meta_map.get(video_id)
 
-        preferred_langs = (
-            languages if languages else resolve_preferred_languages(video, ["en"])
-        )
-        transcript = self.transcripts.fetch(video_id, languages=preferred_langs)
+        reused_shared_record: SharedChaptersRecord | None = None
+        chapters: list[Chapter] | None = None
+        transcript_provider = "shared-chapters"
 
-        if video is None:
-            est_duration = int(max((s.start + s.duration for s in transcript.segments), default=0))
+        if reuse_shared and self.shared_chapters is not None:
+            existing_shared = self.shared_chapters.get_existing(video_id)
+            if existing_shared is not None:
+                reused_shared_record = existing_shared[0]
+                chapters = shared_record_to_chapters(reused_shared_record)
+                logger.info(
+                    "Reusing %d existing shared chapters for %s from %s (0 transcript/Gemini cost).",
+                    len(chapters),
+                    video_id,
+                    self.settings.shared_chapters_repo,
+                )
+
+        if chapters is None:
+            preferred_langs = (
+                languages if languages else resolve_preferred_languages(video, ["en"])
+            )
+            transcript = self.transcripts.fetch(video_id, languages=preferred_langs)
+            transcript_provider = transcript.provider
+
+            if video is None:
+                est_duration = int(
+                    max((s.start + s.duration for s in transcript.segments), default=0)
+                )
+                video = VideoMetadata(
+                    video_id=video_id,
+                    channel_id="",
+                    channel_title="Unknown Channel",
+                    title=f"YouTube Video {video_id}",
+                    description="",
+                    published_at=utc_now(),
+                    duration_seconds=est_duration,
+                )
+
+            chapters = self.generator.generate(video, transcript.segments)
+        elif video is None:
+            existing_state = self.state.get_video(video_id)
             video = VideoMetadata(
                 video_id=video_id,
-                channel_id="",
-                channel_title="Unknown Channel",
-                title=f"YouTube Video {video_id}",
+                channel_id=existing_state.channel_id if existing_state else "",
+                channel_title=existing_state.channel_name if existing_state else "Unknown Channel",
+                title=existing_state.title if existing_state else f"YouTube Video {video_id}",
                 description="",
-                published_at=utc_now(),
-                duration_seconds=est_duration,
+                published_at=existing_state.published_at if existing_state else utc_now(),
+                duration_seconds=max((c.timestamp_seconds for c in chapters), default=0) + 60,
             )
 
-        chapters = self.generator.generate(video, transcript.segments)
         generated_at = utc_now()
         comment_text = format_chapters_comment(chapters)
 
@@ -940,8 +973,10 @@ class ChapterPipeline:
                 now=generated_at,
             )
 
-        shared_published = False
-        if publish_shared or (post and self.shared_chapters is not None):
+        shared_published = reused_shared_record is not None
+        if reused_shared_record is None and (
+            publish_shared or (post and self.shared_chapters is not None)
+        ):
             if self.shared_chapters is None:
                 raise SharedChaptersError(
                     "SHARED_CHAPTERS_TOKEN is not configured in environment/.env."
@@ -957,7 +992,8 @@ class ChapterPipeline:
             shared_published = True
 
         if post or shared_published:
-            self.state.increment_daily_chapter_count(now=generated_at)
+            if reused_shared_record is None:
+                self.state.increment_daily_chapter_count(now=generated_at)
             status = VideoStatus.POSTED if (post or comment_id) else VideoStatus.PUBLISHED_DB_ONLY
             self.state.upsert_video(
                 video_id=video.video_id,
@@ -967,7 +1003,7 @@ class ChapterPipeline:
                 published_at=video.published_at,
                 status=status,
                 comment_id=comment_id,
-                transcript_provider=transcript.provider,
+                transcript_provider=transcript_provider,
                 shared_published=shared_published,
                 clear_pending_publish=shared_published,
                 note=(

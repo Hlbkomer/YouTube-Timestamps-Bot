@@ -1,9 +1,12 @@
 # Posted Comments
 
-Total posted: **48**
+Total posted: **51**
 
 | Posted (UTC) | Channel | Video | Comment | Likes | Details |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 23:06 | Latent Space | [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](https://www.youtube.com/watch?v=fJ9ikum0zaA) | [View comment](https://www.youtube.com/watch?v=fJ9ikum0zaA&lc=Ugzb_Gk-R9XKmf1xJsl4AaABAg) | — | Posted 38 chapters. |
+| 2026-12-04 23:06 | The Ariel Helwani Show | [Ian Garry's Tough Test, Israel Adesanya's New Opponent, Saudi Arabia Attacks \| The Craic \| 12/4/26](https://www.youtube.com/watch?v=l-ysxkzIjSs) | [View comment](https://www.youtube.com/watch?v=l-ysxkzIjSs&lc=Ugy8lyN7jG8EM-6YZth4AaABAg) | — | Posted 16 chapters. |
+| 2026-12-04 23:05 | Asmongold TV   | [Millennials keep ruining everything..](https://www.youtube.com/watch?v=oBAYs-pM4qg) | [View comment](https://www.youtube.com/watch?v=oBAYs-pM4qg&lc=Ugz0glDp1HHNxGlf0iJ4AaABAg) | — | Posted 74 chapters. |
 | 2026-12-02 13:45 | Asmongold TV | [The US is about to SNAP..](https://www.youtube.com/watch?v=LD8Anyb4jZU) | [View comment](https://www.youtube.com/watch?v=LD8Anyb4jZU&lc=UgyRTImK9rB8pwZhm154AaABAg) | — | Posted 10 chapters. |
 | 2026-12-02 12:09 | STANDASHOW | [ÚNIKY ZE SPISŮ NEJSOU INVESTIGATIVA. Zlámalová rozjela válku s Deníkem N](https://www.youtube.com/watch?v=QhyJdBSlfTM) | [View comment](https://www.youtube.com/watch?v=QhyJdBSlfTM&lc=Ugye_Qxkq9deqbYmk8V4AaABAg) | 1 | Posted 15 chapters. |
 | 2026-12-02 09:45 | BD BREAKDOWN | [OKTAGON ruší PPV a přesouvá se na Primu! Kolik prý práva stála a co to přinese? \| Breakdown Reakce](https://www.youtube.com/watch?v=uef2wLMFuY4) | [View comment](https://www.youtube.com/watch?v=uef2wLMFuY4&lc=UgwnuwkGfL0pRX71jZt4AaABAg) | 0 | Posted 23 chapters. |

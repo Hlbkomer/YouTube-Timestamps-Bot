@@ -10,8 +10,8 @@
 | Channel | Status | Mode | Category | Min Len | Posted | DB-Only | Avg Likes | Last Posted (UTC) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [PowerfulJRE](https://www.youtube.com/channel/UCzQUP1qoWDoEbmsQxvdjxgQ) | Active | `comment` | podcast | 30m | 2 | 3 | 0.0 | 2026-12-01 18:30 |
-| [The Ariel Helwani Show](https://www.youtube.com/channel/UCVOdVp54jLrFhRUm4S29HeA) | Active | `comment` | mma-sports | 15m | 8 | 8 | 2.9 | 2026-12-02 00:15 |
-| [Asmongold TV](https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog) | Active | `comment` | gaming-commentary | 15m | 9 | 8 | 10.0 | 2026-12-02 13:45 |
+| [The Ariel Helwani Show](https://www.youtube.com/channel/UCVOdVp54jLrFhRUm4S29HeA) | Active | `comment` | mma-sports | 15m | 9 | 7 | 2.9 | 2026-12-04 23:06 |
+| [Asmongold TV](https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog) | Active | `comment` | gaming-commentary | 15m | 10 | 7 | 10.0 | 2026-12-04 23:05 |
 | [Nux Taku](https://www.youtube.com/channel/UCBBU7zUOhR_qShfMV26UUCA) | Active | `comment` | gaming-commentary | 15m | 4 | 6 | 1.8 | 2026-12-02 00:30 |
 | [Nuxanor](https://www.youtube.com/channel/UCNgWKYz-_O0ji11BG9crjLA) | Active | `comment` | gaming-commentary | 15m | 3 | 1 | 0.7 | 2026-12-01 17:08 |
 | [Bigelow Podcast](https://www.youtube.com/channel/UCsVcWJzbROaYDCM4fKSJ68w) | Active | `comment` | podcast | 15m | 1 | 0 | 0.0 | 2026-11-29 22:26 |
@@ -29,5 +29,5 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Lex Fridman](https://www.youtube.com/channel/UCSHZKyawb77ixDdsGog4iWA) | Active | `comment` | ai-dev | 15m | 0 | 0 | — | — |
 | [Gamers Nexus](https://www.youtube.com/channel/UChIs72whgZI9w6d6FhwGGHA) | Active | `comment` | tech-apple | 15m | 0 | 1 | — | — |
-| [Latent Space](https://www.youtube.com/channel/UCxBcwypKK-W3GHd_RZ9FZrQ) | Active | `comment` | ai-dev | 15m | 0 | 4 | — | — |
+| [Latent Space](https://www.youtube.com/channel/UCxBcwypKK-W3GHd_RZ9FZrQ) | Active | `comment` | ai-dev | 15m | 1 | 3 | — | 2026-12-04 23:06 |
 | [STANDASHOW](https://www.youtube.com/channel/UCeDNCzyWtX6Y1ThbVuxbrtw) | Active | `comment` | cz-sk-podcasts | 15m | 1 | 2 | 1.0 | 2026-12-02 12:09 |
