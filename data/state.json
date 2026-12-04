@@ -763,12 +763,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-04T18:56:25Z",
       "reply_count": null,
-      "retry_count": 6,
+      "retry_count": 7,
       "shared_published": false,
       "status": "pending_live",
       "title": "KOMUNITNÍ STREAM: Jak bude vypadat STANDASHOW?",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T20:01:01.553387Z",
+      "updated_at": "2026-12-04T20:15:34.170870Z",
       "video_id": "4bnVkssIJnc"
     },
     "4hTsFu8ndp4": {
@@ -5131,6 +5131,26 @@
       "updated_at": "2026-12-01T21:01:03.383175Z",
       "video_id": "bQWm2A2UN9w"
     },
+    "bSUnGNnVqIA": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T20:15:34.170870Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 151s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T20:00:06Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "MULTICULTURAL VOLTRON 😭😭😭",
+      "transcript_provider": null,
+      "updated_at": "2026-12-04T20:15:34.170870Z",
+      "video_id": "bSUnGNnVqIA"
+    },
     "bYTW6ZrLmyo": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
       "channel_name": "Nuxanor",
@@ -6231,6 +6251,26 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "j-aAM_vQyXE"
     },
+    "j-x1GvK9gAQ": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T20:15:34.170870Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 71s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T20:08:14Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Marco Tulio vs Jun Yong Park",
+      "transcript_provider": null,
+      "updated_at": "2026-12-04T20:15:34.170870Z",
+      "video_id": "j-x1GvK9gAQ"
+    },
     "jB-LGQEm43w": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
@@ -6443,12 +6483,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-04T19:23:54Z",
       "reply_count": null,
-      "retry_count": 23,
+      "retry_count": 24,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "Ian Garry's Tough Test, Israel Adesanya's New Opponent, Saudi Arabia Attacks | The Craic | 12/4/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T20:01:01.553387Z",
+      "updated_at": "2026-12-04T20:15:34.170870Z",
       "video_id": "l-ysxkzIjSs"
     },
     "l2KRrJhjaOc": {
