@@ -13,7 +13,7 @@
   "daily_chapter_counts": {
     "2026-12-02": 12,
     "2026-12-03": 19,
-    "2026-12-04": 5
+    "2026-12-04": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -7050,6 +7050,26 @@
       "transcript_provider": null,
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "rhQc2SPV3tQ"
+    },
+    "rsC3sf7EXV8": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T13:45:38.135801Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T13:22:36Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "He’s really him..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-04T13:45:38.135801Z",
+      "video_id": "rsC3sf7EXV8"
     },
     "rt9NaxDMqbM": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
