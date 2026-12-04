@@ -13,7 +13,7 @@
   "daily_chapter_counts": {
     "2026-12-02": 12,
     "2026-12-03": 19,
-    "2026-12-04": 3
+    "2026-12-04": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3030,6 +3030,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "N8zNdtCLJmA"
+    },
+    "NGzTxHKdMN0": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T05:15:36.244564Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T05:00:00Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "Everyone is Starting To See What's Happening in America... And It's Making People Angry",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-04T05:15:36.244564Z",
+      "video_id": "NGzTxHKdMN0"
     },
     "NMFn6IjThPk": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",

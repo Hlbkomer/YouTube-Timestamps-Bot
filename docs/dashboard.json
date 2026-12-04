@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:01:53.249133+00:00",
+  "generated_at": "2026-12-04T05:16:03.301435+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -10,7 +10,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 3,
+    "chapters_today": 4,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -19,7 +19,7 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 48,
-    "total_db_only": 32,
+    "total_db_only": 33,
     "total_likes": 146,
     "shadowban_detected": true,
     "shadowban_note": "48h cooldown pause active (Shared DB publishing continues). Click Resume on dashboard after YouTube Studio verification & cooldown.",
@@ -285,7 +285,7 @@
       ],
       "comments_today": 0,
       "posted_count": 6,
-      "db_only_count": 3,
+      "db_only_count": 4,
       "total_likes": 2,
       "avg_likes": 0.33,
       "checked_comments": 6,
@@ -407,6 +407,19 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "NGzTxHKdMN0",
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "title": "Everyone is Starting To See What's Happening in America... And It's Making People Angry",
+      "status": "published_db_only",
+      "updated_at": "2026-12-04T05:15:36.244564+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "shared_published": true,
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "wyM8cSv85hk",
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
@@ -1173,19 +1186,6 @@
       "reply_count": 0,
       "shared_published": true,
       "note": "Posted 16 chapters."
-    },
-    {
-      "video_id": "uKY8Ycy-40M",
-      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
-      "channel_name": "Asmongold TV",
-      "title": "The UK just did the unthinkable..",
-      "status": "posted",
-      "updated_at": "2026-11-30T16:45:38.178315+00:00",
-      "comment_id": "UgyZlqpQrU0SdxLNH914AaABAg",
-      "like_count": 0,
-      "reply_count": 0,
-      "shared_published": true,
-      "note": "Posted 14 chapters."
     }
   ],
   "rejected_channels": [
