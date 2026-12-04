@@ -29,5 +29,5 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Lex Fridman](https://www.youtube.com/channel/UCSHZKyawb77ixDdsGog4iWA) | Active | `comment` | ai-dev | 15m | 0 | 0 | — | — |
 | [Gamers Nexus](https://www.youtube.com/channel/UChIs72whgZI9w6d6FhwGGHA) | Active | `comment` | tech-apple | 15m | 0 | 1 | — | — |
-| [Latent Space](https://www.youtube.com/channel/UCxBcwypKK-W3GHd_RZ9FZrQ) | Active | `comment` | ai-dev | 15m | 0 | 2 | — | — |
+| [Latent Space](https://www.youtube.com/channel/UCxBcwypKK-W3GHd_RZ9FZrQ) | Active | `comment` | ai-dev | 15m | 0 | 3 | — | — |
 | [STANDASHOW](https://www.youtube.com/channel/UCeDNCzyWtX6Y1ThbVuxbrtw) | Active | `comment` | cz-sk-podcasts | 15m | 1 | 1 | 1.0 | 2026-12-02 12:09 |

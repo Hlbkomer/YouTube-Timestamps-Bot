@@ -1,7 +1,7 @@
 {
   "daily_bot_pool_chapter_counts": {
     "2026-12-03": 3,
-    "2026-12-04": 1
+    "2026-12-04": 2
   },
   "daily_bot_pool_counts": {},
   "daily_channel_comment_counts": {
@@ -13,7 +13,7 @@
   "daily_chapter_counts": {
     "2026-12-02": 12,
     "2026-12-03": 19,
-    "2026-12-04": 8
+    "2026-12-04": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2798,17 +2798,17 @@
       "first_seen_at": "2026-12-04T17:45:35.136959Z",
       "like_count": null,
       "metrics_updated_at": null,
-      "note": "Supadata transcript not ready for KpqDOP3YoTo (HTTP 206)",
+      "note": "Published 36 chapters to shared DB only (Shadowban canary paused commenting.).",
       "pending_publish": null,
       "publicly_visible": null,
       "published_at": "2026-12-04T17:34:33Z",
       "reply_count": null,
       "retry_count": 1,
-      "shared_published": false,
-      "status": "pending_transcript",
+      "shared_published": true,
+      "status": "published_db_only",
       "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "transcript_provider": null,
-      "updated_at": "2026-12-04T17:45:35.136959Z",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-04T18:01:05.280586Z",
       "video_id": "KpqDOP3YoTo"
     },
     "KvlOR5Ljupk": {
@@ -6338,17 +6338,17 @@
       "first_seen_at": "2026-12-04T14:45:40.804129Z",
       "like_count": null,
       "metrics_updated_at": null,
-      "note": "Video is currently 'upcoming'; will re-check later.",
+      "note": "Video is currently 'live'; will re-check later.",
       "pending_publish": null,
       "publicly_visible": null,
       "published_at": "2026-12-04T14:37:34Z",
       "reply_count": null,
-      "retry_count": 13,
+      "retry_count": 14,
       "shared_published": false,
       "status": "pending_live",
       "title": "Ian Garry's Tough Test, Israel Adesanya's New Opponent, Saudi Arabia Attacks | The Craic | 12/4/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T17:45:35.136959Z",
+      "updated_at": "2026-12-04T18:01:05.280586Z",
       "video_id": "l-ysxkzIjSs"
     },
     "l2KRrJhjaOc": {
