@@ -7990,6 +7990,26 @@
       "updated_at": "2026-12-02T23:01:00.931431Z",
       "video_id": "wy3c3PX5xCU"
     },
+    "wyM8cSv85hk": {
+      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "channel_name": "Latent Space",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T04:45:35.285971Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Supadata transcript not ready for wyM8cSv85hk (HTTP 206)",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T04:28:32Z",
+      "reply_count": null,
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_transcript",
+      "title": "Why Bots are Hot",
+      "transcript_provider": null,
+      "updated_at": "2026-12-04T04:45:35.285971Z",
+      "video_id": "wyM8cSv85hk"
+    },
     "x0VSm6IjcDQ": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "channel_name": "Latent Space",
