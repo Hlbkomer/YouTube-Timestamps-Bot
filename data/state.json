@@ -2411,6 +2411,26 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "H9rF1CSSh-w"
     },
+    "HI05NUwI9rc": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T14:15:40.302691Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 84s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T14:00:18Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "THIS ONE’S A KILLSHOT 😂😂",
+      "transcript_provider": null,
+      "updated_at": "2026-12-04T14:15:40.302691Z",
+      "video_id": "HI05NUwI9rc"
+    },
     "HJz7_NdSLMg": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
