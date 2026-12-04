@@ -13,7 +13,7 @@
   "daily_chapter_counts": {
     "2026-12-02": 12,
     "2026-12-03": 19,
-    "2026-12-04": 13
+    "2026-12-04": 14
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -763,12 +763,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-04T18:56:25Z",
       "reply_count": null,
-      "retry_count": 9,
+      "retry_count": 10,
       "shared_published": false,
       "status": "pending_live",
       "title": "KOMUNITNÍ STREAM: Jak bude vypadat STANDASHOW?",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T20:45:34.070465Z",
+      "updated_at": "2026-12-04T21:00:57.468858Z",
       "video_id": "4bnVkssIJnc"
     },
     "4hTsFu8ndp4": {
@@ -6478,17 +6478,17 @@
       "first_seen_at": "2026-12-04T14:45:40.804129Z",
       "like_count": null,
       "metrics_updated_at": null,
-      "note": "Supadata transcript not ready for l-ysxkzIjSs (HTTP 206)",
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
       "pending_publish": null,
       "publicly_visible": null,
       "published_at": "2026-12-04T19:23:54Z",
       "reply_count": null,
       "retry_count": 26,
-      "shared_published": false,
-      "status": "pending_transcript",
+      "shared_published": true,
+      "status": "published_db_only",
       "title": "Ian Garry's Tough Test, Israel Adesanya's New Opponent, Saudi Arabia Attacks | The Craic | 12/4/26",
-      "transcript_provider": null,
-      "updated_at": "2026-12-04T20:45:34.070465Z",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-04T21:00:57.468858Z",
       "video_id": "l-ysxkzIjSs"
     },
     "l2KRrJhjaOc": {
