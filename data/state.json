@@ -13,7 +13,7 @@
   "daily_chapter_counts": {
     "2026-12-02": 12,
     "2026-12-03": 19,
-    "2026-12-04": 6
+    "2026-12-04": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3451,6 +3451,26 @@
       "updated_at": "2026-12-02T18:15:40.957802Z",
       "video_id": "QE8RUq-qiZI"
     },
+    "QKyiSNAqxwo": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T15:15:43.979352Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T15:00:04Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "TWITCH CEO FIRED... PATRIOTS ARE IN CONTROL HAHAHAHAHAHA.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-04T15:15:43.979352Z",
+      "video_id": "QKyiSNAqxwo"
+    },
     "QXF3tbYcRao": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
       "channel_name": "Lucrative James",
@@ -6263,12 +6283,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-04T14:37:34Z",
       "reply_count": null,
-      "retry_count": 2,
+      "retry_count": 3,
       "shared_published": false,
       "status": "pending_live",
       "title": "Ian Garry's Tough Test, Israel Adesanya's New Opponent, Saudi Arabia Attacks | The Craic | 12/4/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T15:01:03.125543Z",
+      "updated_at": "2026-12-04T15:15:43.979352Z",
       "video_id": "l-ysxkzIjSs"
     },
     "l2KRrJhjaOc": {
