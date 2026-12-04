@@ -13,7 +13,7 @@
   "daily_chapter_counts": {
     "2026-12-02": 12,
     "2026-12-03": 19,
-    "2026-12-04": 7
+    "2026-12-04": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3471,6 +3471,26 @@
       "updated_at": "2026-12-04T15:15:43.979352Z",
       "video_id": "QKyiSNAqxwo"
     },
+    "QL1x4FcLwrM": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T16:00:58.143700Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T15:30:25Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "New Twitch CEO Just Destroyed Hasan…",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-04T16:00:58.143700Z",
+      "video_id": "QL1x4FcLwrM"
+    },
     "QXF3tbYcRao": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
       "channel_name": "Lucrative James",
@@ -6283,12 +6303,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-04T14:37:34Z",
       "reply_count": null,
-      "retry_count": 5,
+      "retry_count": 6,
       "shared_published": false,
       "status": "pending_live",
       "title": "Ian Garry's Tough Test, Israel Adesanya's New Opponent, Saudi Arabia Attacks | The Craic | 12/4/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T15:45:34.791237Z",
+      "updated_at": "2026-12-04T16:00:58.143700Z",
       "video_id": "l-ysxkzIjSs"
     },
     "l2KRrJhjaOc": {
