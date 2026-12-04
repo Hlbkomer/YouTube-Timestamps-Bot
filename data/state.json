@@ -1898,6 +1898,26 @@
       "updated_at": "2026-12-01T22:30:48.567876Z",
       "video_id": "BBAT-YQqXVI"
     },
+    "BLnoBEpcPYY": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T23:15:40.839652Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 160s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T23:00:17Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "MALFOID MEETS THE DURSLEYS 😭😭",
+      "transcript_provider": null,
+      "updated_at": "2026-12-04T23:15:40.839652Z",
+      "video_id": "BLnoBEpcPYY"
+    },
     "BoGxWYnbPKM": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
       "channel_name": "Nuxanor",
