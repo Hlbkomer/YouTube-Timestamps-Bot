@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:45:47.774354+00:00",
+  "generated_at": "2026-12-04T23:01:46.994683+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -10,16 +10,16 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 15,
+    "chapters_today": 16,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
-    "bot_pool_chapters_today": 3,
+    "bot_pool_chapters_today": 4,
     "max_bot_pool_chapters_per_day": 20,
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 48,
-    "total_db_only": 44,
+    "total_db_only": 45,
     "total_likes": 147,
     "shadowban_detected": true,
     "shadowban_note": "ALERT (anonymous-api-key): 0/3 recent comments publicly visible (newest 2 hidden). Commenting paused; Shared DB stays active.",
@@ -399,7 +399,7 @@
       ],
       "comments_today": 0,
       "posted_count": 1,
-      "db_only_count": 1,
+      "db_only_count": 2,
       "total_likes": 1,
       "avg_likes": 1.0,
       "checked_comments": 1,
@@ -407,6 +407,19 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "4bnVkssIJnc",
+      "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
+      "channel_name": "STANDASHOW",
+      "title": "KOMUNITNÍ STREAM: Jak bude vypadat STANDASHOW?",
+      "status": "published_db_only",
+      "updated_at": "2026-12-04T23:01:01.663947+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "shared_published": true,
+      "note": "Published 38 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "qEspKpIxArw",
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -1173,19 +1186,6 @@
       "reply_count": 0,
       "shared_published": true,
       "note": "Posted 12 chapters."
-    },
-    {
-      "video_id": "MhKtf5IyV7Q",
-      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
-      "channel_name": "BD BREAKDOWN",
-      "title": "Rozbor UFC Saudská Arábie: Adesanya vs Magomedov / Garry vs Amosov | Breakdown Preview",
-      "status": "posted",
-      "updated_at": "2026-12-01T16:38:41.214092+00:00",
-      "comment_id": "UgzV2mv7cclQvuGXbwt4AaABAg",
-      "like_count": 4,
-      "reply_count": 0,
-      "shared_published": true,
-      "note": "Posted 14 chapters."
     }
   ],
   "rejected_channels": [
