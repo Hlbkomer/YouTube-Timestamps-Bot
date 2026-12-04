@@ -13,7 +13,7 @@
   "daily_chapter_counts": {
     "2026-12-02": 12,
     "2026-12-03": 19,
-    "2026-12-04": 10
+    "2026-12-04": 11
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -758,17 +758,17 @@
       "first_seen_at": "2026-12-04T18:58:13.583630Z",
       "like_count": null,
       "metrics_updated_at": null,
-      "note": "Video is currently 'upcoming'; will re-check later.",
+      "note": "Video is currently 'live'; will re-check later.",
       "pending_publish": null,
       "publicly_visible": null,
       "published_at": "2026-12-04T18:56:25Z",
       "reply_count": null,
-      "retry_count": 2,
+      "retry_count": 3,
       "shared_published": false,
       "status": "pending_live",
       "title": "KOMUNITNÍ STREAM: Jak bude vypadat STANDASHOW?",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T19:00:58.859167Z",
+      "updated_at": "2026-12-04T19:15:33.696994Z",
       "video_id": "4bnVkssIJnc"
     },
     "4hTsFu8ndp4": {
@@ -2230,6 +2230,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "EFBcnTyS370"
+    },
+    "ENyolKjrIG4": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T19:15:33.696994Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 20s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T19:03:01Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Do these 10 things to stay broke forever",
+      "transcript_provider": null,
+      "updated_at": "2026-12-04T19:15:33.696994Z",
+      "video_id": "ENyolKjrIG4"
     },
     "Elpn7bz-zsk": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
@@ -5631,6 +5651,26 @@
       "updated_at": "2026-11-30T13:24:11.586696Z",
       "video_id": "fFiGWddOs4M"
     },
+    "fJ9ikum0zaA": {
+      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "channel_name": "Latent Space",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T19:15:33.696994Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Supadata transcript not ready for fJ9ikum0zaA (HTTP 206)",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T18:58:54Z",
+      "reply_count": null,
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_transcript",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "transcript_provider": null,
+      "updated_at": "2026-12-04T19:15:33.696994Z",
+      "video_id": "fJ9ikum0zaA"
+    },
     "fKNxN2MkZcg": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -6383,12 +6423,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-04T14:37:34Z",
       "reply_count": null,
-      "retry_count": 19,
+      "retry_count": 20,
       "shared_published": false,
       "status": "pending_live",
       "title": "Ian Garry's Tough Test, Israel Adesanya's New Opponent, Saudi Arabia Attacks | The Craic | 12/4/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T19:00:58.859167Z",
+      "updated_at": "2026-12-04T19:15:33.696994Z",
       "video_id": "l-ysxkzIjSs"
     },
     "l2KRrJhjaOc": {
@@ -6810,6 +6850,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "o6oRGN4WBbo"
+    },
+    "oBAYs-pM4qg": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T19:15:33.696994Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 74 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T19:01:24Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "Millennials keep ruining everything..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-04T19:15:33.696994Z",
+      "video_id": "oBAYs-pM4qg"
     },
     "oLjUdRJ3LJo": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
