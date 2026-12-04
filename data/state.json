@@ -11,7 +11,8 @@
   },
   "daily_chapter_counts": {
     "2026-12-02": 12,
-    "2026-12-03": 19
+    "2026-12-03": 19,
+    "2026-12-04": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -948,6 +949,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "5iM0qNBE27o"
+    },
+    "5mqE7UOgofo": {
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "comment_id": null,
+      "first_seen_at": "2026-12-04T00:15:37.468023Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T00:15:17Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "Jake Barber Makes an INSANE UFO Claim",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-04T00:15:37.468023Z",
+      "video_id": "5mqE7UOgofo"
     },
     "5t6zobwFV9A": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
