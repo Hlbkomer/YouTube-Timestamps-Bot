@@ -1,7 +1,7 @@
 {
   "daily_bot_pool_chapter_counts": {
     "2026-12-03": 3,
-    "2026-12-04": 2
+    "2026-12-04": 3
   },
   "daily_bot_pool_counts": {},
   "daily_channel_comment_counts": {
@@ -13,7 +13,7 @@
   "daily_chapter_counts": {
     "2026-12-02": 12,
     "2026-12-03": 19,
-    "2026-12-04": 12
+    "2026-12-04": 13
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -763,12 +763,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-04T18:56:25Z",
       "reply_count": null,
-      "retry_count": 4,
+      "retry_count": 5,
       "shared_published": false,
       "status": "pending_live",
       "title": "KOMUNITNÍ STREAM: Jak bude vypadat STANDASHOW?",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T19:30:46.929192Z",
+      "updated_at": "2026-12-04T19:45:34.807520Z",
       "video_id": "4bnVkssIJnc"
     },
     "4hTsFu8ndp4": {
@@ -5678,17 +5678,17 @@
       "first_seen_at": "2026-12-04T19:15:33.696994Z",
       "like_count": null,
       "metrics_updated_at": null,
-      "note": "Supadata transcript not ready for fJ9ikum0zaA (HTTP 206)",
+      "note": "Published 38 chapters to shared DB only (Shadowban canary paused commenting.).",
       "pending_publish": null,
       "publicly_visible": null,
       "published_at": "2026-12-04T18:58:54Z",
       "reply_count": null,
       "retry_count": 2,
-      "shared_published": false,
-      "status": "pending_transcript",
+      "shared_published": true,
+      "status": "published_db_only",
       "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "transcript_provider": null,
-      "updated_at": "2026-12-04T19:30:46.929192Z",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-04T19:45:34.807520Z",
       "video_id": "fJ9ikum0zaA"
     },
     "fKNxN2MkZcg": {
@@ -6443,12 +6443,12 @@
       "publicly_visible": null,
       "published_at": "2026-12-04T19:23:54Z",
       "reply_count": null,
-      "retry_count": 21,
+      "retry_count": 22,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "Ian Garry's Tough Test, Israel Adesanya's New Opponent, Saudi Arabia Attacks | The Craic | 12/4/26",
       "transcript_provider": null,
-      "updated_at": "2026-12-04T19:30:46.929192Z",
+      "updated_at": "2026-12-04T19:45:34.807520Z",
       "video_id": "l-ysxkzIjSs"
     },
     "l2KRrJhjaOc": {
