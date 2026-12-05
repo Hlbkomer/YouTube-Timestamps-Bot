@@ -8364,6 +8364,26 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "v1X9Fqs5a14"
     },
+    "v4H2muKQduo": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "comment_id": null,
+      "first_seen_at": "2026-12-05T02:09:48.038455Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 40s is below minimum 900s.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-05T02:03:58Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "UFO Sighting at Pyramid Egypt ‼️😲",
+      "transcript_provider": null,
+      "updated_at": "2026-12-05T02:09:48.038455Z",
+      "video_id": "v4H2muKQduo"
+    },
     "v5IJwVnTxzg": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "channel_name": "Latent Space",
