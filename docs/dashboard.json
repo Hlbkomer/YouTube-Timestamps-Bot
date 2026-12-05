@@ -1,17 +1,26 @@
 {
-  "generated_at": "2026-12-05T17:23:27.989922+00:00",
+  "generated_at": "2026-12-05T17:38:38.061549+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-05T17:23:21Z",
+    "mac_heartbeat_utc": "2026-12-05T17:38:31Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 88,
       "max_credits": 150,
       "remaining_credits": 62
+    },
+    "gemini_usage": {
+      "tracked_videos": 0,
+      "total_input_tokens": 0,
+      "total_output_tokens": 0,
+      "total_thoughts_tokens": 0,
+      "total_cost_usd": 0,
+      "today_cost_usd": 0,
+      "avg_cost_per_video": 0.0
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 4,
