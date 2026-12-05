@@ -22,7 +22,7 @@
     "2026-12-02": 12,
     "2026-12-03": 19,
     "2026-12-04": 16,
-    "2026-12-05": 1
+    "2026-12-05": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -723,6 +723,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "4S0-ehJ5IvU"
+    },
+    "4XRL86jhWz0": {
+      "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
+      "channel_name": "Diary of a Pro Gambler",
+      "comment_id": null,
+      "first_seen_at": "2026-12-05T00:32:11.346338Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 25 chapters to shared library.",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-04T22:29:59Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "💰 16 bets for UFC Fight Night Saudi Arabia 💰",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-05T00:32:11.346338Z",
+      "video_id": "4XRL86jhWz0"
     },
     "4XjqOxsqjLk": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
