@@ -134,6 +134,9 @@ def build_dashboard_payload(
             "transcript_provider": rec.transcript_provider or "",
             "chapters_count": _extract_chapters_count(rec.note),
             "shared_published": rec.shared_published,
+            "input_tokens": rec.input_tokens,
+            "output_tokens": rec.output_tokens,
+            "estimated_cost_usd": rec.estimated_cost_usd,
             "note": rec.note or "",
         }
         for rec in recent_posted[:100]

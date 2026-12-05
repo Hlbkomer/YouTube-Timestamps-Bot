@@ -271,6 +271,7 @@
             <th>Video</th>
             <th>Status</th>
             <th>Source</th>
+            <th>Cost</th>
             <th>Likes</th>
             <th>Links</th>
           </tr>
@@ -433,9 +434,9 @@ function relativeTime(iso) {
 }
 
 function providerBadge(prov) {
-  if (prov === "youtube-transcript-api-direct") return `<span class="badge b-green">Mac $0</span>`;
-  if (prov === "supadata") return `<span class="badge b-bot">Supadata</span>`;
-  if (prov === "shared-chapters") return `<span class="badge b-cyan">Shared</span>`;
+  if (prov === "youtube-transcript-api-direct") return `<span class="badge b-green" title="Direct residential Mac transcript (0 Supadata credits)">Mac</span>`;
+  if (prov === "supadata") return `<span class="badge b-bot" title="Supadata transcript fallback (1 credit)">Supadata</span>`;
+  if (prov === "shared-chapters") return `<span class="badge b-cyan" title="Reused existing Shared DB chapters">Shared</span>`;
   return `<span class="badge b-muted">—</span>`;
 }
 
@@ -488,7 +489,7 @@ function render() {
   const gu = s.gemini_usage;
   const geminiCard = (gu && gu.tracked_videos > 0) ? `
       <div class="card">
-        <div class="label"><span>Gemini Spend</span><span>${gu.tracked_videos} tracked</span></div>
+        <div class="label"><span>LLM Spend</span><span>${gu.tracked_videos} tracked</span></div>
         <div class="val">$${gu.total_cost_usd.toFixed(2)}</div>
         <div class="sub">Today: $${gu.today_cost_usd.toFixed(2)} · $${gu.avg_cost_per_video.toFixed(3)}/vid</div>
       </div>` : "";
@@ -696,7 +697,7 @@ function renderVideos() {
 
   const tbody = document.getElementById("videosBody");
   if (!vids.length) {
-    tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:var(--muted);padding:24px;">No videos match this filter.</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:24px;">No videos match this filter.</td></tr>`;
     return;
   }
   tbody.innerHTML = vids.map(v => {
@@ -705,6 +706,12 @@ function renderVideos() {
     const sUrl = `https://hlbkomer.github.io/YouTube-Shared-Chapters/chapters/${v.video_id}.json`;
     const eUrl = `https://github.com/Hlbkomer/YouTube-Shared-Chapters/edit/main/chapters/${v.video_id}.json`;
     const chTag = v.chapters_count ? `<span style="color:var(--muted);font-size:11px;"> · ${v.chapters_count} ch</span>` : "";
+    const costTitle = (v.input_tokens || v.output_tokens)
+      ? `${(v.input_tokens || 0).toLocaleString()} in · ${(v.output_tokens || 0).toLocaleString()} out tokens`
+      : "";
+    const costCell = (v.estimated_cost_usd !== null && v.estimated_cost_usd !== undefined)
+      ? `<span title="${costTitle}">$${v.estimated_cost_usd.toFixed(3)}</span>`
+      : `<span style="color:var(--muted);">—</span>`;
     return `
       <tr>
         <td style="white-space:nowrap;color:var(--muted);" title="${formatLocal(v.updated_at)}">${relativeTime(v.updated_at)}</td>
@@ -712,6 +719,7 @@ function renderVideos() {
         <td><a href="${vUrl}" target="_blank" rel="noopener">${escapeHtml(v.title)}</a>${chTag}</td>
         <td>${v.status === "posted" ? '<span class="badge b-green">posted</span>' : '<span class="badge b-purple">db_only</span>'}</td>
         <td>${providerBadge(v.transcript_provider)}</td>
+        <td style="white-space:nowrap;">${costCell}</td>
         <td><strong>${v.like_count !== null && v.like_count !== undefined ? v.like_count : "—"}</strong></td>
         <td style="white-space:nowrap;">
           ${cUrl ? `<a href="${cUrl}" target="_blank" rel="noopener">Comment</a> · ` : ""}
