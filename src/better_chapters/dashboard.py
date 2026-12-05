@@ -10,6 +10,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any
 from urllib.parse import urlparse
 
+import httpx
+
 from better_chapters.config import (
     Settings,
     append_channel_to_config,
@@ -39,7 +41,38 @@ def _resolve_channel_reference(settings: Settings, ref: str) -> tuple[str, str]:
     return resolve_channel_public(cleaned)
 
 
-def build_dashboard_payload(settings: Settings) -> dict[str, Any]:
+def _fetch_supadata_usage(settings: Settings) -> dict[str, Any] | None:
+    """Fetch live Supadata credit balance via free GET /v1/me (0 credits)."""
+    api_key = settings.supadata_api_key.strip()
+    if not api_key or api_key.startswith("your-"):
+        return None
+    try:
+        resp = httpx.get(
+            "https://api.supadata.ai/v1/me",
+            headers={"x-api-key": api_key},
+            timeout=5.0,
+        )
+        if resp.status_code != 200:
+            return None
+        data = resp.json()
+        max_credits = int(data.get("maxCredits", 0) or 0)
+        used_credits = int(data.get("usedCredits", 0) or 0)
+        return {
+            "plan": str(data.get("plan", "")),
+            "used_credits": used_credits,
+            "max_credits": max_credits,
+            "remaining_credits": max(0, max_credits - used_credits),
+        }
+    except Exception as exc:  # noqa: BLE001
+        logger.debug("Skipping Supadata /v1/me check: %s", exc)
+        return None
+
+
+def build_dashboard_payload(
+    settings: Settings,
+    *,
+    include_live_supadata: bool = False,
+) -> dict[str, Any]:
     """Assemble full JSON payload of status, channels, stats, and rejected IDs."""
     channels_file = load_channels_file(settings.channels_config_path)
     state = StateStore(settings.state_file_path)
@@ -122,6 +155,8 @@ def build_dashboard_payload(settings: Settings) -> dict[str, Any]:
         for cid in channels_file.rejected_channels
     ]
 
+    supadata_info = _fetch_supadata_usage(settings) if include_live_supadata else None
+
     return {
         "generated_at": now.isoformat(),
         "bot_name": BOT_NAME,
@@ -129,6 +164,9 @@ def build_dashboard_payload(settings: Settings) -> dict[str, Any]:
         "repo": "Hlbkomer/YouTube-Timestamps-Bot",
         "shared_repo": settings.shared_chapters_repo,
         "status": {
+            "runner_label": settings.runner_label,
+            "mac_heartbeat_utc": settings.mac_heartbeat_utc or None,
+            "supadata": supadata_info,
             "vip_channels_count": vip_channels_count,
             "bot_pool_channels_count": bot_pool_channels_count,
             "max_bot_pool_channels": settings.max_bot_pool_channels,
@@ -167,7 +205,7 @@ def build_dashboard_payload(settings: Settings) -> dict[str, Any]:
 
 def export_dashboard_json(settings: Settings) -> dict[str, Any]:
     """Export static docs/dashboard.json for the hosted GitHub Pages dashboard."""
-    payload = build_dashboard_payload(settings)
+    payload = build_dashboard_payload(settings, include_live_supadata=True)
     out_path = settings.dashboard_json_path
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(

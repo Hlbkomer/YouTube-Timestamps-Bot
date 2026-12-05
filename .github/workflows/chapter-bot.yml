@@ -18,6 +18,10 @@ on:
         description: "Seed current channel feeds without posting comments"
         type: boolean
         default: false
+      force_cloud:
+        description: "Run on GitHub Actions even if Mac heartbeat is fresh"
+        type: boolean
+        default: false
 
 # Prevent overlapping runs from colliding on data/state.json
 concurrency:
@@ -32,23 +36,72 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Check Mac primary runner heartbeat
+        id: check_mac
+        env:
+          MAC_HEARTBEAT_UTC: ${{ vars.MAC_HEARTBEAT_UTC }}
+          FAILOVER_MINUTES: ${{ vars.MAC_FAILOVER_MINUTES || '35' }}
+          FORCE_CLOUD: ${{ inputs.force_cloud }}
+          IS_SEED: ${{ inputs.seed }}
+        run: |
+          python3 - <<'PY'
+          import os
+          from datetime import datetime, timezone
+
+          gh_out = os.environ["GITHUB_OUTPUT"]
+          force = os.environ.get("FORCE_CLOUD", "").lower() == "true"
+          is_seed = os.environ.get("IS_SEED", "").lower() == "true"
+          hb_raw = os.environ.get("MAC_HEARTBEAT_UTC", "").strip()
+          failover_min = float(os.environ.get("FAILOVER_MINUTES", "35") or "35")
+
+          should_run = True
+          if force or is_seed:
+              print("Forced cloud run or seed requested -> running in cloud.")
+          elif not hb_raw:
+              print("No MAC_HEARTBEAT_UTC set -> running in cloud.")
+          else:
+              try:
+                  hb_dt = datetime.fromisoformat(hb_raw.replace("Z", "+00:00"))
+                  if hb_dt.tzinfo is None:
+                      hb_dt = hb_dt.replace(tzinfo=timezone.utc)
+                  age_min = (datetime.now(timezone.utc) - hb_dt).total_seconds() / 60.0
+                  if age_min < failover_min:
+                      should_run = False
+                      print(f"Mac heartbeat is {age_min:.1f}m old (< {failover_min:.0f}m) -> Mac is active, standing down!")
+                  else:
+                      print(f"Mac heartbeat is {age_min:.1f}m old (>= {failover_min:.0f}m) -> Cloud failover taking over!")
+              except Exception as exc:
+                  print(f"Could not parse MAC_HEARTBEAT_UTC='{hb_raw}' ({exc}) -> running in cloud.")
+
+          with open(gh_out, "a", encoding="utf-8") as fh:
+              fh.write(f"should_run={'true' if should_run else 'false'}\n")
+          PY
+
       - name: Checkout repository
+        if: steps.check_mac.outputs.should_run == 'true'
         uses: actions/checkout@v4
 
       - name: Install uv
+        if: steps.check_mac.outputs.should_run == 'true'
         uses: astral-sh/setup-uv@v5
         with:
           version: "latest"
 
       - name: Set up Python 3.12
+        if: steps.check_mac.outputs.should_run == 'true'
         run: uv python install 3.12
 
       - name: Install dependencies
+        if: steps.check_mac.outputs.should_run == 'true'
         run: uv sync --python 3.12
 
       - name: Run Better Chapters
+        if: steps.check_mac.outputs.should_run == 'true'
         env:
           DRY_RUN: ${{ inputs.dry_run != '' && inputs.dry_run != 'default' && inputs.dry_run || vars.DRY_RUN || 'true' }}
+          FORCE_DB_ONLY: ${{ vars.CLOUD_FORCE_DB_ONLY || 'true' }}
+          RUNNER_LABEL: cloud-failover
+          MAC_HEARTBEAT_UTC: ${{ vars.MAC_HEARTBEAT_UTC }}
           MAX_COMMENTS_PER_DAY: ${{ vars.MAX_COMMENTS_PER_DAY || '60' }}
           MAX_CHAPTERS_PER_DAY: ${{ vars.MAX_CHAPTERS_PER_DAY || '60' }}
           MAX_COMMENTS_PER_RUN: ${{ vars.MAX_COMMENTS_PER_RUN || '2' }}
@@ -84,6 +137,7 @@ jobs:
           uv run --python 3.12 better-chapters export-dashboard
 
       - name: Persist updated state
+        if: steps.check_mac.outputs.should_run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

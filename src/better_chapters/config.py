@@ -41,6 +41,9 @@ class Settings(BaseSettings):
 
     # Safety guardrails & separated VIP vs El Chapo Boto pool budgets
     dry_run: bool = True
+    force_db_only: bool = False
+    runner_label: str = "mac-local"
+    mac_heartbeat_utc: str = ""
     # Global emergency safety fuses (high so user-added VIP channels always run)
     max_comments_per_day: int = Field(default=60, ge=0)
     max_chapters_per_day: int = Field(default=60, ge=0)

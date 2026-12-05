@@ -57,6 +57,9 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          SUPADATA_API_KEY: ${{ secrets.SUPADATA_API_KEY }}
+          RUNNER_LABEL: cloud-maintenance
+          MAC_HEARTBEAT_UTC: ${{ vars.MAC_HEARTBEAT_UTC }}
         run: uv run --python 3.12 better-chapters health
 
       - name: Run Weekly El Chapo Boto Channel Discovery
@@ -67,6 +70,9 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          SUPADATA_API_KEY: ${{ secrets.SUPADATA_API_KEY }}
+          RUNNER_LABEL: cloud-maintenance
+          MAC_HEARTBEAT_UTC: ${{ vars.MAC_HEARTBEAT_UTC }}
           DISCOVERY_MAX_PER_WEEK: ${{ vars.DISCOVERY_MAX_PER_WEEK || '3' }}
           MAX_BOT_POOL_CHANNELS: ${{ vars.MAX_BOT_POOL_CHANNELS || '30' }}
           MAX_COMMENTS_PER_DAY: ${{ vars.MAX_COMMENTS_PER_DAY || '60' }}

@@ -458,3 +458,53 @@ def test_discovery_auto_pauses_when_pool_reaches_cap(tmp_path: Path) -> None:
     assert report.added == []
 
 
+def test_force_db_only_skips_comments_for_vip_and_bot(tmp_path: Path) -> None:
+    """Cloud failover with force_db_only=True never posts YouTube comments, even on VIP channels."""
+    now = datetime(2026, 12, 5, 12, 0, tzinfo=UTC)
+    vip_ch = ChannelConfig(
+        name="VIP Show",
+        channel_id="UC_VIP_DBONLY_000000001",
+        added_by=USER_OWNER,
+        min_duration_minutes=15,
+    )
+    xml = _rss_xml([("vidDBONLY001", "VIP Episode", now - timedelta(minutes=20))])
+    http_client = httpx.Client(transport=httpx.MockTransport(lambda _r: httpx.Response(200, text=xml)))
+    meta = {
+        "vidDBONLY001": VideoMetadata(
+            video_id="vidDBONLY001",
+            channel_id=vip_ch.channel_id,
+            channel_title=vip_ch.name,
+            title="VIP Episode",
+            description="Long show",
+            published_at=now - timedelta(minutes=20),
+            duration_seconds=2400,
+        )
+    }
+    state_path = tmp_path / "state.json"
+    yt = _FakeYouTube(meta)
+    shared = _FakeSharedClient()
+    settings = Settings(
+        dry_run=False,
+        force_db_only=True,
+        shared_chapters_token="",
+        channels_config_path=tmp_path / "missing.yaml",
+        state_file_path=state_path,
+        posted_log_path=tmp_path / "POSTED_COMMENTS.md",
+        channels_log_path=tmp_path / "CHANNELS.md",
+    )
+    pipeline = ChapterPipeline(
+        settings,
+        state_store=StateStore(state_path),
+        youtube_client=yt,  # type: ignore[arg-type]
+        transcript_fetcher=ChainedTranscriptFetcher([_FakeTranscriptProvider()]),
+        chapter_generator=_FakeGenerator(),  # type: ignore[arg-type]
+        shared_chapters_client=shared,  # type: ignore[arg-type]
+        http_client=http_client,
+    )
+    summary = pipeline.run_once(channels=[vip_ch], now=now)
+    assert yt.posted == []
+    assert shared.published == ["vidDBONLY001"]
+    assert summary.db_only_published == ["vidDBONLY001"]
+
+
+

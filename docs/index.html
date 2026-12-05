@@ -345,8 +345,13 @@ function formatUtc(iso) {
 function render() {
   if (!DATA) return;
   const s = DATA.status;
+  const runnerLabel = s.runner_label === "mac-local"
+    ? "Mac (Home IP · $0 Supadata)"
+    : s.runner_label === "cloud-failover"
+      ? "Cloud Failover (DB-only)"
+      : (s.runner_label || "GitHub Actions");
   document.getElementById("updatedLabel").textContent =
-    `Last synced: ${formatUtc(DATA.generated_at)} UTC · ${DATA.channels.length} watched channels`;
+    `Last synced: ${formatUtc(DATA.generated_at)} UTC · ${DATA.channels.length} channels · Runner: ${runnerLabel}`;
 
   const canaryHtml = s.shadowban_detected
     ? `<span class="badge b-red">PAUSED</span> <button class="sm" style="margin-top:6px;" onclick="dispatchDashboardAction({action:'reset_canary'})">Resume</button>`
@@ -357,12 +362,18 @@ function render() {
     ? "Auto-paused (cap reached)"
     : `${(s.max_bot_pool_channels ?? 30) - (s.bot_pool_channels_count ?? 0)} slots left before pause`;
 
+  const supa = s.supadata;
+  const supaCard = supa
+    ? `<div class="card"><div class="label">Supadata Credits</div><div class="val">${supa.used_credits} / ${supa.max_credits}</div><div class="sub">${supa.remaining_credits} left (${escapeHtml(supa.plan || "Free")})</div></div>`
+    : "";
+
   document.getElementById("stats").innerHTML = `
     <div class="card"><div class="label">Your VIP Channels</div><div class="val">${s.vip_channels_count ?? 0}</div><div class="sub">Always run · ${s.comments_today} total today</div></div>
     <div class="card"><div class="label">El Chapo Pool Size</div><div class="val">${s.bot_pool_channels_count ?? 0} / ${s.max_bot_pool_channels ?? 30}</div><div class="sub">${poolSizeSub}</div></div>
     <div class="card"><div class="label">El Chapo Pool Today</div><div class="val">${s.bot_pool_today} / ${s.max_bot_pool_comments_per_day}</div><div class="sub">Chapters: ${s.bot_pool_chapters_today ?? 0} / ${s.max_bot_pool_chapters_per_day ?? 20}</div></div>
     <div class="card"><div class="label">All-Time Posted</div><div class="val">${s.total_posted}</div><div class="sub">DB-only: ${s.total_db_only} · Hr: ${s.comments_this_hour}/${s.max_comments_per_hour}</div></div>
     <div class="card"><div class="label">Total Likes</div><div class="val">${s.total_likes}</div><div class="sub">Refreshed daily</div></div>
+    ${supaCard}
     <div class="card"><div class="label">Shadowban Canary</div><div style="margin-top:8px;">${canaryHtml}</div><div class="sub">${escapeHtml(s.shadowban_note || "")}</div></div>
   `;
 

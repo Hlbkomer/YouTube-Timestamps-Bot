@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.hlbkomer.better-chapters</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/matusvojtek/_Matusko/Programovanie/Better Chapters/.venv/bin/python</string>
+    <string>/Users/matusvojtek/_Matusko/Programovanie/Better Chapters/scripts/mac_runner.py</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/matusvojtek/_Matusko/Programovanie/Better Chapters</string>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+    <key>HOME</key>
+    <string>/Users/matusvojtek</string>
+  </dict>
+
+  <key>StartInterval</key>
+  <integer>900</integer>
+
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>StandardOutPath</key>
+  <string>/Users/matusvojtek/_Matusko/Programovanie/Better Chapters/data/mac_runner.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>/Users/matusvojtek/_Matusko/Programovanie/Better Chapters/data/mac_runner.log</string>
+</dict>
+</plist>

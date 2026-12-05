@@ -277,6 +277,9 @@ class ChapterPipeline:
 
         Returns (should_comment, reason_if_not, defer_for_later_run).
         """
+        if self.settings.force_db_only:
+            return False, "Cloud failover is configured for Shared DB only (comments run on Mac).", False
+
         if self.state.state.shadowban_detected:
             return False, "Shadowban canary paused commenting.", False
 
