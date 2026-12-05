@@ -136,10 +136,10 @@
     </div>
 
     <div class="card">
-      <div class="panel-title"><span>Process Any Video Now (Comment + Shared DB)</span></div>
+      <div class="panel-title"><span>Process Any Video Now (No Comment + Shared DB)</span></div>
       <form class="form-row" onsubmit="handleProcessVideo(event)">
         <input class="grow" name="video_url" placeholder="Paste YouTube video URL or 11-char ID" required />
-        <button type="submit" class="amber">Generate &amp; Post</button>
+        <button type="submit" class="amber">Generate to Shared DB</button>
       </form>
       <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;">
         <button class="sm" onclick="triggerDiscovery()">Run El Chapo Discovery (+3)</button>
@@ -550,7 +550,7 @@ function dispatchDashboardAction(inputs) {
     toggle_enabled: "Pause / Resume Channel",
     set_owner: "Change VIP / Pool Tier",
     unblock_channel: "Unblock Channel",
-    process_video: "Process Video",
+    process_video: "Process Video (Shared DB Only)",
     reset_canary: "Resume Commenting",
   };
   dispatchWorkflow("dashboard-action.yml", inputs, labels[inputs.action] || inputs.action);

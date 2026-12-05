@@ -131,7 +131,7 @@ jobs:
               uv run --python 3.12 better-chapters unblock-channel "$INPUT_CHANNEL_ID"
               ;;
             process_video)
-              uv run --python 3.12 better-chapters test-video "$INPUT_VIDEO_URL" --post --publish-shared
+              uv run --python 3.12 better-chapters test-video "$INPUT_VIDEO_URL" --publish-shared
               ;;
             reset_canary)
               uv run --python 3.12 better-chapters health --reset-shadowban
