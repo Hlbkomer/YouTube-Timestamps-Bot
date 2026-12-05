@@ -16,6 +16,7 @@
     },
     "2026-12-05": {
       "UCBBU7zUOhR_qShfMV26UUCA": 1,
+      "UCQeRaTukNYft1_6AZPACnog": 1,
       "UCjuKQCmKlCtrPL2wl1uIphQ": 1,
       "UCvgfXK4nTYKudb0rFR6noLA": 1
     }
@@ -24,7 +25,7 @@
     "2026-12-02": 12,
     "2026-12-03": 19,
     "2026-12-04": 16,
-    "2026-12-05": 9
+    "2026-12-05": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -32,13 +33,14 @@
     "2026-12-01": 15,
     "2026-12-02": 9,
     "2026-12-04": 3,
-    "2026-12-05": 3
+    "2026-12-05": 4
   },
   "hourly_comment_counts": {
     "2026-12-04T23": 3,
     "2026-12-05T00": 1,
     "2026-12-05T15": 1,
-    "2026-12-05T16": 1
+    "2026-12-05T16": 1,
+    "2026-12-05T17": 1
   },
   "last_discovery_at": "2026-12-02T11:47:27.808078Z",
   "shadowban_checked_at": "2026-12-05T15:31:32.078850Z",
@@ -4171,6 +4173,31 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "K2uqIFvb6cM"
+    },
+    "KHOW3Bl7XNU": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "comment_id": "Ugyh1x6fg9wYkNTB5Ex4AaABAg",
+      "estimated_cost_usd": 0.041515,
+      "first_seen_at": "2026-12-05T17:53:44.091327Z",
+      "input_tokens": 34038,
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Posted 36 chapters.",
+      "output_tokens": 4263,
+      "pending_publish": null,
+      "pending_target_status": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-05T17:38:25Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "thoughts_tokens": 2913,
+      "title": "Twitch's new CEO just started a war..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-05T17:53:44.091327Z",
+      "video_id": "KHOW3Bl7XNU"
     },
     "KIY0np5KDfE": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
