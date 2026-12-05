@@ -62,7 +62,7 @@ class StateStore:
         """Atomically persist state as deterministic pretty JSON (git-diff friendly)."""
         self._prune_old_counters()
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        payload = self.state.model_dump(mode="json")
+        payload = self.state.model_dump(mode="json", exclude_none=True)
         serialized = json.dumps(payload, indent=2, sort_keys=True, ensure_ascii=False) + "\n"
 
         fd, tmp_name = tempfile.mkstemp(dir=self.path.parent, suffix=".tmp")

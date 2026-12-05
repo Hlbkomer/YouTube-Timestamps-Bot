@@ -1027,6 +1027,7 @@ class ChapterPipeline:
                 clear_pending_publish=reused_shared_record is not None,
                 note=f"Posted {len(chapters)} chapters.",
                 now=generated_at,
+                **usage_kwargs,
             )
             self.state.save()
 

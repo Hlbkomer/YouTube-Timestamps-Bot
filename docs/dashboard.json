@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:58:23.440895+00:00",
+  "generated_at": "2026-12-05T21:06:53.723959+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -33,7 +33,7 @@
     "max_bot_pool_comments_per_day": 5,
     "bot_pool_chapters_today": 0,
     "max_bot_pool_chapters_per_day": 20,
-    "comments_this_hour": 1,
+    "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 57,
     "total_db_only": 155,
@@ -2569,10 +2569,6 @@
       "estimated_cost_usd": null,
       "note": "Published 34 chapters to shared library (JRE backlog batch)."
     }
-  ],
-  "rejected_channels": [
-    "UC4aJMVRrycBeOVEuidU4XVQ",
-    "UCzwCEE_PchiBULMnAJqhGVg"
   ],
   "rejected_channel_items": [
     {

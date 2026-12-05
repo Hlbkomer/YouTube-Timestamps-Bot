@@ -333,7 +333,6 @@ def build_dashboard_payload(
         "queue_items": queue_items,
         "channels": channel_rows,
         "recent_videos": recent_rows,
-        "rejected_channels": channels_file.rejected_channels,
         "rejected_channel_items": rejected_channel_items,
     }
 
@@ -348,10 +347,6 @@ def export_dashboard_json(settings: Settings) -> dict[str, Any]:
         encoding="utf-8",
     )
     return payload
-
-
-def _sync_channels_markdown(settings: Settings) -> None:
-    export_dashboard_json(settings)
 
 
 _DASHBOARD_HTML = """\
@@ -731,7 +726,7 @@ def create_dashboard_server(
                                 )
                             ]
                         )
-                    _sync_channels_markdown(settings)
+                    export_dashboard_json(settings)
                     self._send_json(
                         {"added": added, "channel_id": channel_id, "name": title, "seeded": seeded}
                     )
@@ -747,7 +742,7 @@ def create_dashboard_server(
                     resumed=True,
                 )
                 state.save()
-                _sync_channels_markdown(settings)
+                export_dashboard_json(settings)
                 self._send_json({"ok": True})
                 return
 
@@ -773,7 +768,7 @@ def create_dashboard_server(
                     if updated is None:
                         self._send_json({"error": "Channel not found"}, status=404)
                         return
-                    _sync_channels_markdown(settings)
+                    export_dashboard_json(settings)
                     self._send_json({"ok": True, "channel_id": updated.channel_id})
                 except Exception as exc:  # noqa: BLE001
                     self._send_json({"error": str(exc)}, status=HTTPStatus.BAD_REQUEST)
@@ -791,7 +786,7 @@ def create_dashboard_server(
                 if removed is None:
                     self._send_json({"error": "Channel not found"}, status=404)
                     return
-                _sync_channels_markdown(settings)
+                export_dashboard_json(settings)
                 self._send_json({"ok": True, "removed": removed.name})
                 return
 
@@ -801,7 +796,7 @@ def create_dashboard_server(
                 if not ok:
                     self._send_json({"error": "Channel ID not in rejected list"}, status=404)
                     return
-                _sync_channels_markdown(settings)
+                export_dashboard_json(settings)
                 self._send_json({"ok": True})
                 return
 
