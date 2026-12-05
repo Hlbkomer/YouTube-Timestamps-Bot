@@ -15,6 +15,7 @@
       "UCxBcwypKK-W3GHd_RZ9FZrQ": 1
     },
     "2026-12-05": {
+      "UC67hCZ36ZgD5M8Og72_SUkw": 1,
       "UCBBU7zUOhR_qShfMV26UUCA": 1,
       "UCQeRaTukNYft1_6AZPACnog": 1,
       "UCgiZs0J_0KaxmdccCUJuYdg": 1,
@@ -26,7 +27,7 @@
     "2026-12-02": 12,
     "2026-12-03": 19,
     "2026-12-04": 16,
-    "2026-12-05": 11
+    "2026-12-05": 12
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -34,7 +35,7 @@
     "2026-12-01": 15,
     "2026-12-02": 9,
     "2026-12-04": 3,
-    "2026-12-05": 5
+    "2026-12-05": 6
   },
   "hourly_comment_counts": {
     "2026-12-04T23": 3,
@@ -42,7 +43,8 @@
     "2026-12-05T15": 1,
     "2026-12-05T16": 1,
     "2026-12-05T17": 1,
-    "2026-12-05T19": 1
+    "2026-12-05T19": 1,
+    "2026-12-05T20": 1
   },
   "last_discovery_at": "2026-12-02T11:47:27.808078Z",
   "shadowban_checked_at": "2026-12-05T15:31:32.078850Z",
@@ -700,6 +702,31 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:29:55.041546Z",
       "video_id": "2HwFguwpOXE"
+    },
+    "2W-3ThLklEQ": {
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "comment_id": "UgzwYh90Olh6COA1ZGR4AaABAg",
+      "estimated_cost_usd": 0.009593,
+      "first_seen_at": "2026-12-05T20:56:32.622089Z",
+      "input_tokens": 5375,
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Posted 12 chapters.",
+      "output_tokens": 1483,
+      "pending_publish": null,
+      "pending_target_status": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-05T20:50:33Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "thoughts_tokens": 1031,
+      "title": "Jay Stratton Drops a Truly BIZARRE Revelation",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-05T20:56:32.622089Z",
+      "video_id": "2W-3ThLklEQ"
     },
     "2XsCQhNqs0w": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",

@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-05T20:50:48.338415+00:00",
+  "generated_at": "2026-12-05T20:56:58.416127+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-05T20:26:11Z",
+    "mac_heartbeat_utc": "2026-12-05T20:56:30Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 88,
+      "used_credits": 89,
       "max_credits": 150,
-      "remaining_credits": 62
+      "remaining_credits": 61
     },
     "gemini_usage": {
-      "tracked_videos": 64,
-      "total_input_tokens": 3075992,
-      "total_output_tokens": 252511,
-      "total_thoughts_tokens": 159350,
-      "total_cost_usd": 2.7269,
-      "today_cost_usd": 2.7269,
-      "avg_cost_per_video": 0.0426
+      "tracked_videos": 65,
+      "total_input_tokens": 3081367,
+      "total_output_tokens": 253994,
+      "total_thoughts_tokens": 160381,
+      "total_cost_usd": 2.7364,
+      "today_cost_usd": 2.7364,
+      "avg_cost_per_video": 0.0421
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 4,
     "max_bot_pool_channels": 30,
-    "comments_today": 5,
+    "comments_today": 6,
     "max_comments_per_day": 8,
-    "chapters_today": 11,
+    "chapters_today": 12,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
     "bot_pool_chapters_today": 0,
     "max_bot_pool_chapters_per_day": 20,
-    "comments_this_hour": 0,
+    "comments_this_hour": 1,
     "max_comments_per_hour": 1,
-    "total_posted": 56,
+    "total_posted": 57,
     "total_db_only": 155,
-    "total_shared_library": 211,
+    "total_shared_library": 212,
     "total_likes": 149,
     "total_replies": 8,
     "avg_likes_overall": 2.92,
     "provider_counts": {
       "direct": 137,
-      "supadata": 68,
+      "supadata": 69,
       "shared": 6
     },
     "queue_counts": {
@@ -138,9 +138,9 @@
     },
     {
       "date": "2026-12-05",
-      "comments": 5,
+      "comments": 6,
       "db_only": 113,
-      "total": 118
+      "total": 119
     }
   ],
   "queue_items": [],
@@ -357,13 +357,13 @@
       "languages": [
         "en"
       ],
-      "comments_today": 0,
-      "posted_count": 3,
+      "comments_today": 1,
+      "posted_count": 4,
       "db_only_count": 2,
       "total_likes": 9,
       "avg_likes": 3.0,
       "checked_comments": 3,
-      "last_posted_at": "2026-12-02T00:00:57.813692+00:00"
+      "last_posted_at": "2026-12-05T20:56:32.622089+00:00"
     },
     {
       "name": "Lily Nova Starseed",
@@ -569,6 +569,25 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "2W-3ThLklEQ",
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "title": "Jay Stratton Drops a Truly BIZARRE Revelation",
+      "status": "posted",
+      "updated_at": "2026-12-05T20:56:32.622089+00:00",
+      "comment_id": "UgzwYh90Olh6COA1ZGR4AaABAg",
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 12,
+      "shared_published": true,
+      "input_tokens": 5375,
+      "output_tokens": 1483,
+      "estimated_cost_usd": 0.009593,
+      "note": "Posted 12 chapters."
+    },
     {
       "video_id": "wH2Nd8oHixo",
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -2449,25 +2468,6 @@
       "output_tokens": null,
       "estimated_cost_usd": null,
       "note": "Published 34 chapters to shared library (JRE backlog batch)."
-    },
-    {
-      "video_id": "9i5VBuUtTbg",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2579 - Gary Sinise",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T15:44:28.615812+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 37,
-      "shared_published": true,
-      "input_tokens": null,
-      "output_tokens": null,
-      "estimated_cost_usd": null,
-      "note": "Published 37 chapters to shared library (JRE backlog batch)."
     }
   ],
   "rejected_channels": [
