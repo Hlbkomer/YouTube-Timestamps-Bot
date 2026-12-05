@@ -198,6 +198,16 @@ channels:
   min_duration_minutes: 15
   languages:
   - en
+- name: Benjamin Cowen
+  channel_id: UCRvqjQPSeaWn-uEx-w0XOIg
+  enabled: true
+  added_by: user
+  added_at: '2026-12-05'
+  comment_mode: comment
+  category: finance-crypto
+  min_duration_minutes: 15
+  languages:
+  - en
 rejected_channels:
 - UC4aJMVRrycBeOVEuidU4XVQ
 - UCzwCEE_PchiBULMnAJqhGVg

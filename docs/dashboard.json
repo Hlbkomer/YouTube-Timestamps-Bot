@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:09:52.212998+00:00",
+  "generated_at": "2026-12-05T02:19:21.494957+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -13,12 +13,12 @@
       "max_credits": 150,
       "remaining_credits": 62
     },
-    "vip_channels_count": 14,
+    "vip_channels_count": 15,
     "bot_pool_channels_count": 4,
     "max_bot_pool_channels": 30,
     "comments_today": 1,
     "max_comments_per_day": 60,
-    "chapters_today": 2,
+    "chapters_today": 3,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 20,
@@ -27,13 +27,13 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 6,
     "total_posted": 52,
-    "total_db_only": 43,
-    "total_shared_library": 95,
+    "total_db_only": 44,
+    "total_shared_library": 96,
     "total_likes": 149,
     "total_replies": 8,
     "avg_likes_overall": 2.98,
     "provider_counts": {
-      "direct": 21,
+      "direct": 22,
       "supadata": 68,
       "shared": 6
     },
@@ -130,8 +130,8 @@
     {
       "date": "2026-12-05",
       "comments": 1,
-      "db_only": 1,
-      "total": 2
+      "db_only": 2,
+      "total": 3
     }
   ],
   "queue_items": [],
@@ -535,9 +535,47 @@
       "avg_likes": 0.0,
       "checked_comments": 0,
       "last_posted_at": null
+    },
+    {
+      "name": "Benjamin Cowen",
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "url": "https://www.youtube.com/channel/UCRvqjQPSeaWn-uEx-w0XOIg",
+      "enabled": true,
+      "added_by": "user",
+      "is_bot_channel": false,
+      "added_at": "2026-12-05",
+      "comment_mode": "comment",
+      "category": "finance-crypto",
+      "min_duration_minutes": 15,
+      "languages": [
+        "en"
+      ],
+      "comments_today": 0,
+      "posted_count": 0,
+      "db_only_count": 1,
+      "total_likes": 0,
+      "avg_likes": 0.0,
+      "checked_comments": 0,
+      "last_posted_at": null
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "RXdyoj1V_mA",
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "title": "Bitcoin: Guess Who Just Woke Up",
+      "status": "published_db_only",
+      "updated_at": "2026-12-05T02:18:45.509587+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 11,
+      "shared_published": true,
+      "note": "Published 11 chapters to shared library."
+    },
     {
       "video_id": "4XRL86jhWz0",
       "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
