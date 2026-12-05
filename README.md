@@ -30,7 +30,7 @@ Watches selected YouTube channels (long-form podcasts, interviews, tech, gaming,
 7. **Dual publishing, analytics & anti-ban safeguards**:
    - Posts clean chapter-only comments via YouTube Data API v3 (`commentThreads.insert`) with configurable hourly caps (`MAX_COMMENTS_PER_HOUR`) and randomized jitter (`COMMENT_JITTER_SECONDS`).
    - Publishes validated `schemaVersion: 1` JSON to `Hlbkomer/YouTube-Shared-Chapters` (even if YouTube comments are disabled on a video), retrying temporary GitHub failures as `pending_publish` without re-calling Gemini.
-   - Updates `data/state.json` and exports `docs/dashboard.json` (feeding the hosted Live Control Panel — no static markdown logs).
+   - Updates `data/state.json` (omitting null fields and auto-pruning counters >30d daily / >3d hourly) and exports `docs/dashboard.json` (feeding the hosted Live Control Panel — no static markdown logs).
    - **Daily Shadowban Canary & Likes Analytics** (`.github/workflows/el-chapo-maintenance.yml` at `06:12 UTC`, and automatically every ~20h inside `scripts/mac_runner.py`): checks recent comments anonymously via `YOUTUBE_API_KEY` (catching silent shadowbans where comments appear visible only to the OAuth account) and refreshes comment likes/replies (gracefully handling deleted/hidden comment 404s). Automatically pauses commenting if the newest 2 comments are hidden, stays paused until manually resumed, and after resuming only evaluates newly posted comments.
    - **Weekly Automated Channel Discovery** (Mondays `06:12 UTC`): discovers up to `+3` active long-form channels per week across niches defined in [`config/discovery.yaml`](config/discovery.yaml) (1 Targeted Sweet-Spot `100k–2M`, 1 Wildcard Sweet-Spot `100k–2M`, 1 Mega-Channel `2M+`), enforces strict quality gates and user rejection lists, and auto-pauses when the pool reaches `MAX_BOT_POOL_CHANNELS` (default `30`).
 
@@ -38,7 +38,7 @@ Watches selected YouTube channels (long-form podcasts, interviews, tech, gaming,
 
 Hosted via GitHub Pages at **[hlbkomer.github.io/YouTube-Timestamps-Bot](https://hlbkomer.github.io/YouTube-Timestamps-Bot/)** (built from `docs/index.html` + `docs/dashboard.json`, backed by [`.github/workflows/dashboard-action.yml`](.github/workflows/dashboard-action.yml)):
 
-- Monitor runner status (`Mac Online` vs. `Cloud Failover`), Shared DB totals, comment likes/replies, live Supadata `/v1/me` credit balance (0 credits to check), tracked Gemini `usage_metadata` token spend, 14-day stacked activity chart, and top-performing channels.
+- Monitor runner status (`Mac Online` vs. `Cloud Failover`), Shared DB totals, comment likes/replies, live Supadata `/v1/me` credit balance (0 credits to check), **LLM Spend** (with per-video `Source`, `Model`, and `Cost` columns + token tooltips in Recent Activity), 14-day stacked activity chart, and top-performing channels.
 - Add/remove channels, toggle `comment` / `db_only` mode, enable/disable channels, promote/demote VIP vs. El Chapo Pool, unblock rejected channels, and pause/resume the shadowban canary.
 - **Process Any Video Now**: triggers `test-video <url> --publish-shared` via GitHub Actions (DB-only — publishes to `YouTube-Shared-Chapters` without posting a YouTube comment). Because it executes on GitHub Actions' cloud IP, it uses **1 Supadata credit** per click; run `test-video` locally on a residential IP for **0 Supadata credits**.
 
