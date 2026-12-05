@@ -22,7 +22,7 @@
     "2026-12-02": 12,
     "2026-12-03": 19,
     "2026-12-04": 16,
-    "2026-12-05": 6
+    "2026-12-05": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3262,6 +3262,26 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-02T13:45:37.854823Z",
       "video_id": "LD8Anyb4jZU"
+    },
+    "LH8elFO0Yqo": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "comment_id": null,
+      "first_seen_at": "2026-12-05T13:34:43.339935Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-05T13:00:22Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "California is doing the unthinkable..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-05T13:34:43.339935Z",
+      "video_id": "LH8elFO0Yqo"
     },
     "LIxQa1i-_Po": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",

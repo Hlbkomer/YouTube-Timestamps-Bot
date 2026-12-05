@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T13:26:03.520563+00:00",
+  "generated_at": "2026-12-05T13:35:00.144044+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-05T13:19:12Z",
+    "mac_heartbeat_utc": "2026-12-05T13:34:40Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 88,
@@ -18,7 +18,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 1,
     "max_comments_per_day": 60,
-    "chapters_today": 6,
+    "chapters_today": 7,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 20,
@@ -27,13 +27,13 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 6,
     "total_posted": 52,
-    "total_db_only": 47,
-    "total_shared_library": 99,
+    "total_db_only": 48,
+    "total_shared_library": 100,
     "total_likes": 149,
     "total_replies": 8,
     "avg_likes_overall": 2.98,
     "provider_counts": {
-      "direct": 25,
+      "direct": 26,
       "supadata": 68,
       "shared": 6
     },
@@ -130,8 +130,8 @@
     {
       "date": "2026-12-05",
       "comments": 1,
-      "db_only": 5,
-      "total": 6
+      "db_only": 6,
+      "total": 7
     }
   ],
   "queue_items": [],
@@ -196,7 +196,7 @@
       ],
       "comments_today": 0,
       "posted_count": 10,
-      "db_only_count": 7,
+      "db_only_count": 8,
       "total_likes": 81,
       "avg_likes": 9.0,
       "checked_comments": 9,
@@ -560,6 +560,22 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "LH8elFO0Yqo",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "California is doing the unthinkable..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-05T13:34:43.339935+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 12,
+      "shared_published": true,
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "BJFIUuAHshU",
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
