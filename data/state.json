@@ -16,7 +16,7 @@
     },
     "2026-12-05": {
       "UC67hCZ36ZgD5M8Og72_SUkw": 1,
-      "UCBBU7zUOhR_qShfMV26UUCA": 1,
+      "UCBBU7zUOhR_qShfMV26UUCA": 2,
       "UCQeRaTukNYft1_6AZPACnog": 1,
       "UCgiZs0J_0KaxmdccCUJuYdg": 1,
       "UCjuKQCmKlCtrPL2wl1uIphQ": 1,
@@ -27,7 +27,7 @@
     "2026-12-02": 12,
     "2026-12-03": 19,
     "2026-12-04": 16,
-    "2026-12-05": 12
+    "2026-12-05": 13
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -35,7 +35,7 @@
     "2026-12-01": 15,
     "2026-12-02": 9,
     "2026-12-04": 3,
-    "2026-12-05": 6
+    "2026-12-05": 7
   },
   "hourly_comment_counts": {
     "2026-12-04T23": 3,
@@ -44,7 +44,8 @@
     "2026-12-05T16": 1,
     "2026-12-05T17": 1,
     "2026-12-05T19": 1,
-    "2026-12-05T20": 1
+    "2026-12-05T20": 1,
+    "2026-12-05T21": 1
   },
   "last_discovery_at": "2026-12-02T11:47:27.808078Z",
   "shadowban_checked_at": "2026-12-05T15:31:32.078850Z",
@@ -1775,6 +1776,26 @@
       "title": "What's REALLY Going to Happen in 2027?!",
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "AbYRnY4y_BU"
+    },
+    "AcyDjyR-SNY": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": "Ugzr5scEuexpQYwpKcN4AaABAg",
+      "estimated_cost_usd": 0.012164,
+      "first_seen_at": "2026-12-05T21:12:04.592981Z",
+      "input_tokens": 7434,
+      "model": "gemini-3.8-flash",
+      "note": "Posted 14 chapters.",
+      "output_tokens": 1757,
+      "published_at": "2026-12-05T21:00:30Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "thoughts_tokens": 1261,
+      "title": "I radicalized a female on Palestine. It was easy.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-05T21:12:04.592981Z",
+      "video_id": "AcyDjyR-SNY"
     },
     "Ag7GEsPQhFo": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
