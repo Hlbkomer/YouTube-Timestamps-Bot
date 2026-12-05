@@ -17,6 +17,7 @@ token.json
 # OS
 .DS_Store
 
-# Local Mac runner logs & lockfile
+# Local Mac runner logs, lockfile & private ops notes
 data/mac_runner.log
 data/mac_runner.lock
+LOCAL_OPS.md
