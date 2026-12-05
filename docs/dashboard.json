@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T15:06:27.825069+00:00",
+  "generated_at": "2026-12-05T15:31:33.150019+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-05T15:06:00Z",
+    "runner_label": "cloud-maintenance",
+    "mac_heartbeat_utc": "2026-12-05T15:21:38Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 88,
@@ -31,7 +31,7 @@
     "total_shared_library": 101,
     "total_likes": 149,
     "total_replies": 8,
-    "avg_likes_overall": 2.98,
+    "avg_likes_overall": 2.92,
     "provider_counts": {
       "direct": 27,
       "supadata": 68,
@@ -44,8 +44,8 @@
       "failed": 0
     },
     "shadowban_detected": false,
-    "shadowban_note": "Manually reset via CLI.",
-    "shadowban_checked_at": "2026-12-05T14:10:53.848440+00:00",
+    "shadowban_note": "Healthy (anonymous-api-key): 1/1 recent comments visible.",
+    "shadowban_checked_at": "2026-12-05T15:31:32.078850+00:00",
     "last_discovery_at": "2026-12-02T11:47:27.808078+00:00"
   },
   "daily_history": [
@@ -220,8 +220,8 @@
       "posted_count": 5,
       "db_only_count": 6,
       "total_likes": 7,
-      "avg_likes": 1.75,
-      "checked_comments": 4,
+      "avg_likes": 1.4,
+      "checked_comments": 5,
       "last_posted_at": "2026-12-05T15:06:03.170722+00:00"
     },
     {
@@ -568,9 +568,9 @@
       "status": "posted",
       "updated_at": "2026-12-05T15:06:03.170722+00:00",
       "comment_id": "UgwlXyLP1qPtK3sp6Mh4AaABAg",
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
+      "like_count": 0,
+      "reply_count": 0,
+      "publicly_visible": true,
       "transcript_provider": "youtube-transcript-api-direct",
       "chapters_count": 16,
       "shared_published": true,
