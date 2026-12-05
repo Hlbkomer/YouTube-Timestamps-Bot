@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:05:23.825246+00:00",
+  "generated_at": "2026-12-05T14:10:53.863454+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -45,7 +45,7 @@
     },
     "shadowban_detected": false,
     "shadowban_note": "Manually reset via CLI.",
-    "shadowban_checked_at": "2026-12-05T13:52:09.128659+00:00",
+    "shadowban_checked_at": "2026-12-05T14:10:53.848440+00:00",
     "last_discovery_at": "2026-12-02T11:47:27.808078+00:00"
   },
   "daily_history": [

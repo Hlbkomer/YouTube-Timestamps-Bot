@@ -191,7 +191,10 @@
     </div>
 
     <div class="card">
-      <div class="panel-title"><span>Process Any Video Now (No Comment + Shared DB)</span></div>
+      <div class="panel-title">
+        <span>Process Any Video Now (No Comment + Shared DB)</span>
+        <span style="font-size:11px;color:var(--muted);font-weight:400;">uses 1 Supadata credit</span>
+      </div>
       <form class="form-row" onsubmit="handleProcessVideo(event)">
         <input class="grow" name="video_url" placeholder="Paste YouTube video URL or 11-char ID" required />
         <button type="submit" class="amber">Generate to Shared DB</button>
@@ -406,7 +409,9 @@ async function loadData(bustCache = false) {
 function escapeHtml(s) {
   return String(s ?? "").replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
 }
-function escapeJs(s) { return String(s ?? "").replace(/['\\]/g, "\\$&"); }
+function escapeJs(s) {
+  return String(s ?? "").replace(/[\\'"&<>]/g, m => ({"\\":"\\\\","'":"\\'","\"":"&quot;","&":"&amp;","<":"&lt;",">":"&gt;"}[m]));
+}
 
 function formatLocal(iso) {
   if (!iso) return "—";

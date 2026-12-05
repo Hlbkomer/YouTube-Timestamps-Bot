@@ -160,8 +160,11 @@ class DirectYouTubeTranscriptProvider:
                         f"{self.name} video unavailable {video_id}: {exc}"
                     ) from exc
 
-                # Treat other youtube-transcript-api request failures as potentially IP/network blocks
-                if isinstance(exc, getattr(ytt_errors, "YouTubeTranscriptApiException", Exception)):
+                # Treat other youtube-transcript-api or requests network failures as IP/network blocks
+                exc_module = type(exc).__module__ or ""
+                if isinstance(
+                    exc, getattr(ytt_errors, "YouTubeTranscriptApiException", Exception)
+                ) or exc_module.startswith(("requests.", "urllib3.")):
                     raise TranscriptBlockedError(f"{self.name} error for {video_id}: {exc}") from exc
                 raise
 
@@ -276,7 +279,7 @@ class ChainedTranscriptFetcher:
         langs = languages or ["en"]
         last_error: Exception | None = None
 
-        for idx, provider in enumerate(self.providers):
+        for provider in self.providers:
             try:
                 logger.info("Fetching transcript for %s via %s", video_id, provider.name)
                 return provider.fetch(video_id, langs)
@@ -284,11 +287,9 @@ class ChainedTranscriptFetcher:
                 raise
             except TranscriptNotReadyError as exc:
                 logger.info("Transcript not ready via %s for %s: %s", provider.name, video_id, exc)
-                last_error = exc
-                # If direct provider explicitly confirmed captions aren't ready, no need to burn
-                # paid fallback quota unless another provider might have cached/alternate captions.
-                if idx == len(self.providers) - 1:
-                    raise
+                # Direct / proxy provider already reached YouTube without an IP block and confirmed
+                # no captions exist yet; stop immediately so we don't burn paid Supadata credits.
+                raise
             except (TranscriptBlockedError, httpx.HTTPError) as exc:
                 logger.warning(
                     "Transcript provider %s failed/blocked for %s (%s); trying next provider.",

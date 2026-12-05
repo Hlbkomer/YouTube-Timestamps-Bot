@@ -245,3 +245,20 @@ def test_pipeline_retries_pending_publish_without_regenerating_and_handles_disab
     assert rec.shared_published is True
     assert rec.pending_publish is None
     assert rec.status == VideoStatus.SKIPPED_COMMENTS_DISABLED
+
+
+def test_shared_record_to_chapters_truncates_long_titles() -> None:
+    from better_chapters.models import SharedChapterEntry, SharedChaptersRecord
+    from better_chapters.shared_chapters import shared_record_to_chapters
+
+    rec = SharedChaptersRecord(
+        videoId="abc12345678",
+        chapters=[
+            SharedChapterEntry(startSeconds=0, title="Intro"),
+            SharedChapterEntry(startSeconds=120, title="A" * 180),
+        ],
+    )
+    chapters = shared_record_to_chapters(rec)
+    assert len(chapters) == 2
+    assert len(chapters[1].title) == 100
+

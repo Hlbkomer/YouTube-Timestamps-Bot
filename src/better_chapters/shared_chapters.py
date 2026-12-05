@@ -9,6 +9,7 @@ import logging
 from datetime import UTC, datetime
 
 import httpx
+from pydantic import ValidationError
 
 from better_chapters.models import Chapter, SharedChapterEntry, SharedChaptersRecord
 
@@ -84,10 +85,11 @@ def serialize_shared_record(record: SharedChaptersRecord) -> str:
 
 def shared_record_to_chapters(record: SharedChaptersRecord) -> list[Chapter]:
     """Convert a fetched SharedChaptersRecord back into internal Chapter objects."""
-    return [
-        Chapter(timestamp_seconds=entry.startSeconds, title=entry.title)
-        for entry in record.chapters
-    ]
+    chapters: list[Chapter] = []
+    for entry in record.chapters:
+        cleaned = " ".join(entry.title.split()).strip()[:100].strip() or "Chapter"
+        chapters.append(Chapter(timestamp_seconds=entry.startSeconds, title=cleaned))
+    return chapters
 
 
 class SharedChaptersClient:
@@ -143,8 +145,13 @@ class SharedChaptersClient:
 
         data = resp.json()
         raw_b64 = data.get("content", "")
-        raw_text = base64.b64decode(raw_b64).decode("utf-8")
-        record = SharedChaptersRecord.model_validate_json(raw_text)
+        try:
+            raw_text = base64.b64decode(raw_b64).decode("utf-8")
+            record = SharedChaptersRecord.model_validate_json(raw_text)
+        except (ValueError, ValidationError) as exc:
+            raise SharedChaptersError(
+                f"Invalid shared chapters JSON for {video_id}: {exc}"
+            ) from exc
         sha = str(data.get("sha", ""))
         return record, sha, raw_text
 

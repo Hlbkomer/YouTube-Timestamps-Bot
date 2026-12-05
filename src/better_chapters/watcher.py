@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import logging
 import re
 import xml.etree.ElementTree as ET
@@ -43,7 +44,11 @@ def resolve_channel_public(handle_or_url: str, timeout: float = 15.0) -> tuple[s
 
     name_match = _AUTHOR_NAME_RE.search(html)
     if name_match:
-        name = name_match.group(1).encode("utf-8").decode("unicode_escape")
+        raw_name = name_match.group(1)
+        try:
+            name = str(json.loads(f'"{raw_name}"'))
+        except json.JSONDecodeError:
+            name = raw_name
     else:
         # Fallback to Atom feed title
         feed_resp = httpx.get(
@@ -51,6 +56,7 @@ def resolve_channel_public(handle_or_url: str, timeout: float = 15.0) -> tuple[s
             headers={"User-Agent": "BetterChaptersBot/0.1"},
             timeout=timeout,
         )
+        feed_resp.raise_for_status()
         root = ET.fromstring(feed_resp.text)
         title_el = root.find("atom:title", ATOM_NS)
         name = (title_el.text or channel_id).strip() if title_el is not None else channel_id

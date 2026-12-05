@@ -189,10 +189,13 @@ class ChapterPipeline:
                     increment_retry=True,
                     now=now,
                 )
+                self.state.save()
                 summary.pending_retry.append(rec.video_id)
                 continue
 
-            if rec.comment_id:
+            if rec.pending_target_status is not None:
+                final_status = rec.pending_target_status
+            elif rec.comment_id:
                 final_status = VideoStatus.POSTED
             elif rec.note and "db-only" in rec.note.lower():
                 final_status = VideoStatus.PUBLISHED_DB_ONLY
@@ -362,6 +365,8 @@ class ChapterPipeline:
                 existing = self.state.get_video(entry.video_id)
                 if existing is not None:
                     if existing.status in TERMINAL_STATUSES:
+                        continue
+                    if existing.status == VideoStatus.FAILED and existing.retry_count >= 3:
                         continue
                     if self.settings.dry_run and existing.status == VideoStatus.DRY_RUN:
                         continue
@@ -566,24 +571,24 @@ class ChapterPipeline:
             if self.shared_chapters is not None:
                 try:
                     existing_shared = self.shared_chapters.get_existing(video.video_id)
-                except (SharedChaptersError, httpx.HTTPError) as exc:
+                    if existing_shared is not None:
+                        reused_shared_record = existing_shared[0]
+                        chapters = shared_record_to_chapters(reused_shared_record)
+                        transcript_provider_name = "shared-chapters"
+                        logger.info(
+                            "Reusing %d existing shared chapters for %s from %s.",
+                            len(chapters),
+                            video.video_id,
+                            self.settings.shared_chapters_repo,
+                        )
+                except (SharedChaptersError, httpx.HTTPError, ValueError) as exc:
                     logger.warning(
                         "Failed checking shared chapters for %s (%s); falling back to generation.",
                         video.video_id,
                         exc,
                     )
-                    existing_shared = None
-
-                if existing_shared is not None:
-                    reused_shared_record = existing_shared[0]
-                    chapters = shared_record_to_chapters(reused_shared_record)
-                    transcript_provider_name = "shared-chapters"
-                    logger.info(
-                        "Reusing %d existing shared chapters for %s from %s.",
-                        len(chapters),
-                        video.video_id,
-                        self.settings.shared_chapters_repo,
-                    )
+                    reused_shared_record = None
+                    chapters = None
 
             generated_at: datetime | None = None
             if chapters is None:
@@ -709,14 +714,9 @@ class ChapterPipeline:
                 self.state.save()
                 continue
 
-            if reused_shared_record is None:
-                self.state.increment_daily_chapter_count(now=current_time)
-                if channel.is_bot_channel:
-                    self.state.increment_bot_pool_chapter_count(now=current_time)
-                chapters_this_run += 1
-
             comment_id: str | None = None
             comments_disabled = False
+            quota_exceeded = False
             comment_failed_exc: Exception | None = None
 
             if should_comment:
@@ -738,10 +738,14 @@ class ChapterPipeline:
                     )
                     comments_disabled = True
                 except QuotaExceededError as exc:
-                    logger.error("YouTube API quota exceeded: %s", exc)
-                    self.state.save()
+                    logger.error(
+                        "YouTube API quota exceeded (%s); saving generated chapters to Shared DB.",
+                        exc,
+                    )
+                    quota_exceeded = True
+                    should_comment = False
+                    comment_skip_reason = "YouTube API quota exceeded"
                     summary.cap_reached = True
-                    break
                 except Exception as exc:
                     logger.exception("Failed posting comment on %s", video.video_id)
                     comment_failed_exc = exc
@@ -761,6 +765,12 @@ class ChapterPipeline:
                     channel.name,
                     comment_skip_reason,
                 )
+
+            if reused_shared_record is None:
+                self.state.increment_daily_chapter_count(now=current_time)
+                if channel.is_bot_channel:
+                    self.state.increment_bot_pool_chapter_count(now=current_time)
+                chapters_this_run += 1
 
             # Build & publish shared chapters record (even if comments were disabled or throttled)
             shared_published_ok = reused_shared_record is not None
@@ -787,6 +797,15 @@ class ChapterPipeline:
                     pending_record = shared_record
 
             if pending_record is not None:
+                if comment_id is not None:
+                    target_status = VideoStatus.POSTED
+                elif comments_disabled:
+                    target_status = VideoStatus.SKIPPED_COMMENTS_DISABLED
+                elif comment_failed_exc is not None:
+                    target_status = VideoStatus.FAILED
+                else:
+                    target_status = VideoStatus.PUBLISHED_DB_ONLY
+
                 pending_note = (
                     f"Saved DB-only chapters for shared-library publish retry ({comment_skip_reason})."
                     if not should_comment
@@ -803,6 +822,7 @@ class ChapterPipeline:
                     transcript_provider=transcript_provider_name,
                     shared_published=False,
                     pending_publish=pending_record,
+                    pending_target_status=target_status,
                     note=pending_note,
                     increment_retry=True,
                     now=current_time,
@@ -875,6 +895,8 @@ class ChapterPipeline:
                 )
 
             self.state.save()
+            if quota_exceeded:
+                break
 
         self.state.save()
         return summary
@@ -959,8 +981,23 @@ class ChapterPipeline:
                 is_bot_channel=False,
                 now=generated_at,
             )
+            self.state.upsert_video(
+                video_id=video.video_id,
+                channel_id=video.channel_id,
+                channel_name=video.channel_title,
+                title=video.title,
+                published_at=video.published_at,
+                status=VideoStatus.POSTED,
+                comment_id=comment_id,
+                transcript_provider=transcript_provider,
+                shared_published=reused_shared_record is not None,
+                clear_pending_publish=reused_shared_record is not None,
+                note=f"Posted {len(chapters)} chapters.",
+                now=generated_at,
+            )
+            self.state.save()
 
-        shared_published = reused_shared_record is not None
+        shared_published = False
         if reused_shared_record is None and (
             publish_shared or (post and self.shared_chapters is not None)
         ):
@@ -978,8 +1015,8 @@ class ChapterPipeline:
             self.shared_chapters.publish(shared_record)
             shared_published = True
 
-        if post or shared_published:
-            if reused_shared_record is None:
+        if post or publish_shared:
+            if reused_shared_record is None and shared_published:
                 self.state.increment_daily_chapter_count(now=generated_at)
             status = VideoStatus.POSTED if (post or comment_id) else VideoStatus.PUBLISHED_DB_ONLY
             self.state.upsert_video(
@@ -991,8 +1028,8 @@ class ChapterPipeline:
                 status=status,
                 comment_id=comment_id,
                 transcript_provider=transcript_provider,
-                shared_published=shared_published,
-                clear_pending_publish=shared_published,
+                shared_published=shared_published or (reused_shared_record is not None),
+                clear_pending_publish=shared_published or (reused_shared_record is not None),
                 note=(
                     f"Posted {len(chapters)} chapters."
                     if post

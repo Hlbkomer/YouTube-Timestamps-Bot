@@ -258,7 +258,7 @@ def _cmd_health(args: argparse.Namespace) -> int:
         return 0
 
     if args.reset_shadowban:
-        state.set_shadowban_status(detected=False, note="Manually reset via CLI.")
+        state.set_shadowban_status(detected=False, note="Manually reset via CLI.", resumed=True)
         state.save()
         export_dashboard_json(settings)
         print("Shadowban flag cleared; commenting resumed.")
@@ -308,7 +308,7 @@ def _cmd_discover(args: argparse.Namespace) -> int:
         f"added={len(report.added)} "
         f"seeded={report.seeded_videos}"
     )
-    for cand in (report.vetted_candidates[: args.limit] if args.dry_run else report.added):
+    for cand in (report.selected_candidates if args.dry_run else report.added):
         print(
             f"  + {cand.name} ({cand.channel_id}) | cat={cand.category} | "
             f"subs={cand.subscriber_count:,} | avg={cand.avg_long_duration_minutes}m | "

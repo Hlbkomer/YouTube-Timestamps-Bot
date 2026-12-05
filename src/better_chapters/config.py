@@ -18,7 +18,7 @@ from better_chapters.models import (
 
 _CHANNELS_HEADER = """\
 # Channels watched by Better Chapters (managed by you + El Chapo Boto).
-# Use `uv run better-chapters dashboard` to filter, add, remove, or toggle channels.
+# Manage via the Control Panel (https://hlbkomer.github.io/YouTube-Timestamps-Bot/) or `uv run better-chapters dashboard`.
 #
 # Per-channel options:
 #   - added_by: "user" (VIP: always gets comments) or "el-chapo-boto" (smart comment pool)

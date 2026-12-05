@@ -499,4 +499,33 @@ def test_force_db_only_skips_comments_for_vip_and_bot(tmp_path: Path) -> None:
     assert summary.db_only_published == ["vidDBONLY001"]
 
 
+def test_shadowban_resume_ignores_pre_resume_hidden_comments(tmp_path: Path) -> None:
+    now = datetime(2026, 12, 5, 12, 0, tzinfo=UTC)
+    store = StateStore(tmp_path / "state.json")
+    for idx in (1, 2):
+        store.upsert_video(
+            video_id=f"vidOLD00000{idx}",
+            channel_id="UC_TEST_000000000000001",
+            channel_name="TestShow",
+            title=f"Old Episode {idx}",
+            published_at=now - timedelta(hours=10),
+            status=VideoStatus.POSTED,
+            comment_id=f"cid_old_{idx}",
+            now=now - timedelta(hours=5),
+        )
+    store.set_shadowban_status(detected=False, note="Resumed", resumed=True, now=now - timedelta(hours=1))
+    settings = Settings(
+        channels_config_path=tmp_path / "missing.yaml",
+        state_file_path=tmp_path / "state.json",
+    )
+    yt_shadow = _FakeYouTube({}, comment_metrics={}, public_metrics={})
+    rep = run_health_and_analytics(
+        settings, state_store=store, youtube_client=yt_shadow, now=now  # type: ignore[arg-type]
+    )
+    assert rep.shadowban_detected is False
+    assert rep.canary_checked == 0
+    assert store.state.shadowban_detected is False
+
+
+
 

@@ -45,20 +45,30 @@ def run_health_and_analytics(
     youtube = youtube_client or YouTubeClient(settings)
     report = HealthCheckReport()
 
+    def _utc_ts(dt: datetime) -> datetime:
+        return dt.replace(tzinfo=UTC) if dt.tzinfo is None else dt.astimezone(UTC)
+
     posted = [
         rec
         for rec in state.state.videos.values()
         if rec.status == VideoStatus.POSTED and rec.comment_id
     ]
-    posted.sort(key=lambda r: r.updated_at, reverse=True)
+    posted.sort(key=lambda r: _utc_ts(r.updated_at), reverse=True)
 
     # 1. Shadowban Canary on recent comments older than min_age_minutes
-    age_cutoff = current_time - timedelta(minutes=min_age_minutes)
+    # When commenting was manually resumed, only inspect comments posted after the resume
+    # timestamp so pre-resume hidden comments don't immediately re-trigger a pause.
+    age_cutoff = _utc_ts(current_time) - timedelta(minutes=min_age_minutes)
+    resumed_at = (
+        _utc_ts(state.state.shadowban_resumed_at)
+        if state.state.shadowban_resumed_at is not None and not state.state.shadowban_detected
+        else None
+    )
     canary_records = []
     for rec in posted:
-        ts = rec.updated_at
-        if ts.tzinfo is None:
-            ts = ts.replace(tzinfo=UTC)
+        ts = _utc_ts(rec.updated_at)
+        if resumed_at is not None and ts < resumed_at:
+            continue
         if ts <= age_cutoff:
             canary_records.append(rec)
         if len(canary_records) >= check_limit:
@@ -97,7 +107,7 @@ def run_health_and_analytics(
         )
         already_paused = state.state.shadowban_detected
 
-        if (report.canary_checked >= 2 and report.canary_visible == 0) or newest_two_hidden:
+        if newest_two_hidden:
             report.shadowban_detected = True
             report.note = (
                 f"ALERT ({mode}): {report.canary_visible}/{report.canary_checked} recent comments "
@@ -126,7 +136,16 @@ def run_health_and_analytics(
             now=current_time,
         )
     else:
-        report.note = "No posted comments old enough for canary check yet."
+        report.shadowban_detected = state.state.shadowban_detected
+        if resumed_at is not None:
+            report.note = "Healthy: waiting for new comments posted since resume before next canary check."
+        else:
+            report.note = "No posted comments old enough for canary check yet."
+        state.set_shadowban_status(
+            detected=report.shadowban_detected,
+            note=report.note,
+            now=current_time,
+        )
         logger.info(report.note)
 
     # 2. Refresh likes & replies for up to 50 recent posted comments (1 quota unit)

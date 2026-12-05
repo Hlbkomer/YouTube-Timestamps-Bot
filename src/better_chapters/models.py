@@ -170,6 +170,7 @@ class VideoRecord(BaseModel):
     transcript_provider: str | None = None
     shared_published: bool = False
     pending_publish: SharedChaptersRecord | None = None
+    pending_target_status: VideoStatus | None = None
     like_count: int | None = None
     reply_count: int | None = None
     metrics_updated_at: datetime | None = None
@@ -189,6 +190,7 @@ class BotState(BaseModel):
     hourly_comment_counts: dict[str, int] = Field(default_factory=dict)
     shadowban_detected: bool = False
     shadowban_checked_at: datetime | None = None
+    shadowban_resumed_at: datetime | None = None
     shadowban_note: str | None = None
     last_discovery_at: datetime | None = None
     videos: dict[str, VideoRecord] = Field(default_factory=dict)

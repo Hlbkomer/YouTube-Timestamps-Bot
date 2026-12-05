@@ -204,11 +204,15 @@ class StateStore:
         *,
         detected: bool,
         note: str,
+        resumed: bool = False,
         now: datetime | None = None,
     ) -> None:
+        ts = now or utc_now()
         self.state.shadowban_detected = detected
-        self.state.shadowban_checked_at = now or utc_now()
+        self.state.shadowban_checked_at = ts
         self.state.shadowban_note = note
+        if resumed and not detected:
+            self.state.shadowban_resumed_at = ts
 
     def update_comment_metrics(
         self,
@@ -272,6 +276,7 @@ class StateStore:
         transcript_provider: str | None = None,
         shared_published: bool | None = None,
         pending_publish: SharedChaptersRecord | None = None,
+        pending_target_status: VideoStatus | None = None,
         clear_pending_publish: bool = False,
         increment_retry: bool = False,
         now: datetime | None = None,
@@ -290,10 +295,21 @@ class StateStore:
         )
         if clear_pending_publish:
             resolved_pending = None
+            resolved_pending_target = None
         elif pending_publish is not None:
             resolved_pending = pending_publish
+            resolved_pending_target = (
+                pending_target_status
+                if pending_target_status is not None
+                else (existing.pending_target_status if existing else None)
+            )
         else:
             resolved_pending = existing.pending_publish if existing else None
+            resolved_pending_target = (
+                pending_target_status
+                if pending_target_status is not None
+                else (existing.pending_target_status if existing else None)
+            )
 
         record = VideoRecord(
             video_id=video_id,
@@ -310,6 +326,7 @@ class StateStore:
             or (existing.transcript_provider if existing else None),
             shared_published=resolved_shared,
             pending_publish=resolved_pending,
+            pending_target_status=resolved_pending_target,
             like_count=existing.like_count if existing else None,
             reply_count=existing.reply_count if existing else None,
             metrics_updated_at=existing.metrics_updated_at if existing else None,

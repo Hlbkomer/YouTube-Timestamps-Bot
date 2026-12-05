@@ -54,6 +54,23 @@ def test_chained_fetcher_raises_not_ready_when_all_unready() -> None:
         fetcher.fetch("abc12345678", ["en"])
 
 
+def test_chained_fetcher_stops_on_not_ready_without_burning_fallback() -> None:
+    calls = 0
+
+    class _CountingFallback:
+        name = "supadata"
+
+        def fetch(self, video_id: str, languages: list[str]) -> TranscriptResult:
+            nonlocal calls
+            calls += 1
+            return _SuccessProvider().fetch(video_id, languages)
+
+    fetcher = ChainedTranscriptFetcher([_NotReadyProvider(), _CountingFallback()])
+    with pytest.raises(TranscriptNotReadyError):
+        fetcher.fetch("abc12345678", ["en"])
+    assert calls == 0
+
+
 def test_supadata_provider_converts_ms_to_seconds() -> None:
     def handler(request: httpx.Request) -> httpx.Response:
         assert request.headers["x-api-key"] == "test-key"

@@ -14,8 +14,6 @@ from urllib.parse import urlparse
 
 import httpx
 
-_CHAPTERS_COUNT_RE = re.compile(r"(\d+)\s+chapters?", re.IGNORECASE)
-
 from better_chapters.config import (
     Settings,
     append_channel_to_config,
@@ -31,6 +29,7 @@ from better_chapters.watcher import resolve_channel_public
 from better_chapters.youtube_client import YouTubeClient
 
 logger = logging.getLogger(__name__)
+_CHAPTERS_COUNT_RE = re.compile(r"(\d+)\s+chapters?", re.IGNORECASE)
 
 
 def _resolve_channel_reference(settings: Settings, ref: str) -> tuple[str, str]:
@@ -158,7 +157,14 @@ def build_dashboard_payload(
 
     provider_counts = {
         "direct": sum(
-            1 for r in all_videos if r.transcript_provider == "youtube-transcript-api-direct"
+            1
+            for r in all_videos
+            if r.transcript_provider
+            in (
+                "youtube-transcript-api-direct",
+                "youtube-transcript-api-webshare",
+                "youtube-transcript-api-proxy",
+            )
         ),
         "supadata": sum(1 for r in all_videos if r.transcript_provider == "supadata"),
         "shared": sum(1 for r in all_videos if r.transcript_provider == "shared-chapters"),
@@ -237,12 +243,17 @@ def build_dashboard_payload(
     supadata_info = _fetch_supadata_usage(settings) if include_live_supadata else None
 
     resolved_heartbeat = settings.mac_heartbeat_utc or None
-    if resolved_heartbeat is None and settings.dashboard_json_path.exists():
+    if (resolved_heartbeat is None or supadata_info is None) and settings.dashboard_json_path.exists():
         try:
-            prev = json.loads(settings.dashboard_json_path.read_text(encoding="utf-8"))
-            resolved_heartbeat = prev.get("status", {}).get("mac_heartbeat_utc") or None
+            prev_status = json.loads(settings.dashboard_json_path.read_text(encoding="utf-8")).get(
+                "status", {}
+            )
+            if resolved_heartbeat is None:
+                resolved_heartbeat = prev_status.get("mac_heartbeat_utc") or None
+            if supadata_info is None:
+                supadata_info = prev_status.get("supadata") or None
         except Exception as exc:  # noqa: BLE001
-            logger.debug("Could not read prior heartbeat from dashboard.json: %s", exc)
+            logger.debug("Could not read prior status from dashboard.json: %s", exc)
 
     return {
         "generated_at": now.isoformat(),
@@ -544,7 +555,9 @@ function render() {
 function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 }
-function escapeJs(s) { return String(s).replace(/['\\\\]/g, '\\\\$&'); }
+function escapeJs(s) {
+  return String(s).replace(/[\\\\'"&<>]/g, m => ({'\\\\':'\\\\\\\\',"'":"\\\\'",'"':'&quot;','&':'&amp;','<':'&lt;','>':'&gt;'}[m]));
+}
 
 async function addChannel(e) {
   e.preventDefault();
@@ -701,6 +714,7 @@ def create_dashboard_server(
                 state.set_shadowban_status(
                     detected=False,
                     note="Manually resumed from dashboard.",
+                    resumed=True,
                 )
                 state.save()
                 _sync_channels_markdown(settings)

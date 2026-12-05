@@ -178,31 +178,52 @@ class YouTubeClient:
         else:
             service = self._get_read_service()
 
-        results: dict[str, dict[str, int]] = {}
-        unique_ids = list(dict.fromkeys(cid for cid in comment_ids if cid))
-        for start in range(0, len(unique_ids), 50):
-            batch = unique_ids[start : start + 50]
+        def _is_comment_not_found(exc: Exception) -> bool:
+            status = getattr(getattr(exc, "resp", None), "status", None)
+            if status == 404:
+                return True
+            msg = str(exc)
+            return "commentNotFound" in msg or ("404" in msg and "comment" in msg.lower())
+
+        def _fetch_batch(batch_ids: list[str]) -> dict[str, dict[str, int]]:
+            if not batch_ids:
+                return {}
             try:
                 response = (
                     service.commentThreads()
                     .list(
                         part="snippet",
-                        id=",".join(batch),
+                        id=",".join(batch_ids),
                     )
                     .execute()
                 )
             except Exception as exc:  # noqa: BLE001
+                if _is_comment_not_found(exc):
+                    if len(batch_ids) == 1:
+                        return {}
+                    mid = len(batch_ids) // 2
+                    left = _fetch_batch(batch_ids[:mid])
+                    right = _fetch_batch(batch_ids[mid:])
+                    return {**left, **right}
                 self._raise_classified_error(exc, context="commentThreads.list")
 
+            out: dict[str, dict[str, int]] = {}
             for item in response.get("items", []):
                 cid = str(item.get("id", ""))
                 snippet = item.get("snippet", {})
                 top = snippet.get("topLevelComment", {}).get("snippet", {})
                 if cid:
-                    results[cid] = {
+                    out[cid] = {
                         "like_count": int(top.get("likeCount", 0)),
                         "reply_count": int(snippet.get("totalReplyCount", 0)),
                     }
+            return out
+
+        results: dict[str, dict[str, int]] = {}
+        unique_ids = list(dict.fromkeys(cid for cid in comment_ids if cid))
+        for start in range(0, len(unique_ids), 50):
+            batch = unique_ids[start : start + 50]
+            results.update(_fetch_batch(batch))
 
         return results, mode
 
@@ -307,13 +328,15 @@ class YouTubeClient:
         except Exception as exc:  # noqa: BLE001
             self._raise_classified_error(exc, context=f"commentThreads.insert({video_id})")
 
-        comment_id = str(response.get("id", ""))
+        comment_id = str(response.get("id", "")).strip()
+        if not comment_id:
+            raise YouTubeClientError(f"commentThreads.insert({video_id}) returned no comment id")
         logger.info("Posted comment %s on video %s", comment_id, video_id)
         return comment_id
 
     def resolve_channel(self, handle_or_id: str) -> tuple[str, str]:
         """Resolve a YouTube @handle, URL, or UC... ID to (channel_id, channel_title)."""
-        cleaned = handle_or_id.strip().rstrip("/")
+        cleaned = handle_or_id.strip().split("?", 1)[0].split("#", 1)[0].rstrip("/")
         if "youtube.com/" in cleaned:
             cleaned = cleaned.split("youtube.com/", 1)[1].lstrip("/")
             if cleaned.startswith("channel/"):

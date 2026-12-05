@@ -97,6 +97,7 @@ class DiscoveryReport:
     niches_checked: list[str] = field(default_factory=list)
     raw_candidates: int = 0
     vetted_candidates: list[DiscoveredChannel] = field(default_factory=list)
+    selected_candidates: list[DiscoveredChannel] = field(default_factory=list)
     added: list[DiscoveredChannel] = field(default_factory=list)
     seeded_videos: int = 0
     rejected_reasons: dict[str, int] = field(default_factory=dict)
@@ -184,8 +185,11 @@ def evaluate_candidate_channel(
     if avg_long_min < float(min_avg_duration_minutes):
         return None, "short_average_duration"
 
-    # Reject ambient/loop video spam even if channel title looked normal
-    if sum(1 for m in long_videos if _has_blocked_keywords(m.title)) >= len(long_videos) // 2:
+    # Reject ambient/loop video spam even if channel title looked normal (>= 50% of long videos)
+    if (
+        sum(1 for m in long_videos if _has_blocked_keywords(m.title))
+        >= (len(long_videos) + 1) // 2
+    ):
         return None, "blocked_video_titles"
 
     # Composite score: favors sweet-spot 100k-2M subs for top-comment visibility,
@@ -554,7 +558,9 @@ class ChannelDiscoverer:
         # Run full quality gate
         vetted: list[DiscoveredChannel] = []
         for cid, details, niche, source in pre_passed:
-            entries = feeds_by_cid.get(cid, [])
+            if cid not in feeds_by_cid:
+                continue
+            entries = feeds_by_cid[cid]
             passed, reason = evaluate_candidate_channel(
                 channel_details=details,
                 feed_entries=entries,
@@ -581,6 +587,7 @@ class ChannelDiscoverer:
             sweet_spot_min_subs=self.settings.discovery_sweet_spot_min_subscribers,
             mega_min_subs=self.settings.discovery_mega_min_subscribers,
         )
+        report.selected_candidates = chosen
         if dry_run or not chosen:
             return report
 
