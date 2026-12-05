@@ -236,6 +236,14 @@ def build_dashboard_payload(
 
     supadata_info = _fetch_supadata_usage(settings) if include_live_supadata else None
 
+    resolved_heartbeat = settings.mac_heartbeat_utc or None
+    if resolved_heartbeat is None and settings.dashboard_json_path.exists():
+        try:
+            prev = json.loads(settings.dashboard_json_path.read_text(encoding="utf-8"))
+            resolved_heartbeat = prev.get("status", {}).get("mac_heartbeat_utc") or None
+        except Exception as exc:  # noqa: BLE001
+            logger.debug("Could not read prior heartbeat from dashboard.json: %s", exc)
+
     return {
         "generated_at": now.isoformat(),
         "bot_name": BOT_NAME,
@@ -244,7 +252,7 @@ def build_dashboard_payload(
         "shared_repo": settings.shared_chapters_repo,
         "status": {
             "runner_label": settings.runner_label,
-            "mac_heartbeat_utc": settings.mac_heartbeat_utc or None,
+            "mac_heartbeat_utc": resolved_heartbeat,
             "supadata": supadata_info,
             "vip_channels_count": vip_channels_count,
             "bot_pool_channels_count": bot_pool_channels_count,

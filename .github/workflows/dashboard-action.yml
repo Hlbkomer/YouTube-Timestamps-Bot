@@ -93,6 +93,8 @@ jobs:
           INPUT_ADDED_BY: ${{ inputs.added_by }}
           INPUT_VIDEO_URL: ${{ inputs.video_url }}
           MAX_BOT_POOL_CHANNELS: ${{ vars.MAX_BOT_POOL_CHANNELS || '30' }}
+          MAC_HEARTBEAT_UTC: ${{ vars.MAC_HEARTBEAT_UTC }}
+          RUNNER_LABEL: cloud-dashboard
           MAX_COMMENTS_PER_DAY: ${{ vars.MAX_COMMENTS_PER_DAY || '60' }}
           MAX_CHAPTERS_PER_DAY: ${{ vars.MAX_CHAPTERS_PER_DAY || '60' }}
           MAX_BOT_POOL_CHAPTERS_PER_DAY: ${{ vars.MAX_BOT_POOL_CHAPTERS_PER_DAY || '20' }}
