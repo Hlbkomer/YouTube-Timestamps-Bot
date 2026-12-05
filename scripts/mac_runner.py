@@ -28,8 +28,6 @@ LOCK_FILE = REPO_DIR / "data" / "mac_runner.lock"
 LOG_FILE = REPO_DIR / "data" / "mac_runner.log"
 STATE_FILES = [
     "data/state.json",
-    "POSTED_COMMENTS.md",
-    "CHANNELS.md",
     "docs/dashboard.json",
 ]
 MAX_LOG_BYTES = 1_000_000
@@ -138,8 +136,8 @@ def _has_dirty_code_files() -> list[str]:
 
 
 def _sync_pull() -> bool:
-    # Discard any stale unstaged derived files before rebasing onto origin/main
-    _run(["git", "checkout", "--", "CHANNELS.md", "docs/dashboard.json"])
+    # Discard any stale unstaged derived dashboard JSON before rebasing onto origin/main
+    _run(["git", "checkout", "--", "docs/dashboard.json"])
     res = _run(["git", "pull", "--rebase", "origin", "main"], timeout=60)
     if res.returncode == 0:
         return True
@@ -164,10 +162,10 @@ def _commit_and_push_state(run_env: dict[str, str]) -> None:
 
     pull_res = _run(["git", "pull", "--rebase", "origin", "main"], timeout=60)
     if pull_res.returncode != 0:
-        # Auto-regenerate derived markdown/dashboard files if only those conflicted
-        _log("Rebase conflict during push; regenerating CHANNELS.md & docs/dashboard.json...")
+        # Auto-regenerate derived dashboard JSON if it conflicted
+        _log("Rebase conflict during push; regenerating docs/dashboard.json...")
         _run([str(REPO_DIR / ".venv" / "bin" / "better-chapters"), "export-dashboard"], env=run_env)
-        _run(["git", "add", "CHANNELS.md", "docs/dashboard.json"])
+        _run(["git", "add", "docs/dashboard.json"])
         _run(["git", "commit", "--no-edit"])
         cont = _run(["git", "rebase", "--continue"])
         if cont.returncode != 0:

@@ -627,5 +627,4 @@ class ChannelDiscoverer:
         updated_file = load_channels_file(self.settings.channels_config_path)
         report.current_pool_size = sum(1 for ch in updated_file.channels if ch.is_bot_channel)
         report.pool_cap_reached = report.current_pool_size >= max_pool
-        self.state.write_channels_markdown(self.settings.channels_log_path, updated_file)
         return report

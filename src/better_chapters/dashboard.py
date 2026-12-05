@@ -310,9 +310,6 @@ def export_dashboard_json(settings: Settings) -> dict[str, Any]:
 
 
 def _sync_channels_markdown(settings: Settings) -> None:
-    channels_file = load_channels_file(settings.channels_config_path)
-    state = StateStore(settings.state_file_path)
-    state.write_channels_markdown(settings.channels_log_path, channels_file)
     export_dashboard_json(settings)
 
 

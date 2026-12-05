@@ -203,7 +203,6 @@ def test_pipeline_retries_pending_publish_without_regenerating_and_handles_disab
         max_comments_per_run=2,
         comment_delay_seconds=0,
         state_file_path=state_path,
-        posted_log_path=tmp_path / "POSTED_COMMENTS.md",
     )
     tr = _CountingTranscript()
     gen = _CountingGenerator()

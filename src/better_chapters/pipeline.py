@@ -16,7 +16,7 @@ from better_chapters.chapters import (
     GeminiChapterGenerator,
     format_chapters_comment,
 )
-from better_chapters.config import Settings, load_channels, load_channels_file
+from better_chapters.config import Settings, load_channels
 from better_chapters.filters import check_video_eligibility
 from better_chapters.models import (
     TERMINAL_STATUSES,
@@ -126,16 +126,6 @@ class ChapterPipeline:
             )
         return self._generator
 
-    def _refresh_channels_markdown_if_present(self) -> None:
-        if self.settings.channels_config_path.exists():
-            try:
-                channels_file = load_channels_file(self.settings.channels_config_path)
-                self.state.write_channels_markdown(
-                    self.settings.channels_log_path, channels_file
-                )
-            except Exception as exc:  # noqa: BLE001
-                logger.warning("Failed updating %s: %s", self.settings.channels_log_path, exc)
-
     def seed_channels(self, channels: list[ChannelConfig] | None = None) -> int:
         """Mark all current RSS videos as SEEDED so new channels don't get old comments."""
         watched = channels if channels is not None else load_channels(
@@ -167,7 +157,6 @@ class ChapterPipeline:
                 seeded_count += 1
 
         self.state.save()
-        self._refresh_channels_markdown_if_present()
         logger.info("Seeded %d existing videos across %d channels.", seeded_count, len(watched))
         return seeded_count
 
@@ -223,8 +212,6 @@ class ChapterPipeline:
                 now=now,
             )
             self.state.save()
-            if final_status == VideoStatus.POSTED:
-                self.state.write_posted_markdown(self.settings.posted_log_path)
             summary.shared_published.append(rec.video_id)
 
     def _rank_candidates(
@@ -442,7 +429,6 @@ class ChapterPipeline:
         if not candidate_entries:
             logger.info("No new or pending videos to process.")
             self.state.save()
-            self._refresh_channels_markdown_if_present()
             return summary
 
         # 3. Batch-fetch video metadata via YouTube Data API (1 quota unit per 50 videos)
@@ -887,12 +873,10 @@ class ChapterPipeline:
                     note=f"Posted {len(chapters)} chapters.",
                     now=current_time,
                 )
-                self.state.write_posted_markdown(self.settings.posted_log_path)
 
             self.state.save()
 
         self.state.save()
-        self._refresh_channels_markdown_if_present()
         return summary
 
     def preview_single_video(
@@ -1017,7 +1001,5 @@ class ChapterPipeline:
                 now=generated_at,
             )
             self.state.save()
-            self.state.write_posted_markdown(self.settings.posted_log_path)
-            self._refresh_channels_markdown_if_present()
 
         return video, comment_text, comment_id, shared_published

@@ -6,7 +6,7 @@ import logging
 from dataclasses import dataclass, field
 from datetime import UTC, datetime, timedelta
 
-from better_chapters.config import Settings, load_channels_file
+from better_chapters.config import Settings
 from better_chapters.models import VideoStatus
 from better_chapters.state import StateStore, utc_now
 from better_chapters.youtube_client import YouTubeClient
@@ -149,9 +149,5 @@ def run_health_and_analytics(
             report.total_likes_observed += metrics["like_count"]
 
     state.save()
-    state.write_posted_markdown(settings.posted_log_path)
-    if settings.channels_config_path.exists():
-        channels_file = load_channels_file(settings.channels_config_path)
-        state.write_channels_markdown(settings.channels_log_path, channels_file)
 
     return report

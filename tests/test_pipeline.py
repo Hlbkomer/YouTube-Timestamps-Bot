@@ -151,7 +151,6 @@ def test_pipeline_dry_run_then_live_with_retry_and_caps(tmp_path: Path) -> None:
         comment_delay_seconds=0,
         shared_chapters_token="",
         state_file_path=state_path,
-        posted_log_path=tmp_path / "POSTED_COMMENTS.md",
     )
     pipeline = ChapterPipeline(
         dry_settings,

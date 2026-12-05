@@ -180,11 +180,7 @@ def _cmd_add_channel(args: argparse.Namespace) -> int:
             ]
         )
         print(f"Seeded {seeded} existing videos for '{title}' into {settings.state_file_path}.")
-    else:
-        state = StateStore(settings.state_file_path)
-        state.write_channels_markdown(
-            settings.channels_log_path, load_channels_file(settings.channels_config_path)
-        )
+    export_dashboard_json(settings)
     return 0
 
 
@@ -212,10 +208,7 @@ def _cmd_remove_channel(args: argparse.Namespace) -> int:
     if removed is None:
         return 1
 
-    state = StateStore(settings.state_file_path)
-    state.write_channels_markdown(
-        settings.channels_log_path, load_channels_file(settings.channels_config_path)
-    )
+    export_dashboard_json(settings)
     suffix = "" if args.no_reject else " (blocked from future El Chapo Boto discovery)"
     print(f"Removed '{removed.name}' ({removed.channel_id}){suffix}.")
     return 0
@@ -260,10 +253,6 @@ def _cmd_health(args: argparse.Namespace) -> int:
             note="Paused manually from dashboard/CLI (Shared DB publishing stays active).",
         )
         state.save()
-        if settings.channels_config_path.exists():
-            state.write_channels_markdown(
-                settings.channels_log_path, load_channels_file(settings.channels_config_path)
-            )
         export_dashboard_json(settings)
         print("Commenting paused; Shared DB publishing stays active.")
         return 0
@@ -271,10 +260,6 @@ def _cmd_health(args: argparse.Namespace) -> int:
     if args.reset_shadowban:
         state.set_shadowban_status(detected=False, note="Manually reset via CLI.")
         state.save()
-        if settings.channels_config_path.exists():
-            state.write_channels_markdown(
-                settings.channels_log_path, load_channels_file(settings.channels_config_path)
-            )
         export_dashboard_json(settings)
         print("Shadowban flag cleared; commenting resumed.")
         return 0
@@ -367,10 +352,6 @@ def _cmd_update_channel(args: argparse.Namespace) -> int:
     if updated is None:
         print(f"Channel '{args.channel_id}' not found.")
         return 1
-    state = StateStore(settings.state_file_path)
-    state.write_channels_markdown(
-        settings.channels_log_path, load_channels_file(settings.channels_config_path)
-    )
     export_dashboard_json(settings)
     print(f"Updated '{updated.name}' ({updated.channel_id}).")
     return 0
@@ -383,10 +364,6 @@ def _cmd_unblock_channel(args: argparse.Namespace) -> int:
     if not ok:
         print(f"Channel '{args.channel_id}' was not in rejected_channels.")
         return 1
-    state = StateStore(settings.state_file_path)
-    state.write_channels_markdown(
-        settings.channels_log_path, load_channels_file(settings.channels_config_path)
-    )
     export_dashboard_json(settings)
     print(f"Unblocked '{args.channel_id}'.")
     return 0
@@ -395,11 +372,6 @@ def _cmd_unblock_channel(args: argparse.Namespace) -> int:
 def _cmd_export_dashboard(_args: argparse.Namespace) -> int:
     settings = Settings()
     _configure_logging(settings.log_level)
-    state = StateStore(settings.state_file_path)
-    if settings.channels_config_path.exists():
-        state.write_channels_markdown(
-            settings.channels_log_path, load_channels_file(settings.channels_config_path)
-        )
     export_dashboard_json(settings)
     print(f"Exported dashboard data to {settings.dashboard_json_path}.")
     return 0
@@ -653,7 +625,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     exp_p = sub.add_parser(
         "export-dashboard",
-        help="Export static docs/dashboard.json and CHANNELS.md for the hosted site.",
+        help="Export static docs/dashboard.json for the hosted control panel.",
     )
     exp_p.set_defaults(func=_cmd_export_dashboard)
 

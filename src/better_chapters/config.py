@@ -97,8 +97,6 @@ class Settings(BaseSettings):
     channels_config_path: Path = Path("config/channels.yaml")
     discovery_config_path: Path = Path("config/discovery.yaml")
     state_file_path: Path = Path("data/state.json")
-    posted_log_path: Path = Path("POSTED_COMMENTS.md")
-    channels_log_path: Path = Path("CHANNELS.md")
     dashboard_json_path: Path = Path("docs/dashboard.json")
     log_level: str = "INFO"
 

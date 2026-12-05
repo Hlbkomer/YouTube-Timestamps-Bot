@@ -4,7 +4,7 @@ Automated YouTube chapter generator and comment bot powered by **Gemini 3.8 Flas
 
 - **[Timestamps & Summaries for YT](https://github.com/Hlbkomer/YouTube-Timestamps-and-Summaries)** — open-source macOS Safari extension
 - **[YouTube-Shared-Chapters](https://github.com/Hlbkomer/YouTube-Shared-Chapters)** — public shared chapter library read instantly by the Safari extension
-- **[POSTED_COMMENTS.md](POSTED_COMMENTS.md)** — auto-updated log of every comment posted by the bot
+- **[Live Control Panel](https://hlbkomer.github.io/YouTube-Timestamps-Bot/)** — real-time dashboard for watched channels, stats, likes, and recent activity
 
 Watches selected YouTube channels (long-form podcasts, interviews, and commentary), fetches transcripts in each video's native language, generates verified clickable chapters, posts clean chapter-only YouTube comments, and publishes validated `schemaVersion: 1` JSON records to `YouTube-Shared-Chapters`.
 
@@ -23,7 +23,7 @@ Watches selected YouTube channels (long-form podcasts, interviews, and commentar
    - Retries brand-new uploads as `pending_transcript` until captions appear (up to `MAX_TRANSCRIPT_WAIT_HOURS`).
 5. **Gemini 3.8 Flash + Google Search grounding**: Groups transcripts into 10-second timestamp blocks, passes title & description context, and calls `gemini-3.8-flash` (`google-genai`) with structured JSON outputs and Google Search grounding enabled (fixing mangled auto-caption spellings of proper nouns, fighters, games, and recent events). Deterministically enforces YouTube's technical chapter requirements (`00:00` start, strictly ascending timestamps ≥ 10s apart, within video duration) with no artificial chapter count cap.
 6. **Dual publishing & resilient retries**:
-   - Posts clean chapter-only comments via YouTube Data API v3 (`commentThreads.insert`), updating `POSTED_COMMENTS.md` and `data/state.json` immediately after each post.
+   - Posts clean chapter-only comments via YouTube Data API v3 (`commentThreads.insert`), updating `data/state.json` and `docs/dashboard.json` immediately after each run.
    - Publishes validated `schemaVersion: 1` JSON to `Hlbkomer/YouTube-Shared-Chapters` (even if YouTube comments are disabled on a video). If GitHub publishing fails temporarily, saves the generated payload as `pending_publish` and retries on the next run without re-calling Gemini.
    - Guardrails: defaults to `DRY_RUN=true`, enforces `MAX_COMMENTS_PER_DAY` and `MAX_COMMENTS_PER_RUN`.
 

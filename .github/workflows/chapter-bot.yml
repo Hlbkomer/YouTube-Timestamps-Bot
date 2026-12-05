@@ -141,8 +141,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain data/state.json POSTED_COMMENTS.md CHANNELS.md docs/dashboard.json)" ]; then
-            git add data/state.json POSTED_COMMENTS.md CHANNELS.md docs/dashboard.json
+          if [ -n "$(git status --porcelain data/state.json docs/dashboard.json)" ]; then
+            git add data/state.json docs/dashboard.json
             git commit -m "chore(state): update processed videos [skip ci]"
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"

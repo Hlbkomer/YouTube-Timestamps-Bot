@@ -201,8 +201,6 @@ def test_vip_priority_and_bot_pool_db_only_fallback(tmp_path: Path) -> None:
         shared_chapters_token="",
         channels_config_path=tmp_path / "missing_channels.yaml",
         state_file_path=state_path,
-        posted_log_path=tmp_path / "POSTED_COMMENTS.md",
-        channels_log_path=tmp_path / "CHANNELS.md",
     )
     pipeline = ChapterPipeline(
         settings,
@@ -249,8 +247,6 @@ def test_shadowban_canary_pauses_commenting_and_updates_likes(tmp_path: Path) ->
     settings = Settings(
         channels_config_path=tmp_path / "missing.yaml",
         state_file_path=state_path,
-        posted_log_path=tmp_path / "POSTED_COMMENTS.md",
-        channels_log_path=tmp_path / "CHANNELS.md",
     )
 
     # Case 1: 0/2 publicly visible -> shadowban detected!
@@ -387,7 +383,6 @@ def test_config_management_and_dashboard_payload(tmp_path: Path) -> None:
     settings = Settings(
         channels_config_path=cfg_path,
         state_file_path=state_path,
-        channels_log_path=tmp_path / "CHANNELS.md",
     )
     payload = build_dashboard_payload(settings)
     assert len(payload["channels"]) == 2
@@ -445,7 +440,6 @@ def test_discovery_auto_pauses_when_pool_reaches_cap(tmp_path: Path) -> None:
         max_bot_pool_channels=2,
         channels_config_path=cfg_path,
         state_file_path=state_path,
-        channels_log_path=tmp_path / "CHANNELS.md",
     )
     discoverer = ChannelDiscoverer(
         settings,
@@ -489,8 +483,6 @@ def test_force_db_only_skips_comments_for_vip_and_bot(tmp_path: Path) -> None:
         shared_chapters_token="",
         channels_config_path=tmp_path / "missing.yaml",
         state_file_path=state_path,
-        posted_log_path=tmp_path / "POSTED_COMMENTS.md",
-        channels_log_path=tmp_path / "CHANNELS.md",
     )
     pipeline = ChapterPipeline(
         settings,

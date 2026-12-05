@@ -10,10 +10,7 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 from better_chapters.models import (
-    BOT_NAME,
-    USER_OWNER,
     BotState,
-    ChannelsFile,
     SharedChaptersRecord,
     VideoRecord,
     VideoStatus,
@@ -330,95 +327,3 @@ class StateStore:
             VideoStatus.PENDING_PUBLISH,
         }
         return [rec for rec in self.state.videos.values() if rec.status in retryable]
-
-    def write_posted_markdown(self, path: Path) -> None:
-        """Render a clean Markdown table of all posted comments sorted newest-first."""
-        posted = [
-            rec for rec in self.state.videos.values() if rec.status == VideoStatus.POSTED
-        ]
-        posted.sort(key=lambda rec: rec.updated_at, reverse=True)
-
-        lines = [
-            "# Posted Comments",
-            "",
-            f"Total posted: **{len(posted)}**",
-            "",
-            "| Posted (UTC) | Channel | Video | Comment | Likes | Details |",
-            "| --- | --- | --- | --- | --- | --- |",
-        ]
-
-        for rec in posted:
-            ts = rec.updated_at.astimezone(UTC).strftime("%Y-%m-%d %H:%M")
-            channel = rec.channel_name.replace("|", "\\|")
-            title = rec.title.replace("|", "\\|")
-            video_url = f"https://www.youtube.com/watch?v={rec.video_id}"
-            if rec.comment_id:
-                comment_url = f"{video_url}&lc={rec.comment_id}"
-                comment_cell = f"[View comment]({comment_url})"
-            else:
-                comment_cell = "—"
-            likes_cell = str(rec.like_count) if rec.like_count is not None else "—"
-            note = (rec.note or "").replace("|", "\\|")
-            lines.append(
-                f"| {ts} | {channel} | [{title}]({video_url}) | {comment_cell} | {likes_cell} | {note} |"
-            )
-
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text("\n".join(lines) + "\n", encoding="utf-8")
-
-    def write_channels_markdown(self, path: Path, channels_file: ChannelsFile) -> None:
-        """Render a readable Markdown roster grouped by Added by You vs El Chapo Boto."""
-        user_channels = [ch for ch in channels_file.channels if not ch.is_bot_channel]
-        bot_channels = [ch for ch in channels_file.channels if ch.is_bot_channel]
-
-        canary_label = (
-            "PAUSED (shadowban alert)"
-            if self.state.shadowban_detected
-            else "Healthy"
-        )
-        lines = [
-            "# Watched Channels",
-            "",
-            f"- **Added by You (`{USER_OWNER}`):** {len(user_channels)} (VIP — always gets comments)",
-            f"- **Added by El Chapo Boto (`{BOT_NAME}`):** {len(bot_channels)} (smart comment pool)",
-            f"- **Rejected / blocked:** {len(channels_file.rejected_channels)}",
-            f"- **Comment Canary:** {canary_label}",
-            "",
-        ]
-
-        def _render_table(heading: str, items: list) -> None:
-            lines.append(f"## {heading}")
-            lines.append("")
-            if not items:
-                lines.append("_None yet._")
-                lines.append("")
-                return
-            lines.append(
-                "| Channel | Status | Mode | Category | Min Len | Posted | DB-Only | Avg Likes | Last Posted (UTC) |"
-            )
-            lines.append("| --- | --- | --- | --- | --- | --- | --- | --- | --- |")
-            for ch in items:
-                stats = self.channel_engagement_stats(ch.channel_id)
-                safe_name = ch.name.replace("|", "\\|")
-                ch_url = f"https://www.youtube.com/channel/{ch.channel_id}"
-                status_str = "Active" if ch.enabled else "Paused"
-                mode_str = str(ch.comment_mode)
-                cat_str = ch.category or "—"
-                min_len = f"{ch.min_duration_minutes or 15}m"
-                avg_likes = f"{stats.avg_likes:.1f}" if stats.checked_comments else "—"
-                last_ts = (
-                    stats.last_posted_at.astimezone(UTC).strftime("%Y-%m-%d %H:%M")
-                    if stats.last_posted_at
-                    else "—"
-                )
-                lines.append(
-                    f"| [{safe_name}]({ch_url}) | {status_str} | `{mode_str}` | {cat_str} | "
-                    f"{min_len} | {stats.posted_count} | {stats.db_only_count} | {avg_likes} | {last_ts} |"
-                )
-            lines.append("")
-
-        _render_table("Added by You (VIP Priority)", user_channels)
-        _render_table("Added by El Chapo Boto (Smart Pool)", bot_channels)
-
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")

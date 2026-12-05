@@ -105,8 +105,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain config/channels.yaml data/state.json POSTED_COMMENTS.md CHANNELS.md docs/dashboard.json)" ]; then
-            git add config/channels.yaml data/state.json POSTED_COMMENTS.md CHANNELS.md docs/dashboard.json
+          if [ -n "$(git status --porcelain config/channels.yaml data/state.json docs/dashboard.json)" ]; then
+            git add config/channels.yaml data/state.json docs/dashboard.json
             git commit -m "chore(el-chapo-boto): update channel discovery & analytics [skip ci]"
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"
