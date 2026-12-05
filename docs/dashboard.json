@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T16:53:10.574560+00:00",
+  "generated_at": "2026-12-05T17:23:27.989922+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-05T16:53:03Z",
+    "mac_heartbeat_utc": "2026-12-05T17:23:21Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 88,
@@ -24,7 +24,7 @@
     "max_bot_pool_comments_per_day": 5,
     "bot_pool_chapters_today": 0,
     "max_bot_pool_chapters_per_day": 20,
-    "comments_this_hour": 1,
+    "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 54,
     "total_db_only": 93,
