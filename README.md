@@ -1,12 +1,12 @@
-# YouTube Timestamps Bot
+# YouTube Timestamps Bot (**El Chapo Boto**)
 
 Automated YouTube chapter generator and comment bot powered by **Gemini 3.8 Flash** (with Google Search grounding) and the **YouTube Data API v3**. Companion to:
 
 - **[Timestamps & Summaries for YT](https://github.com/Hlbkomer/YouTube-Timestamps-and-Summaries)** — open-source macOS Safari extension
 - **[YouTube-Shared-Chapters](https://github.com/Hlbkomer/YouTube-Shared-Chapters)** — public shared chapter library read instantly by the Safari extension
-- **[Live Control Panel](https://hlbkomer.github.io/YouTube-Timestamps-Bot/)** — real-time dashboard for watched channels, stats, likes, and recent activity
+- **[Live Control Panel](https://hlbkomer.github.io/YouTube-Timestamps-Bot/)** — GitHub Pages dashboard for watched channels, stats, likes, Supadata credits, shadowban canary, and recent activity
 
-Watches selected YouTube channels (long-form podcasts, interviews, and commentary), fetches transcripts in each video's native language, generates verified clickable chapters, posts clean chapter-only YouTube comments, and publishes validated `schemaVersion: 1` JSON records to `YouTube-Shared-Chapters`.
+Watches selected YouTube channels (long-form podcasts, interviews, tech, gaming, sports, and commentary), fetches transcripts in each video's native language, generates verified clickable chapters, posts clean chapter-only YouTube comments, and publishes validated `schemaVersion: 1` JSON records to `YouTube-Shared-Chapters`.
 
 ## How It Works
 
@@ -15,17 +15,32 @@ Watches selected YouTube channels (long-form podcasts, interviews, and commentar
    - Shorts and short clips (below `min_duration_minutes`)
    - Active/upcoming livestreams (marked `pending_live` and re-checked automatically once finished)
    - Old videos outside `MAX_VIDEO_AGE_HOURS`
-3. **Shared-library check first**: Checks `chapters/<videoId>.json` in `Hlbkomer/YouTube-Shared-Chapters` via the GitHub Contents API before fetching transcripts or calling Gemini, reusing existing chapters whenever available.
-4. **Native-language pluggable transcript fetcher**:
-   - Automatically prioritizes each video's `default_audio_language` / `default_language` (e.g. Czech, Slovak, English, etc.).
-   - Tries direct `youtube-transcript-api` first (picking available local tracks before falling back, so local runs on a residential IP use **0** fallback credits).
+   - *(Videos that already have creator-written chapters in their description are **not** skipped — chapters are always generated for the shared library.)*
+3. **VIP vs. Smart Pool prioritization**:
+   - **VIP channels** (`added_by: user`) are always processed first and are never blocked by automated pool limits.
+   - **El Chapo Boto pool** (`added_by: el-chapo-boto`) rotates fairly across channels (preferring channels with fewer posts today, penalizing zero-engagement channels, and capping to `1` comment per channel per day) with independent daily chapter/comment budgets.
+   - When commenting is throttled, paused by the canary, or running in DB-only failover mode, videos still get chapters published to `YouTube-Shared-Chapters` (`published_db_only`).
+4. **Shared-library check first**: Checks `chapters/<videoId>.json` in `Hlbkomer/YouTube-Shared-Chapters` via the GitHub Contents API before fetching transcripts or calling Gemini, reusing existing chapters whenever available.
+5. **Native-language pluggable transcript fetcher**:
+   - Prioritizes each video's `default_audio_language` / `default_language` (e.g. Czech, Slovak, English, etc.).
+   - Tries direct `youtube-transcript-api` first so runs on a home/residential IP use **0** fallback credits.
    - Automatically falls back to a configured proxy (`TRANSCRIPT_PROXY_URL` / Webshare) or **Supadata API** (`SUPADATA_API_KEY`) when running from cloud/GitHub Actions IPs.
    - Retries brand-new uploads as `pending_transcript` until captions appear (up to `MAX_TRANSCRIPT_WAIT_HOURS`).
-5. **Gemini 3.8 Flash + Google Search grounding**: Groups transcripts into 10-second timestamp blocks, passes title & description context, and calls `gemini-3.8-flash` (`google-genai`) with structured JSON outputs and Google Search grounding enabled (fixing mangled auto-caption spellings of proper nouns, fighters, games, and recent events). Deterministically enforces YouTube's technical chapter requirements (`00:00` start, strictly ascending timestamps ≥ 10s apart, within video duration) with no artificial chapter count cap.
-6. **Dual publishing & resilient retries**:
-   - Posts clean chapter-only comments via YouTube Data API v3 (`commentThreads.insert`), updating `data/state.json` and `docs/dashboard.json` immediately after each run.
-   - Publishes validated `schemaVersion: 1` JSON to `Hlbkomer/YouTube-Shared-Chapters` (even if YouTube comments are disabled on a video). If GitHub publishing fails temporarily, saves the generated payload as `pending_publish` and retries on the next run without re-calling Gemini.
-   - Guardrails: defaults to `DRY_RUN=true`, enforces `MAX_COMMENTS_PER_DAY` and `MAX_COMMENTS_PER_RUN`.
+6. **Gemini 3.8 Flash + Google Search grounding**: Groups transcripts into 10-second timestamp blocks, passes title & description context, and calls `gemini-3.8-flash` (`google-genai`) with structured JSON outputs and Google Search grounding enabled (fixing mangled auto-caption spellings of proper nouns, fighters, games, and recent events). Deterministically enforces YouTube's technical chapter requirements (`00:00` start, strictly ascending timestamps ≥ 10s apart, within video duration) with no artificial chapter count cap.
+7. **Dual publishing, analytics & anti-ban safeguards**:
+   - Posts clean chapter-only comments via YouTube Data API v3 (`commentThreads.insert`) with configurable hourly caps (`MAX_COMMENTS_PER_HOUR`) and randomized jitter (`COMMENT_JITTER_SECONDS`).
+   - Publishes validated `schemaVersion: 1` JSON to `Hlbkomer/YouTube-Shared-Chapters` (even if YouTube comments are disabled on a video), retrying temporary GitHub failures as `pending_publish` without re-calling Gemini.
+   - Updates `data/state.json` and exports `docs/dashboard.json` (feeding the hosted Live Control Panel — no static markdown logs).
+   - **Daily Shadowban Canary & Likes Analytics** (`.github/workflows/el-chapo-maintenance.yml` at `06:12 UTC`): checks recent comments anonymously via `YOUTUBE_API_KEY` (catching silent shadowbans where comments appear visible only to the OAuth account) and refreshes comment likes/replies. Automatically pauses commenting if the newest 2 comments are hidden (and stays paused until manually resumed).
+   - **Weekly Automated Channel Discovery** (Mondays `06:12 UTC`): discovers up to `+3` active long-form channels per week across niches defined in [`config/discovery.yaml`](config/discovery.yaml) (1 Targeted Sweet-Spot `100k–2M`, 1 Wildcard Sweet-Spot `100k–2M`, 1 Mega-Channel `2M+`), enforces strict quality gates and user rejection lists, and auto-pauses when the pool reaches `MAX_BOT_POOL_CHANNELS` (default `30`).
+
+## Live Control Panel
+
+Hosted via GitHub Pages at **[hlbkomer.github.io/YouTube-Timestamps-Bot](https://hlbkomer.github.io/YouTube-Timestamps-Bot/)** (built from `docs/index.html` + `docs/dashboard.json`, backed by [`.github/workflows/dashboard-action.yml`](.github/workflows/dashboard-action.yml)):
+
+- Monitor runner status (`Mac Online` vs. `Cloud Failover`), Shared DB totals, comment likes/replies, live Supadata `/v1/me` credit balance (0 credits to check), 14-day stacked activity chart, and top-performing channels.
+- Add/remove channels, toggle `comment` / `db_only` mode, enable/disable channels, promote/demote VIP vs. El Chapo Pool, unblock rejected channels, and pause/resume the shadowban canary.
+- **Process Any Video Now**: triggers `test-video <url> --publish-shared` via GitHub Actions (DB-only — publishes to `YouTube-Shared-Chapters` without posting a YouTube comment). Because it executes on GitHub Actions' cloud IP, it uses **1 Supadata credit** per click; run `test-video` locally on a residential IP for **0 Supadata credits**.
 
 ## Quick Local Setup & Usage
 
@@ -50,23 +65,38 @@ Generate, post the YouTube comment, **and** publish to `YouTube-Shared-Chapters`
 uv run better-chapters test-video VIDEO_ID_1 VIDEO_ID_2 --post --publish-shared
 ```
 
+Post a YouTube comment by reusing chapters already in `YouTube-Shared-Chapters` (**0 Supadata credits, 0 Gemini calls**):
+
+```bash
+uv run better-chapters test-video VIDEO_ID --post --reuse-shared
+```
+
 ### 2. Set up YouTube Data API v3 + OAuth2 (one-time)
 
 1. Create or reuse a Google Cloud project at [console.cloud.google.com](https://console.cloud.google.com/) and enable **YouTube Data API v3**.
-2. Configure the **OAuth consent screen** (External). Publishing to **In production** prevents Google's 7-day refresh-token expiry for Testing apps.
-3. Under **Clients / Credentials -> Create OAuth client ID**, choose **Desktop**, and save the downloaded JSON as `client_secret.json` in this folder (gitignored).
-4. Run the one-time OAuth flow (writes credentials directly into `.env` without printing secrets):
+2. Create an **API key** (`YOUTUBE_API_KEY`) for anonymous shadowban canary checks.
+3. Configure the **OAuth consent screen** (External). Publishing to **In production** prevents Google's 7-day refresh-token expiry for Testing apps.
+4. Under **Clients / Credentials -> Create OAuth client ID**, choose **Desktop**, and save the downloaded JSON as `client_secret.json` in this folder (gitignored).
+5. Run the one-time OAuth flow (writes credentials directly into `.env` without printing secrets):
 
 ```bash
 uv run better-chapters auth --client-secrets client_secret.json --write-env
 ```
 
-### 3. Add watched channels
-
-Add any channel by `@handle`, channel URL, video URL, or `UC...` ID — resolves the ID, appends it to [`config/channels.yaml`](config/channels.yaml), and seeds **only** that channel's existing videos so the bot only comments on future uploads:
+### 3. Manage watched channels & maintenance locally
 
 ```bash
+# Add a VIP channel by @handle, URL, or UC... ID (and seed existing videos)
 uv run better-chapters add-channel @joerogan --min-duration 30
+
+# Preview or run weekly El Chapo Boto discovery
+uv run better-chapters discover --limit 3 --dry-run
+
+# Run anonymous shadowban canary + likes/replies refresh
+uv run better-chapters health
+
+# Export docs/dashboard.json
+uv run better-chapters export-dashboard
 ```
 
 *(You can also look up an ID without modifying config via `uv run better-chapters resolve-channel @joerogan`, or re-seed all channels via `uv run better-chapters seed`.)*
@@ -76,6 +106,13 @@ uv run better-chapters add-channel @joerogan --min-duration 30
 ```bash
 uv run better-chapters run --dry-run
 ```
+
+## Hybrid Runner (Local Residential Primary + Cloud DB-Only Failover)
+
+To avoid YouTube comment shadowbans from datacenter IPs and keep Supadata usage near `$0`, you can run [`scripts/mac_runner.py`](scripts/mac_runner.py) every 15 minutes on a home Mac (`launchd`, see template [`scripts/com.hlbkomer.better-chapters.plist`](scripts/com.hlbkomer.better-chapters.plist)) or Linux mini-PC (`systemd` timer):
+
+- **While your home machine is awake**: `scripts/mac_runner.py` updates the GitHub repository variable `MAC_HEARTBEAT_UTC` (0 git commits), pulls `main`, runs `better-chapters run --live` on your residential IP (`0` Supadata credits, full commenting + Shared DB), exports `docs/dashboard.json`, and pushes changes.
+- **Automatic cloud failover**: [`.github/workflows/chapter-bot.yml`](.github/workflows/chapter-bot.yml) checks `MAC_HEARTBEAT_UTC` first. If it is fresher than `MAC_FAILOVER_MINUTES` (default `35`), the cloud run exits in ~2 seconds. When the home machine sleeps, GitHub Actions takes over automatically in `FORCE_DB_ONLY=true` mode (`CLOUD_FORCE_DB_ONLY`) so `YouTube-Shared-Chapters` keeps updating 24/7 without posting comments from Azure IPs.
 
 ## Deploying to GitHub Actions
 
@@ -96,9 +133,10 @@ GitHub Actions' native `schedule` is best-effort and frequently throttles sub-ho
    - **Body:** `{"ref":"main"}`
    - Expected response: `204 No Content`.
 
-### Required Repository Secrets
+### Required & Recommended Repository Secrets
 Add these under **Settings -> Secrets and variables -> Actions -> Secrets**:
 - `GEMINI_API_KEY`
+- `YOUTUBE_API_KEY` *(strongly recommended — enables true anonymous shadowban canary checks)*
 - `YOUTUBE_CLIENT_ID`
 - `YOUTUBE_CLIENT_SECRET`
 - `YOUTUBE_REFRESH_TOKEN`
@@ -108,8 +146,20 @@ Add these under **Settings -> Secrets and variables -> Actions -> Secrets**:
 ### Optional Repository Variables
 Configure under **Settings -> Secrets and variables -> Actions -> Variables**:
 - `DRY_RUN` (`true` by default; set `false` for live posting)
-- `MAX_COMMENTS_PER_DAY` (default `5`)
+- `CLOUD_FORCE_DB_ONLY` (`true` by default — keeps GitHub Actions failover DB-only so comments only post from residential IP)
+- `MAC_FAILOVER_MINUTES` (default `35` — minutes after `MAC_HEARTBEAT_UTC` before cloud failover activates)
+- `MAC_HEARTBEAT_UTC` *(updated automatically by `scripts/mac_runner.py`)*
+- `MAX_COMMENTS_PER_DAY` (default `60` — global daily comment fuse)
+- `MAX_CHAPTERS_PER_DAY` (default `60` — global daily chapter fuse)
 - `MAX_COMMENTS_PER_RUN` (default `2`)
+- `MAX_CHAPTERS_PER_RUN` (default `4`)
+- `MAX_COMMENTS_PER_HOUR` (default `6`)
+- `COMMENT_JITTER_SECONDS` (default `15`)
+- `MAX_BOT_POOL_CHANNELS` (default `30` — auto-pauses weekly discovery once reached)
+- `MAX_BOT_POOL_CHAPTERS_PER_DAY` (default `20`)
+- `MAX_BOT_POOL_COMMENTS_PER_DAY` (default `20`)
+- `MAX_BOT_CHANNEL_COMMENTS_PER_DAY` (default `1`)
+- `DISCOVERY_MAX_PER_WEEK` (default `3`)
 - `GEMINI_MODEL` (default `gemini-3.8-flash`)
 - `GEMINI_ENABLE_SEARCH` (default `true`)
 - `SHARED_CHAPTERS_REPO` (default `Hlbkomer/YouTube-Shared-Chapters`)
@@ -118,5 +168,5 @@ Configure under **Settings -> Secrets and variables -> Actions -> Variables**:
 
 ```bash
 uv run pytest
-uv run ruff check src tests
+uv run ruff check src tests scripts
 ```
