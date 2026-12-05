@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T18:54:59.168254+00:00",
+  "generated_at": "2026-12-05T19:25:40.287783+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-05T18:54:52Z",
+    "mac_heartbeat_utc": "2026-12-05T19:25:12Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 88,
@@ -14,35 +14,35 @@
       "remaining_credits": 62
     },
     "gemini_usage": {
-      "tracked_videos": 51,
-      "total_input_tokens": 2506999,
-      "total_output_tokens": 218260,
-      "total_thoughts_tokens": 137137,
-      "total_cost_usd": 2.6402,
-      "today_cost_usd": 2.6402,
-      "avg_cost_per_video": 0.0518
+      "tracked_videos": 52,
+      "total_input_tokens": 2515542,
+      "total_output_tokens": 220436,
+      "total_thoughts_tokens": 138387,
+      "total_cost_usd": 2.6548,
+      "today_cost_usd": 2.6548,
+      "avg_cost_per_video": 0.0511
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 4,
     "max_bot_pool_channels": 30,
-    "comments_today": 4,
+    "comments_today": 5,
     "max_comments_per_day": 8,
-    "chapters_today": 10,
+    "chapters_today": 11,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
     "bot_pool_chapters_today": 0,
     "max_bot_pool_chapters_per_day": 20,
-    "comments_this_hour": 0,
+    "comments_this_hour": 1,
     "max_comments_per_hour": 1,
-    "total_posted": 55,
+    "total_posted": 56,
     "total_db_only": 143,
-    "total_shared_library": 198,
+    "total_shared_library": 199,
     "total_likes": 149,
     "total_replies": 8,
     "avg_likes_overall": 2.92,
     "provider_counts": {
-      "direct": 124,
+      "direct": 125,
       "supadata": 68,
       "shared": 6
     },
@@ -138,9 +138,9 @@
     },
     {
       "date": "2026-12-05",
-      "comments": 4,
+      "comments": 5,
       "db_only": 101,
-      "total": 105
+      "total": 106
     }
   ],
   "queue_items": [],
@@ -401,13 +401,13 @@
       "languages": [
         "en"
       ],
-      "comments_today": 0,
-      "posted_count": 6,
+      "comments_today": 1,
+      "posted_count": 7,
       "db_only_count": 6,
       "total_likes": 3,
       "avg_likes": 0.5,
       "checked_comments": 6,
-      "last_posted_at": "2026-12-02T05:15:33.337801+00:00"
+      "last_posted_at": "2026-12-05T19:25:14.660550+00:00"
     },
     {
       "name": "BD BREAKDOWN",
@@ -569,6 +569,22 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "Z6nonhvicNE",
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "title": "Alex Jones Just Leaked EMMA FILES...❗☠️ - Alex Jones vs. AI Chat Bot WAS F**KING HILARIOUS, Memes",
+      "status": "posted",
+      "updated_at": "2026-12-05T19:25:14.660550+00:00",
+      "comment_id": "UgzSmJHp6pMfMgpmivR4AaABAg",
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 26,
+      "shared_published": true,
+      "note": "Posted 26 chapters."
+    },
     {
       "video_id": "fOTMWZNYg9g",
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -2152,22 +2168,6 @@
       "chapters_count": 12,
       "shared_published": true,
       "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "BJFIUuAHshU",
-      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
-      "channel_name": "Benjamin Cowen",
-      "title": "The Altcoin Reckoning Grand Finale",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T13:19:15.731201+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 13,
-      "shared_published": true,
-      "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channels": [

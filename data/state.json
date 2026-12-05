@@ -17,6 +17,7 @@
     "2026-12-05": {
       "UCBBU7zUOhR_qShfMV26UUCA": 1,
       "UCQeRaTukNYft1_6AZPACnog": 1,
+      "UCgiZs0J_0KaxmdccCUJuYdg": 1,
       "UCjuKQCmKlCtrPL2wl1uIphQ": 1,
       "UCvgfXK4nTYKudb0rFR6noLA": 1
     }
@@ -25,7 +26,7 @@
     "2026-12-02": 12,
     "2026-12-03": 19,
     "2026-12-04": 16,
-    "2026-12-05": 10
+    "2026-12-05": 11
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -33,14 +34,15 @@
     "2026-12-01": 15,
     "2026-12-02": 9,
     "2026-12-04": 3,
-    "2026-12-05": 4
+    "2026-12-05": 5
   },
   "hourly_comment_counts": {
     "2026-12-04T23": 3,
     "2026-12-05T00": 1,
     "2026-12-05T15": 1,
     "2026-12-05T16": 1,
-    "2026-12-05T17": 1
+    "2026-12-05T17": 1,
+    "2026-12-05T19": 1
   },
   "last_discovery_at": "2026-12-02T11:47:27.808078Z",
   "shadowban_checked_at": "2026-12-05T15:31:32.078850Z",
@@ -7573,6 +7575,31 @@
       "transcript_provider": null,
       "updated_at": "2026-12-05T14:20:31.685425Z",
       "video_id": "YdzaDnUJvQE"
+    },
+    "Z6nonhvicNE": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "comment_id": "UgzSmJHp6pMfMgpmivR4AaABAg",
+      "estimated_cost_usd": 0.014567,
+      "first_seen_at": "2026-12-05T19:25:14.660550Z",
+      "input_tokens": 8543,
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Posted 26 chapters.",
+      "output_tokens": 2176,
+      "pending_publish": null,
+      "pending_target_status": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-05T19:15:34Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "thoughts_tokens": 1250,
+      "title": "Alex Jones Just Leaked EMMA FILES...❗☠️ - Alex Jones vs. AI Chat Bot WAS F**KING HILARIOUS, Memes",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-05T19:25:14.660550Z",
+      "video_id": "Z6nonhvicNE"
     },
     "ZACmIrFbfPU": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
