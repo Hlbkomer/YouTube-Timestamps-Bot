@@ -5566,6 +5566,27 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "YYU_geUwQoA"
     },
+    "YdzaDnUJvQE": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-05T14:20:31.685425Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 100s is below minimum 900s.",
+      "pending_publish": null,
+      "pending_target_status": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-05T14:00:31Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "THEY KEEP LYING ABOUT CHARLIE KIRK",
+      "transcript_provider": null,
+      "updated_at": "2026-12-05T14:20:31.685425Z",
+      "video_id": "YdzaDnUJvQE"
+    },
     "ZAzWPE9CItg": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
