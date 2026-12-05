@@ -22,7 +22,7 @@
     "2026-12-02": 12,
     "2026-12-03": 19,
     "2026-12-04": 16,
-    "2026-12-05": 3
+    "2026-12-05": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3883,6 +3883,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "Q3j0E4eRF54"
+    },
+    "QAf_mNSuOaw": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "comment_id": null,
+      "first_seen_at": "2026-12-05T05:27:11.627852Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-05T05:00:39Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "UFO...  DON'T IGNORE This Just Happened❗😲 - Aliens, UFO, Why Files, Joe Rogan, Skinwalker, TikToks",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-05T05:27:11.627852Z",
+      "video_id": "QAf_mNSuOaw"
     },
     "QE8RUq-qiZI": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",

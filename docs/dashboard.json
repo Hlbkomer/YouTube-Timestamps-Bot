@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T05:12:04.201442+00:00",
+  "generated_at": "2026-12-05T05:27:40.304697+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-05T05:11:57Z",
+    "mac_heartbeat_utc": "2026-12-05T05:27:08Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 88,
@@ -18,7 +18,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 1,
     "max_comments_per_day": 60,
-    "chapters_today": 3,
+    "chapters_today": 4,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 20,
@@ -27,13 +27,13 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 6,
     "total_posted": 52,
-    "total_db_only": 44,
-    "total_shared_library": 96,
+    "total_db_only": 45,
+    "total_shared_library": 97,
     "total_likes": 149,
     "total_replies": 8,
     "avg_likes_overall": 2.98,
     "provider_counts": {
-      "direct": 22,
+      "direct": 23,
       "supadata": 68,
       "shared": 6
     },
@@ -130,8 +130,8 @@
     {
       "date": "2026-12-05",
       "comments": 1,
-      "db_only": 2,
-      "total": 3
+      "db_only": 3,
+      "total": 4
     }
   ],
   "queue_items": [],
@@ -394,7 +394,7 @@
       ],
       "comments_today": 0,
       "posted_count": 6,
-      "db_only_count": 5,
+      "db_only_count": 6,
       "total_likes": 3,
       "avg_likes": 0.5,
       "checked_comments": 6,
@@ -560,6 +560,22 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "QAf_mNSuOaw",
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "title": "UFO...  DON'T IGNORE This Just Happened❗😲 - Aliens, UFO, Why Files, Joe Rogan, Skinwalker, TikToks",
+      "status": "published_db_only",
+      "updated_at": "2026-12-05T05:27:11.627852+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 19,
+      "shared_published": true,
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "RXdyoj1V_mA",
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
