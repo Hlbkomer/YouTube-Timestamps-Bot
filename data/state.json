@@ -22,7 +22,7 @@
     "2026-12-02": 12,
     "2026-12-03": 19,
     "2026-12-04": 16,
-    "2026-12-05": 4
+    "2026-12-05": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2323,6 +2323,26 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:36:54.066046Z",
       "video_id": "D7_PP6vCiV0"
+    },
+    "DF0c8NsvKVk": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": null,
+      "first_seen_at": "2026-12-05T07:13:53.772439Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "pending_publish": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-05T07:00:34Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "Procházka prolomil mlčení! Přiznal chybu, odpověděl na výzvu a naznačil změnu | Breakdown Reakce",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-05T07:13:53.772439Z",
+      "video_id": "DF0c8NsvKVk"
     },
     "DYT0fqe6SyE": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
