@@ -8783,6 +8783,27 @@
       "updated_at": "2026-11-29T15:29:55.041546Z",
       "video_id": "pVgfdOXrBZ0"
     },
+    "pYsCzyWm0qs": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "comment_id": null,
+      "first_seen_at": "2026-12-05T16:53:06.361614Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 60s is below minimum 900s.",
+      "pending_publish": null,
+      "pending_target_status": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-05T16:42:01Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Why a Bitcoin Rally Is Key to Altcoin Season",
+      "transcript_provider": null,
+      "updated_at": "2026-12-05T16:53:06.361614Z",
+      "video_id": "pYsCzyWm0qs"
+    },
     "prSEP6gvGH0": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
