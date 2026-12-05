@@ -188,6 +188,19 @@ channels:
   - cs
   - sk
   - en
+- name: Diary of a Pro Gambler
+  channel_id: UC3mjUtupk7GC0POim3vIBNw
+  enabled: true
+  added_by: user
+  added_at: '2026-12-05'
+  comment_mode: comment
+  category: podcast
+  min_duration_minutes: 15
+  languages:
+  - en
 rejected_channels:
 - UC4aJMVRrycBeOVEuidU4XVQ
 - UCzwCEE_PchiBULMnAJqhGVg
+rejected_channel_names:
+  UC4aJMVRrycBeOVEuidU4XVQ: Siva Bharani Udaya Selvan
+  UCzwCEE_PchiBULMnAJqhGVg: Raj Shamani

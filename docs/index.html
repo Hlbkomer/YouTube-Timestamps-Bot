@@ -413,12 +413,13 @@ function render() {
   }
 
   const rejSec = document.getElementById("rejectedSection");
-  if ((DATA.rejected_channels || []).length) {
+  const rejItems = DATA.rejected_channel_items || (DATA.rejected_channels || []).map(cid => ({ channel_id: cid, name: cid }));
+  if (rejItems.length) {
     rejSec.style.display = "block";
-    document.getElementById("rejectedList").innerHTML = DATA.rejected_channels.map(cid => `
+    document.getElementById("rejectedList").innerHTML = rejItems.map(item => `
       <span class="rej-chip">
-        <a href="https://www.youtube.com/channel/${cid}" target="_blank" rel="noopener">${cid}</a>
-        <button class="sm" onclick="dispatchDashboardAction({action:'unblock_channel', channel_id:'${cid}'})">Unblock</button>
+        <a href="https://www.youtube.com/channel/${item.channel_id}" target="_blank" rel="noopener" title="${escapeHtml(item.channel_id)}">${escapeHtml(item.name)}</a>
+        <button class="sm" onclick="dispatchDashboardAction({action:'unblock_channel', channel_id:'${item.channel_id}'})">Unblock</button>
       </span>
     `).join("");
   } else {

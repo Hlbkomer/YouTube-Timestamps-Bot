@@ -75,6 +75,7 @@ class ChannelsFile(BaseModel):
     defaults: dict[str, object] = Field(default_factory=dict)
     channels: list[ChannelConfig] = Field(default_factory=list)
     rejected_channels: list[str] = Field(default_factory=list)
+    rejected_channel_names: dict[str, str] = Field(default_factory=dict)
 
 
 class FeedEntry(BaseModel):

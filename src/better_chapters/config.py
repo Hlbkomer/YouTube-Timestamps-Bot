@@ -186,6 +186,14 @@ def save_channels_file(path: Path, data: ChannelsFile) -> None:
         payload["rejected_channels"] = sorted(dict.fromkeys(data.rejected_channels))
     else:
         payload["rejected_channels"] = []
+    if data.rejected_channel_names:
+        kept_names = {
+            cid: name
+            for cid, name in sorted(data.rejected_channel_names.items())
+            if cid in payload["rejected_channels"] and name
+        }
+        if kept_names:
+            payload["rejected_channel_names"] = kept_names
 
     header = _CHANNELS_HEADER
     if path.exists():
@@ -236,6 +244,7 @@ def append_channel_to_config(
 
     if added_by == USER_OWNER and clean_id in parsed.rejected_channels:
         parsed.rejected_channels = [cid for cid in parsed.rejected_channels if cid != clean_id]
+        parsed.rejected_channel_names.pop(clean_id, None)
 
     new_ch = ChannelConfig(
         name=name.strip(),
@@ -275,8 +284,11 @@ def remove_channel_from_config(
         return None
 
     parsed.channels = remaining
-    if record_rejection and clean_id not in parsed.rejected_channels:
-        parsed.rejected_channels.append(clean_id)
+    if record_rejection:
+        if clean_id not in parsed.rejected_channels:
+            parsed.rejected_channels.append(clean_id)
+        if removed.name.strip():
+            parsed.rejected_channel_names[clean_id] = removed.name.strip()
     save_channels_file(path, parsed)
     return removed
 
@@ -328,5 +340,6 @@ def unblock_rejected_channel(path: Path, channel_id: str) -> bool:
     if clean_id not in parsed.rejected_channels:
         return False
     parsed.rejected_channels = [cid for cid in parsed.rejected_channels if cid != clean_id]
+    parsed.rejected_channel_names.pop(clean_id, None)
     save_channels_file(path, parsed)
     return True

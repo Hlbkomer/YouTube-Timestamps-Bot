@@ -105,6 +105,23 @@ def build_dashboard_payload(settings: Settings) -> dict[str, Any]:
     vip_channels_count = sum(1 for ch in channels_file.channels if not ch.is_bot_channel)
     bot_pool_channels_count = sum(1 for ch in channels_file.channels if ch.is_bot_channel)
 
+    state_names_by_cid: dict[str, str] = {}
+    for rec in state.state.videos.values():
+        if rec.channel_id and rec.channel_name and rec.channel_id not in state_names_by_cid:
+            state_names_by_cid[rec.channel_id] = rec.channel_name
+
+    rejected_channel_items = [
+        {
+            "channel_id": cid,
+            "name": (
+                channels_file.rejected_channel_names.get(cid)
+                or state_names_by_cid.get(cid)
+                or cid
+            ),
+        }
+        for cid in channels_file.rejected_channels
+    ]
+
     return {
         "generated_at": now.isoformat(),
         "bot_name": BOT_NAME,
@@ -144,6 +161,7 @@ def build_dashboard_payload(settings: Settings) -> dict[str, Any]:
         "channels": channel_rows,
         "recent_videos": recent_rows,
         "rejected_channels": channels_file.rejected_channels,
+        "rejected_channel_items": rejected_channel_items,
     }
 
 
@@ -380,12 +398,13 @@ function render() {
   }
 
   const rejSec = document.getElementById('rejectedSection');
-  if (DATA.rejected_channels.length) {
+  const rejItems = DATA.rejected_channel_items || (DATA.rejected_channels || []).map(cid => ({channel_id: cid, name: cid}));
+  if (rejItems.length) {
     rejSec.style.display = 'block';
-    document.getElementById('rejectedList').innerHTML = DATA.rejected_channels.map(cid => `
+    document.getElementById('rejectedList').innerHTML = rejItems.map(item => `
       <span class="rej-chip">
-        <a href="https://www.youtube.com/channel/${cid}" target="_blank" rel="noopener">${cid}</a>
-        <button class="sm" onclick="unblockChannel('${cid}')">Unblock</button>
+        <a href="https://www.youtube.com/channel/${item.channel_id}" target="_blank" rel="noopener" title="${escapeHtml(item.channel_id)}">${escapeHtml(item.name)}</a>
+        <button class="sm" onclick="unblockChannel('${item.channel_id}')">Unblock</button>
       </span>
     `).join('');
   } else {
