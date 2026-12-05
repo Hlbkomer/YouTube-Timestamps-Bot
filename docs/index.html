@@ -537,11 +537,22 @@ function render() {
       <div class="val">${s.chapters_today} ch · ${s.comments_today} cmt</div>
       <div class="sub">Pool: ${s.bot_pool_chapters_today ?? 0}/${s.max_bot_pool_chapters_per_day ?? 20} ch · Hr: ${s.comments_this_hour}/${s.max_comments_per_hour}</div>
     </div>
-    <div class="card">
-      <div class="label"><span>Bot Controls</span><span>${s.shadowban_checked_at ? relativeTime(s.shadowban_checked_at) : ""}</span></div>
-      <div style="margin-top:7px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">${canaryHtml}</div>
-      <div style="margin-top:6px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">${macBtn} ${allBtn}</div>
-      <div class="sub">${escapeHtml(s.shadowban_note || "")}</div>
+    <div class="card" style="grid-column: 1 / -1;">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
+        <div>
+          <div class="label" style="justify-content:flex-start;gap:10px;">
+            <span>Bot Controls</span>
+            <span style="text-transform:none;letter-spacing:0;">${s.shadowban_checked_at ? "Canary " + relativeTime(s.shadowban_checked_at) : ""}</span>
+          </div>
+          <div class="sub" style="margin-top:5px;">${escapeHtml(s.shadowban_note || "")}</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          ${canaryHtml}
+          <span style="color:var(--border);">|</span>
+          ${macBtn}
+          ${allBtn}
+        </div>
+      </div>
     </div>
   `;
 
