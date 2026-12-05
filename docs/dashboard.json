@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:19:35.768088+00:00",
+  "generated_at": "2026-12-05T13:26:03.520563+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -44,8 +44,8 @@
       "failed": 0
     },
     "shadowban_detected": true,
-    "shadowban_note": "Paused (anonymous-api-key): 2/3 recent comments visible. Click Resume on dashboard when ready.",
-    "shadowban_checked_at": "2026-12-05T00:15:07.342204+00:00",
+    "shadowban_note": "Paused (anonymous-api-key): 1/3 recent comments visible. Click Resume on dashboard when ready.",
+    "shadowban_checked_at": "2026-12-05T13:24:15.645749+00:00",
     "last_discovery_at": "2026-12-02T11:47:27.808078+00:00"
   },
   "daily_history": [
@@ -650,7 +650,7 @@
       "comment_id": "UgwSih-wkGhbTuZMH094AaABAg",
       "like_count": 0,
       "reply_count": 0,
-      "publicly_visible": null,
+      "publicly_visible": false,
       "transcript_provider": "supadata",
       "chapters_count": 16,
       "shared_published": true,
