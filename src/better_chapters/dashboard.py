@@ -4,13 +4,17 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 import webbrowser
+from datetime import UTC, timedelta
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any
 from urllib.parse import urlparse
 
 import httpx
+
+_CHAPTERS_COUNT_RE = re.compile(r"(\d+)\s+chapters?", re.IGNORECASE)
 
 from better_chapters.config import (
     Settings,
@@ -104,6 +108,12 @@ def build_dashboard_payload(
             }
         )
 
+    def _extract_chapters_count(note: str | None) -> int | None:
+        if not note:
+            return None
+        m = _CHAPTERS_COUNT_RE.search(note)
+        return int(m.group(1)) if m else None
+
     recent_posted = [
         rec
         for rec in state.state.videos.values()
@@ -121,25 +131,94 @@ def build_dashboard_payload(
             "comment_id": rec.comment_id,
             "like_count": rec.like_count,
             "reply_count": rec.reply_count,
+            "publicly_visible": rec.publicly_visible,
+            "transcript_provider": rec.transcript_provider or "",
+            "chapters_count": _extract_chapters_count(rec.note),
             "shared_published": rec.shared_published,
             "note": rec.note or "",
         }
-        for rec in recent_posted[:60]
+        for rec in recent_posted[:100]
     ]
 
-    total_posted = sum(1 for r in state.state.videos.values() if r.status.value == "posted")
-    total_db_only = sum(
-        1 for r in state.state.videos.values() if r.status.value == "published_db_only"
+    all_videos = list(state.state.videos.values())
+    total_posted = sum(1 for r in all_videos if r.status.value == "posted")
+    total_db_only = sum(1 for r in all_videos if r.status.value == "published_db_only")
+    total_shared_library = sum(1 for r in all_videos if r.shared_published)
+    total_likes = sum(r.like_count for r in all_videos if r.like_count is not None)
+    total_replies = sum(r.reply_count for r in all_videos if r.reply_count is not None)
+    avg_likes_overall = (
+        round(
+            total_likes
+            / max(1, sum(1 for r in all_videos if r.status.value == "posted" and r.like_count is not None)),
+            2,
+        )
+        if total_likes
+        else 0.0
     )
-    total_likes = sum(
-        r.like_count for r in state.state.videos.values() if r.like_count is not None
-    )
+
+    provider_counts = {
+        "direct": sum(
+            1 for r in all_videos if r.transcript_provider == "youtube-transcript-api-direct"
+        ),
+        "supadata": sum(1 for r in all_videos if r.transcript_provider == "supadata"),
+        "shared": sum(1 for r in all_videos if r.transcript_provider == "shared-chapters"),
+    }
+
+    pending_statuses = ("pending_live", "pending_transcript", "pending_publish", "failed")
+    queue_counts = {
+        st: sum(1 for r in all_videos if r.status.value == st) for st in pending_statuses
+    }
+    queue_items = [
+        {
+            "video_id": r.video_id,
+            "channel_name": r.channel_name,
+            "title": r.title,
+            "status": r.status.value,
+            "retry_count": r.retry_count,
+            "updated_at": r.updated_at.isoformat(),
+            "note": r.note or "",
+        }
+        for r in sorted(
+            (v for v in all_videos if v.status.value in pending_statuses),
+            key=lambda x: x.updated_at,
+            reverse=True,
+        )[:15]
+    ]
+
+    # Build 14-day daily activity series (comments vs db-only vs total shared chapters)
+    day_posted: dict[str, int] = {}
+    day_db_only: dict[str, int] = {}
+    for rec in all_videos:
+        if rec.status.value not in ("posted", "published_db_only"):
+            continue
+        ts = rec.updated_at
+        if ts.tzinfo is None:
+            ts = ts.replace(tzinfo=UTC)
+        day_key = ts.astimezone(UTC).strftime("%Y-%m-%d")
+        if rec.status.value == "posted":
+            day_posted[day_key] = day_posted.get(day_key, 0) + 1
+        else:
+            day_db_only[day_key] = day_db_only.get(day_key, 0) + 1
+
+    daily_history: list[dict[str, Any]] = []
+    for offset in range(13, -1, -1):
+        d_key = (now - timedelta(days=offset)).astimezone(UTC).strftime("%Y-%m-%d")
+        c_posted = day_posted.get(d_key, 0)
+        c_db = day_db_only.get(d_key, 0)
+        daily_history.append(
+            {
+                "date": d_key,
+                "comments": c_posted,
+                "db_only": c_db,
+                "total": c_posted + c_db,
+            }
+        )
 
     vip_channels_count = sum(1 for ch in channels_file.channels if not ch.is_bot_channel)
     bot_pool_channels_count = sum(1 for ch in channels_file.channels if ch.is_bot_channel)
 
     state_names_by_cid: dict[str, str] = {}
-    for rec in state.state.videos.values():
+    for rec in all_videos:
         if rec.channel_id and rec.channel_name and rec.channel_id not in state_names_by_cid:
             state_names_by_cid[rec.channel_id] = rec.channel_name
 
@@ -182,7 +261,12 @@ def build_dashboard_payload(
             "max_comments_per_hour": settings.max_comments_per_hour,
             "total_posted": total_posted,
             "total_db_only": total_db_only,
+            "total_shared_library": total_shared_library,
             "total_likes": total_likes,
+            "total_replies": total_replies,
+            "avg_likes_overall": avg_likes_overall,
+            "provider_counts": provider_counts,
+            "queue_counts": queue_counts,
             "shadowban_detected": state.state.shadowban_detected,
             "shadowban_note": state.state.shadowban_note or "Not checked yet",
             "shadowban_checked_at": (
@@ -196,6 +280,8 @@ def build_dashboard_payload(
                 else None
             ),
         },
+        "daily_history": daily_history,
+        "queue_items": queue_items,
         "channels": channel_rows,
         "recent_videos": recent_rows,
         "rejected_channels": channels_file.rejected_channels,

@@ -3,45 +3,76 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>El Chapo Boto — Dashboard</title>
+<title>El Chapo Boto — Control Panel</title>
 <style>
   :root {
-    --bg: #0b0e14; --surface: #131823; --surface2: #1b2232;
-    --border: #263044; --text: #edf2f9; --muted: #8e9cb5;
+    --bg: #0b0e14; --surface: #121722; --surface2: #1a2131;
+    --border: #253046; --text: #edf2f9; --muted: #8b9bb5;
     --amber: #f59e0b; --green: #22c55e; --blue: #3b82f6;
-    --red: #ef4444; --purple: #a855f7;
+    --red: #ef4444; --purple: #a855f7; --cyan: #06b6d4;
   }
   * { box-sizing: border-box; }
   body {
     margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
     background: var(--bg); color: var(--text); padding: 20px; line-height: 1.45;
   }
-  .wrap { max-width: 1200px; margin: 0 auto; }
-  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 20px; }
-  .brand h1 { margin: 0; font-size: 24px; display: flex; align-items: center; gap: 10px; letter-spacing: -0.02em; }
-  .subtitle { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  .wrap { max-width: 1240px; margin: 0 auto; }
+
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 18px; }
+  .brand h1 { margin: 0; font-size: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; letter-spacing: -0.02em; }
+  .subtitle { color: var(--muted); font-size: 13px; margin-top: 5px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .head-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 
-  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+  .dot-green { background: var(--green); box-shadow: 0 0 8px rgba(34,197,94,.7); }
+  .dot-purple { background: var(--purple); box-shadow: 0 0 8px rgba(168,85,247,.6); }
+
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 12px; margin-bottom: 16px; }
   .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
-  .card .label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
-  .card .val { font-size: 23px; font-weight: 700; margin-top: 4px; }
-  .card .sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .card .label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; display: flex; justify-content: space-between; align-items: center; }
+  .card .val { font-size: 23px; font-weight: 700; margin-top: 4px; letter-spacing: -0.02em; }
+  .card .sub { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+  .bar-track { height: 6px; background: var(--surface2); border-radius: 999px; overflow: hidden; margin-top: 8px; }
+  .bar-fill { height: 100%; border-radius: 999px; transition: width .3s ease; }
+
+  .insights { display: grid; grid-template-columns: 1.4fr 1fr; gap: 12px; margin-bottom: 16px; }
+  @media (max-width: 860px) { .insights { grid-template-columns: 1fr; } }
+
+  .chart-wrap { display: flex; align-items: flex-end; gap: 6px; height: 136px; padding-top: 18px; margin-top: 6px; }
+  .chart-col { flex: 1; display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; min-width: 18px; }
+  .chart-num { font-size: 10px; color: var(--muted); margin-bottom: 3px; height: 13px; }
+  .chart-stack { width: 100%; max-width: 28px; display: flex; flex-direction: column; justify-content: flex-end; border-radius: 4px 4px 2px 2px; overflow: hidden; min-height: 2px; background: rgba(148,160,184,.08); }
+  .seg-db { background: var(--purple); width: 100%; }
+  .seg-cmt { background: var(--green); width: 100%; }
+  .chart-day { font-size: 10px; color: var(--muted); margin-top: 5px; white-space: nowrap; }
+  .legend { display: flex; gap: 12px; font-size: 11px; color: var(--muted); }
+  .legend span { display: inline-flex; align-items: center; gap: 5px; }
+  .swatch { width: 9px; height: 9px; border-radius: 2px; display: inline-block; }
+
+  .lb-row { display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center; padding: 6px 0; border-bottom: 1px solid rgba(37,48,70,.6); font-size: 12.5px; }
+  .lb-row:last-child { border-bottom: none; }
+  .lb-bar { height: 4px; background: var(--surface2); border-radius: 999px; overflow: hidden; margin-top: 4px; }
+  .lb-bar > div { height: 100%; background: linear-gradient(90deg, var(--blue), var(--amber)); border-radius: 999px; }
+
+  .queue-strip { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 12px; color: var(--muted); }
+  .queue-item { display: flex; justify-content: space-between; gap: 8px; margin-top: 5px; font-size: 12px; }
 
   .badge { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 600; white-space: nowrap; }
   .b-user { background: rgba(59,130,246,.16); color: #93c5fd; border: 1px solid rgba(59,130,246,.35); }
   .b-bot { background: rgba(245,158,11,.16); color: #fcd34d; border: 1px solid rgba(245,158,11,.35); }
-  .b-green { background: rgba(34,197,94,.16); color: #86efac; border: 1px solid rgba(34,197,94,.3); }
-  .b-purple { background: rgba(168,85,247,.16); color: #d8b4fe; border: 1px solid rgba(168,85,247,.3); }
+  .b-green { background: rgba(34,197,94,.16); color: #86efac; border: 1px solid rgba(34,197,94,.32); }
+  .b-purple { background: rgba(168,85,247,.16); color: #d8b4fe; border: 1px solid rgba(168,85,247,.32); }
+  .b-cyan { background: rgba(6,182,212,.14); color: #67e8f9; border: 1px solid rgba(6,182,212,.3); }
   .b-muted { background: rgba(148,160,184,.14); color: var(--muted); border: 1px solid rgba(148,160,184,.25); }
   .b-red { background: rgba(239,68,68,.18); color: #fca5a5; border: 1px solid rgba(239,68,68,.4); }
 
-  button {
+  button, a.btn-link {
     cursor: pointer; border-radius: 8px; border: 1px solid var(--border);
-    background: var(--surface2); color: var(--text); padding: 8px 13px; font-size: 13px; font-weight: 500;
-    transition: border-color .15s, background .15s;
+    background: var(--surface2); color: var(--text); padding: 8px 12px; font-size: 13px; font-weight: 500;
+    transition: border-color .15s, background .15s; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
   }
-  button:hover:not(:disabled) { border-color: #4b5d82; background: #232c40; }
+  button:hover:not(:disabled), a.btn-link:hover { border-color: #4b5d82; background: #232c40; text-decoration: none; }
   button:disabled { opacity: .5; cursor: not-allowed; }
   button.active { background: var(--amber); color: #111; border-color: var(--amber); font-weight: 700; }
   button.primary { background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 600; }
@@ -52,12 +83,12 @@
 
   input, select {
     background: var(--bg); border: 1px solid var(--border); color: var(--text);
-    border-radius: 8px; padding: 8px 11px; font-size: 13px; outline: none;
+    border-radius: 8px; padding: 8px 10px; font-size: 13px; outline: none;
   }
-  input:focus { border-color: var(--blue); }
+  input:focus, select:focus { border-color: var(--blue); }
 
   .panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; margin-bottom: 18px; }
-  .panel-title { font-size: 13px; font-weight: 600; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; }
+  .panel-title { font-size: 13px; font-weight: 600; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .form-row { display: flex; flex-wrap: wrap; gap: 8px; }
   .form-row input.grow { flex: 1 1 200px; }
 
@@ -71,9 +102,10 @@
   .tabs { display: flex; gap: 8px; border-bottom: 1px solid var(--border); margin-bottom: 16px; padding-bottom: 10px; }
   .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 14px; }
   .filters { display: flex; flex-wrap: wrap; gap: 6px; }
+  .right-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 
   .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; }
-  table { width: 100%; border-collapse: collapse; min-width: 760px; }
+  table { width: 100%; border-collapse: collapse; min-width: 780px; }
   th, td { padding: 11px 13px; text-align: left; border-bottom: 1px solid var(--border); font-size: 13px; vertical-align: middle; }
   th { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; background: var(--surface2); }
   tr:last-child td { border-bottom: none; }
@@ -107,10 +139,11 @@
 <div class="wrap">
   <header>
     <div class="brand">
-      <h1>El Chapo Boto <span class="badge b-bot">Control Panel</span></h1>
+      <h1>El Chapo Boto <span class="badge b-bot">Control Panel</span> <span id="runnerPill"></span></h1>
       <div class="subtitle" id="updatedLabel">Loading live data from Hlbkomer/YouTube-Timestamps-Bot…</div>
     </div>
     <div class="head-actions">
+      <a class="btn-link" href="https://github.com/Hlbkomer/YouTube-Shared-Chapters/tree/main/chapters" target="_blank" rel="noopener">Shared DB ↗</a>
       <button id="connectBtn" onclick="openTokenModal()">Connect GitHub</button>
       <button onclick="loadData(true)">Refresh</button>
     </div>
@@ -123,14 +156,36 @@
 
   <section class="stats" id="stats"></section>
 
+  <section class="insights">
+    <div class="card">
+      <div class="panel-title">
+        <span>14-Day Chapter Activity</span>
+        <div class="legend">
+          <span><i class="swatch" style="background:var(--green)"></i> Commented</span>
+          <span><i class="swatch" style="background:var(--purple)"></i> DB-Only</span>
+        </div>
+      </div>
+      <div class="chart-wrap" id="activityChart"></div>
+    </div>
+
+    <div class="card">
+      <div class="panel-title">
+        <span>Top Channels by Likes</span>
+        <span style="font-size:11px;color:var(--muted);font-weight:400;" id="savingsSummary"></span>
+      </div>
+      <div id="leaderboard"></div>
+      <div class="queue-strip" id="queueStrip"></div>
+    </div>
+  </section>
+
   <section class="panels">
     <div class="card">
-      <div class="panel-title"><span>Add VIP Channel (Always Gets Comments)</span></div>
+      <div class="panel-title"><span>Add VIP Channel (Always Gets Priority)</span></div>
       <form class="form-row" onsubmit="handleAddChannel(event)">
         <input class="grow" name="channel" placeholder="@handle, channel URL, or video URL" required />
         <input name="category" placeholder="category" style="width:105px" />
-        <input name="min_duration" type="number" min="1" value="15" style="width:72px" title="Min minutes" />
-        <input name="languages" value="en" style="width:75px" title="Languages" />
+        <input name="min_duration" type="number" min="1" value="15" style="width:70px" title="Min minutes" />
+        <input name="languages" value="en" style="width:72px" title="Languages" />
         <button type="submit" class="primary">+ Add</button>
       </form>
     </div>
@@ -144,27 +199,30 @@
       <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;">
         <button class="sm" onclick="triggerDiscovery()">Run El Chapo Discovery (+3)</button>
         <button class="sm" onclick="triggerHealth()">Refresh Likes &amp; Canary</button>
-        <button class="sm" onclick="triggerBotRun()">Run Bot Cycle Now</button>
+        <button class="sm" onclick="triggerBotRun()">Run Cloud Cycle (DB-only)</button>
       </div>
     </div>
   </section>
 
   <div class="tabs">
     <button id="tabChannels" class="active" onclick="switchTab('channels')">Channels</button>
-    <button id="tabVideos" onclick="switchTab('videos')">Recent Posts &amp; Likes</button>
+    <button id="tabVideos" onclick="switchTab('videos')">Recent Activity &amp; Likes</button>
   </div>
 
   <div id="channelsView">
     <div class="toolbar">
-      <div class="filters" id="filterBar">
-        <button class="active" data-filter="all" onclick="setFilter('all')">All</button>
-        <button data-filter="user" onclick="setFilter('user')">Added by Me (VIP)</button>
-        <button data-filter="bot" onclick="setFilter('bot')">Added by El Chapo Boto</button>
-        <button data-filter="comment" onclick="setFilter('comment')">Comment Mode</button>
-        <button data-filter="db_only" onclick="setFilter('db_only')">DB Only</button>
-        <button data-filter="paused" onclick="setFilter('paused')">Paused</button>
+      <div class="filters" id="filterBar"></div>
+      <div class="right-controls">
+        <select id="sortSelect" onchange="render()">
+          <option value="vip_first">Sort: VIP First</option>
+          <option value="avg_likes">Sort: Avg Likes ↓</option>
+          <option value="total_likes">Sort: Total Likes ↓</option>
+          <option value="total_videos">Sort: Most Videos ↓</option>
+          <option value="recent">Sort: Most Recent</option>
+          <option value="name">Sort: Name A–Z</option>
+        </select>
+        <input id="searchBox" placeholder="Search channels…" oninput="render()" style="width:190px" />
       </div>
-      <input id="searchBox" placeholder="Search channels…" oninput="render()" style="width:210px" />
     </div>
 
     <div class="table-wrap">
@@ -177,6 +235,7 @@
             <th>Category</th>
             <th>Posted / DB</th>
             <th>Avg Likes</th>
+            <th>Last Activity</th>
             <th>Actions</th>
           </tr>
         </thead>
@@ -192,17 +251,23 @@
 
   <div id="videosView" style="display:none;">
     <div class="toolbar">
-      <div class="subtitle">Latest 60 posted comments &amp; DB-only chapters</div>
+      <div class="filters" id="videoFilterBar">
+        <button class="active" data-vfilter="all" onclick="setVideoFilter('all')">All</button>
+        <button data-vfilter="posted" onclick="setVideoFilter('posted')">Commented</button>
+        <button data-vfilter="db_only" onclick="setVideoFilter('db_only')">DB-Only</button>
+        <button data-vfilter="liked" onclick="setVideoFilter('liked')">Most Liked</button>
+      </div>
       <input id="videoSearchBox" placeholder="Search videos or channels…" oninput="renderVideos()" style="width:230px" />
     </div>
     <div class="table-wrap">
       <table>
         <thead>
           <tr>
-            <th>When (UTC)</th>
+            <th>When</th>
             <th>Channel</th>
             <th>Video</th>
             <th>Status</th>
+            <th>Source</th>
             <th>Likes</th>
             <th>Links</th>
           </tr>
@@ -218,7 +283,7 @@
   <div class="modal">
     <h2>Connect GitHub (One-Time Setup)</h2>
     <p>
-      To click Add, Remove, Toggle, Process Video, or Discover right from this website, paste a
+      To click Add, Remove, Toggle, Pause/Resume, Process Video, or Discover right from this website, paste a
       <strong>fine-grained GitHub PAT</strong> scoped ONLY to
       <code>Hlbkomer/YouTube-Timestamps-Bot</code> with <code>Actions: Read and write</code> and <code>Contents: Read-only</code>.
     </p>
@@ -246,6 +311,7 @@ const TOKEN_KEY = "el_chapo_boto_gh_pat";
 let DATA = null;
 let TAB = "channels";
 let FILTER = "all";
+let VIDEO_FILTER = "all";
 
 function getToken() { return localStorage.getItem(TOKEN_KEY) || ""; }
 
@@ -300,8 +366,13 @@ function switchTab(tab) {
 
 function setFilter(f) {
   FILTER = f;
-  document.querySelectorAll("#filterBar button").forEach(b => b.classList.toggle("active", b.dataset.filter === f));
   render();
+}
+
+function setVideoFilter(f) {
+  VIDEO_FILTER = f;
+  document.querySelectorAll("#videoFilterBar button").forEach(b => b.classList.toggle("active", b.dataset.vfilter === f));
+  renderVideos();
 }
 
 async function loadData(bustCache = false) {
@@ -337,47 +408,190 @@ function escapeHtml(s) {
 }
 function escapeJs(s) { return String(s ?? "").replace(/['\\]/g, "\\$&"); }
 
-function formatUtc(iso) {
+function formatLocal(iso) {
   if (!iso) return "—";
-  return iso.replace("T", " ").slice(0, 16);
+  const d = new Date(iso);
+  if (isNaN(d.getTime())) return iso.slice(0, 16);
+  return d.toLocaleString(undefined, { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" });
+}
+
+function relativeTime(iso) {
+  if (!iso) return "—";
+  const d = new Date(iso);
+  if (isNaN(d.getTime())) return "—";
+  const mins = Math.max(0, Math.round((Date.now() - d.getTime()) / 60000));
+  if (mins < 2) return "just now";
+  if (mins < 60) return `${mins}m ago`;
+  const hrs = Math.round(mins / 60);
+  if (hrs < 48) return `${hrs}h ago`;
+  return `${Math.round(hrs / 24)}d ago`;
+}
+
+function providerBadge(prov) {
+  if (prov === "youtube-transcript-api-direct") return `<span class="badge b-green">Mac $0</span>`;
+  if (prov === "supadata") return `<span class="badge b-bot">Supadata</span>`;
+  if (prov === "shared-chapters") return `<span class="badge b-cyan">Shared</span>`;
+  return `<span class="badge b-muted">—</span>`;
 }
 
 function render() {
   if (!DATA) return;
   const s = DATA.status;
-  const runnerLabel = s.runner_label === "mac-local"
-    ? "Mac (Home IP · $0 Supadata)"
-    : s.runner_label === "cloud-failover"
-      ? "Cloud Failover (DB-only)"
-      : (s.runner_label || "GitHub Actions");
-  document.getElementById("updatedLabel").textContent =
-    `Last synced: ${formatUtc(DATA.generated_at)} UTC · ${DATA.channels.length} channels · Runner: ${runnerLabel}`;
 
+  // Live Mac Heartbeat Pill
+  const hbIso = s.mac_heartbeat_utc;
+  let pillHtml = `<span class="badge b-purple"><i class="dot dot-purple"></i> Cloud Failover</span>`;
+  if (hbIso) {
+    const hbAgeMin = (Date.now() - new Date(hbIso).getTime()) / 60000;
+    if (hbAgeMin < 35) {
+      pillHtml = `<span class="badge b-green" title="Last Mac heartbeat: ${formatLocal(hbIso)}"><i class="dot dot-green"></i> Mac Online (${relativeTime(hbIso)})</span>`;
+    } else {
+      pillHtml = `<span class="badge b-purple" title="Last Mac heartbeat: ${formatLocal(hbIso)}"><i class="dot dot-purple"></i> Cloud Failover · Mac asleep (${relativeTime(hbIso)})</span>`;
+    }
+  }
+  document.getElementById("runnerPill").innerHTML = pillHtml;
+  document.getElementById("updatedLabel").innerHTML =
+    `<span>Synced ${relativeTime(DATA.generated_at)} (${formatLocal(DATA.generated_at)})</span> · <span>${DATA.channels.length} channels</span>`;
+
+  // Headline KPI Cards
   const canaryHtml = s.shadowban_detected
-    ? `<span class="badge b-red">PAUSED</span> <button class="sm" style="margin-top:6px;" onclick="dispatchDashboardAction({action:'reset_canary'})">Resume</button>`
-    : `<span class="badge b-green">Healthy</span>`;
+    ? `<span class="badge b-red">PAUSED</span> <button class="sm" onclick="dispatchDashboardAction({action:'reset_canary'})">Resume</button>`
+    : `<span class="badge b-green">Healthy</span> <button class="sm" onclick="dispatchDashboardAction({action:'pause_canary'})">Pause</button>`;
 
-  const poolFull = (s.bot_pool_channels_count ?? 0) >= (s.max_bot_pool_channels ?? 30);
-  const poolSizeSub = poolFull
-    ? "Auto-paused (cap reached)"
-    : `${(s.max_bot_pool_channels ?? 30) - (s.bot_pool_channels_count ?? 0)} slots left before pause`;
+  const poolCount = s.bot_pool_channels_count ?? 0;
+  const poolMax = s.max_bot_pool_channels ?? 30;
+  const poolPct = Math.min(100, Math.round((poolCount / Math.max(1, poolMax)) * 100));
+  const poolSub = poolCount >= poolMax
+    ? `Auto-paused · ${s.vip_channels_count ?? 0} VIP always on`
+    : `${poolMax - poolCount} slots left · ${s.vip_channels_count ?? 0} VIP always on`;
 
   const supa = s.supadata;
-  const supaCard = supa
-    ? `<div class="card"><div class="label">Supadata Credits</div><div class="val">${supa.used_credits} / ${supa.max_credits}</div><div class="sub">${supa.remaining_credits} left (${escapeHtml(supa.plan || "Free")})</div></div>`
-    : "";
+  const pc = s.provider_counts || { direct: 0, supadata: 0, shared: 0 };
+  let supaCard = "";
+  if (supa && supa.max_credits > 0) {
+    const pct = Math.min(100, Math.round((supa.used_credits / supa.max_credits) * 100));
+    const color = pct >= 85 ? "var(--red)" : pct >= 60 ? "var(--amber)" : "var(--green)";
+    supaCard = `
+      <div class="card">
+        <div class="label"><span>Supadata Credits</span><span>${pct}%</span></div>
+        <div class="val">${supa.used_credits} / ${supa.max_credits}</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${color}"></div></div>
+        <div class="sub">${supa.remaining_credits} left · ${pc.direct} free Mac fetches</div>
+      </div>`;
+  }
 
+  const sharedTotal = s.total_shared_library ?? ((s.total_posted ?? 0) + (s.total_db_only ?? 0));
   document.getElementById("stats").innerHTML = `
-    <div class="card"><div class="label">Your VIP Channels</div><div class="val">${s.vip_channels_count ?? 0}</div><div class="sub">Always run · ${s.comments_today} total today</div></div>
-    <div class="card"><div class="label">El Chapo Pool Size</div><div class="val">${s.bot_pool_channels_count ?? 0} / ${s.max_bot_pool_channels ?? 30}</div><div class="sub">${poolSizeSub}</div></div>
-    <div class="card"><div class="label">El Chapo Pool Today</div><div class="val">${s.bot_pool_today} / ${s.max_bot_pool_comments_per_day}</div><div class="sub">Chapters: ${s.bot_pool_chapters_today ?? 0} / ${s.max_bot_pool_chapters_per_day ?? 20}</div></div>
-    <div class="card"><div class="label">All-Time Posted</div><div class="val">${s.total_posted}</div><div class="sub">DB-only: ${s.total_db_only} · Hr: ${s.comments_this_hour}/${s.max_comments_per_hour}</div></div>
-    <div class="card"><div class="label">Total Likes</div><div class="val">${s.total_likes}</div><div class="sub">Refreshed daily</div></div>
+    <div class="card">
+      <div class="label">Shared Chapter DB</div>
+      <div class="val">${sharedTotal}</div>
+      <div class="sub">${s.total_posted} commented · ${s.total_db_only} DB-only</div>
+    </div>
+    <div class="card">
+      <div class="label">Comment Likes</div>
+      <div class="val">${s.total_likes}</div>
+      <div class="sub">${(s.avg_likes_overall ?? 0).toFixed(1)} avg/comment · ${s.total_replies ?? 0} replies</div>
+    </div>
     ${supaCard}
-    <div class="card"><div class="label">Shadowban Canary</div><div style="margin-top:8px;">${canaryHtml}</div><div class="sub">${escapeHtml(s.shadowban_note || "")}</div></div>
+    <div class="card">
+      <div class="label"><span>El Chapo Pool</span><span>${poolPct}%</span></div>
+      <div class="val">${poolCount} / ${poolMax}</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${poolPct}%;background:var(--amber)"></div></div>
+      <div class="sub">${poolSub}</div>
+    </div>
+    <div class="card">
+      <div class="label">Today (UTC)</div>
+      <div class="val">${s.chapters_today} ch · ${s.comments_today} cmt</div>
+      <div class="sub">Pool: ${s.bot_pool_chapters_today ?? 0}/${s.max_bot_pool_chapters_per_day ?? 20} ch · Hr: ${s.comments_this_hour}/${s.max_comments_per_hour}</div>
+    </div>
+    <div class="card">
+      <div class="label"><span>YouTube Commenting</span><span>${s.shadowban_checked_at ? relativeTime(s.shadowban_checked_at) : ""}</span></div>
+      <div style="margin-top:7px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;">${canaryHtml}</div>
+      <div class="sub">${escapeHtml(s.shadowban_note || "")}</div>
+    </div>
   `;
 
+  // 14-Day Activity Chart
+  const hist = DATA.daily_history || [];
+  const maxDay = Math.max(1, ...hist.map(d => d.total));
+  document.getElementById("activityChart").innerHTML = hist.map(d => {
+    const cmtH = Math.round((d.comments / maxDay) * 92);
+    const dbH = Math.round((d.db_only / maxDay) * 92);
+    const dayLbl = d.date.slice(5);
+    return `
+      <div class="chart-col" title="${d.date}: ${d.total} total (${d.comments} commented, ${d.db_only} DB-only)">
+        <div class="chart-num">${d.total || ""}</div>
+        <div class="chart-stack" style="height:${Math.max(2, cmtH + dbH)}px">
+          ${dbH ? `<div class="seg-db" style="height:${dbH}px"></div>` : ""}
+          ${cmtH ? `<div class="seg-cmt" style="height:${cmtH}px"></div>` : ""}
+        </div>
+        <div class="chart-day">${dayLbl}</div>
+      </div>`;
+  }).join("");
+
+  // Top Channels Leaderboard + Queue Strip
+  const totalFetches = (pc.direct || 0) + (pc.supadata || 0);
+  const freePct = totalFetches ? Math.round(((pc.direct || 0) / totalFetches) * 100) : 0;
+  document.getElementById("savingsSummary").textContent = `${freePct}% free residential transcripts`;
+
+  const topCh = [...DATA.channels]
+    .filter(c => c.total_likes > 0)
+    .sort((a, b) => b.total_likes - a.total_likes || b.avg_likes - a.avg_likes)
+    .slice(0, 5);
+  const maxLikes = Math.max(1, ...topCh.map(c => c.total_likes));
+  document.getElementById("leaderboard").innerHTML = topCh.length
+    ? topCh.map(c => `
+        <div class="lb-row">
+          <div>
+            <a href="${c.url}" target="_blank" rel="noopener"><strong>${escapeHtml(c.name)}</strong></a>
+            <div class="lb-bar"><div style="width:${Math.round((c.total_likes / maxLikes) * 100)}%"></div></div>
+          </div>
+          <div style="text-align:right;white-space:nowrap;">
+            <strong>${c.total_likes}</strong> likes <span style="color:var(--muted);">(${c.avg_likes.toFixed(1)} avg)</span>
+          </div>
+        </div>`).join("")
+    : `<div class="sub">No likes recorded yet.</div>`;
+
+  const qItems = DATA.queue_items || [];
+  const qc = s.queue_counts || {};
+  const totalPending = (qc.pending_live || 0) + (qc.pending_transcript || 0) + (qc.pending_publish || 0);
+  const failedCnt = qc.failed || 0;
+  if (!totalPending && !failedCnt) {
+    document.getElementById("queueStrip").innerHTML = `<span class="badge b-green">Queue Clear</span> 0 pending · 0 failed`;
+  } else {
+    const header = `${failedCnt ? `<span class="badge b-red">${failedCnt} Failed</span> ` : ""}${totalPending ? `<span class="badge b-bot">${totalPending} Pending</span>` : ""}`;
+    const listHtml = qItems.slice(0, 3).map(item => `
+      <div class="queue-item">
+        <span><a href="https://www.youtube.com/watch?v=${item.video_id}" target="_blank" rel="noopener">${escapeHtml(item.channel_name)}</a> — ${escapeHtml(item.title.slice(0, 40))}</span>
+        <span style="white-space:nowrap;">${item.status.replace("pending_", "")} (#${item.retry_count})</span>
+      </div>`).join("");
+    document.getElementById("queueStrip").innerHTML = header + listHtml;
+  }
+
+  // Filter Bar with Live Counts
+  const counts = {
+    all: DATA.channels.length,
+    user: DATA.channels.filter(c => !c.is_bot_channel).length,
+    bot: DATA.channels.filter(c => c.is_bot_channel).length,
+    comment: DATA.channels.filter(c => c.comment_mode === "comment").length,
+    db_only: DATA.channels.filter(c => c.comment_mode === "db_only").length,
+    paused: DATA.channels.filter(c => !c.enabled).length,
+  };
+  const filterDefs = [
+    ["all", "All"],
+    ["user", "Added by Me (VIP)"],
+    ["bot", "El Chapo Boto"],
+    ["comment", "Comment Mode"],
+    ["db_only", "DB Only"],
+    ["paused", "Paused"],
+  ];
+  document.getElementById("filterBar").innerHTML = filterDefs.map(([key, label]) =>
+    `<button class="${FILTER === key ? "active" : ""}" onclick="setFilter('${key}')">${label} (${counts[key]})</button>`
+  ).join("");
+
+  // Filter & Sort Channels
   const q = document.getElementById("searchBox").value.trim().toLowerCase();
+  const sortBy = document.getElementById("sortSelect").value;
   const rows = DATA.channels.filter(ch => {
     if (FILTER === "user" && ch.is_bot_channel) return false;
     if (FILTER === "bot" && !ch.is_bot_channel) return false;
@@ -388,22 +602,34 @@ function render() {
     return true;
   });
 
+  rows.sort((a, b) => {
+    if (sortBy === "avg_likes") return b.avg_likes - a.avg_likes || b.total_likes - a.total_likes;
+    if (sortBy === "total_likes") return b.total_likes - a.total_likes || b.avg_likes - a.avg_likes;
+    if (sortBy === "total_videos") return (b.posted_count + b.db_only_count) - (a.posted_count + a.db_only_count);
+    if (sortBy === "recent") return (b.last_posted_at || "").localeCompare(a.last_posted_at || "");
+    if (sortBy === "name") return a.name.localeCompare(b.name);
+    // vip_first default
+    if (a.is_bot_channel !== b.is_bot_channel) return a.is_bot_channel ? 1 : -1;
+    return b.total_likes - a.total_likes || a.name.localeCompare(b.name);
+  });
+
   const tbody = document.getElementById("channelsBody");
   if (!rows.length) {
-    tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:var(--muted);padding:26px;">No channels match this filter.</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:26px;">No channels match this filter.</td></tr>`;
   } else {
     tbody.innerHTML = rows.map(ch => `
       <tr>
         <td>
           <a href="${ch.url}" target="_blank" rel="noopener"><strong>${escapeHtml(ch.name)}</strong></a>
           ${ch.enabled ? "" : ' <span class="badge b-muted">Paused</span>'}
-          <div style="font-size:11px;color:var(--muted);">${ch.channel_id} · >=${ch.min_duration_minutes}m · ${(ch.languages || []).join(", ")}</div>
+          <div style="font-size:11px;color:var(--muted);">>=${ch.min_duration_minutes}m · ${(ch.languages || []).join(", ")}</div>
         </td>
         <td>${ch.is_bot_channel ? '<span class="badge b-bot">El Chapo Boto</span>' : '<span class="badge b-user">Added by Me</span>'}</td>
         <td>${ch.comment_mode === "comment" ? '<span class="badge b-green">comment</span>' : '<span class="badge b-purple">db_only</span>'}</td>
         <td>${escapeHtml(ch.category || "—")}</td>
-        <td>${ch.posted_count} / ${ch.db_only_count}</td>
-        <td>${ch.checked_comments ? ch.avg_likes.toFixed(1) + " (" + ch.total_likes + ")" : "—"}</td>
+        <td><strong>${ch.posted_count}</strong> / ${ch.db_only_count}</td>
+        <td>${ch.checked_comments ? `<strong>${ch.avg_likes.toFixed(1)}</strong> <span style="color:var(--muted);">(${ch.total_likes})</span>` : "—"}</td>
+        <td style="white-space:nowrap;color:var(--muted);" title="${formatLocal(ch.last_posted_at)}">${relativeTime(ch.last_posted_at)}</td>
         <td>
           <div class="actions">
             <button class="sm" onclick="dispatchDashboardAction({action:'toggle_mode', channel_id:'${ch.channel_id}', comment_mode:'${ch.comment_mode === "comment" ? "db_only" : "comment"}'})">
@@ -443,28 +669,39 @@ function render() {
 function renderVideos() {
   if (!DATA) return;
   const q = document.getElementById("videoSearchBox").value.trim().toLowerCase();
-  const vids = (DATA.recent_videos || []).filter(v =>
-    !q || v.title.toLowerCase().includes(q) || v.channel_name.toLowerCase().includes(q) || v.video_id.toLowerCase().includes(q)
-  );
+  let vids = (DATA.recent_videos || []).filter(v => {
+    if (VIDEO_FILTER === "posted" && v.status !== "posted") return false;
+    if (VIDEO_FILTER === "db_only" && v.status !== "published_db_only") return false;
+    if (VIDEO_FILTER === "liked" && !(v.like_count > 0)) return false;
+    if (q && !(v.title.toLowerCase().includes(q) || v.channel_name.toLowerCase().includes(q) || v.video_id.toLowerCase().includes(q))) return false;
+    return true;
+  });
+  if (VIDEO_FILTER === "liked") {
+    vids = [...vids].sort((a, b) => (b.like_count || 0) - (a.like_count || 0));
+  }
+
   const tbody = document.getElementById("videosBody");
   if (!vids.length) {
-    tbody.innerHTML = `<tr><td colspan="6" style="text-align:center;color:var(--muted);padding:24px;">No videos found.</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:var(--muted);padding:24px;">No videos match this filter.</td></tr>`;
     return;
   }
   tbody.innerHTML = vids.map(v => {
     const vUrl = `https://www.youtube.com/watch?v=${v.video_id}`;
     const cUrl = v.comment_id ? `${vUrl}&lc=${v.comment_id}` : null;
     const sUrl = `https://hlbkomer.github.io/YouTube-Shared-Chapters/chapters/${v.video_id}.json`;
+    const eUrl = `https://github.com/Hlbkomer/YouTube-Shared-Chapters/edit/main/chapters/${v.video_id}.json`;
+    const chTag = v.chapters_count ? `<span style="color:var(--muted);font-size:11px;"> · ${v.chapters_count} ch</span>` : "";
     return `
       <tr>
-        <td style="white-space:nowrap;color:var(--muted);">${formatUtc(v.updated_at)}</td>
+        <td style="white-space:nowrap;color:var(--muted);" title="${formatLocal(v.updated_at)}">${relativeTime(v.updated_at)}</td>
         <td>${escapeHtml(v.channel_name)}</td>
-        <td><a href="${vUrl}" target="_blank" rel="noopener">${escapeHtml(v.title)}</a></td>
+        <td><a href="${vUrl}" target="_blank" rel="noopener">${escapeHtml(v.title)}</a>${chTag}</td>
         <td>${v.status === "posted" ? '<span class="badge b-green">posted</span>' : '<span class="badge b-purple">db_only</span>'}</td>
+        <td>${providerBadge(v.transcript_provider)}</td>
         <td><strong>${v.like_count !== null && v.like_count !== undefined ? v.like_count : "—"}</strong></td>
         <td style="white-space:nowrap;">
           ${cUrl ? `<a href="${cUrl}" target="_blank" rel="noopener">Comment</a> · ` : ""}
-          ${v.shared_published ? `<a href="${sUrl}" target="_blank" rel="noopener">JSON</a>` : ""}
+          ${v.shared_published ? `<a href="${sUrl}" target="_blank" rel="noopener">JSON</a> · <a href="${eUrl}" target="_blank" rel="noopener">Edit</a>` : ""}
         </td>
       </tr>
     `;
@@ -563,6 +800,7 @@ function dispatchDashboardAction(inputs) {
     set_owner: "Change VIP / Pool Tier",
     unblock_channel: "Unblock Channel",
     process_video: "Process Video (Shared DB Only)",
+    pause_canary: "Pause Commenting",
     reset_canary: "Resume Commenting",
   };
   dispatchWorkflow("dashboard-action.yml", inputs, labels[inputs.action] || inputs.action);
@@ -605,7 +843,7 @@ function triggerHealth() {
 }
 
 function triggerBotRun() {
-  dispatchWorkflow("chapter-bot.yml", { dry_run: "default", seed: "false" }, "Run Bot Cycle");
+  dispatchWorkflow("chapter-bot.yml", { dry_run: "default", seed: "false", force_cloud: "true" }, "Run Cloud Cycle (DB-only)");
 }
 
 updateConnectBtn();

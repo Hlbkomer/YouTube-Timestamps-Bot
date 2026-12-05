@@ -15,6 +15,7 @@ on:
           - set_owner
           - unblock_channel
           - process_video
+          - pause_canary
           - reset_canary
       channel:
         description: "Channel @handle, URL, or video URL (for add_channel)"
@@ -132,6 +133,9 @@ jobs:
               ;;
             process_video)
               uv run --python 3.12 better-chapters test-video "$INPUT_VIDEO_URL" --publish-shared
+              ;;
+            pause_canary)
+              uv run --python 3.12 better-chapters health --pause-comments
               ;;
             reset_canary)
               uv run --python 3.12 better-chapters health --reset-shadowban

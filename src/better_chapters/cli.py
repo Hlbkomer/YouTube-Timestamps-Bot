@@ -254,6 +254,20 @@ def _cmd_health(args: argparse.Namespace) -> int:
     _configure_logging(settings.log_level)
     state = StateStore(settings.state_file_path)
 
+    if args.pause_comments:
+        state.set_shadowban_status(
+            detected=True,
+            note="Paused manually from dashboard/CLI (Shared DB publishing stays active).",
+        )
+        state.save()
+        if settings.channels_config_path.exists():
+            state.write_channels_markdown(
+                settings.channels_log_path, load_channels_file(settings.channels_config_path)
+            )
+        export_dashboard_json(settings)
+        print("Commenting paused; Shared DB publishing stays active.")
+        return 0
+
     if args.reset_shadowban:
         state.set_shadowban_status(detected=False, note="Manually reset via CLI.")
         state.save()
@@ -261,6 +275,7 @@ def _cmd_health(args: argparse.Namespace) -> int:
             state.write_channels_markdown(
                 settings.channels_log_path, load_channels_file(settings.channels_config_path)
             )
+        export_dashboard_json(settings)
         print("Shadowban flag cleared; commenting resumed.")
         return 0
 
@@ -582,6 +597,11 @@ def build_parser() -> argparse.ArgumentParser:
         "--reset-shadowban",
         action="store_true",
         help="Clear shadowban pause flag and resume commenting.",
+    )
+    health_p.add_argument(
+        "--pause-comments",
+        action="store_true",
+        help="Pause YouTube commenting (Shared DB publishing stays active).",
     )
     health_p.set_defaults(func=_cmd_health)
 
