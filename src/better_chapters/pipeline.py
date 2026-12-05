@@ -591,6 +591,7 @@ class ChapterPipeline:
                     chapters = None
 
             generated_at: datetime | None = None
+            usage_kwargs: dict[str, int | float | None] = {}
             if chapters is None:
                 preferred_langs = resolve_preferred_languages(video, channel.languages)
                 try:
@@ -652,6 +653,14 @@ class ChapterPipeline:
                 try:
                     chapters = self.generator.generate(video, transcript.segments)
                     generated_at = utc_now()
+                    last_u = getattr(self.generator, "last_usage", None)
+                    if last_u is not None:
+                        usage_kwargs = {
+                            "input_tokens": last_u.input_tokens,
+                            "output_tokens": last_u.output_tokens,
+                            "thoughts_tokens": last_u.thoughts_tokens,
+                            "estimated_cost_usd": last_u.estimated_cost_usd,
+                        }
                 except (ChapterGenerationError, Exception) as exc:
                     logger.exception("Chapter generation failed for %s", video.video_id)
                     self.state.upsert_video(
@@ -826,6 +835,7 @@ class ChapterPipeline:
                     note=pending_note,
                     increment_retry=True,
                     now=current_time,
+                    **usage_kwargs,
                 )
                 summary.pending_retry.append(video.video_id)
             elif comment_failed_exc is not None:
@@ -842,6 +852,7 @@ class ChapterPipeline:
                     note=f"Post failed: {comment_failed_exc}",
                     increment_retry=True,
                     now=current_time,
+                    **usage_kwargs,
                 )
                 summary.failed.append(video.video_id)
             elif not should_comment:
@@ -857,6 +868,7 @@ class ChapterPipeline:
                     clear_pending_publish=True,
                     note=f"Published {len(chapters)} chapters to shared DB only ({comment_skip_reason}).",
                     now=current_time,
+                    **usage_kwargs,
                 )
                 summary.db_only_published.append(video.video_id)
             elif comments_disabled:
@@ -876,6 +888,7 @@ class ChapterPipeline:
                         else "YouTube comments disabled."
                     ),
                     now=current_time,
+                    **usage_kwargs,
                 )
                 summary.skipped.append(video.video_id)
             else:
@@ -892,6 +905,7 @@ class ChapterPipeline:
                     clear_pending_publish=True,
                     note=f"Posted {len(chapters)} chapters.",
                     now=current_time,
+                    **usage_kwargs,
                 )
 
             self.state.save()
@@ -934,6 +948,7 @@ class ChapterPipeline:
                     self.settings.shared_chapters_repo,
                 )
 
+        usage_kwargs: dict[str, int | float | None] = {}
         if chapters is None:
             preferred_langs = (
                 languages if languages else resolve_preferred_languages(video, ["en"])
@@ -956,6 +971,14 @@ class ChapterPipeline:
                 )
 
             chapters = self.generator.generate(video, transcript.segments)
+            last_u = getattr(self.generator, "last_usage", None)
+            if last_u is not None:
+                usage_kwargs = {
+                    "input_tokens": last_u.input_tokens,
+                    "output_tokens": last_u.output_tokens,
+                    "thoughts_tokens": last_u.thoughts_tokens,
+                    "estimated_cost_usd": last_u.estimated_cost_usd,
+                }
         elif video is None:
             existing_state = self.state.get_video(video_id)
             video = VideoMetadata(
@@ -1036,6 +1059,7 @@ class ChapterPipeline:
                     else f"Published {len(chapters)} chapters to shared library."
                 ),
                 now=generated_at,
+                **usage_kwargs,
             )
             self.state.save()
 

@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import logging
 import re
+from dataclasses import dataclass
+from datetime import UTC, datetime
 
 from better_chapters.models import (
     Chapter,
@@ -37,6 +39,43 @@ Rules:
 
 class ChapterGenerationError(Exception):
     """Raised when Gemini fails to produce valid chapters."""
+
+
+_INTRO_PRICING_END_UTC = datetime(2027, 1, 1, tzinfo=UTC)
+
+
+@dataclass(frozen=True)
+class GeminiUsage:
+    """Token counts and estimated USD cost captured from Gemini usage_metadata."""
+
+    input_tokens: int = 0
+    cached_tokens: int = 0
+    output_tokens: int = 0
+    thoughts_tokens: int = 0
+    search_queries: int = 0
+    estimated_cost_usd: float = 0.0
+
+
+def estimate_gemini_cost_usd(
+    *,
+    input_tokens: int,
+    output_tokens: int,
+    cached_tokens: int = 0,
+    now: datetime | None = None,
+) -> float:
+    """Estimate Gemini 3.8 Flash USD cost (intro rates through 2026-12-31, standard from 2027-01-01)."""
+    ts = now or datetime.now(UTC)
+    if ts.tzinfo is None:
+        ts = ts.replace(tzinfo=UTC)
+    if ts < _INTRO_PRICING_END_UTC:
+        in_rate, cached_rate, out_rate = 0.75, 0.075, 3.75
+    else:
+        in_rate, cached_rate, out_rate = 1.50, 0.15, 7.50
+
+    cached = max(0, min(cached_tokens, input_tokens))
+    non_cached = max(0, input_tokens - cached)
+    cost = (non_cached * in_rate + cached * cached_rate + max(0, output_tokens) * out_rate) / 1_000_000.0
+    return round(cost, 6)
 
 
 def format_timestamp(seconds: int) -> str:
@@ -172,6 +211,7 @@ class GeminiChapterGenerator:
         self.api_key = api_key
         self.model = model
         self.enable_search = enable_search
+        self.last_usage: GeminiUsage | None = None
 
     def generate(
         self,
@@ -180,6 +220,8 @@ class GeminiChapterGenerator:
     ) -> list[Chapter]:
         from google import genai
         from google.genai import types
+
+        self.last_usage = None
 
         transcript_text = format_transcript_for_llm(segments)
         if not transcript_text:
@@ -224,11 +266,44 @@ class GeminiChapterGenerator:
             ),
         )
 
+        search_query_count = 0
         if self.enable_search and response.candidates:
             gm = getattr(response.candidates[0], "grounding_metadata", None)
             queries = getattr(gm, "web_search_queries", None) if gm else None
             if queries:
+                search_query_count = len(queries)
                 logger.info("Gemini search grounding queries: %s", queries)
+
+        um = getattr(response, "usage_metadata", None)
+        if um is not None:
+            prompt_toks = int(getattr(um, "prompt_token_count", 0) or 0)
+            cached_toks = int(getattr(um, "cached_content_token_count", 0) or 0)
+            cand_toks = int(getattr(um, "candidates_token_count", 0) or 0)
+            thoughts_toks = int(getattr(um, "thoughts_token_count", 0) or 0)
+            total_out_toks = cand_toks + thoughts_toks
+            cost_usd = estimate_gemini_cost_usd(
+                input_tokens=prompt_toks,
+                output_tokens=total_out_toks,
+                cached_tokens=cached_toks,
+            )
+            self.last_usage = GeminiUsage(
+                input_tokens=prompt_toks,
+                cached_tokens=cached_toks,
+                output_tokens=total_out_toks,
+                thoughts_tokens=thoughts_toks,
+                search_queries=search_query_count,
+                estimated_cost_usd=cost_usd,
+            )
+            logger.info(
+                "Gemini usage for %s: in=%d (cached=%d) out=%d (thoughts=%d) queries=%d est=$%.4f",
+                video.video_id,
+                prompt_toks,
+                cached_toks,
+                total_out_toks,
+                thoughts_toks,
+                search_query_count,
+                cost_usd,
+            )
 
         parsed: ChapterListResponse | None = getattr(response, "parsed", None)
         if parsed is None:

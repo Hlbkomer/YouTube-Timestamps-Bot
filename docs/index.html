@@ -485,6 +485,14 @@ function render() {
       </div>`;
   }
 
+  const gu = s.gemini_usage;
+  const geminiCard = (gu && gu.tracked_videos > 0) ? `
+      <div class="card">
+        <div class="label"><span>Gemini Spend</span><span>${gu.tracked_videos} tracked</span></div>
+        <div class="val">$${gu.total_cost_usd.toFixed(2)}</div>
+        <div class="sub">Today: $${gu.today_cost_usd.toFixed(2)} · $${gu.avg_cost_per_video.toFixed(3)}/vid</div>
+      </div>` : "";
+
   const sharedTotal = s.total_shared_library ?? ((s.total_posted ?? 0) + (s.total_db_only ?? 0));
   document.getElementById("stats").innerHTML = `
     <div class="card">
@@ -498,6 +506,7 @@ function render() {
       <div class="sub">${(s.avg_likes_overall ?? 0).toFixed(1)} avg/comment · ${s.total_replies ?? 0} replies</div>
     </div>
     ${supaCard}
+    ${geminiCard}
     <div class="card">
       <div class="label"><span>El Chapo Pool</span><span>${poolPct}%</span></div>
       <div class="val">${poolCount} / ${poolMax}</div>

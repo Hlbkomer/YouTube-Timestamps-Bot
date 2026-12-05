@@ -240,6 +240,31 @@ def build_dashboard_payload(
         for cid in channels_file.rejected_channels
     ]
 
+    tracked_usage = [r for r in all_videos if r.estimated_cost_usd is not None]
+    today_key = now.astimezone(UTC).strftime("%Y-%m-%d")
+    today_cost_usd = sum(
+        r.estimated_cost_usd or 0.0
+        for r in tracked_usage
+        if (
+            (r.updated_at.replace(tzinfo=UTC) if r.updated_at.tzinfo is None else r.updated_at)
+            .astimezone(UTC)
+            .strftime("%Y-%m-%d")
+            == today_key
+        )
+    )
+    total_cost_usd = sum(r.estimated_cost_usd or 0.0 for r in tracked_usage)
+    gemini_usage = {
+        "tracked_videos": len(tracked_usage),
+        "total_input_tokens": sum(r.input_tokens or 0 for r in tracked_usage),
+        "total_output_tokens": sum(r.output_tokens or 0 for r in tracked_usage),
+        "total_thoughts_tokens": sum(r.thoughts_tokens or 0 for r in tracked_usage),
+        "total_cost_usd": round(total_cost_usd, 4),
+        "today_cost_usd": round(today_cost_usd, 4),
+        "avg_cost_per_video": round(total_cost_usd / len(tracked_usage), 4)
+        if tracked_usage
+        else 0.0,
+    }
+
     supadata_info = _fetch_supadata_usage(settings) if include_live_supadata else None
 
     resolved_heartbeat = settings.mac_heartbeat_utc or None
@@ -265,6 +290,7 @@ def build_dashboard_payload(
             "runner_label": settings.runner_label,
             "mac_heartbeat_utc": resolved_heartbeat,
             "supadata": supadata_info,
+            "gemini_usage": gemini_usage,
             "vip_channels_count": vip_channels_count,
             "bot_pool_channels_count": bot_pool_channels_count,
             "max_bot_pool_channels": settings.max_bot_pool_channels,

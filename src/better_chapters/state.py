@@ -279,6 +279,10 @@ class StateStore:
         pending_target_status: VideoStatus | None = None,
         clear_pending_publish: bool = False,
         increment_retry: bool = False,
+        input_tokens: int | None = None,
+        output_tokens: int | None = None,
+        thoughts_tokens: int | None = None,
+        estimated_cost_usd: float | None = None,
         now: datetime | None = None,
     ) -> VideoRecord:
         timestamp = now or utc_now()
@@ -331,6 +335,18 @@ class StateStore:
             reply_count=existing.reply_count if existing else None,
             metrics_updated_at=existing.metrics_updated_at if existing else None,
             publicly_visible=existing.publicly_visible if existing else None,
+            input_tokens=input_tokens
+            if input_tokens is not None
+            else (existing.input_tokens if existing else None),
+            output_tokens=output_tokens
+            if output_tokens is not None
+            else (existing.output_tokens if existing else None),
+            thoughts_tokens=thoughts_tokens
+            if thoughts_tokens is not None
+            else (existing.thoughts_tokens if existing else None),
+            estimated_cost_usd=estimated_cost_usd
+            if estimated_cost_usd is not None
+            else (existing.estimated_cost_usd if existing else None),
             note=note,
         )
         self.state.videos[video_id] = record

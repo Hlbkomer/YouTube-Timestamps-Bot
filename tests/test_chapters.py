@@ -83,3 +83,28 @@ def test_format_chapters_comment() -> None:
         "15:05 Training Routine\n"
         "1:02:02 Future of AI"
     )
+
+
+def test_estimate_gemini_cost_usd_intro_vs_standard() -> None:
+    from datetime import UTC, datetime
+
+    from better_chapters.chapters import estimate_gemini_cost_usd
+
+    # Intro rate through Dec 31, 2026: $0.75/1M in, $0.075/1M cached, $3.75/1M out
+    intro = estimate_gemini_cost_usd(
+        input_tokens=40_000,
+        cached_tokens=10_000,
+        output_tokens=4_000,
+        now=datetime(2026, 12, 5, tzinfo=UTC),
+    )
+    assert intro == round((30_000 * 0.75 + 10_000 * 0.075 + 4_000 * 3.75) / 1_000_000, 6)
+
+    # Standard rate from Jan 1, 2027: $1.50/1M in, $0.15/1M cached, $7.50/1M out
+    std = estimate_gemini_cost_usd(
+        input_tokens=40_000,
+        cached_tokens=10_000,
+        output_tokens=4_000,
+        now=datetime(2027, 1, 2, tzinfo=UTC),
+    )
+    assert std == round(intro * 2, 6)
+

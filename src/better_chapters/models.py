@@ -175,6 +175,10 @@ class VideoRecord(BaseModel):
     reply_count: int | None = None
     metrics_updated_at: datetime | None = None
     publicly_visible: bool | None = None
+    input_tokens: int | None = None
+    output_tokens: int | None = None
+    thoughts_tokens: int | None = None
+    estimated_cost_usd: float | None = None
     note: str | None = None
 
 
