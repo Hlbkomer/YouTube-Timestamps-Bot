@@ -15,6 +15,7 @@
       "UCxBcwypKK-W3GHd_RZ9FZrQ": 1
     },
     "2026-12-05": {
+      "UCBBU7zUOhR_qShfMV26UUCA": 1,
       "UCvgfXK4nTYKudb0rFR6noLA": 1
     }
   },
@@ -22,7 +23,7 @@
     "2026-12-02": 12,
     "2026-12-03": 19,
     "2026-12-04": 16,
-    "2026-12-05": 7
+    "2026-12-05": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -30,11 +31,12 @@
     "2026-12-01": 15,
     "2026-12-02": 9,
     "2026-12-04": 3,
-    "2026-12-05": 1
+    "2026-12-05": 2
   },
   "hourly_comment_counts": {
     "2026-12-04T23": 3,
-    "2026-12-05T00": 1
+    "2026-12-05T00": 1,
+    "2026-12-05T15": 1
   },
   "last_discovery_at": "2026-12-02T11:47:27.808078Z",
   "shadowban_checked_at": "2026-12-05T14:10:53.848440Z",
@@ -1974,6 +1976,27 @@
       "transcript_provider": null,
       "updated_at": "2026-11-29T15:36:54.066046Z",
       "video_id": "9o8qJbln7AA"
+    },
+    "9p5Bgs4t8_Q": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": null,
+      "first_seen_at": "2026-12-05T15:06:03.170722Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Duration 85s is below minimum 900s.",
+      "pending_publish": null,
+      "pending_target_status": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-05T15:00:31Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "LIBERAL WOMEN HATE THIS GUY 😂😂",
+      "transcript_provider": null,
+      "updated_at": "2026-12-05T15:06:03.170722Z",
+      "video_id": "9p5Bgs4t8_Q"
     },
     "A1pEWxUrEq8": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
@@ -4011,6 +4034,27 @@
       "transcript_provider": null,
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "P735f1xlpL0"
+    },
+    "PFozLLDblMI": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": "UgwlXyLP1qPtK3sp6Mh4AaABAg",
+      "first_seen_at": "2026-12-05T15:06:03.170722Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Posted 16 chapters.",
+      "pending_publish": null,
+      "pending_target_status": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-05T15:00:33Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "THIS MASSIVE LEAK JUST CHANGED EVERYTHING... HOLY SH*T.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-05T15:06:03.170722Z",
+      "video_id": "PFozLLDblMI"
     },
     "Pe6LMX1FMXM": {
       "channel_id": "UC4aJMVRrycBeOVEuidU4XVQ",
