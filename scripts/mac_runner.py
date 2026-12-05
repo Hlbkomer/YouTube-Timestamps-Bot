@@ -41,7 +41,8 @@ def _ts() -> str:
 
 def _log(msg: str) -> None:
     line = f"[{_ts()}] {msg}"
-    print(line, flush=True)
+    if sys.stdout.isatty():
+        print(line, flush=True)
     LOG_FILE.parent.mkdir(parents=True, exist_ok=True)
     if LOG_FILE.exists() and LOG_FILE.stat().st_size > MAX_LOG_BYTES:
         # Keep the newest half of the log
@@ -137,6 +138,8 @@ def _has_dirty_code_files() -> list[str]:
 
 
 def _sync_pull() -> bool:
+    # Discard any stale unstaged derived files before rebasing onto origin/main
+    _run(["git", "checkout", "--", "CHANNELS.md", "docs/dashboard.json"])
     res = _run(["git", "pull", "--rebase", "origin", "main"], timeout=60)
     if res.returncode == 0:
         return True
