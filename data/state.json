@@ -18,6 +18,7 @@
       "UC67hCZ36ZgD5M8Og72_SUkw": 1,
       "UCBBU7zUOhR_qShfMV26UUCA": 2,
       "UCQeRaTukNYft1_6AZPACnog": 1,
+      "UCVOdVp54jLrFhRUm4S29HeA": 1,
       "UCgiZs0J_0KaxmdccCUJuYdg": 1,
       "UCjuKQCmKlCtrPL2wl1uIphQ": 1,
       "UCvgfXK4nTYKudb0rFR6noLA": 1
@@ -27,7 +28,7 @@
     "2026-12-02": 12,
     "2026-12-03": 19,
     "2026-12-04": 16,
-    "2026-12-05": 13
+    "2026-12-05": 14
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -35,7 +36,7 @@
     "2026-12-01": 15,
     "2026-12-02": 9,
     "2026-12-04": 3,
-    "2026-12-05": 7
+    "2026-12-05": 8
   },
   "hourly_comment_counts": {
     "2026-12-04T23": 3,
@@ -45,7 +46,8 @@
     "2026-12-05T17": 1,
     "2026-12-05T19": 1,
     "2026-12-05T20": 1,
-    "2026-12-05T21": 1
+    "2026-12-05T21": 1,
+    "2026-12-05T22": 1
   },
   "last_discovery_at": "2026-12-02T11:47:27.808078Z",
   "shadowban_checked_at": "2026-12-05T15:31:32.078850Z",
@@ -3811,6 +3813,26 @@
       "title": "What's Next For The World: Heatwaves, Water Crisis & Pollution | Sunita Narain | FO593 Raj Shamani",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "S3HBv7aFrjc"
+    },
+    "S78OI_IBOdA": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "comment_id": "UgysDs7FX1wmsAB66Y14AaABAg",
+      "estimated_cost_usd": 0.009673,
+      "first_seen_at": "2026-12-05T22:58:27.640894Z",
+      "input_tokens": 6038,
+      "model": "gemini-3.8-flash",
+      "note": "Posted 14 chapters.",
+      "output_tokens": 1372,
+      "published_at": "2026-12-05T22:40:16Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "thoughts_tokens": 839,
+      "title": "Israel Adesanya LOSES 5TH STRAIGHT; Ian Garry Scores PHENOMENAL Win: Ariel Helwani UFC Saudi Reacts",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-05T22:58:27.640894Z",
+      "video_id": "S78OI_IBOdA"
     },
     "SABXG8ZGgvg": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",

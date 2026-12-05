@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-05T22:43:21.081302+00:00",
+  "generated_at": "2026-12-05T22:58:51.434269+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-05T22:43:14Z",
+    "mac_heartbeat_utc": "2026-12-05T22:58:24Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 90,
+      "used_credits": 91,
       "max_credits": 150,
-      "remaining_credits": 60
+      "remaining_credits": 59
     },
     "gemini_usage": {
-      "tracked_videos": 66,
-      "total_input_tokens": 3088801,
-      "total_output_tokens": 255751,
-      "total_thoughts_tokens": 161642,
-      "total_cost_usd": 2.7486,
-      "today_cost_usd": 2.7486,
-      "avg_cost_per_video": 0.0416
+      "tracked_videos": 67,
+      "total_input_tokens": 3094839,
+      "total_output_tokens": 257123,
+      "total_thoughts_tokens": 162481,
+      "total_cost_usd": 2.7583,
+      "today_cost_usd": 2.7583,
+      "avg_cost_per_video": 0.0412
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 4,
     "max_bot_pool_channels": 30,
-    "comments_today": 7,
+    "comments_today": 8,
     "max_comments_per_day": 8,
-    "chapters_today": 13,
+    "chapters_today": 14,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
     "bot_pool_chapters_today": 0,
     "max_bot_pool_chapters_per_day": 20,
-    "comments_this_hour": 0,
+    "comments_this_hour": 1,
     "max_comments_per_hour": 1,
-    "total_posted": 58,
+    "total_posted": 59,
     "total_db_only": 155,
-    "total_shared_library": 213,
+    "total_shared_library": 214,
     "total_likes": 149,
     "total_replies": 8,
     "avg_likes_overall": 2.92,
     "provider_counts": {
       "direct": 137,
-      "supadata": 70,
+      "supadata": 71,
       "shared": 6
     },
     "queue_counts": {
@@ -138,9 +138,9 @@
     },
     {
       "date": "2026-12-05",
-      "comments": 7,
+      "comments": 8,
       "db_only": 113,
-      "total": 120
+      "total": 121
     }
   ],
   "queue_items": [],
@@ -181,13 +181,13 @@
       "languages": [
         "en"
       ],
-      "comments_today": 0,
-      "posted_count": 9,
+      "comments_today": 1,
+      "posted_count": 10,
       "db_only_count": 7,
       "total_likes": 24,
       "avg_likes": 2.67,
       "checked_comments": 9,
-      "last_posted_at": "2026-12-04T23:06:09.226041+00:00"
+      "last_posted_at": "2026-12-05T22:58:27.640894+00:00"
     },
     {
       "name": "Asmongold TV",
@@ -569,6 +569,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "S78OI_IBOdA",
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "title": "Israel Adesanya LOSES 5TH STRAIGHT; Ian Garry Scores PHENOMENAL Win: Ariel Helwani UFC Saudi Reacts",
+      "status": "posted",
+      "updated_at": "2026-12-05T22:58:27.640894+00:00",
+      "comment_id": "UgysDs7FX1wmsAB66Y14AaABAg",
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 14,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 6038,
+      "output_tokens": 1372,
+      "estimated_cost_usd": 0.009673,
+      "note": "Posted 14 chapters."
+    },
     {
       "video_id": "AcyDjyR-SNY",
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -2548,26 +2568,6 @@
       "output_tokens": null,
       "estimated_cost_usd": null,
       "note": "Published 43 chapters to shared library (JRE backlog batch)."
-    },
-    {
-      "video_id": "_k9l-Qx3YvY",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2577 - Gregory Forth",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T15:45:37.086828+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 29,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": null,
-      "output_tokens": null,
-      "estimated_cost_usd": null,
-      "note": "Published 29 chapters to shared library (JRE backlog batch)."
     }
   ],
   "rejected_channel_items": [
