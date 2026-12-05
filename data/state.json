@@ -16,6 +16,7 @@
     },
     "2026-12-05": {
       "UCBBU7zUOhR_qShfMV26UUCA": 1,
+      "UCjuKQCmKlCtrPL2wl1uIphQ": 1,
       "UCvgfXK4nTYKudb0rFR6noLA": 1
     }
   },
@@ -23,7 +24,7 @@
     "2026-12-02": 12,
     "2026-12-03": 19,
     "2026-12-04": 16,
-    "2026-12-05": 8
+    "2026-12-05": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -31,12 +32,13 @@
     "2026-12-01": 15,
     "2026-12-02": 9,
     "2026-12-04": 3,
-    "2026-12-05": 2
+    "2026-12-05": 3
   },
   "hourly_comment_counts": {
     "2026-12-04T23": 3,
     "2026-12-05T00": 1,
-    "2026-12-05T15": 1
+    "2026-12-05T15": 1,
+    "2026-12-05T16": 1
   },
   "last_discovery_at": "2026-12-02T11:47:27.808078Z",
   "shadowban_checked_at": "2026-12-05T15:31:32.078850Z",
@@ -1514,6 +1516,27 @@
       "transcript_provider": null,
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "7AR1KDNIkbE"
+    },
+    "7FVQMPbtY_M": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "comment_id": "Ugx_GovZGwV70g0TBgp4AaABAg",
+      "first_seen_at": "2026-12-05T16:07:00.794965Z",
+      "like_count": null,
+      "metrics_updated_at": null,
+      "note": "Posted 14 chapters.",
+      "pending_publish": null,
+      "pending_target_status": null,
+      "publicly_visible": null,
+      "published_at": "2026-12-05T15:30:24Z",
+      "reply_count": null,
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "title": "New Twitch CEO vs Hasan Just Got Worse..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-05T16:07:00.794965Z",
+      "video_id": "7FVQMPbtY_M"
     },
     "7G6VY74nZ2I": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
