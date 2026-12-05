@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:14:28.256720+00:00",
+  "generated_at": "2026-12-05T00:15:08.514026+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -20,10 +20,10 @@
     "max_comments_per_hour": 1,
     "total_posted": 52,
     "total_db_only": 42,
-    "total_likes": 147,
+    "total_likes": 149,
     "shadowban_detected": true,
-    "shadowban_note": "ALERT (anonymous-api-key): 0/3 recent comments publicly visible (newest 2 hidden). Commenting paused; Shared DB stays active.",
-    "shadowban_checked_at": "2026-12-04T06:42:17.976542+00:00",
+    "shadowban_note": "Paused (anonymous-api-key): 2/3 recent comments visible. Click Resume on dashboard when ready.",
+    "shadowban_checked_at": "2026-12-05T00:15:07.342204+00:00",
     "last_discovery_at": "2026-12-02T11:47:27.808078+00:00"
   },
   "channels": [
@@ -66,9 +66,9 @@
       "comments_today": 0,
       "posted_count": 9,
       "db_only_count": 7,
-      "total_likes": 23,
-      "avg_likes": 2.88,
-      "checked_comments": 8,
+      "total_likes": 24,
+      "avg_likes": 2.67,
+      "checked_comments": 9,
       "last_posted_at": "2026-12-04T23:06:09.226041+00:00"
     },
     {
@@ -88,9 +88,9 @@
       "comments_today": 0,
       "posted_count": 10,
       "db_only_count": 7,
-      "total_likes": 80,
-      "avg_likes": 10.0,
-      "checked_comments": 8,
+      "total_likes": 81,
+      "avg_likes": 9.0,
+      "checked_comments": 9,
       "last_posted_at": "2026-12-04T23:05:09.475060+00:00"
     },
     {
@@ -378,7 +378,7 @@
       "db_only_count": 3,
       "total_likes": 0,
       "avg_likes": 0.0,
-      "checked_comments": 0,
+      "checked_comments": 1,
       "last_posted_at": "2026-12-04T23:06:35.703618+00:00"
     },
     {
@@ -415,8 +415,8 @@
       "status": "posted",
       "updated_at": "2026-12-05T00:14:25.931372+00:00",
       "comment_id": "UgwSih-wkGhbTuZMH094AaABAg",
-      "like_count": null,
-      "reply_count": null,
+      "like_count": 0,
+      "reply_count": 0,
       "shared_published": true,
       "note": "Posted 16 chapters."
     },
@@ -428,8 +428,8 @@
       "status": "posted",
       "updated_at": "2026-12-04T23:06:35.703618+00:00",
       "comment_id": "Ugzb_Gk-R9XKmf1xJsl4AaABAg",
-      "like_count": null,
-      "reply_count": null,
+      "like_count": 0,
+      "reply_count": 0,
       "shared_published": true,
       "note": "Posted 38 chapters."
     },
@@ -441,8 +441,8 @@
       "status": "posted",
       "updated_at": "2026-12-04T23:06:09.226041+00:00",
       "comment_id": "Ugy8lyN7jG8EM-6YZth4AaABAg",
-      "like_count": null,
-      "reply_count": null,
+      "like_count": 1,
+      "reply_count": 0,
       "shared_published": true,
       "note": "Posted 16 chapters."
     },
@@ -454,8 +454,8 @@
       "status": "posted",
       "updated_at": "2026-12-04T23:05:09.475060+00:00",
       "comment_id": "Ugz0glDp1HHNxGlf0iJ4AaABAg",
-      "like_count": null,
-      "reply_count": null,
+      "like_count": 1,
+      "reply_count": 0,
       "shared_published": true,
       "note": "Posted 74 chapters."
     },
