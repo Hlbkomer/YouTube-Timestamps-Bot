@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:50:11.956095+00:00",
+  "generated_at": "2026-12-05T13:52:32.134766+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -17,15 +17,15 @@
     "bot_pool_channels_count": 4,
     "max_bot_pool_channels": 30,
     "comments_today": 1,
-    "max_comments_per_day": 60,
+    "max_comments_per_day": 8,
     "chapters_today": 7,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
-    "max_bot_pool_comments_per_day": 20,
+    "max_bot_pool_comments_per_day": 5,
     "bot_pool_chapters_today": 0,
     "max_bot_pool_chapters_per_day": 20,
     "comments_this_hour": 0,
-    "max_comments_per_hour": 6,
+    "max_comments_per_hour": 1,
     "total_posted": 52,
     "total_db_only": 48,
     "total_shared_library": 100,
@@ -43,9 +43,9 @@
       "pending_publish": 0,
       "failed": 0
     },
-    "shadowban_detected": true,
-    "shadowban_note": "Paused (anonymous-api-key): 1/3 recent comments visible. Click Resume on dashboard when ready.",
-    "shadowban_checked_at": "2026-12-05T13:24:15.645749+00:00",
+    "shadowban_detected": false,
+    "shadowban_note": "Manually reset via CLI.",
+    "shadowban_checked_at": "2026-12-05T13:52:09.128659+00:00",
     "last_discovery_at": "2026-12-02T11:47:27.808078+00:00"
   },
   "daily_history": [

@@ -30,7 +30,11 @@ STATE_FILES = [
     "data/state.json",
     "docs/dashboard.json",
 ]
+STATE_FILE = REPO_DIR / "data" / "state.json"
+DASHBOARD_FILE = REPO_DIR / "docs" / "dashboard.json"
 MAX_LOG_BYTES = 1_000_000
+HEALTH_INTERVAL_HOURS = 20.0
+DASHBOARD_HEARTBEAT_REFRESH_MINUTES = 25.0
 
 
 def _ts() -> str:
@@ -146,6 +150,46 @@ def _sync_pull() -> bool:
     return False
 
 
+def _parse_iso(raw: str | None) -> datetime | None:
+    if not raw:
+        return None
+    try:
+        dt = datetime.fromisoformat(raw)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=UTC)
+        return dt
+    except ValueError:
+        return None
+
+
+def _should_run_daily_health(now: datetime) -> bool:
+    if not STATE_FILE.exists():
+        return False
+    try:
+        data = json.loads(STATE_FILE.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return False
+    last_checked = _parse_iso(data.get("shadowban_checked_at"))
+    if last_checked is None:
+        return True
+    age_hours = (now - last_checked).total_seconds() / 3600.0
+    return age_hours >= HEALTH_INTERVAL_HOURS
+
+
+def _dashboard_heartbeat_stale(now: datetime) -> bool:
+    if not DASHBOARD_FILE.exists():
+        return True
+    try:
+        data = json.loads(DASHBOARD_FILE.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return True
+    hb = _parse_iso((data.get("status") or {}).get("mac_heartbeat_utc"))
+    if hb is None:
+        return True
+    age_minutes = (now - hb).total_seconds() / 60.0
+    return age_minutes >= DASHBOARD_HEARTBEAT_REFRESH_MINUTES
+
+
 def _commit_and_push_state(run_env: dict[str, str]) -> None:
     status = _run(["git", "status", "--porcelain", *STATE_FILES])
     if not status.stdout.strip():
@@ -213,6 +257,17 @@ def main() -> int:
         run_env["MAC_HEARTBEAT_UTC"] = now_iso
 
         cli_bin = str(REPO_DIR / ".venv" / "bin" / "better-chapters")
+        now_dt = datetime.now(UTC)
+
+        if _should_run_daily_health(now_dt):
+            _log("Running daily shadowban canary & likes refresh (`better-chapters health`)...")
+            health_res = _run([cli_bin, "health"], env=run_env, timeout=120)
+            if health_res.stdout.strip():
+                for line in health_res.stdout.strip().splitlines()[-3:]:
+                    _log(f"  {line}")
+            if health_res.returncode != 0:
+                _log(f"Daily health check failed (code {health_res.returncode}): {health_res.stderr[-300:]}")
+
         _log("Starting residential-IP bot run (`better-chapters run --live`)...")
         bot_res = _run([cli_bin, "run", "--live"], env=run_env, timeout=600)
         if bot_res.stdout.strip():
@@ -222,8 +277,13 @@ def main() -> int:
             _log(f"Bot run exited with code {bot_res.returncode}: {bot_res.stderr[-500:]}")
             return bot_res.returncode
 
-        _run([cli_bin, "export-dashboard"], env=run_env, timeout=60)
-        _commit_and_push_state(run_env)
+        state_changed = bool(_run(["git", "status", "--porcelain", "data/state.json"]).stdout.strip())
+        if state_changed or _dashboard_heartbeat_stale(datetime.now(UTC)):
+            _run([cli_bin, "export-dashboard"], env=run_env, timeout=60)
+            _commit_and_push_state(run_env)
+        else:
+            _log("No state changes and dashboard heartbeat is fresh; skipping commit.")
+
         # Refresh heartbeat at end of long runs too
         _send_heartbeat(gh_bin, _ts())
         return 0
