@@ -1,9 +1,10 @@
 # Posted Comments
 
-Total posted: **51**
+Total posted: **52**
 
 | Posted (UTC) | Channel | Video | Comment | Likes | Details |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 00:14 | UFC | [UFC Fight Night Preview Show \| Adesanya vs Kopylov](https://www.youtube.com/watch?v=Sl4nqcapjyM) | [View comment](https://www.youtube.com/watch?v=Sl4nqcapjyM&lc=UgwSih-wkGhbTuZMH094AaABAg) | — | Posted 16 chapters. |
 | 2026-12-04 23:06 | Latent Space | [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](https://www.youtube.com/watch?v=fJ9ikum0zaA) | [View comment](https://www.youtube.com/watch?v=fJ9ikum0zaA&lc=Ugzb_Gk-R9XKmf1xJsl4AaABAg) | — | Posted 38 chapters. |
 | 2026-12-04 23:06 | The Ariel Helwani Show | [Ian Garry's Tough Test, Israel Adesanya's New Opponent, Saudi Arabia Attacks \| The Craic \| 12/4/26](https://www.youtube.com/watch?v=l-ysxkzIjSs) | [View comment](https://www.youtube.com/watch?v=l-ysxkzIjSs&lc=Ugy8lyN7jG8EM-6YZth4AaABAg) | — | Posted 16 chapters. |
 | 2026-12-04 23:05 | Asmongold TV   | [Millennials keep ruining everything..](https://www.youtube.com/watch?v=oBAYs-pM4qg) | [View comment](https://www.youtube.com/watch?v=oBAYs-pM4qg&lc=Ugz0glDp1HHNxGlf0iJ4AaABAg) | — | Posted 74 chapters. |

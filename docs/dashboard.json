@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:01:07.277082+00:00",
+  "generated_at": "2026-12-05T00:14:28.256720+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -8,17 +8,17 @@
     "vip_channels_count": 13,
     "bot_pool_channels_count": 4,
     "max_bot_pool_channels": 30,
-    "comments_today": 0,
+    "comments_today": 1,
     "max_comments_per_day": 8,
-    "chapters_today": 0,
+    "chapters_today": 1,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
     "bot_pool_chapters_today": 0,
     "max_bot_pool_chapters_per_day": 20,
-    "comments_this_hour": 0,
+    "comments_this_hour": 1,
     "max_comments_per_hour": 1,
-    "total_posted": 51,
+    "total_posted": 52,
     "total_db_only": 42,
     "total_likes": 147,
     "shadowban_detected": true,
@@ -407,6 +407,19 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "Sl4nqcapjyM",
+      "channel_id": "UCvgfXK4nTYKudb0rFR6noLA",
+      "channel_name": "UFC",
+      "title": "UFC Fight Night Preview Show | Adesanya vs Kopylov",
+      "status": "posted",
+      "updated_at": "2026-12-05T00:14:25.931372+00:00",
+      "comment_id": "UgwSih-wkGhbTuZMH094AaABAg",
+      "like_count": null,
+      "reply_count": null,
+      "shared_published": true,
+      "note": "Posted 16 chapters."
+    },
     {
       "video_id": "fJ9ikum0zaA",
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
@@ -1173,19 +1186,6 @@
       "reply_count": 0,
       "shared_published": true,
       "note": "Posted 22 chapters."
-    },
-    {
-      "video_id": "uluMrl0S5lU",
-      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
-      "channel_name": "MorePegasus",
-      "title": "Pokimane Just Got Exposed Bad…",
-      "status": "posted",
-      "updated_at": "2026-12-01T17:06:38.473547+00:00",
-      "comment_id": "UgyThzod9KDSDWUfhF14AaABAg",
-      "like_count": 0,
-      "reply_count": 0,
-      "shared_published": true,
-      "note": "Posted 12 chapters."
     }
   ],
   "rejected_channels": [
