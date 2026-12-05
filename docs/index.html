@@ -271,6 +271,7 @@
             <th>Video</th>
             <th>Status</th>
             <th>Source</th>
+            <th>Model</th>
             <th>Cost</th>
             <th>Likes</th>
             <th>Links</th>
@@ -438,6 +439,13 @@ function providerBadge(prov) {
   if (prov === "supadata") return `<span class="badge b-bot" title="Supadata transcript fallback (1 credit)">Supadata</span>`;
   if (prov === "shared-chapters") return `<span class="badge b-cyan" title="Reused existing Shared DB chapters">Shared</span>`;
   return `<span class="badge b-muted">—</span>`;
+}
+
+function modelBadge(model) {
+  if (!model) return `<span class="badge b-muted">—</span>`;
+  if (model.includes("luna")) return `<span class="badge b-cyan" title="${escapeHtml(model)}">GPT-6 Luna</span>`;
+  if (model.includes("gemini-3.8-flash")) return `<span class="badge b-user" title="${escapeHtml(model)}">Gemini 3.8</span>`;
+  return `<span class="badge b-muted" title="${escapeHtml(model)}">${escapeHtml(model)}</span>`;
 }
 
 function render() {
@@ -697,7 +705,7 @@ function renderVideos() {
 
   const tbody = document.getElementById("videosBody");
   if (!vids.length) {
-    tbody.innerHTML = `<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:24px;">No videos match this filter.</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="9" style="text-align:center;color:var(--muted);padding:24px;">No videos match this filter.</td></tr>`;
     return;
   }
   tbody.innerHTML = vids.map(v => {
@@ -719,6 +727,7 @@ function renderVideos() {
         <td><a href="${vUrl}" target="_blank" rel="noopener">${escapeHtml(v.title)}</a>${chTag}</td>
         <td>${v.status === "posted" ? '<span class="badge b-green">posted</span>' : '<span class="badge b-purple">db_only</span>'}</td>
         <td>${providerBadge(v.transcript_provider)}</td>
+        <td>${modelBadge(v.model)}</td>
         <td style="white-space:nowrap;">${costCell}</td>
         <td><strong>${v.like_count !== null && v.like_count !== undefined ? v.like_count : "—"}</strong></td>
         <td style="white-space:nowrap;">

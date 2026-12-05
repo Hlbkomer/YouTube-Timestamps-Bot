@@ -279,6 +279,7 @@ class StateStore:
         pending_target_status: VideoStatus | None = None,
         clear_pending_publish: bool = False,
         increment_retry: bool = False,
+        model: str | None = None,
         input_tokens: int | None = None,
         output_tokens: int | None = None,
         thoughts_tokens: int | None = None,
@@ -335,6 +336,7 @@ class StateStore:
             reply_count=existing.reply_count if existing else None,
             metrics_updated_at=existing.metrics_updated_at if existing else None,
             publicly_visible=existing.publicly_visible if existing else None,
+            model=model or (existing.model if existing else None),
             input_tokens=input_tokens
             if input_tokens is not None
             else (existing.input_tokens if existing else None),

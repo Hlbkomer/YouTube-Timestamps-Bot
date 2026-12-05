@@ -591,7 +591,9 @@ class ChapterPipeline:
                     chapters = None
 
             generated_at: datetime | None = None
-            usage_kwargs: dict[str, int | float | None] = {}
+            usage_kwargs: dict[str, str | int | float | None] = {}
+            if reused_shared_record is not None and reused_shared_record.model:
+                usage_kwargs["model"] = reused_shared_record.model
             if chapters is None:
                 preferred_langs = resolve_preferred_languages(video, channel.languages)
                 try:
@@ -653,14 +655,17 @@ class ChapterPipeline:
                 try:
                     chapters = self.generator.generate(video, transcript.segments)
                     generated_at = utc_now()
+                    usage_kwargs["model"] = self.settings.gemini_model
                     last_u = getattr(self.generator, "last_usage", None)
                     if last_u is not None:
-                        usage_kwargs = {
-                            "input_tokens": last_u.input_tokens,
-                            "output_tokens": last_u.output_tokens,
-                            "thoughts_tokens": last_u.thoughts_tokens,
-                            "estimated_cost_usd": last_u.estimated_cost_usd,
-                        }
+                        usage_kwargs.update(
+                            {
+                                "input_tokens": last_u.input_tokens,
+                                "output_tokens": last_u.output_tokens,
+                                "thoughts_tokens": last_u.thoughts_tokens,
+                                "estimated_cost_usd": last_u.estimated_cost_usd,
+                            }
+                        )
                 except (ChapterGenerationError, Exception) as exc:
                     logger.exception("Chapter generation failed for %s", video.video_id)
                     self.state.upsert_video(
@@ -948,7 +953,9 @@ class ChapterPipeline:
                     self.settings.shared_chapters_repo,
                 )
 
-        usage_kwargs: dict[str, int | float | None] = {}
+        usage_kwargs: dict[str, str | int | float | None] = {}
+        if reused_shared_record is not None and reused_shared_record.model:
+            usage_kwargs["model"] = reused_shared_record.model
         if chapters is None:
             preferred_langs = (
                 languages if languages else resolve_preferred_languages(video, ["en"])
@@ -971,14 +978,17 @@ class ChapterPipeline:
                 )
 
             chapters = self.generator.generate(video, transcript.segments)
+            usage_kwargs["model"] = self.settings.gemini_model
             last_u = getattr(self.generator, "last_usage", None)
             if last_u is not None:
-                usage_kwargs = {
-                    "input_tokens": last_u.input_tokens,
-                    "output_tokens": last_u.output_tokens,
-                    "thoughts_tokens": last_u.thoughts_tokens,
-                    "estimated_cost_usd": last_u.estimated_cost_usd,
-                }
+                usage_kwargs.update(
+                    {
+                        "input_tokens": last_u.input_tokens,
+                        "output_tokens": last_u.output_tokens,
+                        "thoughts_tokens": last_u.thoughts_tokens,
+                        "estimated_cost_usd": last_u.estimated_cost_usd,
+                    }
+                )
         elif video is None:
             existing_state = self.state.get_video(video_id)
             video = VideoMetadata(
