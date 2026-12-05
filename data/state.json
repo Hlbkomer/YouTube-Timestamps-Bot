@@ -29,7 +29,7 @@
     "2026-12-02": 12,
     "2026-12-03": 19,
     "2026-12-04": 16,
-    "2026-12-05": 14
+    "2026-12-05": 15
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1887,6 +1887,19 @@
       "updated_at": "2026-12-01T22:30:48.567876Z",
       "video_id": "BBAT-YQqXVI"
     },
+    "BI8p37KykSU": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-05T23:45:36.362535Z",
+      "note": "Duration 179s is below minimum 900s.",
+      "published_at": "2026-12-05T23:00:16Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "A FULL NUX VIDEO GAME JUST CAME OUT 😂😂",
+      "updated_at": "2026-12-05T23:45:36.362535Z",
+      "video_id": "BI8p37KykSU"
+    },
     "BJFIUuAHshU": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
       "channel_name": "Benjamin Cowen",
@@ -2440,6 +2453,19 @@
       "title": "4 losses in a row and Adesanya is still the betting favourite?",
       "updated_at": "2026-12-01T00:30:48.087046Z",
       "video_id": "G_ADouJs15I"
+    },
+    "GjhPcYEV1yk": {
+      "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
+      "channel_name": "Lily Nova Starseed",
+      "first_seen_at": "2026-12-05T23:45:36.362535Z",
+      "note": "Video is currently 'live'; will re-check later.",
+      "published_at": "2026-12-05T22:58:46Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_live",
+      "title": "Shifting Into 2027 with Reality Revolution & Heart Coherence Collaborative & Lily Nova",
+      "updated_at": "2026-12-05T23:45:36.362535Z",
+      "video_id": "GjhPcYEV1yk"
     },
     "Gpk6uyJ7BrA": {
       "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
@@ -5134,6 +5160,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:56:42.675399Z",
       "video_id": "cLm9Vu2iNQU"
+    },
+    "cat24Pzh-pI": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.199611,
+      "first_seen_at": "2026-12-05T23:45:36.362535Z",
+      "input_tokens": 181903,
+      "model": "gemini-3.8-flash",
+      "note": "Published 156 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 16849,
+      "published_at": "2026-12-05T22:57:14Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 10997,
+      "title": "So I Beat GTA 6..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-05T23:45:36.362535Z",
+      "video_id": "cat24Pzh-pI"
     },
     "cf1n4m2TajQ": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
