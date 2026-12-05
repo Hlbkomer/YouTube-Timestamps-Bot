@@ -264,6 +264,34 @@ def _cmd_health(args: argparse.Namespace) -> int:
         print("Shadowban flag cleared; commenting resumed.")
         return 0
 
+    if args.pause_mac:
+        state.set_runner_pause_flags(mac_runner_paused=True)
+        state.save()
+        export_dashboard_json(settings)
+        print("Mac runner paused (Cloud DB-only failover takes over once heartbeat expires).")
+        return 0
+
+    if args.resume_mac:
+        state.set_runner_pause_flags(mac_runner_paused=False)
+        state.save()
+        export_dashboard_json(settings)
+        print("Mac runner resumed (will take over on its next 15-min tick).")
+        return 0
+
+    if args.pause_all:
+        state.set_runner_pause_flags(bot_paused=True)
+        state.save()
+        export_dashboard_json(settings)
+        print("All bot processing paused (both Mac runner and Cloud Failover).")
+        return 0
+
+    if args.resume_all:
+        state.set_runner_pause_flags(bot_paused=False)
+        state.save()
+        export_dashboard_json(settings)
+        print("All bot processing resumed.")
+        return 0
+
     report = run_health_and_analytics(
         settings,
         state_store=state,
@@ -574,6 +602,26 @@ def build_parser() -> argparse.ArgumentParser:
         "--pause-comments",
         action="store_true",
         help="Pause YouTube commenting (Shared DB publishing stays active).",
+    )
+    health_p.add_argument(
+        "--pause-mac",
+        action="store_true",
+        help="Pause the Mac runner (0 home-IP requests; Cloud DB-only failover handles new videos).",
+    )
+    health_p.add_argument(
+        "--resume-mac",
+        action="store_true",
+        help="Resume the Mac runner on its next 15-minute tick.",
+    )
+    health_p.add_argument(
+        "--pause-all",
+        action="store_true",
+        help="Pause ALL processing (both Mac runner and Cloud Failover; 0 pings, 0 Supadata, 0 Gemini).",
+    )
+    health_p.add_argument(
+        "--resume-all",
+        action="store_true",
+        help="Resume bot processing after --pause-all.",
     )
     health_p.set_defaults(func=_cmd_health)
 

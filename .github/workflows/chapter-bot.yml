@@ -81,22 +81,47 @@ jobs:
         if: steps.check_mac.outputs.should_run == 'true'
         uses: actions/checkout@v4
 
-      - name: Install uv
+      - name: Check global pause flag in state.json
+        id: check_pause
         if: steps.check_mac.outputs.should_run == 'true'
+        env:
+          IS_SEED: ${{ inputs.seed }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+
+          gh_out = os.environ["GITHUB_OUTPUT"]
+          is_seed = os.environ.get("IS_SEED", "").lower() == "true"
+          paused = False
+          p = Path("data/state.json")
+          if not is_seed and p.exists():
+              try:
+                  paused = bool(json.loads(p.read_text(encoding="utf-8")).get("bot_paused", False))
+              except Exception:
+                  paused = False
+          if paused:
+              print("bot_paused=true in data/state.json -> All processing paused, exiting cleanly.")
+          with open(gh_out, "a", encoding="utf-8") as fh:
+              fh.write(f"run_allowed={'false' if paused else 'true'}\n")
+          PY
+
+      - name: Install uv
+        if: steps.check_mac.outputs.should_run == 'true' && steps.check_pause.outputs.run_allowed == 'true'
         uses: astral-sh/setup-uv@v5
         with:
           version: "latest"
 
       - name: Set up Python 3.12
-        if: steps.check_mac.outputs.should_run == 'true'
+        if: steps.check_mac.outputs.should_run == 'true' && steps.check_pause.outputs.run_allowed == 'true'
         run: uv python install 3.12
 
       - name: Install dependencies
-        if: steps.check_mac.outputs.should_run == 'true'
+        if: steps.check_mac.outputs.should_run == 'true' && steps.check_pause.outputs.run_allowed == 'true'
         run: uv sync --python 3.12
 
       - name: Run Better Chapters
-        if: steps.check_mac.outputs.should_run == 'true'
+        if: steps.check_mac.outputs.should_run == 'true' && steps.check_pause.outputs.run_allowed == 'true'
         env:
           DRY_RUN: ${{ inputs.dry_run != '' && inputs.dry_run != 'default' && inputs.dry_run || vars.DRY_RUN || 'true' }}
           FORCE_DB_ONLY: ${{ vars.CLOUD_FORCE_DB_ONLY || 'true' }}
@@ -137,7 +162,7 @@ jobs:
           uv run --python 3.12 better-chapters export-dashboard
 
       - name: Persist updated state
-        if: steps.check_mac.outputs.should_run == 'true'
+        if: steps.check_mac.outputs.should_run == 'true' && steps.check_pause.outputs.run_allowed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

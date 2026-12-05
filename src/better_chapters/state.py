@@ -214,6 +214,17 @@ class StateStore:
         if resumed and not detected:
             self.state.shadowban_resumed_at = ts
 
+    def set_runner_pause_flags(
+        self,
+        *,
+        mac_runner_paused: bool | None = None,
+        bot_paused: bool | None = None,
+    ) -> None:
+        if mac_runner_paused is not None:
+            self.state.mac_runner_paused = mac_runner_paused
+        if bot_paused is not None:
+            self.state.bot_paused = bot_paused
+
     def update_comment_metrics(
         self,
         video_id: str,

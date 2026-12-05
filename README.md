@@ -39,7 +39,7 @@ Watches selected YouTube channels (long-form podcasts, interviews, tech, gaming,
 Hosted via GitHub Pages at **[hlbkomer.github.io/YouTube-Timestamps-Bot](https://hlbkomer.github.io/YouTube-Timestamps-Bot/)** (built from `docs/index.html` + `docs/dashboard.json`, backed by [`.github/workflows/dashboard-action.yml`](.github/workflows/dashboard-action.yml)):
 
 - Monitor runner status (`Mac Online` vs. `Cloud Failover`), Shared DB totals, comment likes/replies, live Supadata `/v1/me` credit balance (0 credits to check), **LLM Spend** (with per-video `Source`, `Model`, and `Cost` columns + token tooltips in Recent Activity), 14-day stacked activity chart, and top-performing channels.
-- Add/remove channels, toggle `comment` / `db_only` mode, enable/disable channels, promote/demote VIP vs. El Chapo Pool, unblock rejected channels, and pause/resume the shadowban canary.
+- Add/remove channels, toggle `comment` / `db_only` mode, enable/disable channels, promote/demote VIP vs. El Chapo Pool, unblock rejected channels, and use one-click **Bot Controls** to **Pause Comments** (DB stays active), **Pause Mac** (0 home-IP requests; Cloud DB-only failover takes over), or **Pause All** (stops both Mac and Cloud completely).
 - **Process Any Video Now**: triggers `test-video <url> --publish-shared` via GitHub Actions (DB-only — publishes to `YouTube-Shared-Chapters` without posting a YouTube comment). Because it executes on GitHub Actions' cloud IP, it uses **1 Supadata credit** per click; run `test-video` locally on a residential IP for **0 Supadata credits**.
 
 ## Quick Local Setup & Usage

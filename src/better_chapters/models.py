@@ -197,5 +197,7 @@ class BotState(BaseModel):
     shadowban_checked_at: datetime | None = None
     shadowban_resumed_at: datetime | None = None
     shadowban_note: str | None = None
+    mac_runner_paused: bool = False
+    bot_paused: bool = False
     last_discovery_at: datetime | None = None
     videos: dict[str, VideoRecord] = Field(default_factory=dict)

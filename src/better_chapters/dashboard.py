@@ -323,6 +323,8 @@ def build_dashboard_payload(
                 if state.state.shadowban_checked_at
                 else None
             ),
+            "mac_runner_paused": state.state.mac_runner_paused,
+            "bot_paused": state.state.bot_paused,
             "last_discovery_at": (
                 state.state.last_discovery_at.isoformat()
                 if state.state.last_discovery_at

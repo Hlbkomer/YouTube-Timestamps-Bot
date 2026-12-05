@@ -455,7 +455,11 @@ function render() {
   // Live Mac Heartbeat Pill
   const hbIso = s.mac_heartbeat_utc;
   let pillHtml = `<span class="badge b-purple"><i class="dot dot-purple"></i> Cloud Failover</span>`;
-  if (hbIso) {
+  if (s.bot_paused) {
+    pillHtml = `<span class="badge b-red" title="Both Mac runner and Cloud Failover are paused">ALL PAUSED (Mac + Cloud)</span>`;
+  } else if (s.mac_runner_paused) {
+    pillHtml = `<span class="badge b-purple" title="Mac runner paused; Cloud DB-only failover handles new videos"><i class="dot dot-purple"></i> Mac Paused · Cloud DB-Only</span>`;
+  } else if (hbIso) {
     const hbAgeMin = (Date.now() - new Date(hbIso).getTime()) / 60000;
     if (hbAgeMin < 35) {
       pillHtml = `<span class="badge b-green" title="Last Mac heartbeat: ${formatLocal(hbIso)}"><i class="dot dot-green"></i> Mac Online (${relativeTime(hbIso)})</span>`;
@@ -469,8 +473,14 @@ function render() {
 
   // Headline KPI Cards
   const canaryHtml = s.shadowban_detected
-    ? `<span class="badge b-red">PAUSED</span> <button class="sm" onclick="dispatchDashboardAction({action:'reset_canary'})">Resume</button>`
-    : `<span class="badge b-green">Healthy</span> <button class="sm" onclick="dispatchDashboardAction({action:'pause_canary'})">Pause</button>`;
+    ? `<span class="badge b-red">Comments PAUSED</span> <button class="sm" onclick="dispatchDashboardAction({action:'reset_canary'})">Resume Comments</button>`
+    : `<span class="badge b-green">Comments On</span> <button class="sm" onclick="dispatchDashboardAction({action:'pause_canary'})" title="Pause YouTube comments only; Shared DB stays active">Pause Comments</button>`;
+  const macBtn = s.mac_runner_paused
+    ? `<button class="sm primary" onclick="dispatchDashboardAction({action:'resume_mac'})" title="Resume local Mac runner on next 15m tick">Resume Mac</button>`
+    : `<button class="sm" onclick="dispatchDashboardAction({action:'pause_mac'})" title="Pause Mac runner only (0 home-IP requests; Cloud DB-only failover takes over)">Pause Mac</button>`;
+  const allBtn = s.bot_paused
+    ? `<button class="sm primary" onclick="dispatchDashboardAction({action:'resume_all'})" title="Resume Mac runner and Cloud Failover">Resume All</button>`
+    : `<button class="sm danger" onclick="dispatchDashboardAction({action:'pause_all'})" title="Pause both Mac and Cloud Failover (0 pings, 0 Supadata, 0 Gemini)">Pause All</button>`;
 
   const poolCount = s.bot_pool_channels_count ?? 0;
   const poolMax = s.max_bot_pool_channels ?? 30;
@@ -528,8 +538,9 @@ function render() {
       <div class="sub">Pool: ${s.bot_pool_chapters_today ?? 0}/${s.max_bot_pool_chapters_per_day ?? 20} ch · Hr: ${s.comments_this_hour}/${s.max_comments_per_hour}</div>
     </div>
     <div class="card">
-      <div class="label"><span>YouTube Commenting</span><span>${s.shadowban_checked_at ? relativeTime(s.shadowban_checked_at) : ""}</span></div>
-      <div style="margin-top:7px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;">${canaryHtml}</div>
+      <div class="label"><span>Bot Controls</span><span>${s.shadowban_checked_at ? relativeTime(s.shadowban_checked_at) : ""}</span></div>
+      <div style="margin-top:7px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">${canaryHtml}</div>
+      <div style="margin-top:6px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">${macBtn} ${allBtn}</div>
       <div class="sub">${escapeHtml(s.shadowban_note || "")}</div>
     </div>
   `;
@@ -833,6 +844,10 @@ function dispatchDashboardAction(inputs) {
     process_video: "Process Video (Shared DB Only)",
     pause_canary: "Pause Commenting",
     reset_canary: "Resume Commenting",
+    pause_mac: "Pause Mac Runner (Cloud DB-Only)",
+    resume_mac: "Resume Mac Runner",
+    pause_all: "Pause All (Mac + Cloud)",
+    resume_all: "Resume All Processing",
   };
   dispatchWorkflow("dashboard-action.yml", inputs, labels[inputs.action] || inputs.action);
 }

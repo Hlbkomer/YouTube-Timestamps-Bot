@@ -17,6 +17,10 @@ on:
           - process_video
           - pause_canary
           - reset_canary
+          - pause_mac
+          - resume_mac
+          - pause_all
+          - resume_all
       channel:
         description: "Channel @handle, URL, or video URL (for add_channel)"
         required: false
@@ -141,6 +145,18 @@ jobs:
               ;;
             reset_canary)
               uv run --python 3.12 better-chapters health --reset-shadowban
+              ;;
+            pause_mac)
+              uv run --python 3.12 better-chapters health --pause-mac
+              ;;
+            resume_mac)
+              uv run --python 3.12 better-chapters health --resume-mac
+              ;;
+            pause_all)
+              uv run --python 3.12 better-chapters health --pause-all
+              ;;
+            resume_all)
+              uv run --python 3.12 better-chapters health --resume-all
               ;;
             *)
               echo "Unknown action: $ACTION"

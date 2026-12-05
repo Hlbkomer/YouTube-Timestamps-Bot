@@ -73,3 +73,25 @@ def test_append_channel_to_config_deduplicates_and_loads(tmp_path: Path) -> None
     ]
     assert loaded[1].min_duration_minutes == 30
     assert "# Header comment" in cfg.read_text(encoding="utf-8")
+
+
+def test_runner_pause_flags_persist(tmp_path: Path) -> None:
+    state_file = tmp_path / "state.json"
+    store = StateStore(state_file)
+    assert store.state.mac_runner_paused is False
+    assert store.state.bot_paused is False
+
+    store.set_runner_pause_flags(mac_runner_paused=True)
+    store.save()
+
+    reloaded = StateStore(state_file)
+    assert reloaded.state.mac_runner_paused is True
+    assert reloaded.state.bot_paused is False
+
+    reloaded.set_runner_pause_flags(mac_runner_paused=False, bot_paused=True)
+    reloaded.save()
+
+    reloaded2 = StateStore(state_file)
+    assert reloaded2.state.mac_runner_paused is False
+    assert reloaded2.state.bot_paused is True
+

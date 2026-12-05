@@ -162,6 +162,16 @@ def _parse_iso(raw: str | None) -> datetime | None:
         return None
 
 
+def _read_pause_flags() -> tuple[bool, bool]:
+    if not STATE_FILE.exists():
+        return False, False
+    try:
+        data = json.loads(STATE_FILE.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return False, False
+    return bool(data.get("mac_runner_paused", False)), bool(data.get("bot_paused", False))
+
+
 def _should_run_daily_health(now: datetime) -> bool:
     if not STATE_FILE.exists():
         return False
@@ -238,10 +248,6 @@ def main() -> int:
             _log("gh CLI not found in PATH; cannot send heartbeat.")
             return 1
 
-        now_iso = _ts()
-        if not _send_heartbeat(gh_bin, now_iso):
-            return 0
-
         dirty = _has_dirty_code_files()
         if dirty:
             _log(f"Skipping git sync/run because non-state files are dirty: {dirty}")
@@ -251,6 +257,18 @@ def main() -> int:
 
         if not _sync_pull():
             return 1
+
+        mac_paused, bot_paused = _read_pause_flags()
+        if bot_paused or mac_paused:
+            _log(
+                f"Mac runner paused via state.json (mac_runner_paused={mac_paused}, "
+                f"bot_paused={bot_paused}); skipping heartbeat and bot run."
+            )
+            return 0
+
+        now_iso = _ts()
+        if not _send_heartbeat(gh_bin, now_iso):
+            return 0
 
         run_env = _base_env()
         run_env["RUNNER_LABEL"] = "mac-local"
