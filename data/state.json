@@ -34,7 +34,7 @@
     "2026-12-03": 19,
     "2026-12-04": 16,
     "2026-12-05": 15,
-    "2026-12-06": 15
+    "2026-12-06": 16
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2148,6 +2148,25 @@
       "title": "GIB MA FEUER #117 - MARIA ZIFFY über Comedy, Follower, LOL, Start mit 15, Musik-Geschmack uvm",
       "updated_at": "2026-12-06T18:38:49.143350Z",
       "video_id": "AJpAxQVHUHQ"
+    },
+    "AKYTSVQDsPQ": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.013643,
+      "first_seen_at": "2026-12-06T20:45:35.964936Z",
+      "input_tokens": 8205,
+      "model": "gemini-3.8-flash",
+      "note": "Published 16 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1997,
+      "published_at": "2026-12-06T20:30:37Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1426,
+      "title": "She thought she could fool this cop..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-06T20:45:35.964936Z",
+      "video_id": "AKYTSVQDsPQ"
     },
     "ANyMV5uZi-o": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
