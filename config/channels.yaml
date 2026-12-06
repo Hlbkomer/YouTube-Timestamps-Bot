@@ -219,6 +219,39 @@ channels:
   languages:
   - de
   - en
+- name: KuchenTV
+  channel_id: UCr78AIw8O_HGs2jMUAGEp_g
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-06'
+  comment_mode: comment
+  category: de-commentary
+  min_duration_minutes: 15
+  languages:
+  - de
+  - en
+- name: Mythen Metzger
+  channel_id: UCAuE2kmXd4bXA5IEA3hXhkA
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-06'
+  comment_mode: comment
+  category: de-true-crime
+  min_duration_minutes: 15
+  languages:
+  - de
+  - en
+- name: SSYNIC
+  channel_id: UCm3kyBa06IbgVi7xSPWluwA
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-06'
+  comment_mode: comment
+  category: de-podcasts
+  min_duration_minutes: 15
+  languages:
+  - de
+  - en
 rejected_channels:
 - UC4aJMVRrycBeOVEuidU4XVQ
 - UCzwCEE_PchiBULMnAJqhGVg
