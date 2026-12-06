@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:46:08.853922+00:00",
+  "generated_at": "2026-12-06T21:16:12.467940+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,25 +9,25 @@
     "mac_heartbeat_utc": "2026-12-05T22:58:54Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 111,
+      "used_credits": 112,
       "max_credits": 200,
-      "remaining_credits": 89
+      "remaining_credits": 88
     },
     "gemini_usage": {
-      "tracked_videos": 122,
-      "total_input_tokens": 5157584,
-      "total_output_tokens": 421097,
-      "total_thoughts_tokens": 272089,
-      "total_cost_usd": 3.4793,
-      "today_cost_usd": 0.5214,
-      "avg_cost_per_video": 0.0285
+      "tracked_videos": 123,
+      "total_input_tokens": 5164309,
+      "total_output_tokens": 422750,
+      "total_thoughts_tokens": 273180,
+      "total_cost_usd": 3.4905,
+      "today_cost_usd": 0.5326,
+      "avg_cost_per_video": 0.0284
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 8,
     "max_bot_pool_channels": 30,
     "comments_today": 1,
     "max_comments_per_day": 8,
-    "chapters_today": 16,
+    "chapters_today": 17,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 60,
-    "total_db_only": 209,
-    "total_shared_library": 269,
+    "total_db_only": 210,
+    "total_shared_library": 270,
     "total_likes": 151,
     "total_replies": 9,
     "avg_likes_overall": 2.65,
     "provider_counts": {
       "direct": 178,
-      "supadata": 84,
+      "supadata": 85,
       "shared": 7
     },
     "queue_counts": {
@@ -141,8 +141,8 @@
     {
       "date": "2026-12-06",
       "comments": 1,
-      "db_only": 53,
-      "total": 54
+      "db_only": 54,
+      "total": 55
     }
   ],
   "queue_items": [],
@@ -229,7 +229,7 @@
       ],
       "comments_today": 0,
       "posted_count": 6,
-      "db_only_count": 6,
+      "db_only_count": 7,
       "total_likes": 7,
       "avg_likes": 1.17,
       "checked_comments": 6,
@@ -663,6 +663,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "2AgUU7ADswE",
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "title": "NO ONE F**KING SAW THIS COMING... HAHAHAHAHA.",
+      "status": "published_db_only",
+      "updated_at": "2026-12-06T21:15:37.849070+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 16,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 6725,
+      "output_tokens": 1653,
+      "estimated_cost_usd": 0.011243,
+      "note": "Published 16 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "AKYTSVQDsPQ",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2642,26 +2662,6 @@
       "output_tokens": 4055,
       "estimated_cost_usd": 0.061476,
       "note": "Published 32 chapters to shared library (JRE backlog batch)."
-    },
-    {
-      "video_id": "wq0o8pFz_gc",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2528 - Cassie Coppersmith",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T18:05:40.776132+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 34,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 46668,
-      "output_tokens": 3770,
-      "estimated_cost_usd": 0.049139,
-      "note": "Published 34 chapters to shared library (JRE backlog batch)."
     }
   ],
   "rejected_channel_items": [
