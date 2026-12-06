@@ -24,6 +24,9 @@
       "UCgiZs0J_0KaxmdccCUJuYdg": 1,
       "UCjuKQCmKlCtrPL2wl1uIphQ": 1,
       "UCvgfXK4nTYKudb0rFR6noLA": 1
+    },
+    "2026-12-06": {
+      "UCKGMHVipEvuZudhHD05FOYA": 1
     }
   },
   "daily_chapter_counts": {
@@ -39,7 +42,8 @@
     "2026-12-01": 15,
     "2026-12-02": 9,
     "2026-12-04": 3,
-    "2026-12-05": 8
+    "2026-12-05": 8,
+    "2026-12-06": 1
   },
   "hourly_comment_counts": {
     "2026-12-04T23": 3,
@@ -50,7 +54,8 @@
     "2026-12-05T19": 1,
     "2026-12-05T20": 1,
     "2026-12-05T21": 1,
-    "2026-12-05T22": 1
+    "2026-12-05T22": 1,
+    "2026-12-06T18": 1
   },
   "last_discovery_at": "2026-12-02T11:47:27.808078Z",
   "mac_runner_paused": true,
@@ -1606,20 +1611,21 @@
     "7HxkY_QPg7U": {
       "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
       "channel_name": "Simplicissimus",
+      "comment_id": "UgwGRyjktwMLt_FVMfN4AaABAg",
       "estimated_cost_usd": 0.01934,
       "first_seen_at": "2026-12-06T18:34:46.908196Z",
       "input_tokens": 8202,
       "model": "gemini-3.8-flash",
-      "note": "Published 29 chapters to shared library.",
+      "note": "Posted 29 chapters.",
       "output_tokens": 3517,
       "published_at": "2026-12-06T15:00:12Z",
       "retry_count": 0,
       "shared_published": true,
-      "status": "published_db_only",
+      "status": "posted",
       "thoughts_tokens": 2353,
       "title": "2026 war viel zu wild",
-      "transcript_provider": "youtube-transcript-api-direct",
-      "updated_at": "2026-12-06T18:43:33.139441Z",
+      "transcript_provider": "shared-chapters",
+      "updated_at": "2026-12-06T18:50:10.085187Z",
       "video_id": "7HxkY_QPg7U"
     },
     "7SzYbqsUSog": {

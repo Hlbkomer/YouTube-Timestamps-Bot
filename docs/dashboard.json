@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:44:46.569857+00:00",
+  "generated_at": "2026-12-06T18:50:17.489426+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -25,7 +25,7 @@
     "vip_channels_count": 15,
     "bot_pool_channels_count": 8,
     "max_bot_pool_channels": 30,
-    "comments_today": 0,
+    "comments_today": 1,
     "max_comments_per_day": 8,
     "chapters_today": 14,
     "max_chapters_per_day": 60,
@@ -33,18 +33,18 @@
     "max_bot_pool_comments_per_day": 5,
     "bot_pool_chapters_today": 2,
     "max_bot_pool_chapters_per_day": 20,
-    "comments_this_hour": 0,
+    "comments_this_hour": 1,
     "max_comments_per_hour": 1,
-    "total_posted": 59,
-    "total_db_only": 208,
+    "total_posted": 60,
+    "total_db_only": 207,
     "total_shared_library": 267,
     "total_likes": 151,
     "total_replies": 9,
     "avg_likes_overall": 2.65,
     "provider_counts": {
-      "direct": 179,
+      "direct": 178,
       "supadata": 82,
-      "shared": 6
+      "shared": 7
     },
     "queue_counts": {
       "pending_live": 0,
@@ -140,8 +140,8 @@
     },
     {
       "date": "2026-12-06",
-      "comments": 0,
-      "db_only": 52,
+      "comments": 1,
+      "db_only": 51,
       "total": 52
     }
   ],
@@ -584,13 +584,13 @@
         "de",
         "en"
       ],
-      "comments_today": 0,
-      "posted_count": 0,
-      "db_only_count": 1,
+      "comments_today": 1,
+      "posted_count": 1,
+      "db_only_count": 0,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 0,
-      "last_posted_at": null
+      "last_posted_at": "2026-12-06T18:50:10.085187+00:00"
     },
     {
       "name": "KuchenTV",
@@ -664,6 +664,26 @@
   ],
   "recent_videos": [
     {
+      "video_id": "7HxkY_QPg7U",
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "title": "2026 war viel zu wild",
+      "status": "posted",
+      "updated_at": "2026-12-06T18:50:10.085187+00:00",
+      "comment_id": "UgwGRyjktwMLt_FVMfN4AaABAg",
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "shared-chapters",
+      "chapters_count": 29,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 8202,
+      "output_tokens": 3517,
+      "estimated_cost_usd": 0.01934,
+      "note": "Posted 29 chapters."
+    },
+    {
       "video_id": "V8nIC1x1V1c",
       "channel_id": "UCm3kyBa06IbgVi7xSPWluwA",
       "channel_name": "SSYNIC",
@@ -722,26 +742,6 @@
       "output_tokens": 2591,
       "estimated_cost_usd": 0.016625,
       "note": "Published 21 chapters to shared library."
-    },
-    {
-      "video_id": "7HxkY_QPg7U",
-      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
-      "channel_name": "Simplicissimus",
-      "title": "2026 war viel zu wild",
-      "status": "published_db_only",
-      "updated_at": "2026-12-06T18:43:33.139441+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 29,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 8202,
-      "output_tokens": 3517,
-      "estimated_cost_usd": 0.01934,
-      "note": "Published 29 chapters to shared library."
     },
     {
       "video_id": "w-qJVSKI0zk",
