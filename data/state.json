@@ -2460,11 +2460,11 @@
       "first_seen_at": "2026-12-05T23:45:36.362535Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-05T22:58:46Z",
-      "retry_count": 2,
+      "retry_count": 3,
       "shared_published": false,
       "status": "pending_live",
       "title": "Shifting Into 2027 with Reality Revolution & Heart Coherence Collaborative & Lily Nova",
-      "updated_at": "2026-12-06T00:01:05.954226Z",
+      "updated_at": "2026-12-06T00:15:34.768412Z",
       "video_id": "GjhPcYEV1yk"
     },
     "Gpk6uyJ7BrA": {
@@ -7251,6 +7251,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T20:22:36.725551Z",
       "video_id": "sKwq7mpBTrY"
+    },
+    "sN1oOLZUNMQ": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "first_seen_at": "2026-12-06T00:15:34.768412Z",
+      "note": "Duration 54s is below minimum 900s.",
+      "published_at": "2026-12-06T00:05:35Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "BBL Prank Gone RIGHT ‼️😭",
+      "updated_at": "2026-12-06T00:15:34.768412Z",
+      "video_id": "sN1oOLZUNMQ"
     },
     "se9y1sJlRec": {
       "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
