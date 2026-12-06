@@ -33,7 +33,7 @@ Rules:
    - NEVER use generic filler titles like "Introduction", "Initial Impressions", "Gameplay Review", "Discussion", "Wrap Up", or "Final Thoughts".
    - Match the vibe of the channel (punchy/conversational for commentary & streamers; crisp/informative for interviews, fight breakdowns, & podcasts).
 5. Auto-captions frequently mangle proper nouns (fighters, guests, streamers, games, recent events). Actively use the video title, description, and Google Search (when available) to verify and fix misspelled names.
-6. Match the language of the video/transcript.
+6. Match the language of the video/transcript, and ALWAYS use proper native UTF-8 orthography and diacritics (e.g., full Czech/Slovak háčky a čárky like á, č, ď, é, ě, í, ĺ, ľ, ň, ó, ô, ŕ, ř, š, ť, ú, ů, ý, ž — never strip accents to plain ASCII, even alongside foreign names).
 """
 
 
