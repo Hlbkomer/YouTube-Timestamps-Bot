@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:01:28.111722+00:00",
+  "generated_at": "2026-12-06T01:15:56.916696+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,9 +9,9 @@
     "mac_heartbeat_utc": "2026-12-05T22:58:54Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 95,
+      "used_credits": 96,
       "max_credits": 150,
-      "remaining_credits": 55
+      "remaining_credits": 54
     },
     "gemini_usage": {
       "tracked_videos": 68,
@@ -151,8 +151,8 @@
       "channel_name": "Lily Nova Starseed",
       "title": "Shifting Into 2027 with Reality Revolution & Heart Coherence Collaborative & Lily Nova",
       "status": "pending_transcript",
-      "retry_count": 7,
-      "updated_at": "2026-12-06T01:01:01.148940+00:00",
+      "retry_count": 8,
+      "updated_at": "2026-12-06T01:15:42.364243+00:00",
       "note": "Supadata transcript not ready for GjhPcYEV1yk (HTTP 206)"
     }
   ],
