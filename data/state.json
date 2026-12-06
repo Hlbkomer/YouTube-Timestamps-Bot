@@ -640,6 +640,19 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "2rOd8Y-fN2Y"
     },
+    "2xAyX890Thw": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-06T22:30:46.134949Z",
+      "note": "Duration 11s is below minimum 900s.",
+      "published_at": "2026-12-06T22:21:34Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Another winning event for UFC Saudi Arabia",
+      "updated_at": "2026-12-06T22:30:46.134949Z",
+      "video_id": "2xAyX890Thw"
+    },
     "33Fc_mLqY90": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
