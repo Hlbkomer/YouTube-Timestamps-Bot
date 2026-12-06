@@ -628,13 +628,13 @@
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
       "channel_name": "Lucrative James",
       "first_seen_at": "2026-12-06T01:45:38.713330Z",
-      "note": "Blocked: Supadata HTTP 400 for 3NBPsBp_2D0: {\"error\":\"invalid-request\",\"message\":\"Invalid Request\",\"details\":\"Invalid lang (language) parameter. Must be one of supported language codes.\",\"documentationUrl\":\"https://docs.supadata.ai/errors/inval",
+      "note": "No transcript appeared within 6h.",
       "published_at": "2026-12-06T01:39:03Z",
       "retry_count": 25,
       "shared_published": false,
-      "status": "pending_transcript",
+      "status": "skipped_no_transcript",
       "title": "UFC 335 Oliveira vs Lopes | Full Card Betting Breakdown",
-      "updated_at": "2026-12-06T07:45:33.226121Z",
+      "updated_at": "2026-12-06T08:00:56.502644Z",
       "video_id": "3NBPsBp_2D0"
     },
     "3TOAdE5xOig": {

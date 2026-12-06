@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:45:37.421207+00:00",
+  "generated_at": "2026-12-06T08:01:02.200958+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -48,7 +48,7 @@
     },
     "queue_counts": {
       "pending_live": 0,
-      "pending_transcript": 1,
+      "pending_transcript": 0,
       "pending_publish": 0,
       "failed": 0
     },
@@ -145,17 +145,7 @@
       "total": 3
     }
   ],
-  "queue_items": [
-    {
-      "video_id": "3NBPsBp_2D0",
-      "channel_name": "Lucrative James",
-      "title": "UFC 335 Oliveira vs Lopes | Full Card Betting Breakdown",
-      "status": "pending_transcript",
-      "retry_count": 25,
-      "updated_at": "2026-12-06T07:45:33.226121+00:00",
-      "note": "Blocked: Supadata HTTP 400 for 3NBPsBp_2D0: {\"error\":\"invalid-request\",\"message\":\"Invalid Request\",\"details\":\"Invalid lang (language) parameter. Must be one of supported language codes.\",\"documentationUrl\":\"https://docs.supadata.ai/errors/inval"
-    }
-  ],
+  "queue_items": [],
   "channels": [
     {
       "name": "PowerfulJRE",
