@@ -6333,6 +6333,19 @@
       "updated_at": "2026-12-03T13:15:37.778798Z",
       "video_id": "iCj1eOmtLfY"
     },
+    "iJ3VBQcr71g": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-06T14:30:45.233758Z",
+      "note": "Duration 36s is below minimum 900s.",
+      "published_at": "2026-12-06T14:00:24Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "MIGHTY MORPHIN’ PATTINSON RANGERS 😂😂",
+      "updated_at": "2026-12-06T14:30:45.233758Z",
+      "video_id": "iJ3VBQcr71g"
+    },
     "iKx3gAODybU": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
