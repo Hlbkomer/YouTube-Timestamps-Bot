@@ -30,7 +30,7 @@
     "2026-12-03": 19,
     "2026-12-04": 16,
     "2026-12-05": 15,
-    "2026-12-06": 3
+    "2026-12-06": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5774,6 +5774,25 @@
       "title": "Stupid question",
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "fnVd5hb14VQ"
+    },
+    "fqUX8m6BqkA": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.021494,
+      "first_seen_at": "2026-12-06T08:15:32.893026Z",
+      "input_tokens": 18518,
+      "model": "gemini-3.8-flash",
+      "note": "Published 19 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 3289,
+      "published_at": "2026-12-06T08:08:32Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2459,
+      "title": "Adesanya to ztratil, Garry dominoval, OKTAGON veteráni narazili a Money demoloval | Breakdown Reakce",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-06T08:15:32.893026Z",
+      "video_id": "fqUX8m6BqkA"
     },
     "g2lWCYl8kQU": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
