@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:46:30.232516+00:00",
+  "generated_at": "2026-12-06T16:01:50.080828+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,17 +9,17 @@
     "mac_heartbeat_utc": "2026-12-05T22:58:54Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 106,
+      "used_credits": 107,
       "max_credits": 150,
-      "remaining_credits": 44
+      "remaining_credits": 43
     },
     "gemini_usage": {
-      "tracked_videos": 113,
-      "total_input_tokens": 5033604,
-      "total_output_tokens": 397119,
-      "total_thoughts_tokens": 255640,
-      "total_cost_usd": 3.3032,
-      "today_cost_usd": 0.3453,
+      "tracked_videos": 114,
+      "total_input_tokens": 5055846,
+      "total_output_tokens": 402093,
+      "total_thoughts_tokens": 259057,
+      "total_cost_usd": 3.3317,
+      "today_cost_usd": 0.3738,
       "avg_cost_per_video": 0.0292
     },
     "vip_channels_count": 15,
@@ -27,23 +27,23 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 7,
+    "chapters_today": 8,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
-    "bot_pool_chapters_today": 0,
+    "bot_pool_chapters_today": 1,
     "max_bot_pool_chapters_per_day": 20,
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 59,
-    "total_db_only": 201,
-    "total_shared_library": 260,
+    "total_db_only": 202,
+    "total_shared_library": 261,
     "total_likes": 151,
     "total_replies": 9,
     "avg_likes_overall": 2.65,
     "provider_counts": {
       "direct": 175,
-      "supadata": 79,
+      "supadata": 80,
       "shared": 6
     },
     "queue_counts": {
@@ -141,8 +141,8 @@
     {
       "date": "2026-12-06",
       "comments": 0,
-      "db_only": 45,
-      "total": 45
+      "db_only": 46,
+      "total": 46
     }
   ],
   "queue_items": [],
@@ -473,7 +473,7 @@
       ],
       "comments_today": 0,
       "posted_count": 0,
-      "db_only_count": 1,
+      "db_only_count": 2,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 0,
@@ -571,6 +571,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "e0gg-QU7tTo",
+      "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
+      "channel_name": "Gamers Nexus",
+      "title": "The NVIDIA Trainwreck | Jensen Huang Testimony, 10-Q Delay, Contradictions, & Lies",
+      "status": "published_db_only",
+      "updated_at": "2026-12-06T16:00:56.379286+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 42,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 22242,
+      "output_tokens": 4974,
+      "estimated_cost_usd": 0.028545,
+      "note": "Published 42 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "JUELMyr-pi0",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2550,26 +2570,6 @@
       "output_tokens": 5567,
       "estimated_cost_usd": 0.059854,
       "note": "Published 52 chapters to shared library (JRE backlog batch)."
-    },
-    {
-      "video_id": "O52aLL8ycGU",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2536 - Eric Goode & Jeremy McBride",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T17:59:38.430827+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 44,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 44340,
-      "output_tokens": 3290,
-      "estimated_cost_usd": 0.045593,
-      "note": "Published 44 chapters to shared library (JRE backlog batch)."
     }
   ],
   "rejected_channel_items": [
