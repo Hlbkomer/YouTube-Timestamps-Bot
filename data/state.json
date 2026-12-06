@@ -2458,13 +2458,13 @@
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
       "channel_name": "Lily Nova Starseed",
       "first_seen_at": "2026-12-05T23:45:36.362535Z",
-      "note": "Video is currently 'live'; will re-check later.",
+      "note": "Blocked: Supadata HTTP 400 for GjhPcYEV1yk: {\"error\":\"invalid-request\",\"message\":\"Invalid Request\",\"details\":\"This live stream has just ended and YouTube is still processing the recording. Transcripts are available once processing finishes.\",\"d",
       "published_at": "2026-12-05T22:58:46Z",
-      "retry_count": 3,
+      "retry_count": 4,
       "shared_published": false,
-      "status": "pending_live",
+      "status": "pending_transcript",
       "title": "Shifting Into 2027 with Reality Revolution & Heart Coherence Collaborative & Lily Nova",
-      "updated_at": "2026-12-06T00:15:34.768412Z",
+      "updated_at": "2026-12-06T00:30:51.360817Z",
       "video_id": "GjhPcYEV1yk"
     },
     "Gpk6uyJ7BrA": {
@@ -2712,6 +2712,19 @@
       "title": "IF GTA WAS IN INDIA 😭😭😭",
       "updated_at": "2026-12-03T14:15:38.482930Z",
       "video_id": "JGZgaVsB1iM"
+    },
+    "JZh9oW2G-eQ": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "first_seen_at": "2026-12-06T00:30:51.360817Z",
+      "note": "Duration 120s is below minimum 900s.",
+      "published_at": "2026-12-06T00:16:19Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Women Calling Men Losers For Playing GTA 6 ‼️🙃",
+      "updated_at": "2026-12-06T00:30:51.360817Z",
+      "video_id": "JZh9oW2G-eQ"
     },
     "Jfv7t9SRcsY": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
