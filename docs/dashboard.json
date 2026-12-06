@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:00:58.697681+00:00",
+  "generated_at": "2026-12-06T13:15:54.386610+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,25 +9,25 @@
     "mac_heartbeat_utc": "2026-12-05T22:58:54Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 102,
+      "used_credits": 103,
       "max_credits": 150,
-      "remaining_credits": 48
+      "remaining_credits": 47
     },
     "gemini_usage": {
-      "tracked_videos": 72,
-      "total_input_tokens": 3342777,
-      "total_output_tokens": 287160,
-      "total_thoughts_tokens": 183126,
-      "total_cost_usd": 3.0491,
-      "today_cost_usd": 0.0912,
-      "avg_cost_per_video": 0.0423
+      "tracked_videos": 73,
+      "total_input_tokens": 3348206,
+      "total_output_tokens": 288498,
+      "total_thoughts_tokens": 184010,
+      "total_cost_usd": 3.0581,
+      "today_cost_usd": 0.1003,
+      "avg_cost_per_video": 0.0419
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 4,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 4,
+    "chapters_today": 5,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 59,
-    "total_db_only": 160,
-    "total_shared_library": 219,
+    "total_db_only": 161,
+    "total_shared_library": 220,
     "total_likes": 149,
     "total_replies": 8,
     "avg_likes_overall": 2.92,
     "provider_counts": {
       "direct": 137,
-      "supadata": 76,
+      "supadata": 77,
       "shared": 6
     },
     "queue_counts": {
@@ -141,8 +141,8 @@
     {
       "date": "2026-12-06",
       "comments": 0,
-      "db_only": 4,
-      "total": 4
+      "db_only": 5,
+      "total": 5
     }
   ],
   "queue_items": [],
@@ -207,7 +207,7 @@
       ],
       "comments_today": 0,
       "posted_count": 11,
-      "db_only_count": 10,
+      "db_only_count": 11,
       "total_likes": 81,
       "avg_likes": 9.0,
       "checked_comments": 9,
@@ -571,6 +571,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "obGlo0zM36Y",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "He’s not laughing anymore..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-06T13:15:34.228194+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 12,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 5429,
+      "output_tokens": 1338,
+      "estimated_cost_usd": 0.009089,
+      "note": "Published 12 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "fqUX8m6BqkA",
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
@@ -2550,26 +2570,6 @@
       "output_tokens": null,
       "estimated_cost_usd": null,
       "note": "Published 81 chapters to shared library (JRE backlog batch)."
-    },
-    {
-      "video_id": "WdWVlQgkVe4",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2571 - Jimmy Carr",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T15:49:43.827038+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 46,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": null,
-      "output_tokens": null,
-      "estimated_cost_usd": null,
-      "note": "Published 46 chapters to shared library (JRE backlog batch)."
     }
   ],
   "rejected_channel_items": [

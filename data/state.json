@@ -30,7 +30,7 @@
     "2026-12-03": 19,
     "2026-12-04": 16,
     "2026-12-05": 15,
-    "2026-12-06": 4
+    "2026-12-06": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6817,6 +6817,25 @@
       "title": "ZÁPAD POTICHU KAPITULUJE. Rusko se vrací do světového sportu a svět dělá, že se nic nestalo",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "ob5rMm-JLMc"
+    },
+    "obGlo0zM36Y": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.009089,
+      "first_seen_at": "2026-12-06T13:15:34.228194Z",
+      "input_tokens": 5429,
+      "model": "gemini-3.8-flash",
+      "note": "Published 12 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1338,
+      "published_at": "2026-12-06T13:00:20Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 884,
+      "title": "He’s not laughing anymore..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-06T13:15:34.228194Z",
+      "video_id": "obGlo0zM36Y"
     },
     "ou2hxM9-zIE": {
       "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
