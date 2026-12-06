@@ -8242,6 +8242,19 @@
       "updated_at": "2026-12-05T18:18:32.672121Z",
       "video_id": "oD13_3D8QY0"
     },
+    "oGzMA9J2Qr0": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-06T20:00:56.166850Z",
+      "note": "Duration 690s is below minimum 900s.",
+      "published_at": "2026-12-06T19:43:19Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Bitcoin: The Bottoming Process",
+      "updated_at": "2026-12-06T20:00:56.166850Z",
+      "video_id": "oGzMA9J2Qr0"
+    },
     "oLjUdRJ3LJo": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
       "channel_name": "Nuxanor",
