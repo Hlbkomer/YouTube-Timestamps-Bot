@@ -4238,6 +4238,19 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "RxhG9QCs7bI"
     },
+    "Ry82jzBhh2E": {
+      "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
+      "channel_name": "STANDASHOW",
+      "first_seen_at": "2026-12-06T18:01:03.935819Z",
+      "note": "Duration 322s is below minimum 900s.",
+      "published_at": "2026-12-06T17:51:15Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Toto je STANDASHOW. A co bude dál...?",
+      "updated_at": "2026-12-06T18:01:03.935819Z",
+      "video_id": "Ry82jzBhh2E"
+    },
     "S0DjaBur_C8": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
       "channel_name": "Nuxanor",
@@ -6078,6 +6091,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-01T00:00:58.178063Z",
       "video_id": "e9UzRDyERh0"
+    },
+    "eH8Q0R7b7q0": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-06T18:01:03.935819Z",
+      "note": "Duration 37s is below minimum 900s.",
+      "published_at": "2026-12-06T17:40:28Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Israel Adesanya Suffered INJURY During Fight vs Kopylov 🤕",
+      "updated_at": "2026-12-06T18:01:03.935819Z",
+      "video_id": "eH8Q0R7b7q0"
     },
     "ePByFbSGPIc": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
