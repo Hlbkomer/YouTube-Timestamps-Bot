@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T15:30:50.333010+00:00",
+  "generated_at": "2026-12-06T15:35:12.430546+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "cloud-failover",
+    "runner_label": "cloud-maintenance",
     "mac_heartbeat_utc": "2026-12-05T22:58:54Z",
     "supadata": {
       "plan": "Free (100/mo)",
@@ -38,9 +38,9 @@
     "total_posted": 59,
     "total_db_only": 199,
     "total_shared_library": 258,
-    "total_likes": 149,
-    "total_replies": 8,
-    "avg_likes_overall": 2.92,
+    "total_likes": 151,
+    "total_replies": 9,
+    "avg_likes_overall": 2.65,
     "provider_counts": {
       "direct": 175,
       "supadata": 77,
@@ -53,8 +53,8 @@
       "failed": 0
     },
     "shadowban_detected": false,
-    "shadowban_note": "Healthy (anonymous-api-key): 1/1 recent comments visible.",
-    "shadowban_checked_at": "2026-12-05T15:31:32.078850+00:00",
+    "shadowban_note": "Healthy (anonymous-api-key): 2/3 recent comments visible.",
+    "shadowban_checked_at": "2026-12-06T15:35:11.508168+00:00",
     "mac_runner_paused": true,
     "bot_paused": false,
     "last_discovery_at": "2026-12-02T11:47:27.808078+00:00"
@@ -187,8 +187,8 @@
       "posted_count": 10,
       "db_only_count": 7,
       "total_likes": 24,
-      "avg_likes": 2.67,
-      "checked_comments": 9,
+      "avg_likes": 2.4,
+      "checked_comments": 10,
       "last_posted_at": "2026-12-05T22:58:27.640894+00:00"
     },
     {
@@ -209,8 +209,8 @@
       "posted_count": 11,
       "db_only_count": 11,
       "total_likes": 81,
-      "avg_likes": 9.0,
-      "checked_comments": 9,
+      "avg_likes": 8.1,
+      "checked_comments": 10,
       "last_posted_at": "2026-12-05T17:53:44.091327+00:00"
     },
     {
@@ -231,8 +231,8 @@
       "posted_count": 6,
       "db_only_count": 6,
       "total_likes": 7,
-      "avg_likes": 1.4,
-      "checked_comments": 5,
+      "avg_likes": 1.17,
+      "checked_comments": 6,
       "last_posted_at": "2026-12-05T21:12:04.592981+00:00"
     },
     {
@@ -297,8 +297,8 @@
       "posted_count": 4,
       "db_only_count": 3,
       "total_likes": 1,
-      "avg_likes": 0.33,
-      "checked_comments": 3,
+      "avg_likes": 0.25,
+      "checked_comments": 4,
       "last_posted_at": "2026-12-05T16:07:00.794965+00:00"
     },
     {
@@ -362,9 +362,9 @@
       "comments_today": 0,
       "posted_count": 4,
       "db_only_count": 2,
-      "total_likes": 9,
-      "avg_likes": 3.0,
-      "checked_comments": 3,
+      "total_likes": 11,
+      "avg_likes": 2.75,
+      "checked_comments": 4,
       "last_posted_at": "2026-12-05T20:56:32.622089+00:00"
     },
     {
@@ -407,8 +407,8 @@
       "posted_count": 7,
       "db_only_count": 7,
       "total_likes": 3,
-      "avg_likes": 0.5,
-      "checked_comments": 6,
+      "avg_likes": 0.43,
+      "checked_comments": 7,
       "last_posted_at": "2026-12-05T19:25:14.660550+00:00"
     },
     {
@@ -1459,9 +1459,9 @@
       "status": "posted",
       "updated_at": "2026-12-05T22:58:27.640894+00:00",
       "comment_id": "UgysDs7FX1wmsAB66Y14AaABAg",
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
+      "like_count": 0,
+      "reply_count": 0,
+      "publicly_visible": false,
       "transcript_provider": "supadata",
       "chapters_count": 14,
       "shared_published": true,
@@ -1479,9 +1479,9 @@
       "status": "posted",
       "updated_at": "2026-12-05T21:12:04.592981+00:00",
       "comment_id": "Ugzr5scEuexpQYwpKcN4AaABAg",
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
+      "like_count": 0,
+      "reply_count": 0,
+      "publicly_visible": true,
       "transcript_provider": "supadata",
       "chapters_count": 14,
       "shared_published": true,
@@ -1499,9 +1499,9 @@
       "status": "posted",
       "updated_at": "2026-12-05T20:56:32.622089+00:00",
       "comment_id": "UgzwYh90Olh6COA1ZGR4AaABAg",
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
+      "like_count": 2,
+      "reply_count": 1,
+      "publicly_visible": true,
       "transcript_provider": "supadata",
       "chapters_count": 12,
       "shared_published": true,
@@ -1759,8 +1759,8 @@
       "status": "posted",
       "updated_at": "2026-12-05T19:25:14.660550+00:00",
       "comment_id": "UgzSmJHp6pMfMgpmivR4AaABAg",
-      "like_count": null,
-      "reply_count": null,
+      "like_count": 0,
+      "reply_count": 0,
       "publicly_visible": null,
       "transcript_provider": "youtube-transcript-api-direct",
       "chapters_count": 26,
