@@ -3,7 +3,7 @@
   "daily_bot_pool_chapter_counts": {
     "2026-12-03": 3,
     "2026-12-04": 4,
-    "2026-12-06": 1
+    "2026-12-06": 2
   },
   "daily_bot_pool_counts": {},
   "daily_channel_comment_counts": {
@@ -31,7 +31,7 @@
     "2026-12-03": 19,
     "2026-12-04": 16,
     "2026-12-05": 15,
-    "2026-12-06": 9
+    "2026-12-06": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8831,6 +8831,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T18:07:10.271161Z",
       "video_id": "vtxyvD58eDg"
+    },
+    "w-qJVSKI0zk": {
+      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "channel_name": "Latent Space",
+      "estimated_cost_usd": 0.0307,
+      "first_seen_at": "2026-12-06T17:45:34.606920Z",
+      "input_tokens": 25558,
+      "model": "gemini-3.8-flash",
+      "note": "Published 23 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 3075,
+      "published_at": "2026-12-06T17:19:47Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2182,
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-06T17:45:34.606920Z",
+      "video_id": "w-qJVSKI0zk"
     },
     "w6efA6diTYc": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
