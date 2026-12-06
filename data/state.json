@@ -30,7 +30,7 @@
     "2026-12-03": 19,
     "2026-12-04": 16,
     "2026-12-05": 15,
-    "2026-12-06": 2
+    "2026-12-06": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -630,11 +630,11 @@
       "first_seen_at": "2026-12-06T01:45:38.713330Z",
       "note": "Blocked: Supadata HTTP 400 for 3NBPsBp_2D0: {\"error\":\"invalid-request\",\"message\":\"Invalid Request\",\"details\":\"Invalid lang (language) parameter. Must be one of supported language codes.\",\"documentationUrl\":\"https://docs.supadata.ai/errors/inval",
       "published_at": "2026-12-06T01:39:03Z",
-      "retry_count": 15,
+      "retry_count": 16,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "UFC 335 Oliveira vs Lopes | Full Card Betting Breakdown",
-      "updated_at": "2026-12-06T05:15:36.745066Z",
+      "updated_at": "2026-12-06T05:30:48.078350Z",
       "video_id": "3NBPsBp_2D0"
     },
     "3TOAdE5xOig": {
@@ -4683,6 +4683,25 @@
       "title": "THEY KEEP LYING ABOUT CHARLIE KIRK",
       "updated_at": "2026-12-05T14:20:31.685425Z",
       "video_id": "YdzaDnUJvQE"
+    },
+    "Ylu0o0_Nwcc": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "estimated_cost_usd": 0.014234,
+      "first_seen_at": "2026-12-06T05:30:48.078350Z",
+      "input_tokens": 7929,
+      "model": "gemini-3.8-flash",
+      "note": "Published 10 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 2210,
+      "published_at": "2026-12-06T05:06:37Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1839,
+      "title": "Nobody Would Believe if it Wasn't Recorded‼️😨 - Skinwalker, Trail Cam, UFO, Ghosts, Nukes Top 5",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-06T05:30:48.078350Z",
+      "video_id": "Ylu0o0_Nwcc"
     },
     "Z6nonhvicNE": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:15:41.744378+00:00",
+  "generated_at": "2026-12-06T05:31:24.590137+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,25 +9,25 @@
     "mac_heartbeat_utc": "2026-12-05T22:58:54Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 100,
+      "used_credits": 101,
       "max_credits": 150,
-      "remaining_credits": 50
+      "remaining_credits": 49
     },
     "gemini_usage": {
-      "tracked_videos": 70,
-      "total_input_tokens": 3316330,
-      "total_output_tokens": 281661,
-      "total_thoughts_tokens": 178828,
-      "total_cost_usd": 3.0133,
-      "today_cost_usd": 0.0554,
-      "avg_cost_per_video": 0.043
+      "tracked_videos": 71,
+      "total_input_tokens": 3324259,
+      "total_output_tokens": 283871,
+      "total_thoughts_tokens": 180667,
+      "total_cost_usd": 3.0276,
+      "today_cost_usd": 0.0697,
+      "avg_cost_per_video": 0.0426
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 4,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 2,
+    "chapters_today": 3,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 59,
-    "total_db_only": 158,
-    "total_shared_library": 217,
+    "total_db_only": 159,
+    "total_shared_library": 218,
     "total_likes": 149,
     "total_replies": 8,
     "avg_likes_overall": 2.92,
     "provider_counts": {
       "direct": 137,
-      "supadata": 74,
+      "supadata": 75,
       "shared": 6
     },
     "queue_counts": {
@@ -141,8 +141,8 @@
     {
       "date": "2026-12-06",
       "comments": 0,
-      "db_only": 2,
-      "total": 2
+      "db_only": 3,
+      "total": 3
     }
   ],
   "queue_items": [
@@ -151,8 +151,8 @@
       "channel_name": "Lucrative James",
       "title": "UFC 335 Oliveira vs Lopes | Full Card Betting Breakdown",
       "status": "pending_transcript",
-      "retry_count": 15,
-      "updated_at": "2026-12-06T05:15:36.745066+00:00",
+      "retry_count": 16,
+      "updated_at": "2026-12-06T05:30:48.078350+00:00",
       "note": "Blocked: Supadata HTTP 400 for 3NBPsBp_2D0: {\"error\":\"invalid-request\",\"message\":\"Invalid Request\",\"details\":\"Invalid lang (language) parameter. Must be one of supported language codes.\",\"documentationUrl\":\"https://docs.supadata.ai/errors/inval"
     }
   ],
@@ -415,7 +415,7 @@
       ],
       "comments_today": 0,
       "posted_count": 7,
-      "db_only_count": 6,
+      "db_only_count": 7,
       "total_likes": 3,
       "avg_likes": 0.5,
       "checked_comments": 6,
@@ -581,6 +581,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "Ylu0o0_Nwcc",
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "title": "Nobody Would Believe if it Wasn't Recorded‼️😨 - Skinwalker, Trail Cam, UFO, Ghosts, Nukes Top 5",
+      "status": "published_db_only",
+      "updated_at": "2026-12-06T05:30:48.078350+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 10,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 7929,
+      "output_tokens": 2210,
+      "estimated_cost_usd": 0.014234,
+      "note": "Published 10 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "IeCEMjHmd4Q",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2560,26 +2580,6 @@
       "output_tokens": null,
       "estimated_cost_usd": null,
       "note": "Published 55 chapters to shared library (JRE backlog batch)."
-    },
-    {
-      "video_id": "JgRhP4b20aY",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2573 - Legion of Skanks",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T15:48:33.688520+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 54,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": null,
-      "output_tokens": null,
-      "estimated_cost_usd": null,
-      "note": "Published 54 chapters to shared library (JRE backlog batch)."
     }
   ],
   "rejected_channel_items": [
