@@ -623,6 +623,19 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "3Mb2hGM7WFk"
     },
+    "3NBPsBp_2D0": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-06T01:45:38.713330Z",
+      "note": "Blocked: Supadata HTTP 400 for 3NBPsBp_2D0: {\"error\":\"invalid-request\",\"message\":\"Invalid Request\",\"details\":\"Invalid lang (language) parameter. Must be one of supported language codes.\",\"documentationUrl\":\"https://docs.supadata.ai/errors/inval",
+      "published_at": "2026-12-06T01:39:03Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_transcript",
+      "title": "UFC 335 Oliveira vs Lopes | Full Card Betting Breakdown",
+      "updated_at": "2026-12-06T01:45:38.713330Z",
+      "video_id": "3NBPsBp_2D0"
+    },
     "3TOAdE5xOig": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -2460,11 +2473,11 @@
       "first_seen_at": "2026-12-05T23:45:36.362535Z",
       "note": "Supadata transcript not ready for GjhPcYEV1yk (HTTP 206)",
       "published_at": "2026-12-06T00:31:37Z",
-      "retry_count": 9,
+      "retry_count": 10,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "Shifting Into 2027 with Reality Revolution & Heart Coherence Collaborative & Lily Nova",
-      "updated_at": "2026-12-06T01:30:45.486460Z",
+      "updated_at": "2026-12-06T01:45:38.713330Z",
       "video_id": "GjhPcYEV1yk"
     },
     "Gpk6uyJ7BrA": {
