@@ -630,11 +630,11 @@
       "first_seen_at": "2026-12-06T01:45:38.713330Z",
       "note": "Blocked: Supadata HTTP 400 for 3NBPsBp_2D0: {\"error\":\"invalid-request\",\"message\":\"Invalid Request\",\"details\":\"Invalid lang (language) parameter. Must be one of supported language codes.\",\"documentationUrl\":\"https://docs.supadata.ai/errors/inval",
       "published_at": "2026-12-06T01:39:03Z",
-      "retry_count": 7,
+      "retry_count": 8,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "UFC 335 Oliveira vs Lopes | Full Card Betting Breakdown",
-      "updated_at": "2026-12-06T03:15:36.054175Z",
+      "updated_at": "2026-12-06T03:30:46.417735Z",
       "video_id": "3NBPsBp_2D0"
     },
     "3TOAdE5xOig": {
@@ -1021,6 +1021,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-04T00:15:37.468023Z",
       "video_id": "5mqE7UOgofo"
+    },
+    "5q_YyGSPpf8": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-06T03:30:46.417735Z",
+      "note": "Duration 436s is below minimum 900s.",
+      "published_at": "2026-12-06T03:16:26Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Bitcoin On-Chain Indicators are Resetting",
+      "updated_at": "2026-12-06T03:30:46.417735Z",
+      "video_id": "5q_YyGSPpf8"
     },
     "5qmW4uBoOvw": {
       "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
