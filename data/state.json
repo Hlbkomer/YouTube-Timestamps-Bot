@@ -34,7 +34,7 @@
     "2026-12-03": 19,
     "2026-12-04": 16,
     "2026-12-05": 15,
-    "2026-12-06": 17
+    "2026-12-06": 18
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -7829,6 +7829,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-11-29T18:43:49.183968Z",
       "video_id": "kppOakwIWNg"
+    },
+    "kxMGp3bEVpw": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.013337,
+      "first_seen_at": "2026-12-06T23:30:51.965463Z",
+      "input_tokens": 7650,
+      "model": "gemini-3.8-flash",
+      "note": "Published 21 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 2734,
+      "published_at": "2026-12-06T23:15:01Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2031,
+      "title": "I don’t know what to say..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-06T23:30:51.965463Z",
+      "video_id": "kxMGp3bEVpw"
     },
     "l-ysxkzIjSs": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",

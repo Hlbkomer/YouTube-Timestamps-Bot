@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-06T22:33:27.347527+00:00",
+  "generated_at": "2026-12-06T23:31:37.276553+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "mac-local",
-    "mac_heartbeat_utc": null,
+    "runner_label": "cloud-failover",
+    "mac_heartbeat_utc": "2026-12-05T22:58:54Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 112,
+      "used_credits": 113,
       "max_credits": 200,
-      "remaining_credits": 88
+      "remaining_credits": 87
     },
     "gemini_usage": {
-      "tracked_videos": 123,
-      "total_input_tokens": 5164309,
-      "total_output_tokens": 422750,
-      "total_thoughts_tokens": 273180,
-      "total_cost_usd": 3.4905,
-      "today_cost_usd": 0.5326,
-      "avg_cost_per_video": 0.0284
+      "tracked_videos": 124,
+      "total_input_tokens": 5171959,
+      "total_output_tokens": 425484,
+      "total_thoughts_tokens": 275211,
+      "total_cost_usd": 3.5039,
+      "today_cost_usd": 0.546,
+      "avg_cost_per_video": 0.0283
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 8,
     "max_bot_pool_channels": 30,
     "comments_today": 1,
     "max_comments_per_day": 8,
-    "chapters_today": 17,
+    "chapters_today": 18,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 60,
-    "total_db_only": 210,
-    "total_shared_library": 270,
+    "total_db_only": 211,
+    "total_shared_library": 271,
     "total_likes": 151,
     "total_replies": 9,
     "avg_likes_overall": 2.65,
     "provider_counts": {
       "direct": 178,
-      "supadata": 85,
+      "supadata": 86,
       "shared": 7,
       "cached": 0
     },
@@ -142,8 +142,8 @@
     {
       "date": "2026-12-06",
       "comments": 1,
-      "db_only": 54,
-      "total": 55
+      "db_only": 55,
+      "total": 56
     }
   ],
   "queue_items": [],
@@ -208,7 +208,7 @@
       ],
       "comments_today": 0,
       "posted_count": 11,
-      "db_only_count": 14,
+      "db_only_count": 15,
       "total_likes": 81,
       "avg_likes": 8.1,
       "checked_comments": 10,
@@ -664,6 +664,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "kxMGp3bEVpw",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "I don’t know what to say..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-06T23:30:51.965463+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 21,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 7650,
+      "output_tokens": 2734,
+      "estimated_cost_usd": 0.013337,
+      "note": "Published 21 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "2AgUU7ADswE",
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -2643,26 +2663,6 @@
       "output_tokens": 4645,
       "estimated_cost_usd": 0.056382,
       "note": "Published 45 chapters to shared library (JRE backlog batch)."
-    },
-    {
-      "video_id": "rTKu9wxEFFo",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2527 - MrBeast",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T18:06:25.931403+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 32,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 61693,
-      "output_tokens": 4055,
-      "estimated_cost_usd": 0.061476,
-      "note": "Published 32 chapters to shared library (JRE backlog batch)."
     }
   ],
   "rejected_channel_items": [
