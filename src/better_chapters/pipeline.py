@@ -107,8 +107,8 @@ class ChapterPipeline:
             self.shared_chapters: SharedChaptersClient | None = shared_chapters_client
         elif settings.has_shared_chapters:
             self.shared_chapters = SharedChaptersClient(
-                token=settings.shared_chapters_token,
-                repo=settings.shared_chapters_repo,
+                token=settings.shared_chapters_token.strip(),
+                repo=settings.shared_chapters_repo.strip(),
                 branch=settings.shared_chapters_branch,
                 http_client=http_client,
             )

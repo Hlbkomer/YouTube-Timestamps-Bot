@@ -27,7 +27,7 @@ Watches selected YouTube channels (long-form podcasts, interviews, tech, gaming,
    - Automatically falls back to a configured proxy (`TRANSCRIPT_PROXY_URL` / Webshare) or **[Supadata](https://supadata.ai/r/G6YGRPZ2)** (via the official `supadata` Python SDK and `SUPADATA_API_KEY`) only when the direct IP is blocked or rate-limited (e.g. cloud/GitHub Actions IPs).
    - Optional **private LZMA transcript cache** (`TRANSCRIPT_CACHE_TOKEN` + `TRANSCRIPT_CACHE_REPO`): checks a private GitHub repository (`transcripts/<bucket>/<videoId>.json.xz`) before hitting YouTube or Supadata, and automatically saves newly fetched transcripts (~7–28 KB compressed, preserving language metadata and 0.1s segment timing for future summaries or chapter regeneration).
    - Retries brand-new uploads as `pending_transcript` until captions appear (up to `MAX_TRANSCRIPT_WAIT_HOURS`), and caps hard `failed` retries at 3 attempts.
-6. **Gemini 3.8 Flash + Google Search grounding**: Groups transcripts into 10-second timestamp blocks, passes title & description context, and calls `gemini-3.8-flash` (`google-genai`) with structured JSON outputs and Google Search grounding enabled (fixing mangled auto-caption spellings of proper nouns, fighters, games, and recent events). Deterministically enforces YouTube's technical chapter requirements (`00:00` start, strictly ascending timestamps ≥ 10s apart, within video duration) with no artificial chapter count cap.
+6. **Gemini 3.8 Flash + Google Search grounding**: Groups transcripts into 10-second timestamp blocks, passes title & description context, and calls `gemini-3.8-flash` (`google-genai`) with structured JSON outputs and Google Search grounding enabled (fixing mangled auto-caption spellings of proper nouns, fighters, games, and recent events, while preserving full native UTF-8 orthography/diacritics for Czech, Slovak, German, and other non-English channels). Deterministically enforces YouTube's technical chapter requirements (`00:00` start, strictly ascending timestamps ≥ 10s apart, within video duration) with no artificial chapter count cap.
 7. **Dual publishing, analytics & anti-ban safeguards**:
    - Posts clean chapter-only comments via YouTube Data API v3 (`commentThreads.insert`) with configurable hourly caps (`MAX_COMMENTS_PER_HOUR`) and randomized jitter (`COMMENT_JITTER_SECONDS`).
    - Publishes validated `schemaVersion: 1` JSON to `Hlbkomer/YouTube-Shared-Chapters` (even if YouTube comments are disabled on a video), retrying temporary GitHub failures as `pending_publish` without re-calling Gemini.
@@ -166,6 +166,7 @@ Configure under **Settings -> Secrets and variables -> Actions -> Variables**:
 - `GEMINI_MODEL` (default `gemini-3.8-flash`)
 - `GEMINI_ENABLE_SEARCH` (default `true`)
 - `SHARED_CHAPTERS_REPO` (default `Hlbkomer/YouTube-Shared-Chapters`)
+- `TRANSCRIPT_CACHE_REPO` *(optional — `owner/private-repo` for private LZMA `.json.xz` transcript caching alongside `TRANSCRIPT_CACHE_TOKEN`)*
 
 ## Running Tests & Linting
 

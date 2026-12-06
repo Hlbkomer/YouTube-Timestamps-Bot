@@ -194,7 +194,7 @@
     <div class="card">
       <div class="panel-title">
         <span>Process Any Video Now (No Comment + Shared DB)</span>
-        <span style="font-size:11px;color:var(--muted);font-weight:400;">uses 1 Supadata credit</span>
+        <span style="font-size:11px;color:var(--muted);font-weight:400;">reuses Shared DB · else 1 Supadata credit</span>
       </div>
       <form class="form-row" onsubmit="handleProcessVideo(event)">
         <input class="grow" name="video_url" placeholder="Paste YouTube video URL or 11-char ID" required />
@@ -513,7 +513,7 @@ function render() {
   const allCtrl = ctrlWrap(
     s.bot_paused
       ? `<span class="badge b-red">All Paused</span><button class="sm primary" onclick="dispatchDashboardAction({action:'resume_all'})" title="Resume Mac runner and Cloud Failover">Resume All</button>`
-      : `<span class="badge b-green">Bot Active</span><button class="sm danger" onclick="dispatchDashboardAction({action:'pause_all'})" title="Pause both Mac and Cloud Failover (0 pings, 0 Supadata, 0 Gemini)">Pause All</button>`
+      : `<span class="badge b-green">Bot Active</span><button class="sm danger" onclick="dispatchDashboardAction({action:'pause_all'})" title="Pause Mac, Cloud Failover, and scheduled maintenance/discovery (0 pings, 0 Supadata, 0 Gemini)">Pause All</button>`
   );
 
   const poolCount = s.bot_pool_channels_count ?? 0;
@@ -524,17 +524,18 @@ function render() {
     : `${poolMax - poolCount} slots left · ${s.vip_channels_count ?? 0} VIP always on`;
 
   const supa = s.supadata;
-  const pc = s.provider_counts || { direct: 0, supadata: 0, shared: 0 };
+  const pc = s.provider_counts || { direct: 0, supadata: 0, shared: 0, cached: 0 };
   let supaCard = "";
   if (supa && supa.max_credits > 0) {
     const pct = Math.min(100, Math.round((supa.used_credits / supa.max_credits) * 100));
     const color = pct >= 85 ? "var(--red)" : pct >= 60 ? "var(--amber)" : "var(--green)";
+    const cachedTag = pc.cached ? ` · ${pc.cached} cached` : "";
     supaCard = `
       <div class="card">
         <div class="label"><span>Supadata Credits</span><span>${pct}%</span></div>
         <div class="val">${supa.used_credits} / ${supa.max_credits}</div>
         <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${color}"></div></div>
-        <div class="sub">${supa.remaining_credits} left · ${pc.direct} free Mac fetches</div>
+        <div class="sub">${supa.remaining_credits} left · ${pc.direct} Mac${cachedTag} free</div>
       </div>`;
   }
 
@@ -609,9 +610,10 @@ function render() {
   }).join("");
 
   // Top Channels Leaderboard + Queue Strip
-  const totalFetches = (pc.direct || 0) + (pc.supadata || 0);
-  const freePct = totalFetches ? Math.round(((pc.direct || 0) / totalFetches) * 100) : 0;
-  document.getElementById("savingsSummary").textContent = `${freePct}% free residential transcripts`;
+  const freeFetches = (pc.direct || 0) + (pc.cached || 0);
+  const totalFetches = freeFetches + (pc.supadata || 0);
+  const freePct = totalFetches ? Math.round((freeFetches / totalFetches) * 100) : 0;
+  document.getElementById("savingsSummary").textContent = `${freePct}% free transcripts`;
 
   const topCh = [...DATA.channels]
     .filter(c => c.total_likes > 0)
