@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:01:09.339538+00:00",
+  "generated_at": "2026-12-06T04:16:13.687923+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,25 +9,25 @@
     "mac_heartbeat_utc": "2026-12-05T22:58:54Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 99,
+      "used_credits": 100,
       "max_credits": 150,
-      "remaining_credits": 51
+      "remaining_credits": 50
     },
     "gemini_usage": {
-      "tracked_videos": 69,
-      "total_input_tokens": 3303546,
-      "total_output_tokens": 278446,
-      "total_thoughts_tokens": 176479,
-      "total_cost_usd": 2.9948,
-      "today_cost_usd": 0.0369,
-      "avg_cost_per_video": 0.0434
+      "tracked_videos": 70,
+      "total_input_tokens": 3316330,
+      "total_output_tokens": 281661,
+      "total_thoughts_tokens": 178828,
+      "total_cost_usd": 3.0133,
+      "today_cost_usd": 0.0554,
+      "avg_cost_per_video": 0.043
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 4,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 1,
+    "chapters_today": 2,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 59,
-    "total_db_only": 157,
-    "total_shared_library": 216,
+    "total_db_only": 158,
+    "total_shared_library": 217,
     "total_likes": 149,
     "total_replies": 8,
     "avg_likes_overall": 2.92,
     "provider_counts": {
       "direct": 137,
-      "supadata": 73,
+      "supadata": 74,
       "shared": 6
     },
     "queue_counts": {
@@ -141,8 +141,8 @@
     {
       "date": "2026-12-06",
       "comments": 0,
-      "db_only": 1,
-      "total": 1
+      "db_only": 2,
+      "total": 2
     }
   ],
   "queue_items": [
@@ -151,8 +151,8 @@
       "channel_name": "Lucrative James",
       "title": "UFC 335 Oliveira vs Lopes | Full Card Betting Breakdown",
       "status": "pending_transcript",
-      "retry_count": 10,
-      "updated_at": "2026-12-06T04:01:03.302397+00:00",
+      "retry_count": 11,
+      "updated_at": "2026-12-06T04:15:34.693978+00:00",
       "note": "Blocked: Supadata HTTP 400 for 3NBPsBp_2D0: {\"error\":\"invalid-request\",\"message\":\"Invalid Request\",\"details\":\"Invalid lang (language) parameter. Must be one of supported language codes.\",\"documentationUrl\":\"https://docs.supadata.ai/errors/inval"
     }
   ],
@@ -217,7 +217,7 @@
       ],
       "comments_today": 0,
       "posted_count": 11,
-      "db_only_count": 9,
+      "db_only_count": 10,
       "total_likes": 81,
       "avg_likes": 9.0,
       "checked_comments": 9,
@@ -581,6 +581,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "IeCEMjHmd4Q",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "What the f*ck just happened in New York..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-06T04:15:34.693978+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 23,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 12784,
+      "output_tokens": 3215,
+      "estimated_cost_usd": 0.018556,
+      "note": "Published 23 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "GjhPcYEV1yk",
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
@@ -2560,26 +2580,6 @@
       "output_tokens": null,
       "estimated_cost_usd": null,
       "note": "Published 54 chapters to shared library (JRE backlog batch)."
-    },
-    {
-      "video_id": "a2K-AHeZ3o0",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2574 - Francis Foster & Konstantin Kisin",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T15:47:58.530591+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 52,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": null,
-      "output_tokens": null,
-      "estimated_cost_usd": null,
-      "note": "Published 52 chapters to shared library (JRE backlog batch)."
     }
   ],
   "rejected_channel_items": [

@@ -30,7 +30,7 @@
     "2026-12-03": 19,
     "2026-12-04": 16,
     "2026-12-05": 15,
-    "2026-12-06": 1
+    "2026-12-06": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -630,11 +630,11 @@
       "first_seen_at": "2026-12-06T01:45:38.713330Z",
       "note": "Blocked: Supadata HTTP 400 for 3NBPsBp_2D0: {\"error\":\"invalid-request\",\"message\":\"Invalid Request\",\"details\":\"Invalid lang (language) parameter. Must be one of supported language codes.\",\"documentationUrl\":\"https://docs.supadata.ai/errors/inval",
       "published_at": "2026-12-06T01:39:03Z",
-      "retry_count": 10,
+      "retry_count": 11,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "UFC 335 Oliveira vs Lopes | Full Card Betting Breakdown",
-      "updated_at": "2026-12-06T04:01:03.302397Z",
+      "updated_at": "2026-12-06T04:15:34.693978Z",
       "video_id": "3NBPsBp_2D0"
     },
     "3TOAdE5xOig": {
@@ -2618,6 +2618,25 @@
       "title": "LÉKY DO ALZABOXU? Proč lékárny zuří a ministerstvo hrozí zákazem...",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "I6qUyVT6E0k"
+    },
+    "IeCEMjHmd4Q": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.018556,
+      "first_seen_at": "2026-12-06T04:15:34.693978Z",
+      "input_tokens": 12784,
+      "model": "gemini-3.8-flash",
+      "note": "Published 23 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 3215,
+      "published_at": "2026-12-06T04:00:32Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2349,
+      "title": "What the f*ck just happened in New York..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-06T04:15:34.693978Z",
+      "video_id": "IeCEMjHmd4Q"
     },
     "IsCQwOXi6XI": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
