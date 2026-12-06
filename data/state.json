@@ -630,11 +630,11 @@
       "first_seen_at": "2026-12-06T01:45:38.713330Z",
       "note": "Blocked: Supadata HTTP 400 for 3NBPsBp_2D0: {\"error\":\"invalid-request\",\"message\":\"Invalid Request\",\"details\":\"Invalid lang (language) parameter. Must be one of supported language codes.\",\"documentationUrl\":\"https://docs.supadata.ai/errors/inval",
       "published_at": "2026-12-06T01:39:03Z",
-      "retry_count": 12,
+      "retry_count": 13,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "UFC 335 Oliveira vs Lopes | Full Card Betting Breakdown",
-      "updated_at": "2026-12-06T04:30:45.749237Z",
+      "updated_at": "2026-12-06T04:45:35.823551Z",
       "video_id": "3NBPsBp_2D0"
     },
     "3TOAdE5xOig": {
