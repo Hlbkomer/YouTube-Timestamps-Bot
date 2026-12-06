@@ -29,7 +29,8 @@
     "2026-12-02": 12,
     "2026-12-03": 19,
     "2026-12-04": 16,
-    "2026-12-05": 15
+    "2026-12-05": 15,
+    "2026-12-06": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -629,11 +630,11 @@
       "first_seen_at": "2026-12-06T01:45:38.713330Z",
       "note": "Blocked: Supadata HTTP 400 for 3NBPsBp_2D0: {\"error\":\"invalid-request\",\"message\":\"Invalid Request\",\"details\":\"Invalid lang (language) parameter. Must be one of supported language codes.\",\"documentationUrl\":\"https://docs.supadata.ai/errors/inval",
       "published_at": "2026-12-06T01:39:03Z",
-      "retry_count": 1,
+      "retry_count": 2,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "UFC 335 Oliveira vs Lopes | Full Card Betting Breakdown",
-      "updated_at": "2026-12-06T01:45:38.713330Z",
+      "updated_at": "2026-12-06T02:00:56.227195Z",
       "video_id": "3NBPsBp_2D0"
     },
     "3TOAdE5xOig": {
@@ -2470,14 +2471,20 @@
     "GjhPcYEV1yk": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
       "channel_name": "Lily Nova Starseed",
+      "estimated_cost_usd": 0.03688,
       "first_seen_at": "2026-12-05T23:45:36.362535Z",
-      "note": "Supadata transcript not ready for GjhPcYEV1yk (HTTP 206)",
+      "input_tokens": 26804,
+      "model": "gemini-3.8-flash",
+      "note": "Published 40 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 4474,
       "published_at": "2026-12-06T00:31:37Z",
       "retry_count": 10,
-      "shared_published": false,
-      "status": "pending_transcript",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 3001,
       "title": "Shifting Into 2027 with Reality Revolution & Heart Coherence Collaborative & Lily Nova",
-      "updated_at": "2026-12-06T01:45:38.713330Z",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-06T02:00:56.227195Z",
       "video_id": "GjhPcYEV1yk"
     },
     "Gpk6uyJ7BrA": {
