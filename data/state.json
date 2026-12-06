@@ -30,7 +30,7 @@
     "2026-12-03": 19,
     "2026-12-04": 16,
     "2026-12-05": 15,
-    "2026-12-06": 5
+    "2026-12-06": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2985,6 +2985,25 @@
       "updated_at": "2026-12-06T14:10:55.842664Z",
       "video_id": "JIArjzI3gas"
     },
+    "JUELMyr-pi0": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.011936,
+      "first_seen_at": "2026-12-06T15:45:35.187034Z",
+      "input_tokens": 5590,
+      "model": "gemini-3.8-flash",
+      "note": "Published 12 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 2065,
+      "published_at": "2026-12-06T15:30:00Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1636,
+      "title": "Cops have to put up with THIS??",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-06T15:45:35.187034Z",
+      "video_id": "JUELMyr-pi0"
+    },
     "JUePtc0bJSE": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -3016,6 +3035,25 @@
       "title": "Women Calling Men Losers For Playing GTA 6 ‼️🙃",
       "updated_at": "2026-12-06T00:30:51.360817Z",
       "video_id": "JZh9oW2G-eQ"
+    },
+    "Je9mPCRAvkA": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.014187,
+      "first_seen_at": "2026-12-06T15:45:35.187034Z",
+      "input_tokens": 11826,
+      "model": "gemini-3.8-flash",
+      "note": "Published 10 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 2316,
+      "published_at": "2026-12-06T15:30:35Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1929,
+      "title": "Moist Cr1TiKaL Situation Just Went Nuclear…",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-06T15:45:35.187034Z",
+      "video_id": "Je9mPCRAvkA"
     },
     "Jfv7t9SRcsY": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
