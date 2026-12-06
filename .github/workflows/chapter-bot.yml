@@ -153,6 +153,9 @@ jobs:
           SHARED_CHAPTERS_TOKEN: ${{ secrets.SHARED_CHAPTERS_TOKEN }}
           SHARED_CHAPTERS_REPO: ${{ vars.SHARED_CHAPTERS_REPO || 'Hlbkomer/YouTube-Shared-Chapters' }}
           SHARED_CHAPTERS_BRANCH: ${{ vars.SHARED_CHAPTERS_BRANCH || 'main' }}
+          TRANSCRIPT_CACHE_TOKEN: ${{ secrets.TRANSCRIPT_CACHE_TOKEN }}
+          TRANSCRIPT_CACHE_REPO: ${{ vars.TRANSCRIPT_CACHE_REPO || 'Hlbkomer/YouTube-Transcripts-Private' }}
+          TRANSCRIPT_CACHE_BRANCH: ${{ vars.TRANSCRIPT_CACHE_BRANCH || 'main' }}
         run: |
           if [ "$IS_SEED" = "true" ]; then
             uv run --python 3.12 better-chapters seed

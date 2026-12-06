@@ -81,6 +81,11 @@ class Settings(BaseSettings):
     shared_chapters_repo: str = "Hlbkomer/YouTube-Shared-Chapters"
     shared_chapters_branch: str = "main"
 
+    # Private LZMA transcript cache repository (optional, strictly private)
+    transcript_cache_token: str = ""
+    transcript_cache_repo: str = ""
+    transcript_cache_branch: str = "main"
+
     # Timing & filtering
     min_duration_minutes: int = Field(default=15, ge=1)
     max_video_age_hours: int = Field(default=24, ge=1)
@@ -105,6 +110,11 @@ class Settings(BaseSettings):
     def has_shared_chapters(self) -> bool:
         tok = self.shared_chapters_token.strip()
         return bool(tok and not tok.startswith("your-") and self.shared_chapters_repo.strip())
+
+    @property
+    def has_transcript_cache(self) -> bool:
+        tok = self.transcript_cache_token.strip()
+        return bool(tok and not tok.startswith("your-") and self.transcript_cache_repo.strip())
 
     @property
     def has_youtube_oauth(self) -> bool:

@@ -174,6 +174,7 @@ def build_dashboard_payload(
         ),
         "supadata": sum(1 for r in all_videos if r.transcript_provider == "supadata"),
         "shared": sum(1 for r in all_videos if r.transcript_provider == "shared-chapters"),
+        "cached": sum(1 for r in all_videos if r.transcript_provider == "transcript-cache"),
     }
 
     pending_statuses = ("pending_live", "pending_transcript", "pending_publish", "failed")

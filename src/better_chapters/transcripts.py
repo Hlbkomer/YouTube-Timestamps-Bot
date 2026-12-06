@@ -12,6 +12,7 @@ from supadata.types import BatchJob, Transcript, TranscriptChunk, filter_dict_fo
 
 from better_chapters.config import Settings
 from better_chapters.models import TranscriptResult, TranscriptSegment, VideoMetadata
+from better_chapters.transcript_cache import TranscriptCacheClient
 
 logger = logging.getLogger(__name__)
 
@@ -366,21 +367,56 @@ class SupadataTranscriptProvider:
 
 
 class ChainedTranscriptFetcher:
-    """Tries configured transcript providers in order until one succeeds."""
+    """Tries configured transcript providers in order until one succeeds (with optional LZMA cache)."""
 
-    def __init__(self, providers: list[TranscriptProvider]) -> None:
+    def __init__(
+        self,
+        providers: list[TranscriptProvider],
+        *,
+        cache: TranscriptCacheClient | None = None,
+    ) -> None:
         if not providers:
             raise ValueError("At least one transcript provider must be configured.")
         self.providers = providers
+        self.cache = cache
 
     def fetch(self, video_id: str, languages: list[str] | None = None) -> TranscriptResult:
         langs = languages or ["en"]
+
+        if self.cache is not None:
+            try:
+                cached = self.cache.get(video_id)
+                if cached is not None:
+                    logger.info(
+                        "Loaded cached LZMA transcript for %s (lang=%s, %d segments).",
+                        video_id,
+                        cached.language,
+                        len(cached.segments),
+                    )
+                    return cached
+            except Exception as exc:  # noqa: BLE001
+                logger.warning(
+                    "Transcript cache lookup failed for %s (%s); falling back to live providers.",
+                    video_id,
+                    exc,
+                )
+
         last_error: Exception | None = None
 
         for provider in self.providers:
             try:
                 logger.info("Fetching transcript for %s via %s", video_id, provider.name)
-                return provider.fetch(video_id, langs)
+                result = provider.fetch(video_id, langs)
+                if self.cache is not None:
+                    try:
+                        self.cache.save(result)
+                    except Exception as cache_exc:  # noqa: BLE001
+                        logger.warning(
+                            "Failed saving transcript for %s to private cache (%s); continuing.",
+                            video_id,
+                            cache_exc,
+                        )
+                return result
             except TranscriptUnavailableError:
                 raise
             except TranscriptNotReadyError as exc:
@@ -403,7 +439,7 @@ class ChainedTranscriptFetcher:
 
 
 def build_transcript_fetcher(settings: Settings) -> ChainedTranscriptFetcher:
-    """Build the default provider chain: direct first, then proxy/API fallbacks."""
+    """Build the default provider chain: private cache first, then direct/proxy/API fallbacks."""
     providers: list[TranscriptProvider] = [
         DirectYouTubeTranscriptProvider(name="youtube-transcript-api-direct")
     ]
@@ -427,4 +463,12 @@ def build_transcript_fetcher(settings: Settings) -> ChainedTranscriptFetcher:
     if settings.has_supadata_api_key:
         providers.append(SupadataTranscriptProvider(api_key=settings.supadata_api_key.strip()))
 
-    return ChainedTranscriptFetcher(providers)
+    cache: TranscriptCacheClient | None = None
+    if settings.has_transcript_cache:
+        cache = TranscriptCacheClient(
+            token=settings.transcript_cache_token.strip(),
+            repo=settings.transcript_cache_repo.strip(),
+            branch=settings.transcript_cache_branch,
+        )
+
+    return ChainedTranscriptFetcher(providers, cache=cache)

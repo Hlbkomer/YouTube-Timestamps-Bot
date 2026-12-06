@@ -25,6 +25,7 @@ Watches selected YouTube channels (long-form podcasts, interviews, tech, gaming,
    - Prioritizes each video's `default_audio_language` / `default_language` (e.g. Czech, Slovak, English, etc.).
    - Tries direct `youtube-transcript-api` first so runs on a home/residential IP use **0** fallback credits. When direct confirms a video simply doesn't have captions yet, it stops immediately instead of burning paid fallback credits.
    - Automatically falls back to a configured proxy (`TRANSCRIPT_PROXY_URL` / Webshare) or **[Supadata](https://supadata.ai/r/G6YGRPZ2)** (via the official `supadata` Python SDK and `SUPADATA_API_KEY`) only when the direct IP is blocked or rate-limited (e.g. cloud/GitHub Actions IPs).
+   - Optional **private LZMA transcript cache** (`TRANSCRIPT_CACHE_TOKEN` + `TRANSCRIPT_CACHE_REPO`): checks a private GitHub repository (`transcripts/<bucket>/<videoId>.json.xz`) before hitting YouTube or Supadata, and automatically saves newly fetched transcripts (~7–28 KB compressed, preserving language metadata and 0.1s segment timing for future summaries or chapter regeneration).
    - Retries brand-new uploads as `pending_transcript` until captions appear (up to `MAX_TRANSCRIPT_WAIT_HOURS`), and caps hard `failed` retries at 3 attempts.
 6. **Gemini 3.8 Flash + Google Search grounding**: Groups transcripts into 10-second timestamp blocks, passes title & description context, and calls `gemini-3.8-flash` (`google-genai`) with structured JSON outputs and Google Search grounding enabled (fixing mangled auto-caption spellings of proper nouns, fighters, games, and recent events). Deterministically enforces YouTube's technical chapter requirements (`00:00` start, strictly ascending timestamps ≥ 10s apart, within video duration) with no artificial chapter count cap.
 7. **Dual publishing, analytics & anti-ban safeguards**:
@@ -143,6 +144,7 @@ Add these under **Settings -> Secrets and variables -> Actions -> Secrets**:
 - `YOUTUBE_REFRESH_TOKEN`
 - `SUPADATA_API_KEY` *(or `TRANSCRIPT_PROXY_URL` / `WEBSHARE_PROXY_USERNAME` + `WEBSHARE_PROXY_PASSWORD` — needed on GitHub Actions since YouTube blocks Azure datacenter IPs)*
 - `SHARED_CHAPTERS_TOKEN` *(fine-grained GitHub PAT scoped only to `Hlbkomer/YouTube-Shared-Chapters` with **Contents: Read and write**)*
+- `TRANSCRIPT_CACHE_TOKEN` *(optional — fine-grained GitHub PAT scoped only to a **private** transcript cache repo with **Contents: Read and write**)*
 
 ### Optional Repository Variables
 Configure under **Settings -> Secrets and variables -> Actions -> Variables**:
