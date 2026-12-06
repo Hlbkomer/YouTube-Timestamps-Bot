@@ -17,7 +17,11 @@ from better_chapters.config import (
     unblock_rejected_channel,
     update_channel_in_config,
 )
-from better_chapters.dashboard import export_dashboard_json, serve_dashboard
+from better_chapters.dashboard import (
+    export_dashboard_json,
+    resolve_channel_reference,
+    serve_dashboard,
+)
 from better_chapters.discovery import ChannelDiscoverer
 from better_chapters.models import (
     BOT_NAME,
@@ -27,8 +31,7 @@ from better_chapters.models import (
 )
 from better_chapters.pipeline import ChapterPipeline
 from better_chapters.state import StateStore
-from better_chapters.watcher import resolve_channel_public
-from better_chapters.youtube_client import YouTubeClient, run_interactive_oauth_flow
+from better_chapters.youtube_client import run_interactive_oauth_flow
 
 
 def _configure_logging(level_name: str) -> None:
@@ -120,20 +123,10 @@ def _cmd_test_video(args: argparse.Namespace) -> int:
     return exit_code
 
 
-def _resolve_channel_id_and_title(settings: Settings, channel_ref: str) -> tuple[str, str]:
-    cleaned = channel_ref.strip()
-    if settings.has_youtube_oauth or settings.has_youtube_api_key:
-        if "watch?v=" in cleaned or "youtu.be/" in cleaned or "/shorts/" in cleaned:
-            return resolve_channel_public(cleaned)
-        client = YouTubeClient(settings)
-        return client.resolve_channel(channel_ref)
-    return resolve_channel_public(channel_ref)
-
-
 def _cmd_resolve_channel(args: argparse.Namespace) -> int:
     settings = Settings()
     _configure_logging(settings.log_level)
-    channel_id, title = _resolve_channel_id_and_title(settings, args.channel)
+    channel_id, title = resolve_channel_reference(settings, args.channel)
     print(f"Channel: {title}\nchannel_id: {channel_id}")
     return 0
 
@@ -141,7 +134,10 @@ def _cmd_resolve_channel(args: argparse.Namespace) -> int:
 def _cmd_add_channel(args: argparse.Namespace) -> int:
     settings = Settings()
     _configure_logging(settings.log_level)
-    channel_id, title = _resolve_channel_id_and_title(settings, args.channel)
+    channel_id, title = resolve_channel_reference(settings, args.channel)
+    min_dur = (
+        args.min_duration if args.min_duration is not None else settings.min_duration_minutes
+    )
     langs = [lang.strip() for lang in args.languages.split(",") if lang.strip()] or ["en"]
     mode = CommentMode(args.mode)
     owner = BOT_NAME if args.bot else USER_OWNER
@@ -150,7 +146,7 @@ def _cmd_add_channel(args: argparse.Namespace) -> int:
         settings.channels_config_path,
         name=title,
         channel_id=channel_id,
-        min_duration_minutes=args.min_duration,
+        min_duration_minutes=min_dur,
         languages=langs,
         added_by=owner,
         comment_mode=mode,
@@ -161,7 +157,7 @@ def _cmd_add_channel(args: argparse.Namespace) -> int:
         return 0
 
     print(
-        f"Added '{title}' ({channel_id}, added_by={owner}, mode={mode}, >= {args.min_duration} min) "
+        f"Added '{title}' ({channel_id}, added_by={owner}, mode={mode}, >= {min_dur} min) "
         f"to {settings.channels_config_path}."
     )
     if not args.no_seed:
@@ -174,7 +170,7 @@ def _cmd_add_channel(args: argparse.Namespace) -> int:
                     added_by=owner,
                     comment_mode=mode,
                     category=args.category or None,
-                    min_duration_minutes=args.min_duration,
+                    min_duration_minutes=min_dur,
                     languages=langs,
                 )
             ]
@@ -519,8 +515,8 @@ def build_parser() -> argparse.ArgumentParser:
     add_p.add_argument(
         "--min-duration",
         type=int,
-        default=15,
-        help="Minimum video duration in minutes (default: 15).",
+        default=None,
+        help="Minimum video duration in minutes (defaults to MIN_DURATION_MINUTES).",
     )
     add_p.add_argument(
         "--languages",
@@ -593,32 +589,33 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="Skip refreshing like/reply counts for recent posted comments.",
     )
-    health_p.add_argument(
+    health_actions = health_p.add_mutually_exclusive_group()
+    health_actions.add_argument(
         "--reset-shadowban",
         action="store_true",
         help="Clear shadowban pause flag and resume commenting.",
     )
-    health_p.add_argument(
+    health_actions.add_argument(
         "--pause-comments",
         action="store_true",
         help="Pause YouTube commenting (Shared DB publishing stays active).",
     )
-    health_p.add_argument(
+    health_actions.add_argument(
         "--pause-mac",
         action="store_true",
         help="Pause the Mac runner (0 home-IP requests; Cloud DB-only failover handles new videos).",
     )
-    health_p.add_argument(
+    health_actions.add_argument(
         "--resume-mac",
         action="store_true",
         help="Resume the Mac runner on its next 15-minute tick.",
     )
-    health_p.add_argument(
+    health_actions.add_argument(
         "--pause-all",
         action="store_true",
         help="Pause ALL processing (both Mac runner and Cloud Failover; 0 pings, 0 Supadata, 0 Gemini).",
     )
-    health_p.add_argument(
+    health_actions.add_argument(
         "--resume-all",
         action="store_true",
         help="Resume bot processing after --pause-all.",
@@ -629,7 +626,12 @@ def build_parser() -> argparse.ArgumentParser:
         "discover",
         help="Run El Chapo Boto automated channel discovery and add top vetted channels.",
     )
-    disc_p.add_argument("--limit", type=int, default=3, help="Max channels to add (default: 3).")
+    disc_p.add_argument(
+        "--limit",
+        type=int,
+        default=None,
+        help="Max channels to add (defaults to DISCOVERY_MAX_PER_WEEK).",
+    )
     disc_p.add_argument("--category", default="", help="Optional specific niche from discovery.yaml.")
     disc_p.add_argument(
         "--dry-run",

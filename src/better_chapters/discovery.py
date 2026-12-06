@@ -130,6 +130,8 @@ def evaluate_candidate_channel(
     min_avg_duration_minutes: int,
     active_days: int,
     now: datetime,
+    sweet_spot_min_subscribers: int = 100_000,
+    mega_min_subscribers: int = 2_000_000,
 ) -> tuple[DiscoveredChannel | None, str | None]:
     """Run El Chapo Boto's quality gate on one candidate channel.
 
@@ -195,12 +197,12 @@ def evaluate_candidate_channel(
     # Composite score: favors sweet-spot 100k-2M subs for top-comment visibility,
     # while still keeping 2M+ mega-channels competitive for the dedicated mega slot.
     long_ratio = len(long_videos) / max(1, len(non_live))
-    if 100_000 <= subs < 2_000_000:
+    if sweet_spot_min_subscribers <= subs < mega_min_subscribers:
         sub_score = 3.8
-    elif subs >= 2_000_000:
+    elif subs >= mega_min_subscribers:
         sub_score = 3.0
     else:
-        sub_score = 2.0 + (subs / 100_000.0)
+        sub_score = 2.0 + (subs / max(1.0, float(sweet_spot_min_subscribers)))
     length_score = min(avg_long_min / 30.0, 3.0)
     activity_score = min(recent_count / 4.0, 2.0)
     score = round(long_ratio * 4.0 + sub_score + length_score + activity_score, 3)
@@ -229,15 +231,15 @@ def _suggest_handles_with_gemini(
     count: int = 8,
 ) -> list[str]:
     """Use Gemini 3.8 Flash + Google Search grounding to suggest active long-form YouTube @handles."""
-    if not settings.gemini_api_key.strip():
+    if not settings.has_gemini_api_key:
         return []
 
     from google import genai
     from google.genai import types
 
     client = genai.Client(
-        api_key=settings.gemini_api_key,
-        http_options=types.HttpOptions(api_version="v1beta"),
+        api_key=settings.gemini_api_key.strip(),
+        http_options=types.HttpOptions(api_version="v1beta", timeout=120_000),
     )
     existing_str = ", ".join(existing_names[:40]) or "(none)"
     prompt = (
@@ -486,7 +488,7 @@ class ChannelDiscoverer:
                         candidates[cid] = (niche, "youtube-search")
 
             # Source 2: Gemini 3.8 Flash + Google Search grounding
-            if use_gemini and self.settings.gemini_api_key.strip():
+            if use_gemini and self.settings.has_gemini_api_key:
                 handles = _suggest_handles_with_gemini(
                     self.settings, niche, existing_names, count=8
                 )
@@ -572,6 +574,8 @@ class ChannelDiscoverer:
                 min_avg_duration_minutes=self.settings.discovery_min_avg_duration_minutes,
                 active_days=self.settings.discovery_active_days,
                 now=current_time,
+                sweet_spot_min_subscribers=self.settings.discovery_sweet_spot_min_subscribers,
+                mega_min_subscribers=self.settings.discovery_mega_min_subscribers,
             )
             if passed is not None:
                 vetted.append(passed)

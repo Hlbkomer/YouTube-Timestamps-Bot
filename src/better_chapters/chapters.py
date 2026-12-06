@@ -206,9 +206,10 @@ class GeminiChapterGenerator:
         model: str = "gemini-3.8-flash",
         enable_search: bool = True,
     ) -> None:
-        if not api_key:
+        cleaned_key = api_key.strip()
+        if not cleaned_key or cleaned_key.startswith("your-"):
             raise ValueError("GEMINI_API_KEY is required to generate chapters.")
-        self.api_key = api_key
+        self.api_key = cleaned_key
         self.model = model
         self.enable_search = enable_search
         self.last_usage: GeminiUsage | None = None
@@ -251,7 +252,7 @@ class GeminiChapterGenerator:
 
         client = genai.Client(
             api_key=self.api_key,
-            http_options=types.HttpOptions(api_version="v1beta"),
+            http_options=types.HttpOptions(api_version="v1beta", timeout=120_000),
         )
         tools = [types.Tool(google_search=types.GoogleSearch())] if self.enable_search else None
         response = client.models.generate_content(

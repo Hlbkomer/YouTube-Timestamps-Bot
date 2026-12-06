@@ -1,10 +1,9 @@
-"""Tests for duration parsing, chapter detection, and video eligibility filters."""
+"""Tests for duration parsing and video eligibility filters."""
 
 from datetime import UTC, datetime, timedelta
 
 from better_chapters.filters import (
     check_video_eligibility,
-    description_has_chapters,
     parse_iso8601_duration,
 )
 from better_chapters.models import VideoMetadata, VideoStatus
@@ -17,37 +16,6 @@ def test_parse_iso8601_duration() -> None:
     assert parse_iso8601_duration("P1DT1H") == 86400 + 3600
     assert parse_iso8601_duration("") == 0
     assert parse_iso8601_duration("invalid") == 0
-
-
-def test_description_has_chapters_official() -> None:
-    desc = """
-    Subscribe for more!
-    0:00 Intro
-    12:34 Training Talk
-    1:05:10 AI Future
-    """
-    assert description_has_chapters(desc) is True
-
-
-def test_description_has_chapters_informal_without_zero() -> None:
-    desc = """
-    Timestamps:
-    (01:15) Opening topic
-    (15:40) Second topic
-    (42:10) Third topic
-    (1:10:00) Wrap up
-    """
-    assert description_has_chapters(desc) is True
-
-
-def test_description_has_chapters_false_for_plain_description() -> None:
-    desc = """
-    Joe sits down with a guest to discuss science, MMA, and history.
-    New episodes every Tuesday and Thursday at 1:00 PM.
-    Sponsors:
-    https://example.com
-    """
-    assert description_has_chapters(desc) is False
 
 
 def _make_video(**overrides) -> VideoMetadata:

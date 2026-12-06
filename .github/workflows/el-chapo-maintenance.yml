@@ -16,8 +16,8 @@ on:
         default: false
       discovery_limit:
         description: "Max new channels to add when discovery runs"
-        type: string
-        default: "3"
+        type: number
+        default: 3
       discovery_dry_run:
         description: "Preview discovered channels without modifying channels.yaml"
         type: boolean
@@ -39,37 +39,59 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Install uv
+      - name: Check global pause flag in state.json
+        id: check_pause
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+
+          gh_out = os.environ["GITHUB_OUTPUT"]
+          event_name = os.environ.get("EVENT_NAME", "")
+          paused = False
+          p = Path("data/state.json")
+          if event_name == "schedule" and p.exists():
+              try:
+                  paused = bool(json.loads(p.read_text(encoding="utf-8")).get("bot_paused", False))
+              except Exception:
+                  paused = False
+          if paused:
+              print("bot_paused=true in data/state.json -> Skipping scheduled maintenance.")
+          with open(gh_out, "a", encoding="utf-8") as fh:
+              fh.write(f"run_allowed={'false' if paused else 'true'}\n")
+          PY
+
+      - name: Install uv and Python 3.12
+        if: steps.check_pause.outputs.run_allowed == 'true'
         uses: astral-sh/setup-uv@v5
         with:
-          version: "latest"
-
-      - name: Set up Python 3.12
-        run: uv python install 3.12
+          enable-cache: true
+          python-version: "3.12"
 
       - name: Install dependencies
-        run: uv sync --python 3.12
+        if: steps.check_pause.outputs.run_allowed == 'true'
+        run: uv sync --frozen --python 3.12
 
       - name: Run Daily Health Canary & Likes Refresh
-        if: github.event_name == 'schedule' || inputs.run_health == true
+        if: steps.check_pause.outputs.run_allowed == 'true' && (github.event_name == 'schedule' || inputs.run_health == true)
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
-          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
-          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          SUPADATA_API_KEY: ${{ secrets.SUPADATA_API_KEY }}
           RUNNER_LABEL: cloud-maintenance
           MAC_HEARTBEAT_UTC: ${{ vars.MAC_HEARTBEAT_UTC }}
         run: uv run --python 3.12 better-chapters health
 
       - name: Run Weekly El Chapo Boto Channel Discovery
+        if: steps.check_pause.outputs.run_allowed == 'true'
         env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_RUN_DISCOVERY: ${{ inputs.run_discovery }}
+          INPUT_DISCOVERY_LIMIT: ${{ inputs.discovery_limit }}
+          INPUT_DISCOVERY_DRY_RUN: ${{ inputs.discovery_dry_run }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
-          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
-          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           SUPADATA_API_KEY: ${{ secrets.SUPADATA_API_KEY }}
           RUNNER_LABEL: cloud-maintenance
           MAC_HEARTBEAT_UTC: ${{ vars.MAC_HEARTBEAT_UTC }}
@@ -83,15 +105,19 @@ jobs:
         run: |
           DAY_OF_WEEK=$(date -u +%u)
           SHOULD_DISCOVER="false"
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.run_discovery }}" = "true" ]; then
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$INPUT_RUN_DISCOVERY" = "true" ]; then
             SHOULD_DISCOVER="true"
-          elif [ "${{ github.event_name }}" = "schedule" ] && [ "$DAY_OF_WEEK" = "1" ]; then
+          elif [ "$EVENT_NAME" = "schedule" ] && [ "$DAY_OF_WEEK" = "1" ]; then
             SHOULD_DISCOVER="true"
           fi
 
           if [ "$SHOULD_DISCOVER" = "true" ]; then
-            LIMIT="${{ inputs.discovery_limit || vars.DISCOVERY_MAX_PER_WEEK || '3' }}"
-            if [ "${{ inputs.discovery_dry_run }}" = "true" ]; then
+            LIMIT="${INPUT_DISCOVERY_LIMIT:-${DISCOVERY_MAX_PER_WEEK:-3}}"
+            if ! [[ "$LIMIT" =~ ^[0-9]+$ ]] || [ "$LIMIT" -lt 1 ] || [ "$LIMIT" -gt 20 ]; then
+              echo "Invalid discovery_limit: $LIMIT"
+              exit 1
+            fi
+            if [ "$INPUT_DISCOVERY_DRY_RUN" = "true" ]; then
               uv run --python 3.12 better-chapters discover --limit "$LIMIT" --dry-run
             else
               uv run --python 3.12 better-chapters discover --limit "$LIMIT"
@@ -102,6 +128,7 @@ jobs:
           uv run --python 3.12 better-chapters export-dashboard
 
       - name: Persist updated channels and analytics
+        if: steps.check_pause.outputs.run_allowed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="referrer" content="no-referrer" />
 <title>El Chapo Boto — Control Panel</title>
 <style>
   :root {
@@ -63,7 +64,7 @@
   .b-bot { background: rgba(245,158,11,.16); color: #fcd34d; border: 1px solid rgba(245,158,11,.35); }
   .b-green { background: rgba(34,197,94,.16); color: #86efac; border: 1px solid rgba(34,197,94,.32); }
   .b-purple { background: rgba(168,85,247,.16); color: #d8b4fe; border: 1px solid rgba(168,85,247,.32); }
-  .b-cyan { background: rgba(6,182,212,.14); color: #67e8f9; border: 1px solid rgba(6,182,212,.3); }
+  .b-cyan { background: rgba(6,182,212,.14); color: var(--cyan); border: 1px solid rgba(6,182,212,.3); }
   .b-muted { background: rgba(148,160,184,.14); color: var(--muted); border: 1px solid rgba(148,160,184,.25); }
   .b-red { background: rgba(239,68,68,.18); color: #fca5a5; border: 1px solid rgba(239,68,68,.4); }
 
@@ -326,6 +327,7 @@ let DATA = null;
 let TAB = "channels";
 let FILTER = "all";
 let VIDEO_FILTER = "all";
+let ACTIVE_POLL_ID = 0;
 
 function getToken() { return localStorage.getItem(TOKEN_KEY) || ""; }
 
@@ -341,10 +343,15 @@ function updateConnectBtn() {
 }
 
 function openTokenModal() {
-  document.getElementById("tokenInput").value = getToken();
+  const input = document.getElementById("tokenInput");
+  input.value = "";
+  input.placeholder = getToken() ? "Connected (paste a new token to replace)" : "github_pat_...";
   document.getElementById("tokenModal").classList.add("open");
 }
-function closeTokenModal() { document.getElementById("tokenModal").classList.remove("open"); }
+function closeTokenModal() {
+  document.getElementById("tokenInput").value = "";
+  document.getElementById("tokenModal").classList.remove("open");
+}
 function saveToken() {
   const v = document.getElementById("tokenInput").value.trim();
   if (!v) return showToast("Paste a GitHub token first.");
@@ -406,6 +413,9 @@ async function loadData(bustCache = false) {
         render();
         return;
       }
+      if (res.status === 401 || res.status === 403) {
+        showToast("GitHub token expired or unauthorized — showing cached snapshot.");
+      }
     }
     const url = "./dashboard.json" + (bustCache ? "?t=" + Date.now() : "");
     const res = await fetch(url, { cache: "no-store" });
@@ -420,14 +430,19 @@ async function loadData(bustCache = false) {
 function escapeHtml(s) {
   return String(s ?? "").replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
 }
-function escapeJs(s) {
-  return String(s ?? "").replace(/[\\'"&<>]/g, m => ({"\\":"\\\\","'":"\\'","\"":"&quot;","&":"&amp;","<":"&lt;",">":"&gt;"}[m]));
+function safeHttpsUrl(raw) {
+  try {
+    const u = new URL(String(raw || ""));
+    return u.protocol === "https:" ? escapeHtml(u.href) : "#";
+  } catch (_) {
+    return "#";
+  }
 }
 
 function formatLocal(iso) {
   if (!iso) return "—";
   const d = new Date(iso);
-  if (isNaN(d.getTime())) return iso.slice(0, 16);
+  if (isNaN(d.getTime())) return String(iso).slice(0, 16);
   return d.toLocaleString(undefined, { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" });
 }
 
@@ -445,6 +460,7 @@ function relativeTime(iso) {
 
 function providerBadge(prov) {
   if (prov === "youtube-transcript-api-direct") return `<span class="badge b-green" title="Direct residential Mac transcript (0 Supadata credits)">Mac</span>`;
+  if (prov === "youtube-transcript-api-webshare" || prov === "youtube-transcript-api-proxy") return `<span class="badge b-green" title="Proxy transcript fetch (0 Supadata credits)">Proxy</span>`;
   if (prov === "supadata") return `<span class="badge b-bot" title="Supadata transcript fallback (1 credit)">Supadata</span>`;
   if (prov === "shared-chapters") return `<span class="badge b-cyan" title="Reused existing Shared DB chapters">Shared</span>`;
   return `<span class="badge b-muted">—</span>`;
@@ -471,14 +487,14 @@ function render() {
   } else if (hbIso) {
     const hbAgeMin = (Date.now() - new Date(hbIso).getTime()) / 60000;
     if (hbAgeMin < 35) {
-      pillHtml = `<span class="badge b-green" title="Last Mac heartbeat: ${formatLocal(hbIso)}"><i class="dot dot-green"></i> Mac Online (${relativeTime(hbIso)})</span>`;
+      pillHtml = `<span class="badge b-green" title="Last Mac heartbeat: ${escapeHtml(formatLocal(hbIso))}"><i class="dot dot-green"></i> Mac Online (${relativeTime(hbIso)})</span>`;
     } else {
-      pillHtml = `<span class="badge b-purple" title="Last Mac heartbeat: ${formatLocal(hbIso)}"><i class="dot dot-purple"></i> Cloud Failover · Mac asleep (${relativeTime(hbIso)})</span>`;
+      pillHtml = `<span class="badge b-purple" title="Last Mac heartbeat: ${escapeHtml(formatLocal(hbIso))}"><i class="dot dot-purple"></i> Cloud Failover · Mac asleep (${relativeTime(hbIso)})</span>`;
     }
   }
   document.getElementById("runnerPill").innerHTML = pillHtml;
   document.getElementById("updatedLabel").innerHTML =
-    `<span>Synced ${relativeTime(DATA.generated_at)} (${formatLocal(DATA.generated_at)})</span> · <span>${DATA.channels.length} channels</span>`;
+    `<span>Synced ${relativeTime(DATA.generated_at)} (${escapeHtml(formatLocal(DATA.generated_at))})</span> · <span>${DATA.channels.length} channels</span>`;
 
   // Headline KPI Cards
   const ctrlWrap = (inner) =>
@@ -578,10 +594,11 @@ function render() {
   document.getElementById("activityChart").innerHTML = hist.map(d => {
     const cmtH = Math.round((d.comments / maxDay) * 92);
     const dbH = Math.round((d.db_only / maxDay) * 92);
-    const dayLbl = d.date.slice(5);
+    const dateStr = escapeHtml(String(d.date || ""));
+    const dayLbl = escapeHtml(String(d.date || "").slice(5));
     return `
-      <div class="chart-col" title="${d.date}: ${d.total} total (${d.comments} commented, ${d.db_only} DB-only)">
-        <div class="chart-num">${d.total || ""}</div>
+      <div class="chart-col" title="${dateStr}: ${Number(d.total) || 0} total (${Number(d.comments) || 0} commented, ${Number(d.db_only) || 0} DB-only)">
+        <div class="chart-num">${Number(d.total) || ""}</div>
         <div class="chart-stack" style="height:${Math.max(2, cmtH + dbH)}px">
           ${dbH ? `<div class="seg-db" style="height:${dbH}px"></div>` : ""}
           ${cmtH ? `<div class="seg-cmt" style="height:${cmtH}px"></div>` : ""}
@@ -604,7 +621,7 @@ function render() {
     ? topCh.map(c => `
         <div class="lb-row">
           <div>
-            <a href="${c.url}" target="_blank" rel="noopener"><strong>${escapeHtml(c.name)}</strong></a>
+            <a href="${safeHttpsUrl(c.url)}" target="_blank" rel="noopener"><strong>${escapeHtml(c.name)}</strong></a>
             <div class="lb-bar"><div style="width:${Math.round((c.total_likes / maxLikes) * 100)}%"></div></div>
           </div>
           <div style="text-align:right;white-space:nowrap;">
@@ -623,8 +640,8 @@ function render() {
     const header = `${failedCnt ? `<span class="badge b-red">${failedCnt} Failed</span> ` : ""}${totalPending ? `<span class="badge b-bot">${totalPending} Pending</span>` : ""}`;
     const listHtml = qItems.slice(0, 3).map(item => `
       <div class="queue-item">
-        <span><a href="https://www.youtube.com/watch?v=${item.video_id}" target="_blank" rel="noopener">${escapeHtml(item.channel_name)}</a> — ${escapeHtml(item.title.slice(0, 40))}</span>
-        <span style="white-space:nowrap;">${item.status.replace("pending_", "")} (#${item.retry_count})</span>
+        <span><a href="https://www.youtube.com/watch?v=${encodeURIComponent(item.video_id || "")}" target="_blank" rel="noopener">${escapeHtml(item.channel_name)}</a> — ${escapeHtml(String(item.title || "").slice(0, 40))}</span>
+        <span style="white-space:nowrap;">${escapeHtml(String(item.status || "").replace("pending_", ""))} (#${Number(item.retry_count) || 0})</span>
       </div>`).join("");
     document.getElementById("queueStrip").innerHTML = header + listHtml;
   }
@@ -681,29 +698,29 @@ function render() {
     tbody.innerHTML = rows.map(ch => `
       <tr>
         <td>
-          <a href="${ch.url}" target="_blank" rel="noopener"><strong>${escapeHtml(ch.name)}</strong></a>
+          <a href="${safeHttpsUrl(ch.url)}" target="_blank" rel="noopener"><strong>${escapeHtml(ch.name)}</strong></a>
           ${ch.enabled ? "" : ' <span class="badge b-muted">Paused</span>'}
-          <div style="font-size:11px;color:var(--muted);">>=${ch.min_duration_minutes}m · ${(ch.languages || []).join(", ")}</div>
+          <div style="font-size:11px;color:var(--muted);">>=${Number(ch.min_duration_minutes) || 0}m · ${escapeHtml((ch.languages || []).join(", "))}</div>
         </td>
         <td>${ch.is_bot_channel ? '<span class="badge b-bot">El Chapo Boto</span>' : '<span class="badge b-user">Added by Me</span>'}</td>
         <td>${ch.comment_mode === "comment" ? '<span class="badge b-green">comment</span>' : '<span class="badge b-purple">db_only</span>'}</td>
         <td>${escapeHtml(ch.category || "—")}</td>
         <td><strong>${ch.posted_count}</strong> / ${ch.db_only_count}</td>
         <td>${ch.checked_comments ? `<strong>${ch.avg_likes.toFixed(1)}</strong> <span style="color:var(--muted);">(${ch.total_likes})</span>` : "—"}</td>
-        <td style="white-space:nowrap;color:var(--muted);" title="${formatLocal(ch.last_posted_at)}">${relativeTime(ch.last_posted_at)}</td>
+        <td style="white-space:nowrap;color:var(--muted);" title="${escapeHtml(formatLocal(ch.last_posted_at))}">${relativeTime(ch.last_posted_at)}</td>
         <td>
           <div class="actions">
-            <button class="sm" onclick="dispatchDashboardAction({action:'toggle_mode', channel_id:'${ch.channel_id}', comment_mode:'${ch.comment_mode === "comment" ? "db_only" : "comment"}'})">
+            <button class="sm" data-action="toggle_mode" data-cid="${escapeHtml(ch.channel_id)}" data-val="${ch.comment_mode === "comment" ? "db_only" : "comment"}">
               ${ch.comment_mode === "comment" ? "DB-Only" : "Comments"}
             </button>
-            <button class="sm" onclick="dispatchDashboardAction({action:'toggle_enabled', channel_id:'${ch.channel_id}', enabled:'${!ch.enabled}'})">
+            <button class="sm" data-action="toggle_enabled" data-cid="${escapeHtml(ch.channel_id)}" data-val="${!ch.enabled}">
               ${ch.enabled ? "Pause" : "Resume"}
             </button>
             ${ch.is_bot_channel
-              ? `<button class="sm" onclick="dispatchDashboardAction({action:'set_owner', channel_id:'${ch.channel_id}', added_by:'user'})">Make VIP</button>`
-              : `<button class="sm" onclick="dispatchDashboardAction({action:'set_owner', channel_id:'${ch.channel_id}', added_by:'el-chapo-boto'})">To Pool</button>`
+              ? `<button class="sm" data-action="set_owner" data-cid="${escapeHtml(ch.channel_id)}" data-val="user">Make VIP</button>`
+              : `<button class="sm" data-action="set_owner" data-cid="${escapeHtml(ch.channel_id)}" data-val="el-chapo-boto">To Pool</button>`
             }
-            <button class="sm danger" onclick="confirmRemove('${ch.channel_id}', '${escapeJs(ch.name)}')">Remove</button>
+            <button class="sm danger" data-action="remove_channel" data-cid="${escapeHtml(ch.channel_id)}" data-name="${escapeHtml(ch.name)}">Remove</button>
           </div>
         </td>
       </tr>
@@ -711,13 +728,13 @@ function render() {
   }
 
   const rejSec = document.getElementById("rejectedSection");
-  const rejItems = DATA.rejected_channel_items || (DATA.rejected_channels || []).map(cid => ({ channel_id: cid, name: cid }));
+  const rejItems = DATA.rejected_channel_items || [];
   if (rejItems.length) {
     rejSec.style.display = "block";
     document.getElementById("rejectedList").innerHTML = rejItems.map(item => `
       <span class="rej-chip">
-        <a href="https://www.youtube.com/channel/${item.channel_id}" target="_blank" rel="noopener" title="${escapeHtml(item.channel_id)}">${escapeHtml(item.name)}</a>
-        <button class="sm" onclick="dispatchDashboardAction({action:'unblock_channel', channel_id:'${item.channel_id}'})">Unblock</button>
+        <a href="https://www.youtube.com/channel/${encodeURIComponent(item.channel_id || "")}" target="_blank" rel="noopener" title="${escapeHtml(item.channel_id)}">${escapeHtml(item.name)}</a>
+        <button class="sm" data-action="unblock_channel" data-cid="${escapeHtml(item.channel_id)}">Unblock</button>
       </span>
     `).join("");
   } else {
@@ -747,20 +764,21 @@ function renderVideos() {
     return;
   }
   tbody.innerHTML = vids.map(v => {
-    const vUrl = `https://www.youtube.com/watch?v=${v.video_id}`;
-    const cUrl = v.comment_id ? `${vUrl}&lc=${v.comment_id}` : null;
-    const sUrl = `https://hlbkomer.github.io/YouTube-Shared-Chapters/chapters/${v.video_id}.json`;
-    const eUrl = `https://github.com/Hlbkomer/YouTube-Shared-Chapters/edit/main/chapters/${v.video_id}.json`;
-    const chTag = v.chapters_count ? `<span style="color:var(--muted);font-size:11px;"> · ${v.chapters_count} ch</span>` : "";
+    const vidEnc = encodeURIComponent(v.video_id || "");
+    const vUrl = `https://www.youtube.com/watch?v=${vidEnc}`;
+    const cUrl = v.comment_id ? `${vUrl}&lc=${encodeURIComponent(v.comment_id)}` : null;
+    const sUrl = `https://hlbkomer.github.io/YouTube-Shared-Chapters/chapters/${vidEnc}.json`;
+    const eUrl = `https://github.com/Hlbkomer/YouTube-Shared-Chapters/edit/main/chapters/${vidEnc}.json`;
+    const chTag = v.chapters_count ? `<span style="color:var(--muted);font-size:11px;"> · ${Number(v.chapters_count)} ch</span>` : "";
     const costTitle = (v.input_tokens || v.output_tokens)
       ? `${(v.input_tokens || 0).toLocaleString()} in · ${(v.output_tokens || 0).toLocaleString()} out tokens`
       : "";
     const costCell = (v.estimated_cost_usd !== null && v.estimated_cost_usd !== undefined)
-      ? `<span title="${costTitle}">$${v.estimated_cost_usd.toFixed(3)}</span>`
+      ? `<span title="${escapeHtml(costTitle)}">$${Number(v.estimated_cost_usd).toFixed(3)}</span>`
       : `<span style="color:var(--muted);">—</span>`;
     return `
       <tr>
-        <td style="white-space:nowrap;color:var(--muted);" title="${formatLocal(v.updated_at)}">${relativeTime(v.updated_at)}</td>
+        <td style="white-space:nowrap;color:var(--muted);" title="${escapeHtml(formatLocal(v.updated_at))}">${relativeTime(v.updated_at)}</td>
         <td>${escapeHtml(v.channel_name)}</td>
         <td><a href="${vUrl}" target="_blank" rel="noopener">${escapeHtml(v.title)}</a>${chTag}</td>
         <td>${v.status === "posted" ? '<span class="badge b-green">posted</span>' : '<span class="badge b-purple">db_only</span>'}</td>
@@ -799,35 +817,43 @@ async function dispatchWorkflow(workflowFile, inputs, label) {
   text.textContent = `Triggering "${label}" on GitHub Actions…`;
   link.href = `https://github.com/${OWNER}/${REPO}/actions/workflows/${workflowFile}`;
 
-  const res = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${workflowFile}/dispatches`, {
-    method: "POST",
-    headers: {
-      "Authorization": `Bearer ${tok}`,
-      "Accept": "application/vnd.github+json",
-      "X-GitHub-Api-Version": "2022-11-28",
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({ ref: "main", inputs }),
-  });
+  const pollId = ++ACTIVE_POLL_ID;
+  try {
+    const res = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${workflowFile}/dispatches`, {
+      method: "POST",
+      headers: {
+        "Authorization": `Bearer ${tok}`,
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ ref: "main", inputs }),
+    });
 
-  if (!res.ok) {
-    const errText = await res.text();
+    if (!res.ok) {
+      const errText = await res.text();
+      banner.classList.remove("show");
+      showToast("GitHub error: " + res.status + " " + errText.slice(0, 120));
+      return;
+    }
+  } catch (err) {
     banner.classList.remove("show");
-    showToast("GitHub error: " + res.status + " " + errText.slice(0, 120));
+    showToast("Network error dispatching action: " + err.message);
     return;
   }
 
   showToast(`Started: ${label}`);
-  pollWorkflowCompletion(tok, workflowFile, startedAt, label);
+  pollWorkflowCompletion(tok, workflowFile, startedAt, label, pollId);
 }
 
-async function pollWorkflowCompletion(tok, workflowFile, startedAt, label) {
+async function pollWorkflowCompletion(tok, workflowFile, startedAt, label, pollId) {
   const banner = document.getElementById("jobBanner");
   const text = document.getElementById("jobText");
   const link = document.getElementById("jobLink");
 
   for (let attempt = 0; attempt < 45; attempt++) {
     await new Promise(r => setTimeout(r, 4000));
+    if (pollId !== ACTIVE_POLL_ID) return;
     try {
       const res = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${workflowFile}/runs?per_page=3`, {
         headers: {
@@ -838,6 +864,7 @@ async function pollWorkflowCompletion(tok, workflowFile, startedAt, label) {
         cache: "no-store",
       });
       if (!res.ok) continue;
+      if (pollId !== ACTIVE_POLL_ID) return;
       const data = await res.json();
       const run = (data.workflow_runs || []).find(r => new Date(r.created_at).getTime() >= startedAt - 15000);
       if (!run) continue;
@@ -849,7 +876,7 @@ async function pollWorkflowCompletion(tok, workflowFile, startedAt, label) {
       if (run.conclusion === "success") {
         text.textContent = `Finished "${label}" ✓ — refreshing dashboard…`;
         await loadData(true);
-        setTimeout(() => banner.classList.remove("show"), 3500);
+        setTimeout(() => { if (pollId === ACTIVE_POLL_ID) banner.classList.remove("show"); }, 3500);
         showToast(`Done: ${label}`);
       } else {
         text.textContent = `"${label}" ended with ${run.conclusion}. Click View Run for logs.`;
@@ -857,7 +884,9 @@ async function pollWorkflowCompletion(tok, workflowFile, startedAt, label) {
       return;
     } catch (_) {}
   }
-  text.textContent = `Still running "${label}" — click Refresh in a moment.`;
+  if (pollId === ACTIVE_POLL_ID) {
+    text.textContent = `Still running "${label}" — click Refresh in a moment.`;
+  }
 }
 
 function dispatchDashboardAction(inputs) {
@@ -918,6 +947,21 @@ function triggerHealth() {
 function triggerBotRun() {
   dispatchWorkflow("chapter-bot.yml", { dry_run: "default", seed: "false", force_cloud: "true" }, "Run Cloud Cycle (DB-only)");
 }
+
+document.getElementById("channelsBody").addEventListener("click", (e) => {
+  const btn = e.target.closest("button[data-action]");
+  if (!btn) return;
+  const { action, cid, val, name } = btn.dataset;
+  if (action === "toggle_mode") dispatchDashboardAction({ action, channel_id: cid, comment_mode: val });
+  else if (action === "toggle_enabled") dispatchDashboardAction({ action, channel_id: cid, enabled: val });
+  else if (action === "set_owner") dispatchDashboardAction({ action, channel_id: cid, added_by: val });
+  else if (action === "remove_channel") confirmRemove(cid, name || cid);
+});
+
+document.getElementById("rejectedList").addEventListener("click", (e) => {
+  const btn = e.target.closest("button[data-action='unblock_channel']");
+  if (btn) dispatchDashboardAction({ action: "unblock_channel", channel_id: btn.dataset.cid });
+});
 
 updateConnectBtn();
 loadData();

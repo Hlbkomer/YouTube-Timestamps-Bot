@@ -337,11 +337,15 @@ class ChapterPipeline:
     ) -> RunSummary:
         """Run one complete check-and-post cycle across all configured channels."""
         current_time = now or utc_now()
+        summary = RunSummary()
+        if self.state.state.bot_paused:
+            logger.info("bot_paused=true in state.json; skipping pipeline run.")
+            return summary
+
         watched = channels if channels is not None else load_channels(
             self.settings.channels_config_path, self.settings.min_duration_minutes
         )
         channel_by_id = {ch.channel_id: ch for ch in watched}
-        summary = RunSummary()
 
         # 0. Retry any saved shared-library publishes without calling Gemini again
         self._retry_pending_publishes(now=current_time, summary=summary)
@@ -453,7 +457,31 @@ class ChapterPipeline:
             summary.candidates_evaluated += 1
             video = metadata_map.get(entry.video_id)
             if video is None:
-                logger.warning("Video %s missing from YouTube API response; skipping.", entry.video_id)
+                logger.warning("Video %s missing from YouTube API response; recording retry/miss.", entry.video_id)
+                existing_rec = self.state.get_video(entry.video_id)
+                if existing_rec is not None and existing_rec.status in (
+                    VideoStatus.PENDING_LIVE,
+                    VideoStatus.PENDING_TRANSCRIPT,
+                    VideoStatus.FAILED,
+                ):
+                    next_status = (
+                        VideoStatus.FAILED
+                        if existing_rec.retry_count >= 2
+                        else existing_rec.status
+                    )
+                    self.state.upsert_video(
+                        video_id=entry.video_id,
+                        channel_id=channel.channel_id,
+                        channel_name=channel.name,
+                        title=entry.title,
+                        published_at=entry.published_at,
+                        status=next_status,
+                        note="Video missing from YouTube API response (deleted or privated).",
+                        increment_retry=True,
+                        now=current_time,
+                    )
+                    if next_status == VideoStatus.FAILED:
+                        summary.failed.append(entry.video_id)
                 continue
 
             min_dur = channel.min_duration_minutes or self.settings.min_duration_minutes
@@ -650,6 +678,21 @@ class ChapterPipeline:
                     )
                     summary.skipped.append(video.video_id)
                     continue
+                except Exception as exc:
+                    logger.exception("Unexpected transcript error for %s", video.video_id)
+                    self.state.upsert_video(
+                        video_id=video.video_id,
+                        channel_id=channel.channel_id,
+                        channel_name=channel.name,
+                        title=video.title,
+                        published_at=video.published_at,
+                        status=VideoStatus.FAILED,
+                        note=f"Transcript error: {exc}",
+                        increment_retry=True,
+                        now=current_time,
+                    )
+                    summary.failed.append(video.video_id)
+                    continue
 
                 # 5. Generate and validate chapters via Gemini
                 try:
@@ -666,7 +709,7 @@ class ChapterPipeline:
                                 "estimated_cost_usd": last_u.estimated_cost_usd,
                             }
                         )
-                except (ChapterGenerationError, Exception) as exc:
+                except Exception as exc:
                     logger.exception("Chapter generation failed for %s", video.video_id)
                     self.state.upsert_video(
                         video_id=video.video_id,
@@ -723,6 +766,7 @@ class ChapterPipeline:
                     transcript_provider=transcript_provider_name,
                     note=f"Dry-run generated {len(chapters)} chapters.",
                     now=current_time,
+                    **usage_kwargs,
                 )
                 summary.dry_run_generated.append(video.video_id)
                 self.state.save()
@@ -1046,11 +1090,34 @@ class ChapterPipeline:
                 model=self.settings.gemini_model,
                 search_grounded=self.settings.gemini_enable_search,
             )
-            self.shared_chapters.publish(shared_record)
-            shared_published = True
+            try:
+                self.shared_chapters.publish(shared_record)
+                shared_published = True
+            except (SharedChaptersError, httpx.HTTPError) as exc:
+                self.state.upsert_video(
+                    video_id=video.video_id,
+                    channel_id=video.channel_id,
+                    channel_name=video.channel_title,
+                    title=video.title,
+                    published_at=video.published_at,
+                    status=VideoStatus.PENDING_PUBLISH,
+                    comment_id=comment_id,
+                    transcript_provider=transcript_provider,
+                    shared_published=False,
+                    pending_publish=shared_record,
+                    pending_target_status=(
+                        VideoStatus.POSTED if (post or comment_id) else VideoStatus.PUBLISHED_DB_ONLY
+                    ),
+                    note=f"Shared DB publish deferred: {exc}",
+                    increment_retry=True,
+                    now=generated_at,
+                    **usage_kwargs,
+                )
+                self.state.save()
+                raise
 
-        if post or publish_shared:
-            if reused_shared_record is None and shared_published:
+        if (post and (shared_published or reused_shared_record is None)) or publish_shared:
+            if reused_shared_record is None:
                 self.state.increment_daily_chapter_count(now=generated_at)
             status = VideoStatus.POSTED if (post or comment_id) else VideoStatus.PUBLISHED_DB_ONLY
             self.state.upsert_video(

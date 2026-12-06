@@ -110,14 +110,14 @@ def test_supadata_provider_converts_ms_to_seconds_and_ignores_extra_fields(
     assert "Supadata-Python-SDK/" in sdk_client.session.headers["User-Agent"]
 
     provider = SupadataTranscriptProvider(api_key="test-key", client=sdk_client)
-    res = provider.fetch("abc12345678", ["en"])
+    res = provider.fetch("abc12345678", ["cs-CZ", "en"])
 
     assert captured["method"] == "GET"
     assert captured["url"].endswith("/transcript")
     assert captured["kwargs"]["params"] == {
         "url": "https://www.youtube.com/watch?v=abc12345678",
         "mode": "native",
-        "lang": "en",
+        "lang": "cs",
     }
     assert captured["kwargs"]["timeout"] == 15.0
     assert res.provider == "supadata"

@@ -341,15 +341,22 @@ class YouTubeClient:
             cleaned = cleaned.split("youtube.com/", 1)[1].lstrip("/")
             if cleaned.startswith("channel/"):
                 cleaned = cleaned.split("/", 1)[1].split("/")[0]
+            elif cleaned.startswith(("c/", "user/")):
+                raise YouTubeClientError(
+                    f"Legacy /c/ or /user/ URL '{handle_or_id}' requires public page resolution."
+                )
             else:
                 cleaned = cleaned.split("/")[0]
 
         service = self._get_read_service()
-        if _CHANNEL_ID_RE.match(cleaned):
-            resp = service.channels().list(part="snippet", id=cleaned).execute()
-        else:
-            handle = cleaned if cleaned.startswith("@") else f"@{cleaned}"
-            resp = service.channels().list(part="snippet", forHandle=handle).execute()
+        try:
+            if _CHANNEL_ID_RE.match(cleaned):
+                resp = service.channels().list(part="snippet", id=cleaned).execute()
+            else:
+                handle = cleaned if cleaned.startswith("@") else f"@{cleaned}"
+                resp = service.channels().list(part="snippet", forHandle=handle).execute()
+        except Exception as exc:  # noqa: BLE001
+            self._raise_classified_error(exc, context=f"channels.list({handle_or_id})")
 
         items = resp.get("items", [])
         if not items:

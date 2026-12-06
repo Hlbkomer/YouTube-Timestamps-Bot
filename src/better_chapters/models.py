@@ -30,7 +30,7 @@ class VideoStatus(StrEnum):
     DRY_RUN = "dry_run"
     SKIPPED_TOO_OLD = "skipped_too_old"
     SKIPPED_TOO_SHORT = "skipped_too_short"
-    SKIPPED_HAS_CHAPTERS = "skipped_has_chapters"
+    SKIPPED_HAS_CHAPTERS = "skipped_has_chapters"  # legacy (kept for state.json compatibility)
     SKIPPED_COMMENTS_DISABLED = "skipped_comments_disabled"
     SKIPPED_NO_TRANSCRIPT = "skipped_no_transcript"
     FAILED = "failed"

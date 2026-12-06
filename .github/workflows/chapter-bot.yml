@@ -106,23 +106,21 @@ jobs:
               fh.write(f"run_allowed={'false' if paused else 'true'}\n")
           PY
 
-      - name: Install uv
+      - name: Install uv and Python 3.12
         if: steps.check_mac.outputs.should_run == 'true' && steps.check_pause.outputs.run_allowed == 'true'
         uses: astral-sh/setup-uv@v5
         with:
-          version: "latest"
-
-      - name: Set up Python 3.12
-        if: steps.check_mac.outputs.should_run == 'true' && steps.check_pause.outputs.run_allowed == 'true'
-        run: uv python install 3.12
+          enable-cache: true
+          python-version: "3.12"
 
       - name: Install dependencies
         if: steps.check_mac.outputs.should_run == 'true' && steps.check_pause.outputs.run_allowed == 'true'
-        run: uv sync --python 3.12
+        run: uv sync --frozen --python 3.12
 
       - name: Run Better Chapters
         if: steps.check_mac.outputs.should_run == 'true' && steps.check_pause.outputs.run_allowed == 'true'
         env:
+          IS_SEED: ${{ inputs.seed }}
           DRY_RUN: ${{ inputs.dry_run != '' && inputs.dry_run != 'default' && inputs.dry_run || vars.DRY_RUN || 'true' }}
           FORCE_DB_ONLY: ${{ vars.CLOUD_FORCE_DB_ONLY || 'true' }}
           RUNNER_LABEL: cloud-failover
@@ -136,6 +134,7 @@ jobs:
           MAX_BOT_POOL_COMMENTS_PER_DAY: ${{ vars.MAX_BOT_POOL_COMMENTS_PER_DAY || '20' }}
           MAX_BOT_CHANNEL_COMMENTS_PER_DAY: ${{ vars.MAX_BOT_CHANNEL_COMMENTS_PER_DAY || '1' }}
           MAX_COMMENTS_PER_HOUR: ${{ vars.MAX_COMMENTS_PER_HOUR || '6' }}
+          COMMENT_DELAY_SECONDS: ${{ vars.COMMENT_DELAY_SECONDS || '15' }}
           COMMENT_JITTER_SECONDS: ${{ vars.COMMENT_JITTER_SECONDS || '15' }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
           GEMINI_ENABLE_SEARCH: ${{ vars.GEMINI_ENABLE_SEARCH || 'true' }}
@@ -153,13 +152,18 @@ jobs:
           WEBSHARE_PROXY_PASSWORD: ${{ secrets.WEBSHARE_PROXY_PASSWORD }}
           SHARED_CHAPTERS_TOKEN: ${{ secrets.SHARED_CHAPTERS_TOKEN }}
           SHARED_CHAPTERS_REPO: ${{ vars.SHARED_CHAPTERS_REPO || 'Hlbkomer/YouTube-Shared-Chapters' }}
+          SHARED_CHAPTERS_BRANCH: ${{ vars.SHARED_CHAPTERS_BRANCH || 'main' }}
         run: |
-          if [ "${{ inputs.seed }}" = "true" ]; then
+          if [ "$IS_SEED" = "true" ]; then
             uv run --python 3.12 better-chapters seed
           else
             uv run --python 3.12 better-chapters run
           fi
-          uv run --python 3.12 better-chapters export-dashboard
+          if [ "$IS_SEED" = "true" ] || [ -n "$(git status --porcelain data/state.json)" ]; then
+            uv run --python 3.12 better-chapters export-dashboard
+          else
+            echo "No state changes; skipping dashboard export."
+          fi
 
       - name: Persist updated state
         if: steps.check_mac.outputs.should_run == 'true' && steps.check_pause.outputs.run_allowed == 'true'

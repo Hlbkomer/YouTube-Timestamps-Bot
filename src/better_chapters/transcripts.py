@@ -5,7 +5,6 @@ from __future__ import annotations
 import logging
 from typing import Any, NoReturn, Protocol
 
-import httpx
 import requests
 from supadata import Supadata
 from supadata.errors import SupadataError
@@ -72,6 +71,18 @@ class TranscriptProvider(Protocol):
         ...
 
 
+class _TimeoutSession(requests.Session):
+    """requests.Session that enforces a default timeout on every HTTP call."""
+
+    def __init__(self, timeout: float = 20.0) -> None:
+        super().__init__()
+        self._timeout = timeout
+
+    def request(self, method: str, url: str, *args: Any, **kwargs: Any) -> requests.Response:
+        kwargs.setdefault("timeout", self._timeout)
+        return super().request(method, url, *args, **kwargs)
+
+
 class DirectYouTubeTranscriptProvider:
     """Fetches transcripts using youtube-transcript-api (optionally via proxy)."""
 
@@ -82,11 +93,13 @@ class DirectYouTubeTranscriptProvider:
         proxy_url: str | None = None,
         webshare_username: str | None = None,
         webshare_password: str | None = None,
+        timeout: float = 20.0,
     ) -> None:
         self.name = name
         self.proxy_url = proxy_url
         self.webshare_username = webshare_username
         self.webshare_password = webshare_password
+        self.timeout = timeout
 
     def _build_api(self):
         from youtube_transcript_api import YouTubeTranscriptApi
@@ -107,7 +120,47 @@ class DirectYouTubeTranscriptProvider:
                 https_url=self.proxy_url,
             )
 
-        return YouTubeTranscriptApi(proxy_config=proxy_config)
+        return YouTubeTranscriptApi(
+            proxy_config=proxy_config,
+            http_client=_TimeoutSession(timeout=self.timeout),
+        )
+
+    def _classify_direct_error(
+        self,
+        video_id: str,
+        exc: Exception,
+        ytt_errors: Any,
+        *,
+        fallback_not_ready: bool = False,
+    ) -> NoReturn:
+        cls_name = type(exc).__name__
+        msg = str(exc)
+        blocked_names = {"RequestBlocked", "IpBlocked", "TooManyRequests"}
+        not_ready_names = {"TranscriptsDisabled", "NoTranscriptFound"}
+        unavailable_names = {"VideoUnavailable", "InvalidVideoId", "AgeRestricted"}
+
+        if cls_name in blocked_names or "429" in msg or "blocking requests" in msg.lower():
+            raise TranscriptBlockedError(f"{self.name} blocked for {video_id}: {exc}") from exc
+        if cls_name in not_ready_names:
+            raise TranscriptNotReadyError(
+                f"{self.name} found no transcript yet for {video_id}: {exc}"
+            ) from exc
+        if cls_name in unavailable_names:
+            raise TranscriptUnavailableError(
+                f"{self.name} video unavailable {video_id}: {exc}"
+            ) from exc
+
+        exc_module = type(exc).__module__ or ""
+        if isinstance(
+            exc, getattr(ytt_errors, "YouTubeTranscriptApiException", Exception)
+        ) or exc_module.startswith(("requests.", "urllib3.")):
+            raise TranscriptBlockedError(f"{self.name} error for {video_id}: {exc}") from exc
+
+        if fallback_not_ready:
+            raise TranscriptNotReadyError(
+                f"{self.name} found no transcript yet for {video_id}: {exc}"
+            ) from exc
+        raise exc
 
     def fetch(self, video_id: str, languages: list[str]) -> TranscriptResult:
         from youtube_transcript_api import _errors as ytt_errors
@@ -117,9 +170,8 @@ class DirectYouTubeTranscriptProvider:
 
         try:
             fetched = api.fetch(video_id, languages=langs)
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001
             cls_name = type(exc).__name__
-            msg = str(exc)
 
             # If preferred languages weren't found (e.g. non-English video without metadata),
             # pick the first available original transcript track instead of failing over.
@@ -142,35 +194,12 @@ class DirectYouTubeTranscriptProvider:
                         ) from exc
                 except TranscriptNotReadyError:
                     raise
-                except Exception as list_exc:
-                    raise TranscriptNotReadyError(
-                        f"{self.name} found no transcript yet for {video_id}: {list_exc}"
-                    ) from list_exc
+                except Exception as list_exc:  # noqa: BLE001
+                    self._classify_direct_error(
+                        video_id, list_exc, ytt_errors, fallback_not_ready=True
+                    )
             else:
-                blocked_names = {"RequestBlocked", "IpBlocked", "TooManyRequests"}
-                not_ready_names = {"TranscriptsDisabled"}
-                unavailable_names = {"VideoUnavailable", "InvalidVideoId", "AgeRestricted"}
-
-                if cls_name in blocked_names or "429" in msg or "blocking requests" in msg.lower():
-                    raise TranscriptBlockedError(
-                        f"{self.name} blocked for {video_id}: {exc}"
-                    ) from exc
-                if cls_name in not_ready_names:
-                    raise TranscriptNotReadyError(
-                        f"{self.name} found no transcript yet for {video_id}: {exc}"
-                    ) from exc
-                if cls_name in unavailable_names:
-                    raise TranscriptUnavailableError(
-                        f"{self.name} video unavailable {video_id}: {exc}"
-                    ) from exc
-
-                # Treat other youtube-transcript-api or requests network failures as IP/network blocks
-                exc_module = type(exc).__module__ or ""
-                if isinstance(
-                    exc, getattr(ytt_errors, "YouTubeTranscriptApiException", Exception)
-                ) or exc_module.startswith(("requests.", "urllib3.")):
-                    raise TranscriptBlockedError(f"{self.name} error for {video_id}: {exc}") from exc
-                raise
+                self._classify_direct_error(video_id, exc, ytt_errors)
 
         raw_snippets = fetched.to_raw_data() if hasattr(fetched, "to_raw_data") else list(fetched)
         segments = [
@@ -250,13 +279,14 @@ class SupadataTranscriptProvider:
 
     def fetch(self, video_id: str, languages: list[str]) -> TranscriptResult:
         langs = languages or ["en"]
+        primary_lang = langs[0].split("-")[0].lower() or "en"
         url = f"https://www.youtube.com/watch?v={video_id}"
         client = self._get_client()
 
         try:
             result = client.transcript(
                 url=url,
-                lang=langs[0],
+                lang=primary_lang,
                 text=False,
                 mode="native",
             )
@@ -289,7 +319,9 @@ class SupadataTranscriptProvider:
         except TypeError as exc:
             if isinstance(exc.__context__, requests.HTTPError):
                 self._handle_http_error(video_id, exc.__context__)
-            raise
+            raise TranscriptBlockedError(f"Supadata SDK parse error for {video_id}: {exc}") from exc
+        except ValueError as exc:
+            raise TranscriptBlockedError(f"Supadata invalid JSON for {video_id}: {exc}") from exc
 
         if isinstance(result, BatchJob):
             raise TranscriptNotReadyError(
@@ -356,7 +388,7 @@ class ChainedTranscriptFetcher:
                 # Direct / proxy provider already reached YouTube without an IP block and confirmed
                 # no captions exist yet; stop immediately so we don't burn paid Supadata credits.
                 raise
-            except (TranscriptBlockedError, httpx.HTTPError) as exc:
+            except (TranscriptBlockedError, requests.RequestException) as exc:
                 logger.warning(
                     "Transcript provider %s failed/blocked for %s (%s); trying next provider.",
                     provider.name,
@@ -392,7 +424,7 @@ def build_transcript_fetcher(settings: Settings) -> ChainedTranscriptFetcher:
             )
         )
 
-    if settings.supadata_api_key:
-        providers.append(SupadataTranscriptProvider(api_key=settings.supadata_api_key))
+    if settings.has_supadata_api_key:
+        providers.append(SupadataTranscriptProvider(api_key=settings.supadata_api_key.strip()))
 
     return ChainedTranscriptFetcher(providers)

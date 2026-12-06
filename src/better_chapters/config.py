@@ -15,6 +15,7 @@ from better_chapters.models import (
     ChannelsFile,
     CommentMode,
 )
+from better_chapters.state import atomic_write_text
 
 _CHANNELS_HEADER = """\
 # Channels watched by Better Chapters (managed by you + El Chapo Boto).
@@ -119,6 +120,16 @@ class Settings(BaseSettings):
         val = self.youtube_api_key.strip()
         return bool(val and not val.startswith("your-"))
 
+    @property
+    def has_gemini_api_key(self) -> bool:
+        val = self.gemini_api_key.strip()
+        return bool(val and not val.startswith("your-"))
+
+    @property
+    def has_supadata_api_key(self) -> bool:
+        val = self.supadata_api_key.strip()
+        return bool(val and not val.startswith("your-"))
+
 
 def load_channels_file(path: Path) -> ChannelsFile:
     """Load the full channels.yaml structure including disabled and rejected channels."""
@@ -213,8 +224,7 @@ def save_channels_file(path: Path, data: ChannelsFile) -> None:
         allow_unicode=True,
         default_flow_style=False,
     )
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(header + "\n" + body, encoding="utf-8")
+    atomic_write_text(path, header + "\n" + body)
 
 
 def append_channel_to_config(

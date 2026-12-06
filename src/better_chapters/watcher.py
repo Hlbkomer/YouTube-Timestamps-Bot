@@ -7,6 +7,7 @@ import logging
 import re
 import xml.etree.ElementTree as ET
 from datetime import UTC, datetime
+from urllib.parse import urljoin, urlparse
 
 import httpx
 
@@ -18,13 +19,42 @@ RSS_URL_TEMPLATE = "https://www.youtube.com/feeds/videos.xml?channel_id={channel
 ATOM_NS = {"atom": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 _EXTERNAL_CHANNEL_ID_RE = re.compile(r'"(?:channelId|externalId)"\s*:\s*"(UC[\w-]{22})"')
 _AUTHOR_NAME_RE = re.compile(r'"(?:author|ownerChannelName)"\s*:\s*"([^"]+)"')
+_ALLOWED_YOUTUBE_HOSTS = frozenset({"youtube.com", "www.youtube.com", "m.youtube.com", "youtu.be"})
+
+
+def _validate_youtube_url(raw_url: str) -> str:
+    """Validate that a user-supplied URL points strictly to an allowed YouTube host over HTTPS."""
+    parsed = urlparse(raw_url)
+    if parsed.scheme not in ("http", "https"):
+        raise ValueError(f"Unsupported URL scheme for YouTube channel lookup: {parsed.scheme!r}")
+    host = (parsed.hostname or "").lower()
+    if host not in _ALLOWED_YOUTUBE_HOSTS:
+        raise ValueError(f"Refusing non-YouTube host for channel lookup: {host!r}")
+    if parsed.username or parsed.password or parsed.port not in (None, 80, 443):
+        raise ValueError("Refusing YouTube URL with credentials or non-standard port.")
+    # Always upgrade to HTTPS on allowed YouTube hosts
+    return parsed._replace(scheme="https").geturl()
+
+
+def _fetch_youtube_html_safe(url: str, *, headers: dict[str, str], timeout: float) -> str:
+    """Fetch a YouTube page while validating every redirect hop stays on YouTube."""
+    current = _validate_youtube_url(url)
+    with httpx.Client(follow_redirects=False, timeout=timeout) as client:
+        for _ in range(5):
+            resp = client.get(current, headers=headers)
+            if resp.is_redirect and "location" in resp.headers:
+                current = _validate_youtube_url(urljoin(current, resp.headers["location"]))
+                continue
+            resp.raise_for_status()
+            return resp.text
+    raise ValueError(f"Too many redirects resolving YouTube URL: {url}")
 
 
 def resolve_channel_public(handle_or_url: str, timeout: float = 15.0) -> tuple[str, str]:
     """Resolve a YouTube video URL, channel URL, or @handle to (channel_id, name) without an API key."""
     raw = handle_or_url.strip()
     if raw.startswith(("http://", "https://")):
-        url = raw
+        url = _validate_youtube_url(raw)
     elif raw.startswith("UC") and len(raw) == 24:
         url = f"https://www.youtube.com/channel/{raw}"
     else:
@@ -32,10 +62,7 @@ def resolve_channel_public(handle_or_url: str, timeout: float = 15.0) -> tuple[s
         url = f"https://www.youtube.com/{handle}"
 
     headers = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"}
-    with httpx.Client(follow_redirects=True, timeout=timeout) as client:
-        resp = client.get(url, headers=headers)
-        resp.raise_for_status()
-        html = resp.text
+    html = _fetch_youtube_html_safe(url, headers=headers, timeout=timeout)
 
     ch_match = _EXTERNAL_CHANNEL_ID_RE.search(html)
     if not ch_match:

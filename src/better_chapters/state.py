@@ -21,6 +21,24 @@ def utc_now() -> datetime:
     return datetime.now(UTC)
 
 
+def ensure_utc(dt: datetime) -> datetime:
+    return dt.replace(tzinfo=UTC) if dt.tzinfo is None else dt.astimezone(UTC)
+
+
+def atomic_write_text(path: Path, content: str) -> None:
+    """Atomically write UTF-8 text to path via a temp file in the same directory."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_name = tempfile.mkstemp(dir=path.parent, suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as tmp_file:
+            tmp_file.write(content)
+        os.replace(tmp_name, path)
+    except Exception:
+        if os.path.exists(tmp_name):
+            os.unlink(tmp_name)
+        raise
+
+
 def utc_date_key(dt: datetime | None = None) -> str:
     return (dt or utc_now()).astimezone(UTC).strftime("%Y-%m-%d")
 
@@ -61,19 +79,9 @@ class StateStore:
     def save(self) -> None:
         """Atomically persist state as deterministic pretty JSON (git-diff friendly)."""
         self._prune_old_counters()
-        self.path.parent.mkdir(parents=True, exist_ok=True)
         payload = self.state.model_dump(mode="json", exclude_none=True)
         serialized = json.dumps(payload, indent=2, sort_keys=True, ensure_ascii=False) + "\n"
-
-        fd, tmp_name = tempfile.mkstemp(dir=self.path.parent, suffix=".tmp")
-        try:
-            with os.fdopen(fd, "w", encoding="utf-8") as tmp_file:
-                tmp_file.write(serialized)
-            os.replace(tmp_name, self.path)
-        except Exception:
-            if os.path.exists(tmp_name):
-                os.unlink(tmp_name)
-            raise
+        atomic_write_text(self.path, serialized)
 
     def _prune_old_counters(self, keep_days: int = 30) -> None:
         cutoff = (utc_now() - timedelta(days=keep_days)).strftime("%Y-%m-%d")

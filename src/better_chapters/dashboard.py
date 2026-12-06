@@ -5,12 +5,13 @@ from __future__ import annotations
 import json
 import logging
 import re
+import threading
 import webbrowser
 from datetime import UTC, timedelta
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any
-from urllib.parse import urlparse
+from urllib.parse import unquote, urlparse
 
 import httpx
 
@@ -24,15 +25,16 @@ from better_chapters.config import (
 )
 from better_chapters.models import BOT_NAME, USER_OWNER, ChannelConfig, CommentMode
 from better_chapters.pipeline import ChapterPipeline
-from better_chapters.state import StateStore, utc_now
+from better_chapters.state import StateStore, atomic_write_text, utc_now
 from better_chapters.watcher import resolve_channel_public
 from better_chapters.youtube_client import YouTubeClient
 
 logger = logging.getLogger(__name__)
 _CHAPTERS_COUNT_RE = re.compile(r"(\d+)\s+chapters?", re.IGNORECASE)
+_MAX_REQUEST_BODY_BYTES = 65_536
 
 
-def _resolve_channel_reference(settings: Settings, ref: str) -> tuple[str, str]:
+def resolve_channel_reference(settings: Settings, ref: str) -> tuple[str, str]:
     cleaned = ref.strip()
     if settings.has_youtube_oauth or settings.has_youtube_api_key:
         if "watch?v=" in cleaned or "youtu.be/" in cleaned or "/shorts/" in cleaned:
@@ -342,11 +344,9 @@ def build_dashboard_payload(
 def export_dashboard_json(settings: Settings) -> dict[str, Any]:
     """Export static docs/dashboard.json for the hosted GitHub Pages dashboard."""
     payload = build_dashboard_payload(settings, include_live_supadata=True)
-    out_path = settings.dashboard_json_path
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(
+    atomic_write_text(
+        settings.dashboard_json_path,
         json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
-        encoding="utf-8",
     )
     return payload
 
@@ -357,6 +357,7 @@ _DASHBOARD_HTML = """\
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="referrer" content="no-referrer" />
 <title>El Chapo Boto — Channel Manager</title>
 <style>
   :root {
@@ -536,9 +537,9 @@ function render() {
     tbody.innerHTML = rows.map(ch => `
       <tr>
         <td>
-          <a href="${ch.url}" target="_blank" rel="noopener"><strong>${escapeHtml(ch.name)}</strong></a>
+          <a href="${safeHttpsUrl(ch.url)}" target="_blank" rel="noopener"><strong>${escapeHtml(ch.name)}</strong></a>
           ${ch.enabled ? '' : ' <span class="badge b-paused">Paused</span>'}
-          <div style="font-size:11px;color:var(--muted);">${ch.channel_id} · >=${ch.min_duration_minutes}m · ${ch.languages.join(', ')}</div>
+          <div style="font-size:11px;color:var(--muted);">${escapeHtml(ch.channel_id)} · >=${Number(ch.min_duration_minutes) || 0}m · ${escapeHtml((ch.languages || []).join(', '))}</div>
         </td>
         <td>${ch.is_bot_channel ? '<span class="badge b-bot">El Chapo Boto</span>' : '<span class="badge b-user">Added by Me</span>'}</td>
         <td>${ch.comment_mode === 'comment' ? '<span class="badge b-comment">comment</span>' : '<span class="badge b-db">db_only</span>'}</td>
@@ -547,17 +548,17 @@ function render() {
         <td>${ch.checked_comments ? ch.avg_likes.toFixed(1) + ' (' + ch.total_likes + ')' : '—'}</td>
         <td>
           <div class="actions">
-            <button class="sm" onclick="patchChannel('${ch.channel_id}', {comment_mode: '${ch.comment_mode === 'comment' ? 'db_only' : 'comment'}'})">
+            <button class="sm" data-op="mode" data-cid="${escapeHtml(ch.channel_id)}" data-val="${ch.comment_mode === 'comment' ? 'db_only' : 'comment'}">
               ${ch.comment_mode === 'comment' ? 'Switch DB-Only' : 'Enable Comments'}
             </button>
-            <button class="sm" onclick="patchChannel('${ch.channel_id}', {enabled: ${!ch.enabled}})">
+            <button class="sm" data-op="enabled" data-cid="${escapeHtml(ch.channel_id)}" data-val="${!ch.enabled}">
               ${ch.enabled ? 'Pause' : 'Resume'}
             </button>
             ${ch.is_bot_channel
-              ? `<button class="sm" onclick="patchChannel('${ch.channel_id}', {added_by: '${DATA.user_owner}'})">Promote VIP</button>`
-              : `<button class="sm" onclick="patchChannel('${ch.channel_id}', {added_by: '${DATA.bot_name}'})">Move to Pool</button>`
+              ? `<button class="sm" data-op="owner" data-cid="${escapeHtml(ch.channel_id)}" data-val="${escapeHtml(DATA.user_owner)}">Promote VIP</button>`
+              : `<button class="sm" data-op="owner" data-cid="${escapeHtml(ch.channel_id)}" data-val="${escapeHtml(DATA.bot_name)}">Move to Pool</button>`
             }
-            <button class="sm danger" onclick="removeChannel('${ch.channel_id}', '${escapeJs(ch.name)}')">Remove</button>
+            <button class="sm danger" data-op="remove" data-cid="${escapeHtml(ch.channel_id)}" data-name="${escapeHtml(ch.name)}">Remove</button>
           </div>
         </td>
       </tr>
@@ -565,13 +566,13 @@ function render() {
   }
 
   const rejSec = document.getElementById('rejectedSection');
-  const rejItems = DATA.rejected_channel_items || (DATA.rejected_channels || []).map(cid => ({channel_id: cid, name: cid}));
+  const rejItems = DATA.rejected_channel_items || [];
   if (rejItems.length) {
     rejSec.style.display = 'block';
     document.getElementById('rejectedList').innerHTML = rejItems.map(item => `
       <span class="rej-chip">
-        <a href="https://www.youtube.com/channel/${item.channel_id}" target="_blank" rel="noopener" title="${escapeHtml(item.channel_id)}">${escapeHtml(item.name)}</a>
-        <button class="sm" onclick="unblockChannel('${item.channel_id}')">Unblock</button>
+        <a href="https://www.youtube.com/channel/${encodeURIComponent(item.channel_id)}" target="_blank" rel="noopener" title="${escapeHtml(item.channel_id)}">${escapeHtml(item.name)}</a>
+        <button class="sm" data-op="unblock" data-cid="${escapeHtml(item.channel_id)}">Unblock</button>
       </span>
     `).join('');
   } else {
@@ -580,11 +581,28 @@ function render() {
 }
 
 function escapeHtml(s) {
-  return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+  return String(s ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 }
-function escapeJs(s) {
-  return String(s).replace(/[\\\\'"&<>]/g, m => ({'\\\\':'\\\\\\\\',"'":"\\\\'",'"':'&quot;','&':'&amp;','<':'&lt;','>':'&gt;'}[m]));
+function safeHttpsUrl(raw) {
+  try {
+    const u = new URL(String(raw || ''));
+    return u.protocol === 'https:' ? escapeHtml(u.href) : '#';
+  } catch (_) { return '#'; }
 }
+
+document.getElementById('tbody').addEventListener('click', (e) => {
+  const btn = e.target.closest('button[data-op]');
+  if (!btn) return;
+  const { op, cid, val, name } = btn.dataset;
+  if (op === 'mode') patchChannel(cid, { comment_mode: val });
+  else if (op === 'enabled') patchChannel(cid, { enabled: val === 'true' });
+  else if (op === 'owner') patchChannel(cid, { added_by: val });
+  else if (op === 'remove') removeChannel(cid, name || cid);
+});
+document.getElementById('rejectedList').addEventListener('click', (e) => {
+  const btn = e.target.closest('button[data-op="unblock"]');
+  if (btn) unblockChannel(btn.dataset.cid);
+});
 
 async function addChannel(e) {
   e.preventDefault();
@@ -650,6 +668,7 @@ def create_dashboard_server(
     port: int = 8765,
 ) -> ThreadingHTTPServer:
     """Create the local HTTP dashboard server without starting its loop."""
+    state_lock = threading.Lock()
 
     class DashboardHandler(BaseHTTPRequestHandler):
         def log_message(self, format: str, *args: object) -> None:
@@ -663,12 +682,48 @@ def create_dashboard_server(
             self.end_headers()
             self.wfile.write(raw)
 
+        def _check_csrf(self, *, require_json: bool = True) -> bool:
+            bound_port = self.server.server_address[1]
+            allowed_origins = {
+                f"http://{host}:{bound_port}",
+                f"http://127.0.0.1:{bound_port}",
+                f"http://localhost:{bound_port}",
+            }
+            origin = (self.headers.get("Origin") or "").strip().rstrip("/")
+            if origin and origin not in allowed_origins:
+                self._send_json({"error": "Cross-origin request forbidden"}, status=HTTPStatus.FORBIDDEN)
+                return False
+            fetch_site = (self.headers.get("Sec-Fetch-Site") or "").strip().lower()
+            if fetch_site and fetch_site not in ("same-origin", "none"):
+                self._send_json({"error": "Cross-site request forbidden"}, status=HTTPStatus.FORBIDDEN)
+                return False
+            if require_json:
+                ctype = (self.headers.get("Content-Type") or "").split(";", 1)[0].strip().lower()
+                if ctype != "application/json":
+                    self._send_json(
+                        {"error": "Content-Type must be application/json"},
+                        status=HTTPStatus.UNSUPPORTED_MEDIA_TYPE,
+                    )
+                    return False
+            return True
+
         def _read_json(self) -> dict[str, Any]:
-            length = int(self.headers.get("Content-Length", "0") or "0")
-            if length <= 0:
+            raw_len = (self.headers.get("Content-Length") or "0").strip()
+            try:
+                length = int(raw_len)
+            except ValueError as exc:
+                raise ValueError("Invalid Content-Length header") from exc
+            if length < 0:
+                raise ValueError("Invalid Content-Length header")
+            if length > _MAX_REQUEST_BODY_BYTES:
+                raise ValueError("Request body too large")
+            if length == 0:
                 return {}
             body = self.rfile.read(length).decode("utf-8")
-            return json.loads(body) if body.strip() else {}
+            parsed = json.loads(body) if body.strip() else {}
+            if not isinstance(parsed, dict):
+                raise TypeError("JSON body must be an object")
+            return parsed
 
         def do_GET(self) -> None:
             parsed = urlparse(self.path)
@@ -683,7 +738,9 @@ def create_dashboard_server(
 
             if parsed.path == "/api/state":
                 try:
-                    self._send_json(build_dashboard_payload(settings))
+                    with state_lock:
+                        payload = build_dashboard_payload(settings)
+                    self._send_json(payload)
                 except Exception as exc:  # noqa: BLE001
                     self._send_json({"error": str(exc)}, status=HTTPStatus.INTERNAL_SERVER_ERROR)
                 return
@@ -691,6 +748,8 @@ def create_dashboard_server(
             self._send_json({"error": "Not found"}, status=HTTPStatus.NOT_FOUND)
 
         def do_POST(self) -> None:
+            if not self._check_csrf(require_json=True):
+                return
             parsed = urlparse(self.path)
             if parsed.path == "/api/channels":
                 try:
@@ -699,36 +758,37 @@ def create_dashboard_server(
                     if not ref:
                         self._send_json({"error": "Channel reference is required"}, status=400)
                         return
-                    channel_id, title = _resolve_channel_reference(settings, ref)
+                    channel_id, title = resolve_channel_reference(settings, ref)
                     min_dur = int(body.get("min_duration", settings.min_duration_minutes))
                     langs = body.get("languages") or ["en"]
                     category = body.get("category") or None
-                    added = append_channel_to_config(
-                        settings.channels_config_path,
-                        name=title,
-                        channel_id=channel_id,
-                        min_duration_minutes=min_dur,
-                        languages=langs,
-                        added_by=USER_OWNER,
-                        comment_mode=CommentMode.COMMENT,
-                        category=category,
-                    )
-                    seeded = 0
-                    if added:
-                        pipeline = ChapterPipeline(settings)
-                        seeded = pipeline.seed_channels(
-                            [
-                                ChannelConfig(
-                                    name=title,
-                                    channel_id=channel_id,
-                                    added_by=USER_OWNER,
-                                    min_duration_minutes=min_dur,
-                                    languages=langs,
-                                    category=category,
-                                )
-                            ]
+                    with state_lock:
+                        added = append_channel_to_config(
+                            settings.channels_config_path,
+                            name=title,
+                            channel_id=channel_id,
+                            min_duration_minutes=min_dur,
+                            languages=langs,
+                            added_by=USER_OWNER,
+                            comment_mode=CommentMode.COMMENT,
+                            category=category,
                         )
-                    export_dashboard_json(settings)
+                        seeded = 0
+                        if added:
+                            pipeline = ChapterPipeline(settings)
+                            seeded = pipeline.seed_channels(
+                                [
+                                    ChannelConfig(
+                                        name=title,
+                                        channel_id=channel_id,
+                                        added_by=USER_OWNER,
+                                        min_duration_minutes=min_dur,
+                                        languages=langs,
+                                        category=category,
+                                    )
+                                ]
+                            )
+                        export_dashboard_json(settings)
                     self._send_json(
                         {"added": added, "channel_id": channel_id, "name": title, "seeded": seeded}
                     )
@@ -737,40 +797,47 @@ def create_dashboard_server(
                 return
 
             if parsed.path == "/api/canary/reset":
-                state = StateStore(settings.state_file_path)
-                state.set_shadowban_status(
-                    detected=False,
-                    note="Manually resumed from dashboard.",
-                    resumed=True,
-                )
-                state.save()
-                export_dashboard_json(settings)
-                self._send_json({"ok": True})
+                try:
+                    with state_lock:
+                        state = StateStore(settings.state_file_path)
+                        state.set_shadowban_status(
+                            detected=False,
+                            note="Manually resumed from dashboard.",
+                            resumed=True,
+                        )
+                        state.save()
+                        export_dashboard_json(settings)
+                    self._send_json({"ok": True})
+                except Exception as exc:  # noqa: BLE001
+                    self._send_json({"error": str(exc)}, status=HTTPStatus.INTERNAL_SERVER_ERROR)
                 return
 
             self._send_json({"error": "Not found"}, status=HTTPStatus.NOT_FOUND)
 
         def do_PATCH(self) -> None:
+            if not self._check_csrf(require_json=True):
+                return
             parsed = urlparse(self.path)
             if parsed.path.startswith("/api/channels/"):
-                channel_id = parsed.path.split("/api/channels/", 1)[1]
+                channel_id = unquote(parsed.path.split("/api/channels/", 1)[1])
                 try:
                     body = self._read_json()
                     mode_raw = body.get("comment_mode")
                     mode = CommentMode(mode_raw) if mode_raw else None
-                    updated = update_channel_in_config(
-                        settings.channels_config_path,
-                        channel_id,
-                        enabled=body.get("enabled"),
-                        comment_mode=mode,
-                        added_by=body.get("added_by"),
-                        min_duration_minutes=body.get("min_duration_minutes"),
-                        category=body.get("category"),
-                    )
-                    if updated is None:
-                        self._send_json({"error": "Channel not found"}, status=404)
-                        return
-                    export_dashboard_json(settings)
+                    with state_lock:
+                        updated = update_channel_in_config(
+                            settings.channels_config_path,
+                            channel_id,
+                            enabled=body.get("enabled"),
+                            comment_mode=mode,
+                            added_by=body.get("added_by"),
+                            min_duration_minutes=body.get("min_duration_minutes"),
+                            category=body.get("category"),
+                        )
+                        if updated is None:
+                            self._send_json({"error": "Channel not found"}, status=404)
+                            return
+                        export_dashboard_json(settings)
                     self._send_json({"ok": True, "channel_id": updated.channel_id})
                 except Exception as exc:  # noqa: BLE001
                     self._send_json({"error": str(exc)}, status=HTTPStatus.BAD_REQUEST)
@@ -779,27 +846,37 @@ def create_dashboard_server(
             self._send_json({"error": "Not found"}, status=HTTPStatus.NOT_FOUND)
 
         def do_DELETE(self) -> None:
+            if not self._check_csrf(require_json=False):
+                return
             parsed = urlparse(self.path)
             if parsed.path.startswith("/api/channels/"):
-                channel_id = parsed.path.split("/api/channels/", 1)[1]
-                removed = remove_channel_from_config(
-                    settings.channels_config_path, channel_id, record_rejection=True
-                )
-                if removed is None:
-                    self._send_json({"error": "Channel not found"}, status=404)
-                    return
-                export_dashboard_json(settings)
-                self._send_json({"ok": True, "removed": removed.name})
+                channel_id = unquote(parsed.path.split("/api/channels/", 1)[1])
+                try:
+                    with state_lock:
+                        removed = remove_channel_from_config(
+                            settings.channels_config_path, channel_id, record_rejection=True
+                        )
+                        if removed is None:
+                            self._send_json({"error": "Channel not found"}, status=404)
+                            return
+                        export_dashboard_json(settings)
+                    self._send_json({"ok": True, "removed": removed.name})
+                except Exception as exc:  # noqa: BLE001
+                    self._send_json({"error": str(exc)}, status=HTTPStatus.INTERNAL_SERVER_ERROR)
                 return
 
             if parsed.path.startswith("/api/rejected/"):
-                channel_id = parsed.path.split("/api/rejected/", 1)[1]
-                ok = unblock_rejected_channel(settings.channels_config_path, channel_id)
-                if not ok:
-                    self._send_json({"error": "Channel ID not in rejected list"}, status=404)
-                    return
-                export_dashboard_json(settings)
-                self._send_json({"ok": True})
+                channel_id = unquote(parsed.path.split("/api/rejected/", 1)[1])
+                try:
+                    with state_lock:
+                        ok = unblock_rejected_channel(settings.channels_config_path, channel_id)
+                        if not ok:
+                            self._send_json({"error": "Channel ID not in rejected list"}, status=404)
+                            return
+                        export_dashboard_json(settings)
+                    self._send_json({"ok": True})
+                except Exception as exc:  # noqa: BLE001
+                    self._send_json({"error": str(exc)}, status=HTTPStatus.INTERNAL_SERVER_ERROR)
                 return
 
             self._send_json({"error": "Not found"}, status=HTTPStatus.NOT_FOUND)
