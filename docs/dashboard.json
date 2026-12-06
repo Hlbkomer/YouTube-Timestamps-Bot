@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-06T18:50:17.489426+00:00",
+  "generated_at": "2026-12-06T19:31:30.528157+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "mac-local",
+    "runner_label": "cloud-failover",
     "mac_heartbeat_utc": "2026-12-05T22:58:54Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 109,
+      "used_credits": 110,
       "max_credits": 200,
-      "remaining_credits": 91
+      "remaining_credits": 90
     },
     "gemini_usage": {
-      "tracked_videos": 120,
-      "total_input_tokens": 5138016,
-      "total_output_tokens": 417420,
-      "total_thoughts_tokens": 269623,
-      "total_cost_usd": 3.4508,
-      "today_cost_usd": 0.4929,
-      "avg_cost_per_video": 0.0288
+      "tracked_videos": 121,
+      "total_input_tokens": 5149379,
+      "total_output_tokens": 419100,
+      "total_thoughts_tokens": 270663,
+      "total_cost_usd": 3.4657,
+      "today_cost_usd": 0.5078,
+      "avg_cost_per_video": 0.0286
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 8,
     "max_bot_pool_channels": 30,
     "comments_today": 1,
     "max_comments_per_day": 8,
-    "chapters_today": 14,
+    "chapters_today": 15,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
     "bot_pool_chapters_today": 2,
     "max_bot_pool_chapters_per_day": 20,
-    "comments_this_hour": 1,
+    "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 60,
-    "total_db_only": 207,
-    "total_shared_library": 267,
+    "total_db_only": 208,
+    "total_shared_library": 268,
     "total_likes": 151,
     "total_replies": 9,
     "avg_likes_overall": 2.65,
     "provider_counts": {
       "direct": 178,
-      "supadata": 82,
+      "supadata": 83,
       "shared": 7
     },
     "queue_counts": {
@@ -141,8 +141,8 @@
     {
       "date": "2026-12-06",
       "comments": 1,
-      "db_only": 51,
-      "total": 52
+      "db_only": 52,
+      "total": 53
     }
   ],
   "queue_items": [],
@@ -405,7 +405,7 @@
       ],
       "comments_today": 0,
       "posted_count": 7,
-      "db_only_count": 7,
+      "db_only_count": 8,
       "total_likes": 3,
       "avg_likes": 0.43,
       "checked_comments": 7,
@@ -663,6 +663,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "1WakWKXbP1Q",
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "title": "Gamers WON... GTA 6 Boycott & PlayStation CANCELS‼️😭 - Asmongold, Moist Critical on GTA 6 PS5 & Xbox",
+      "status": "published_db_only",
+      "updated_at": "2026-12-06T19:30:49.629377+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 17,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 11363,
+      "output_tokens": 1680,
+      "estimated_cost_usd": 0.014822,
+      "note": "Published 17 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "7HxkY_QPg7U",
       "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
@@ -2642,26 +2662,6 @@
       "output_tokens": 5134,
       "estimated_cost_usd": 0.056586,
       "note": "Published 48 chapters to shared library (JRE backlog batch)."
-    },
-    {
-      "video_id": "uob3BtMixuo",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2530 - Timothy Alberino",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T18:04:20.250645+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 33,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 45433,
-      "output_tokens": 2921,
-      "estimated_cost_usd": 0.045028,
-      "note": "Published 33 chapters to shared library (JRE backlog batch)."
     }
   ],
   "rejected_channel_items": [

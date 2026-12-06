@@ -34,7 +34,7 @@
     "2026-12-03": 19,
     "2026-12-04": 16,
     "2026-12-05": 15,
-    "2026-12-06": 14
+    "2026-12-06": 15
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -428,6 +428,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T20:21:20.818974Z",
       "video_id": "1WVv39tLlzg"
+    },
+    "1WakWKXbP1Q": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "estimated_cost_usd": 0.014822,
+      "first_seen_at": "2026-12-06T19:30:49.629377Z",
+      "input_tokens": 11363,
+      "model": "gemini-3.8-flash",
+      "note": "Published 17 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1680,
+      "published_at": "2026-12-06T19:15:01Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1040,
+      "title": "Gamers WON... GTA 6 Boycott & PlayStation CANCELS‼️😭 - Asmongold, Moist Critical on GTA 6 PS5 & Xbox",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-06T19:30:49.629377Z",
+      "video_id": "1WakWKXbP1Q"
     },
     "1YBf36c77aA": {
       "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
