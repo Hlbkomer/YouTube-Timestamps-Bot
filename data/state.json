@@ -31,7 +31,7 @@
     "2026-12-03": 19,
     "2026-12-04": 16,
     "2026-12-05": 15,
-    "2026-12-06": 8
+    "2026-12-06": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2834,6 +2834,25 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "I6qUyVT6E0k"
     },
+    "IHtD1BUvurc": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.008641,
+      "first_seen_at": "2026-12-06T17:15:34.533625Z",
+      "input_tokens": 3906,
+      "model": "gemini-3.8-flash",
+      "note": "Published 15 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1523,
+      "published_at": "2026-12-06T17:00:30Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 999,
+      "title": "THIS ACTUALLY HAPPENED..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-06T17:15:34.533625Z",
+      "video_id": "IHtD1BUvurc"
+    },
     "IeCEMjHmd4Q": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -5203,6 +5222,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:40:31.948054Z",
       "video_id": "ZHjNWVhHdJ8"
+    },
+    "ZInmbcL413M": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-06T17:15:34.533625Z",
+      "note": "Duration 128s is below minimum 900s.",
+      "published_at": "2026-12-06T17:00:23Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "FUNNIEST VIDEO OF THE YEAR WTF 😂😂😂",
+      "updated_at": "2026-12-06T17:15:34.533625Z",
+      "video_id": "ZInmbcL413M"
     },
     "ZP_AJspYnMQ": {
       "channel_id": "UChsyBFKTWZ2Tn066JgdORuw",
