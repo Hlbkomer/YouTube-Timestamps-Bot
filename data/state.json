@@ -300,6 +300,19 @@
       "updated_at": "2026-12-02T19:30:52.286986Z",
       "video_id": "0UFkfmRHSQY"
     },
+    "0bYOsIvRGAs": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "first_seen_at": "2026-12-06T18:34:46.908196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-17T16:19:35Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Der Preis der japanischen Pünktlichkeit",
+      "updated_at": "2026-12-06T18:34:46.908196Z",
+      "video_id": "0bYOsIvRGAs"
+    },
     "0eCTMVherxE": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -397,6 +410,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T20:21:20.818974Z",
       "video_id": "1WVv39tLlzg"
+    },
+    "1YBf36c77aA": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "first_seen_at": "2026-12-06T18:34:46.908196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-26T16:52:31Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Die Hacker in Trumps Handy",
+      "updated_at": "2026-12-06T18:34:46.908196Z",
+      "video_id": "1YBf36c77aA"
     },
     "1hKTd6hW33g": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
@@ -693,6 +719,19 @@
       "updated_at": "2026-12-01T21:01:03.383175Z",
       "video_id": "3TOAdE5xOig"
     },
+    "3eJ2KhzWZVM": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "first_seen_at": "2026-12-06T18:34:46.908196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-10-18T14:00:02Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Wie dieser Junge die USA gehackt hat",
+      "updated_at": "2026-12-06T18:34:46.908196Z",
+      "video_id": "3eJ2KhzWZVM"
+    },
     "3sE2xC2FxHc": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -791,6 +830,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T20:19:10.053878Z",
       "video_id": "4OKNS5j0lSY"
+    },
+    "4Pb4fk6oWrE": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "first_seen_at": "2026-12-06T18:34:46.908196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-01T17:32:51Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Der genialste Polizeitrick der Darknet-Geschichte",
+      "updated_at": "2026-12-06T18:34:46.908196Z",
+      "video_id": "4Pb4fk6oWrE"
     },
     "4S0-ehJ5IvU": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
@@ -1083,6 +1135,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-04T00:15:37.468023Z",
       "video_id": "5mqE7UOgofo"
+    },
+    "5pMgc0eqQgY": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "first_seen_at": "2026-12-06T18:34:46.908196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-09-27T14:00:33Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Warum der Kanzler so schwer zu töten ist",
+      "updated_at": "2026-12-06T18:34:46.908196Z",
+      "video_id": "5pMgc0eqQgY"
     },
     "5q_YyGSPpf8": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
@@ -1446,6 +1511,19 @@
       "title": "😂💰",
       "updated_at": "2026-12-03T20:15:39.345662Z",
       "video_id": "7G6VY74nZ2I"
+    },
+    "7HxkY_QPg7U": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "first_seen_at": "2026-12-06T18:34:46.908196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-06T15:00:12Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "2026 war viel zu wild",
+      "updated_at": "2026-12-06T18:34:46.908196Z",
+      "video_id": "7HxkY_QPg7U"
     },
     "7SzYbqsUSog": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -2113,6 +2191,19 @@
       "updated_at": "2026-12-04T23:15:40.839652Z",
       "video_id": "BLnoBEpcPYY"
     },
+    "BPlGTaqHCYg": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "first_seen_at": "2026-12-06T18:34:46.908196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-09-10T14:00:12Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Die Jagd auf Pädokriminelle im Internet",
+      "updated_at": "2026-12-06T18:34:46.908196Z",
+      "video_id": "BPlGTaqHCYg"
+    },
     "BYVQfLi6wMA": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -2632,6 +2723,19 @@
       "updated_at": "2026-12-05T15:57:13.569224Z",
       "video_id": "GMwihA5jnhY"
     },
+    "GPG5FzoA-_8": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "first_seen_at": "2026-12-06T18:34:46.908196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-01T15:00:29Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Die dunkle Welt der privaten Pokerspiele",
+      "updated_at": "2026-12-06T18:34:46.908196Z",
+      "video_id": "GPG5FzoA-_8"
+    },
     "GUJypvNsJEQ": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -2721,6 +2825,19 @@
       "title": "Jeff Kaplan: World of Warcraft, Overwatch, Blizzard, and Future of Gaming | Lex Fridman Podcast #493",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "H9rF1CSSh-w"
+    },
+    "HHuIcNUFpbI": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "first_seen_at": "2026-12-06T18:34:46.908196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-10-22T14:00:24Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Die Unterwanderung der AfD",
+      "updated_at": "2026-12-06T18:34:46.908196Z",
+      "video_id": "HHuIcNUFpbI"
     },
     "HI05NUwI9rc": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -3384,6 +3501,19 @@
       "updated_at": "2026-12-02T13:45:37.854823Z",
       "video_id": "LD8Anyb4jZU"
     },
+    "LFyc2CsuQCA": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "first_seen_at": "2026-12-06T18:34:46.908196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-23T15:00:30Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Der berühmteste Mord der Geschichte",
+      "updated_at": "2026-12-06T18:34:46.908196Z",
+      "video_id": "LFyc2CsuQCA"
+    },
     "LH8elFO0Yqo": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -3618,6 +3748,19 @@
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "N8zNdtCLJmA"
     },
+    "NFHGtAS8Su4": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "first_seen_at": "2026-12-06T18:34:46.908196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-11T16:19:07Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Deutschlands verbotene Insel",
+      "updated_at": "2026-12-06T18:34:46.908196Z",
+      "video_id": "NFHGtAS8Su4"
+    },
     "NGzTxHKdMN0": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
@@ -3731,6 +3874,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-03T15:45:34.382706Z",
       "video_id": "NyktjYEO2W8"
+    },
+    "O3EQVMJDn1s": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "first_seen_at": "2026-12-06T18:34:46.908196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-10-11T14:00:38Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Der Absturz von Nike",
+      "updated_at": "2026-12-06T18:34:46.908196Z",
+      "video_id": "O3EQVMJDn1s"
     },
     "O3jcLRIZ5Y8": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
@@ -4983,6 +5139,19 @@
       "title": "He is him..",
       "updated_at": "2026-11-29T15:29:55.041546Z",
       "video_id": "Xlhqu6HJfVo"
+    },
+    "Xlk-lt4Ycy4": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "first_seen_at": "2026-12-06T18:34:46.908196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-09-17T14:00:04Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Das geheime Schlachthaus der serbischen Mafia",
+      "updated_at": "2026-12-06T18:34:46.908196Z",
+      "video_id": "Xlk-lt4Ycy4"
     },
     "Xq2aJpDHIio": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -6566,6 +6735,19 @@
       "title": "🚴Cycling Passion Irukku… Aana Roads Thaan Problem! 🚴 Road Bike vs Hybrid Bike! 🔥",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "gtpv3nB9qc8"
+    },
+    "gyEb8ErG5x8": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "first_seen_at": "2026-12-06T18:34:46.908196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-10-01T14:00:37Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Der unmögliche Ausbruch aus Auschwitz",
+      "updated_at": "2026-12-06T18:34:46.908196Z",
+      "video_id": "gyEb8ErG5x8"
     },
     "h1X3Rr2b7Dc": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
@@ -9445,6 +9627,19 @@
       "title": "💰 9 bets for UFC Canada! | UFC Edmonton Predictions 💰",
       "updated_at": "2026-12-05T00:38:29.808465Z",
       "video_id": "zIVMw9gG_es"
+    },
+    "zNXG30YFVao": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "first_seen_at": "2026-12-06T18:34:46.908196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-10-25T15:00:01Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Das Nordkorea mitten in Europa",
+      "updated_at": "2026-12-06T18:34:46.908196Z",
+      "video_id": "zNXG30YFVao"
     },
     "zTtLJPIp6ss": {
       "channel_id": "UC4aJMVRrycBeOVEuidU4XVQ",

@@ -208,6 +208,17 @@ channels:
   min_duration_minutes: 15
   languages:
   - en
+- name: Simplicissimus
+  channel_id: UCKGMHVipEvuZudhHD05FOYA
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-06'
+  comment_mode: comment
+  category: de-docs-essays
+  min_duration_minutes: 15
+  languages:
+  - de
+  - en
 rejected_channels:
 - UC4aJMVRrycBeOVEuidU4XVQ
 - UCzwCEE_PchiBULMnAJqhGVg
