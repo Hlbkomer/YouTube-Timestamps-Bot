@@ -1,9 +1,11 @@
 """Tests for pluggable transcript fetcher fallback chain and Supadata parsing."""
 
+import json
 from datetime import UTC, datetime
 
-import httpx
 import pytest
+import requests
+from supadata.errors import SupadataError
 
 from better_chapters.models import TranscriptResult, TranscriptSegment, VideoMetadata
 from better_chapters.transcripts import (
@@ -11,6 +13,7 @@ from better_chapters.transcripts import (
     SupadataTranscriptProvider,
     TranscriptBlockedError,
     TranscriptNotReadyError,
+    _ResilientSupadata,
     resolve_preferred_languages,
 )
 
@@ -71,28 +74,92 @@ def test_chained_fetcher_stops_on_not_ready_without_burning_fallback() -> None:
     assert calls == 0
 
 
-def test_supadata_provider_converts_ms_to_seconds() -> None:
-    def handler(request: httpx.Request) -> httpx.Response:
-        assert request.headers["x-api-key"] == "test-key"
-        return httpx.Response(
+def _fake_requests_response(status_code: int, payload: dict) -> requests.Response:
+    resp = requests.Response()
+    resp.status_code = status_code
+    resp._content = json.dumps(payload).encode("utf-8")
+    resp.headers["Content-Type"] = "application/json"
+    return resp
+
+
+def test_supadata_provider_converts_ms_to_seconds_and_ignores_extra_fields(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    sdk_client = _ResilientSupadata(api_key="test-key", timeout=15.0)
+    captured: dict = {}
+
+    def fake_request(method: str, url: str, **kwargs):
+        captured["method"] = method
+        captured["url"] = url
+        captured["kwargs"] = kwargs
+        return _fake_requests_response(
             200,
-            json={
+            {
                 "lang": "en",
+                "availableLangs": ["en"],
+                "source": "native",
                 "content": [
-                    {"text": "First line", "offset": 1500, "duration": 3000},
-                    {"text": "Second line", "offset": 62000, "duration": 2500},
+                    {"text": "First line", "offset": 1500, "duration": 3000, "lang": "en"},
+                    {"text": "Second line", "offset": 62000, "duration": 2500, "lang": "en"},
                 ],
             },
         )
 
-    client = httpx.Client(transport=httpx.MockTransport(handler))
-    provider = SupadataTranscriptProvider(api_key="test-key", http_client=client)
+    monkeypatch.setattr(sdk_client.session, "request", fake_request)
+    assert sdk_client.session.headers["x-api-key"] == "test-key"
+    assert "Supadata-Python-SDK/" in sdk_client.session.headers["User-Agent"]
+
+    provider = SupadataTranscriptProvider(api_key="test-key", client=sdk_client)
     res = provider.fetch("abc12345678", ["en"])
 
+    assert captured["method"] == "GET"
+    assert captured["url"].endswith("/transcript")
+    assert captured["kwargs"]["params"] == {
+        "url": "https://www.youtube.com/watch?v=abc12345678",
+        "mode": "native",
+        "lang": "en",
+    }
+    assert captured["kwargs"]["timeout"] == 15.0
     assert res.provider == "supadata"
+    assert res.language == "en"
     assert res.segments[0].start == 1.5
     assert res.segments[0].duration == 3.0
     assert res.segments[1].start == 62.0
+
+
+def test_supadata_provider_maps_sdk_errors() -> None:
+    class _ErrorClient:
+        def __init__(self, exc: Exception) -> None:
+            self._exc = exc
+
+        def transcript(self, **kwargs):
+            raise self._exc
+
+    not_ready_provider = SupadataTranscriptProvider(
+        api_key="test-key",
+        client=_ErrorClient(
+            SupadataError(
+                error="transcript-unavailable",
+                message="No Transcript",
+                details="No transcript available",
+            )
+        ),
+    )
+    with pytest.raises(TranscriptNotReadyError):
+        not_ready_provider.fetch("abc12345678", ["en"])
+
+    rate_limited_provider = SupadataTranscriptProvider(
+        api_key="test-key",
+        client=_ErrorClient(
+            SupadataError(
+                error="limit-exceeded",
+                message="Rate limit exceeded",
+                details="Too many requests",
+            )
+        ),
+    )
+    with pytest.raises(TranscriptBlockedError):
+        rate_limited_provider.fetch("abc12345678", ["en"])
 
 
 def test_resolve_preferred_languages_prioritizes_native_audio() -> None:

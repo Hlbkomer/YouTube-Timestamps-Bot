@@ -3,9 +3,13 @@
 from __future__ import annotations
 
 import logging
-from typing import Protocol
+from typing import Any, NoReturn, Protocol
 
 import httpx
+import requests
+from supadata import Supadata
+from supadata.errors import SupadataError
+from supadata.types import BatchJob, Transcript, TranscriptChunk, filter_dict_for_dataclass
 
 from better_chapters.config import Settings
 from better_chapters.models import TranscriptResult, TranscriptSegment, VideoMetadata
@@ -190,64 +194,126 @@ class DirectYouTubeTranscriptProvider:
         )
 
 
-class SupadataTranscriptProvider:
-    """Fallback transcript provider using Supadata API (https://supadata.ai)."""
+class _ResilientSupadata(Supadata):
+    """Supadata SDK client with request timeouts and forward-compatible response filtering."""
 
-    BASE_URL = "https://api.supadata.ai/v1/youtube/transcript"
+    def __init__(self, api_key: str, *, timeout: float = 30.0) -> None:
+        super().__init__(api_key=api_key)
+        self._timeout = timeout
+
+    def _request(self, method: str, path: str, **kwargs: Any) -> dict[str, Any]:
+        kwargs.setdefault("timeout", self._timeout)
+        data = super()._request(method, path, **kwargs)
+        if path == "/transcript" and isinstance(data, dict) and "job_id" not in data:
+            data = filter_dict_for_dataclass(data, Transcript)
+            if isinstance(data.get("content"), list):
+                data["content"] = [
+                    filter_dict_for_dataclass(chunk, TranscriptChunk)
+                    if isinstance(chunk, dict)
+                    else chunk
+                    for chunk in data["content"]
+                ]
+        return data
+
+
+class SupadataTranscriptProvider:
+    """Fallback transcript provider using the official Supadata Python SDK (https://supadata.ai)."""
 
     def __init__(
         self,
         api_key: str,
-        http_client: httpx.Client | None = None,
+        client: Supadata | None = None,
         timeout: float = 30.0,
     ) -> None:
         self.name = "supadata"
         self.api_key = api_key
-        self._http_client = http_client
+        self._client = client
         self.timeout = timeout
+
+    def _get_client(self) -> Supadata:
+        if self._client is None:
+            self._client = _ResilientSupadata(api_key=self.api_key, timeout=self.timeout)
+        return self._client
+
+    def _handle_http_error(self, video_id: str, exc: requests.HTTPError) -> NoReturn:
+        status_code = exc.response.status_code if exc.response is not None else 0
+        if status_code == 429:
+            raise TranscriptBlockedError(f"Supadata rate-limited for {video_id}") from exc
+        if status_code in (404, 206):
+            raise TranscriptNotReadyError(
+                f"Supadata transcript not ready for {video_id} (HTTP {status_code})"
+            ) from exc
+        body = exc.response.text[:200] if exc.response is not None else str(exc)
+        raise TranscriptBlockedError(
+            f"Supadata HTTP {status_code} for {video_id}: {body}"
+        ) from exc
 
     def fetch(self, video_id: str, languages: list[str]) -> TranscriptResult:
         langs = languages or ["en"]
-        params = {
-            "videoId": video_id,
-            "text": "false",
-            "lang": langs[0],
-        }
-        headers = {"x-api-key": self.api_key}
+        url = f"https://www.youtube.com/watch?v={video_id}"
+        client = self._get_client()
 
-        def _do_request(client: httpx.Client) -> httpx.Response:
-            return client.get(self.BASE_URL, params=params, headers=headers, timeout=self.timeout)
+        try:
+            result = client.transcript(
+                url=url,
+                lang=langs[0],
+                text=False,
+                mode="native",
+            )
+        except SupadataError as exc:
+            err_code = (exc.error or "").lower()
+            cause = exc.__cause__
+            status_code = (
+                cause.response.status_code
+                if isinstance(cause, requests.HTTPError) and cause.response is not None
+                else 0
+            )
+            if status_code == 429 or any(
+                token in err_code
+                for token in ("rate", "limit", "quota", "unauthorized", "forbidden")
+            ):
+                raise TranscriptBlockedError(
+                    f"Supadata blocked/rate-limited for {video_id}: {exc}"
+                ) from exc
+            if status_code in (404, 206) or any(
+                token in err_code for token in ("unavailable", "not-found", "no-transcript")
+            ):
+                raise TranscriptNotReadyError(
+                    f"Supadata transcript not ready for {video_id}: {exc}"
+                ) from exc
+            raise TranscriptBlockedError(f"Supadata API error for {video_id}: {exc}") from exc
+        except requests.HTTPError as exc:
+            self._handle_http_error(video_id, exc)
+        except requests.RequestException as exc:
+            raise TranscriptBlockedError(f"Supadata network error for {video_id}: {exc}") from exc
+        except TypeError as exc:
+            if isinstance(exc.__context__, requests.HTTPError):
+                self._handle_http_error(video_id, exc.__context__)
+            raise
 
-        if self._http_client is not None:
-            resp = _do_request(self._http_client)
-        else:
-            with httpx.Client(timeout=self.timeout) as client:
-                resp = _do_request(client)
-
-        if resp.status_code == 429:
-            raise TranscriptBlockedError(f"Supadata rate-limited for {video_id}")
-        if resp.status_code in (404, 206):
+        if isinstance(result, BatchJob):
             raise TranscriptNotReadyError(
-                f"Supadata transcript not ready for {video_id} (HTTP {resp.status_code})"
-            )
-        if resp.status_code >= 400:
-            raise TranscriptBlockedError(
-                f"Supadata HTTP {resp.status_code} for {video_id}: {resp.text[:200]}"
+                f"Supadata returned async job {result.job_id} for {video_id}"
             )
 
-        data = resp.json()
-        raw_content = data.get("content")
+        raw_content = getattr(result, "content", None)
         if not isinstance(raw_content, list) or not raw_content:
             raise TranscriptNotReadyError(f"Supadata returned empty content for {video_id}")
 
         segments: list[TranscriptSegment] = []
         for item in raw_content:
-            text = str(item.get("text", "")).strip()
+            if isinstance(item, dict):
+                raw_text = item.get("text", "")
+                offset_ms = float(item.get("offset", 0.0))
+                duration_ms = float(item.get("duration", 0.0))
+            else:
+                raw_text = getattr(item, "text", "")
+                offset_ms = float(getattr(item, "offset", 0.0))
+                duration_ms = float(getattr(item, "duration", 0.0))
+            text = str(raw_text).strip()
             if not text:
                 continue
             # Supadata returns offset and duration in milliseconds
-            offset_ms = float(item.get("offset", 0.0))
-            duration_ms = float(item.get("duration", 0.0))
             segments.append(
                 TranscriptSegment(
                     start=offset_ms / 1000.0,
@@ -261,7 +327,7 @@ class SupadataTranscriptProvider:
 
         return TranscriptResult(
             video_id=video_id,
-            language=str(data.get("lang", langs[0])),
+            language=str(getattr(result, "lang", None) or langs[0]),
             provider=self.name,
             segments=segments,
         )

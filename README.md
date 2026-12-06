@@ -24,7 +24,7 @@ Watches selected YouTube channels (long-form podcasts, interviews, tech, gaming,
 5. **Native-language pluggable transcript fetcher**:
    - Prioritizes each video's `default_audio_language` / `default_language` (e.g. Czech, Slovak, English, etc.).
    - Tries direct `youtube-transcript-api` first so runs on a home/residential IP use **0** fallback credits. When direct confirms a video simply doesn't have captions yet, it stops immediately instead of burning paid fallback credits.
-   - Automatically falls back to a configured proxy (`TRANSCRIPT_PROXY_URL` / Webshare) or **Supadata API** (`SUPADATA_API_KEY`) only when the direct IP is blocked or rate-limited (e.g. cloud/GitHub Actions IPs).
+   - Automatically falls back to a configured proxy (`TRANSCRIPT_PROXY_URL` / Webshare) or **[Supadata](https://supadata.ai/r/G6YGRPZ2)** (via the official `supadata` Python SDK and `SUPADATA_API_KEY`) only when the direct IP is blocked or rate-limited (e.g. cloud/GitHub Actions IPs).
    - Retries brand-new uploads as `pending_transcript` until captions appear (up to `MAX_TRANSCRIPT_WAIT_HOURS`), and caps hard `failed` retries at 3 attempts.
 6. **Gemini 3.8 Flash + Google Search grounding**: Groups transcripts into 10-second timestamp blocks, passes title & description context, and calls `gemini-3.8-flash` (`google-genai`) with structured JSON outputs and Google Search grounding enabled (fixing mangled auto-caption spellings of proper nouns, fighters, games, and recent events). Deterministically enforces YouTube's technical chapter requirements (`00:00` start, strictly ascending timestamps ≥ 10s apart, within video duration) with no artificial chapter count cap.
 7. **Dual publishing, analytics & anti-ban safeguards**:
