@@ -19,7 +19,7 @@
   }
   .wrap { max-width: 1240px; margin: 0 auto; }
 
-  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 18px; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 16px; }
   .brand h1 { margin: 0; font-size: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; letter-spacing: -0.02em; }
   .subtitle { color: var(--muted); font-size: 13px; margin-top: 5px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .head-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
@@ -28,16 +28,37 @@
   .dot-green { background: var(--green); box-shadow: 0 0 8px rgba(34,197,94,.7); }
   .dot-purple { background: var(--purple); box-shadow: 0 0 8px rgba(168,85,247,.6); }
 
-  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 12px; margin-bottom: 16px; }
   .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
-  .card .label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; display: flex; justify-content: space-between; align-items: center; }
-  .card .val { font-size: 23px; font-weight: 700; margin-top: 4px; letter-spacing: -0.02em; }
+  .card .label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .card .val { font-size: 24px; font-weight: 700; margin-top: 4px; letter-spacing: -0.02em; }
   .card .sub { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+  /* Unified Operations & Health Cockpit */
+  .ops-card { margin-bottom: 14px; }
+  .ops-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+  .ops-status { min-width: 240px; flex: 1 1 320px; }
+  .ops-switches { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .ctrl-pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 10px; padding: 4px 6px 4px 8px;
+  }
+  .ops-divider { height: 1px; background: var(--border); margin: 12px 0; }
+  .ops-bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+  .ops-triggers { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .ops-queue { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .queue-list { margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border); display: flex; flex-direction: column; gap: 5px; }
+  .queue-item { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: var(--muted); }
+
+  /* 4-Column Symmetrical KPI Grid */
+  .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+  @media (max-width: 980px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .stats { grid-template-columns: 1fr; } }
 
   .bar-track { height: 6px; background: var(--surface2); border-radius: 999px; overflow: hidden; margin-top: 8px; }
   .bar-fill { height: 100%; border-radius: 999px; transition: width .3s ease; }
 
-  .insights { display: grid; grid-template-columns: 1.4fr 1fr; gap: 12px; margin-bottom: 16px; }
+  .insights { display: grid; grid-template-columns: 1.45fr 1fr; gap: 12px; margin-bottom: 14px; }
   @media (max-width: 860px) { .insights { grid-template-columns: 1fr; } }
 
   .chart-wrap { display: flex; align-items: flex-end; gap: 6px; height: 136px; padding-top: 18px; margin-top: 6px; }
@@ -55,9 +76,6 @@
   .lb-row:last-child { border-bottom: none; }
   .lb-bar { height: 4px; background: var(--surface2); border-radius: 999px; overflow: hidden; margin-top: 4px; }
   .lb-bar > div { height: 100%; background: linear-gradient(90deg, var(--blue), var(--amber)); border-radius: 999px; }
-
-  .queue-strip { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 12px; color: var(--muted); }
-  .queue-item { display: flex; justify-content: space-between; gap: 8px; margin-top: 5px; font-size: 12px; }
 
   .badge { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 600; white-space: nowrap; }
   .b-user { background: rgba(59,130,246,.16); color: #93c5fd; border: 1px solid rgba(59,130,246,.35); }
@@ -88,19 +106,25 @@
   }
   input:focus, select:focus { border-color: var(--blue); }
 
-  .panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; margin-bottom: 18px; }
-  .panel-title { font-size: 13px; font-weight: 600; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
+  @media (max-width: 860px) { .panels { grid-template-columns: 1fr; } }
+  .panel-title { font-size: 13px; font-weight: 600; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
   .form-row { display: flex; flex-wrap: wrap; gap: 8px; }
   .form-row input.grow { flex: 1 1 200px; }
 
   .job-banner {
     display: none; align-items: center; justify-content: space-between; gap: 12px;
     background: rgba(59,130,246,.14); border: 1px solid rgba(59,130,246,.4);
-    border-radius: 10px; padding: 11px 14px; margin-bottom: 16px; font-size: 13px;
+    border-radius: 10px; padding: 11px 14px; margin-bottom: 14px; font-size: 13px;
   }
   .job-banner.show { display: flex; }
 
-  .tabs { display: flex; gap: 8px; border-bottom: 1px solid var(--border); margin-bottom: 16px; padding-bottom: 10px; }
+  .tabs-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--border); margin-bottom: 14px; padding-bottom: 10px; }
+  .tabs { display: flex; gap: 8px; }
+  .pool-pill { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
+  .pool-mini-bar { width: 70px; height: 6px; background: var(--surface2); border-radius: 999px; overflow: hidden; display: inline-block; }
+  .pool-mini-bar > div { height: 100%; background: var(--amber); border-radius: 999px; }
+
   .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 14px; }
   .filters { display: flex; flex-wrap: wrap; gap: 6px; }
   .right-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
@@ -155,8 +179,13 @@
     <a id="jobLink" href="https://github.com/Hlbkomer/YouTube-Timestamps-Bot/actions" target="_blank" rel="noopener">View Run →</a>
   </div>
 
+  <!-- Unified Operations, Canary & Controls Cockpit -->
+  <section class="card ops-card" id="opsCard"></section>
+
+  <!-- 4 Core Metrics -->
   <section class="stats" id="stats"></section>
 
+  <!-- Insights: 14-Day Trend + Top Channels -->
   <section class="insights">
     <div class="card">
       <div class="panel-title">
@@ -172,20 +201,23 @@
     <div class="card">
       <div class="panel-title">
         <span>Top Channels by Likes</span>
-        <span style="font-size:11px;color:var(--muted);font-weight:400;" id="savingsSummary"></span>
+        <span style="font-size:11px;color:var(--muted);font-weight:400;" id="leaderboardSub"></span>
       </div>
       <div id="leaderboard"></div>
-      <div class="queue-strip" id="queueStrip"></div>
     </div>
   </section>
 
+  <!-- Quick Input Forms -->
   <section class="panels">
     <div class="card">
-      <div class="panel-title"><span>Add VIP Channel (Always Gets Priority)</span></div>
+      <div class="panel-title">
+        <span>Add VIP Channel</span>
+        <span style="font-size:11px;color:var(--muted);font-weight:400;">always prioritized over pool</span>
+      </div>
       <form class="form-row" onsubmit="handleAddChannel(event)">
         <input class="grow" name="channel" placeholder="@handle, channel URL, or video URL" required />
         <input name="category" placeholder="category" style="width:105px" />
-        <input name="min_duration" type="number" min="1" value="15" style="width:70px" title="Min minutes" />
+        <input name="min_duration" type="number" min="1" value="15" style="width:68px" title="Min minutes" />
         <input name="languages" value="en" style="width:72px" title="Languages" />
         <button type="submit" class="primary">+ Add</button>
       </form>
@@ -193,24 +225,23 @@
 
     <div class="card">
       <div class="panel-title">
-        <span>Process Any Video Now (No Comment + Shared DB)</span>
+        <span>Process Any Video Now (DB-Only)</span>
         <span style="font-size:11px;color:var(--muted);font-weight:400;">reuses Shared DB · else 1 Supadata credit</span>
       </div>
       <form class="form-row" onsubmit="handleProcessVideo(event)">
         <input class="grow" name="video_url" placeholder="Paste YouTube video URL or 11-char ID" required />
         <button type="submit" class="amber">Generate to Shared DB</button>
       </form>
-      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;">
-        <button class="sm" onclick="triggerDiscovery()">Run El Chapo Discovery (+3)</button>
-        <button class="sm" onclick="triggerHealth()">Refresh Likes &amp; Canary</button>
-        <button class="sm" onclick="triggerBotRun()">Run Cloud Cycle (DB-only)</button>
-      </div>
     </div>
   </section>
 
-  <div class="tabs">
-    <button id="tabChannels" class="active" onclick="switchTab('channels')">Channels</button>
-    <button id="tabVideos" onclick="switchTab('videos')">Recent Activity &amp; Likes</button>
+  <!-- Data Tables -->
+  <div class="tabs-bar">
+    <div class="tabs">
+      <button id="tabChannels" class="active" onclick="switchTab('channels')">Channels</button>
+      <button id="tabVideos" onclick="switchTab('videos')">Recent Activity &amp; Likes</button>
+    </div>
+    <div class="pool-pill" id="poolPill"></div>
   </div>
 
   <div id="channelsView">
@@ -446,6 +477,13 @@ function formatLocal(iso) {
   return d.toLocaleString(undefined, { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" });
 }
 
+function formatCompactNum(n) {
+  const num = Number(n) || 0;
+  if (num >= 1_000_000) return `${(num / 1_000_000).toFixed(2)}M`;
+  if (num >= 1_000) return `${Math.round(num / 1_000)}k`;
+  return String(num);
+}
+
 function relativeTime(iso) {
   if (!iso) return "—";
   const d = new Date(iso);
@@ -478,119 +516,161 @@ function render() {
   if (!DATA) return;
   const s = DATA.status;
 
-  // Live Mac Heartbeat Pill
+  // Header Runner Pill + Subtitle
   const hbIso = s.mac_heartbeat_utc;
   let pillHtml = `<span class="badge b-purple"><i class="dot dot-purple"></i> Cloud Failover</span>`;
+  let modeSummary = "Cloud Failover is archiving chapters DB-only (0 comments from cloud).";
   if (s.bot_paused) {
-    pillHtml = `<span class="badge b-red" title="Both Mac runner and Cloud Failover are paused">ALL PAUSED (Mac + Cloud)</span>`;
+    pillHtml = `<span class="badge b-red" title="Mac runner, Cloud Failover, and scheduled maintenance are paused">ALL PAUSED</span>`;
+    modeSummary = "All automated runs (Mac, Cloud Failover, and scheduled maintenance) are paused.";
   } else if (s.mac_runner_paused) {
     pillHtml = `<span class="badge b-purple" title="Mac runner paused; Cloud DB-only failover handles new videos"><i class="dot dot-purple"></i> Mac Paused · Cloud DB-Only</span>`;
+    modeSummary = "Mac paused (0 home-IP requests) → Cloud Failover is archiving chapters & transcripts DB-only.";
   } else if (hbIso) {
     const hbAgeMin = (Date.now() - new Date(hbIso).getTime()) / 60000;
     if (hbAgeMin < 35) {
       pillHtml = `<span class="badge b-green" title="Last Mac heartbeat: ${escapeHtml(formatLocal(hbIso))}"><i class="dot dot-green"></i> Mac Online (${relativeTime(hbIso)})</span>`;
+      modeSummary = s.shadowban_detected
+        ? "Mac online (0 Supadata credits) — commenting paused, Shared DB active."
+        : "Mac online on residential IP (0 Supadata credits, commenting + Shared DB active).";
     } else {
       pillHtml = `<span class="badge b-purple" title="Last Mac heartbeat: ${escapeHtml(formatLocal(hbIso))}"><i class="dot dot-purple"></i> Cloud Failover · Mac asleep (${relativeTime(hbIso)})</span>`;
+      modeSummary = "Mac asleep → Cloud Failover is archiving chapters & transcripts DB-only.";
     }
   }
+  const poolCount = s.bot_pool_channels_count ?? 0;
+  const poolMax = s.max_bot_pool_channels ?? 30;
+  const vipCount = s.vip_channels_count ?? 0;
+
   document.getElementById("runnerPill").innerHTML = pillHtml;
   document.getElementById("updatedLabel").innerHTML =
-    `<span>Synced ${relativeTime(DATA.generated_at)} (${escapeHtml(formatLocal(DATA.generated_at))})</span> · <span>${DATA.channels.length} channels</span>`;
+    `<span>Synced ${relativeTime(DATA.generated_at)} (${escapeHtml(formatLocal(DATA.generated_at))})</span> · <span>${DATA.channels.length} channels (${vipCount} VIP · ${poolCount} Pool)</span>`;
 
-  // Headline KPI Cards
-  const ctrlWrap = (inner) =>
-    `<span style="display:inline-flex;align-items:center;gap:6px;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:4px 6px 4px 8px;">${inner}</span>`;
+  // Unified Operations, Canary & Controls Cockpit
+  const ctrlWrap = (inner) => `<span class="ctrl-pill">${inner}</span>`;
   const commentsCtrl = ctrlWrap(
     s.shadowban_detected
-      ? `<span class="badge b-red">Comments Paused</span><button class="sm primary" onclick="dispatchDashboardAction({action:'reset_canary'})">Resume</button>`
-      : `<span class="badge b-green">Comments On</span><button class="sm" onclick="dispatchDashboardAction({action:'pause_canary'})" title="Pause YouTube comments only; Shared DB stays active">Pause</button>`
+      ? `<span class="badge b-red">Comments Paused</span><button class="sm primary" data-ops="reset_canary">Resume</button>`
+      : `<span class="badge b-green">Comments On</span><button class="sm" data-ops="pause_canary" title="Pause YouTube comments only; Shared DB stays active">Pause</button>`
   );
   const macCtrl = ctrlWrap(
     s.mac_runner_paused
-      ? `<span class="badge b-purple">Mac Paused</span><button class="sm primary" onclick="dispatchDashboardAction({action:'resume_mac'})" title="Resume local Mac runner on next 15m tick">Resume</button>`
-      : `<span class="badge b-green">Mac On</span><button class="sm" onclick="dispatchDashboardAction({action:'pause_mac'})" title="Pause Mac runner only (0 home-IP requests; Cloud DB-only failover takes over)">Pause</button>`
+      ? `<span class="badge b-purple">Mac Paused</span><button class="sm primary" data-ops="resume_mac" title="Resume local Mac runner on next 15m tick">Resume</button>`
+      : `<span class="badge b-green">Mac On</span><button class="sm" data-ops="pause_mac" title="Pause Mac runner only (0 home-IP requests; Cloud DB-only failover takes over)">Pause</button>`
   );
   const allCtrl = ctrlWrap(
     s.bot_paused
-      ? `<span class="badge b-red">All Paused</span><button class="sm primary" onclick="dispatchDashboardAction({action:'resume_all'})" title="Resume Mac runner and Cloud Failover">Resume All</button>`
-      : `<span class="badge b-green">Bot Active</span><button class="sm danger" onclick="dispatchDashboardAction({action:'pause_all'})" title="Pause Mac, Cloud Failover, and scheduled maintenance/discovery (0 pings, 0 Supadata, 0 Gemini)">Pause All</button>`
+      ? `<span class="badge b-red">All Paused</span><button class="sm primary" data-ops="resume_all" title="Resume Mac runner, Cloud Failover, and scheduled maintenance">Resume All</button>`
+      : `<span class="badge b-green">Bot Active</span><button class="sm danger" data-ops="pause_all" title="Pause Mac, Cloud Failover, and scheduled maintenance/discovery (0 pings, 0 Supadata, 0 Gemini)">Pause All</button>`
   );
 
-  const poolCount = s.bot_pool_channels_count ?? 0;
-  const poolMax = s.max_bot_pool_channels ?? 30;
-  const poolPct = Math.min(100, Math.round((poolCount / Math.max(1, poolMax)) * 100));
-  const poolSub = poolCount >= poolMax
-    ? `Auto-paused · ${s.vip_channels_count ?? 0} VIP always on`
-    : `${poolMax - poolCount} slots left · ${s.vip_channels_count ?? 0} VIP always on`;
+  const qItems = DATA.queue_items || [];
+  const qc = s.queue_counts || {};
+  const totalPending = (qc.pending_live || 0) + (qc.pending_transcript || 0) + (qc.pending_publish || 0);
+  const failedCnt = qc.failed || 0;
+  const queuePill = (!totalPending && !failedCnt)
+    ? `<span class="badge b-green">Queue Clear</span> <span>0 pending · 0 failed</span>`
+    : `${failedCnt ? `<span class="badge b-red">${failedCnt} Failed</span>` : ""}${totalPending ? `<span class="badge b-bot">${totalPending} Pending</span>` : ""}`;
+  const queueListHtml = (totalPending || failedCnt) && qItems.length
+    ? `<div class="queue-list">${qItems.slice(0, 3).map(item => `
+        <div class="queue-item">
+          <span><a href="https://www.youtube.com/watch?v=${encodeURIComponent(item.video_id || "")}" target="_blank" rel="noopener">${escapeHtml(item.channel_name)}</a> — ${escapeHtml(String(item.title || "").slice(0, 50))}</span>
+          <span style="white-space:nowrap;">${escapeHtml(String(item.status || "").replace("pending_", ""))} (#${Number(item.retry_count) || 0})</span>
+        </div>`).join("")}</div>`
+    : "";
+
+  document.getElementById("opsCard").innerHTML = `
+    <div class="ops-top">
+      <div class="ops-status">
+        <div class="label" style="justify-content:flex-start;gap:10px;">
+          <span>Operations &amp; Canary Health</span>
+          <span style="text-transform:none;letter-spacing:0;">${s.shadowban_checked_at ? "Checked " + relativeTime(s.shadowban_checked_at) : ""}</span>
+        </div>
+        <div class="sub" style="color:var(--text);margin-top:4px;">${escapeHtml(s.shadowban_note || "Canary not checked yet.")}</div>
+        <div class="sub" style="margin-top:2px;">${escapeHtml(modeSummary)}</div>
+      </div>
+      <div class="ops-switches">
+        ${commentsCtrl}
+        ${macCtrl}
+        ${allCtrl}
+      </div>
+    </div>
+    <div class="ops-divider"></div>
+    <div class="ops-bottom">
+      <div class="ops-triggers">
+        <button class="sm" data-trigger="health" title="Run anonymous YouTube shadowban canary and refresh comment likes/replies">Check Canary &amp; Likes</button>
+        <button class="sm" data-trigger="bot_run" title="Run one GitHub Actions DB-only cycle right now">Run Cloud Cycle (DB-only)</button>
+        <button class="sm" data-trigger="discovery" title="Discover and add up to 3 long-form channels to El Chapo Pool (${poolCount}/${poolMax})">Discover Channels (+3)</button>
+      </div>
+      <div class="ops-queue">${queuePill}</div>
+    </div>
+    ${queueListHtml}
+  `;
+
+  // 4 Core Symmetrical KPI Cards
+  const sharedTotal = s.total_shared_library ?? ((s.total_posted ?? 0) + (s.total_db_only ?? 0));
+  const archivedLine = (s.archived_transcripts_count !== null && s.archived_transcripts_count !== undefined)
+    ? `${s.archived_transcripts_count} private LZMA transcripts archived`
+    : `Pool today: ${s.bot_pool_chapters_today ?? 0}/${s.max_bot_pool_chapters_per_day ?? 20} ch`;
+
+  const pc = s.provider_counts || { direct: 0, supadata: 0, shared: 0, cached: 0 };
+  const freeFetches = (pc.direct || 0) + (pc.cached || 0);
+  const totalFetches = freeFetches + (pc.supadata || 0);
+  const freePct = totalFetches ? Math.round((freeFetches / totalFetches) * 100) : 0;
 
   const supa = s.supadata;
-  const pc = s.provider_counts || { direct: 0, supadata: 0, shared: 0, cached: 0 };
   let supaCard = "";
   if (supa && supa.max_credits > 0) {
     const pct = Math.min(100, Math.round((supa.used_credits / supa.max_credits) * 100));
     const color = pct >= 85 ? "var(--red)" : pct >= 60 ? "var(--amber)" : "var(--green)";
-    const cachedTag = pc.cached ? ` · ${pc.cached} cached` : "";
+    const cachedPart = pc.cached ? ` · ${pc.cached} Cached` : "";
     supaCard = `
       <div class="card">
-        <div class="label"><span>Supadata Credits</span><span>${pct}%</span></div>
+        <div class="label"><span>Transcripts &amp; Supadata</span><span>${freePct}% free</span></div>
         <div class="val">${supa.used_credits} / ${supa.max_credits}</div>
         <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${color}"></div></div>
-        <div class="sub">${supa.remaining_credits} left · ${pc.direct} Mac${cachedTag} free</div>
+        <div class="sub">${supa.remaining_credits} credits left · ${pc.direct} Mac · ${pc.supadata} Supadata${cachedPart}</div>
+      </div>`;
+  } else {
+    supaCard = `
+      <div class="card">
+        <div class="label"><span>Transcript Sources</span><span>${freePct}% free</span></div>
+        <div class="val">${totalFetches}</div>
+        <div class="sub">${pc.direct} Mac · ${pc.supadata} Supadata · ${pc.shared || 0} Shared${pc.cached ? ` · ${pc.cached} Cached` : ""}</div>
       </div>`;
   }
 
   const gu = s.gemini_usage;
-  const geminiCard = (gu && gu.tracked_videos > 0) ? `
+  const llmCard = (gu && gu.tracked_videos > 0)
+    ? `
       <div class="card">
         <div class="label"><span>LLM Spend</span><span>${gu.tracked_videos} tracked</span></div>
         <div class="val">$${gu.total_cost_usd.toFixed(2)}</div>
         <div class="sub">Today: $${gu.today_cost_usd.toFixed(2)} · $${gu.avg_cost_per_video.toFixed(3)}/vid</div>
-      </div>` : "";
+        <div class="sub">${formatCompactNum(gu.total_input_tokens)} in · ${formatCompactNum(gu.total_output_tokens)} out tokens</div>
+      </div>`
+    : `
+      <div class="card">
+        <div class="label"><span>LLM Spend</span><span>—</span></div>
+        <div class="val">$0.00</div>
+        <div class="sub">No token usage recorded yet</div>
+      </div>`;
 
-  const sharedTotal = s.total_shared_library ?? ((s.total_posted ?? 0) + (s.total_db_only ?? 0));
-  const archivedTag = (s.archived_transcripts_count !== null && s.archived_transcripts_count !== undefined)
-    ? ` · ${s.archived_transcripts_count} transcripts`
-    : "";
   document.getElementById("stats").innerHTML = `
     <div class="card">
-      <div class="label">Shared Chapter DB</div>
+      <div class="label"><span>Shared Library</span><span>+${s.chapters_today} today</span></div>
       <div class="val">${sharedTotal}</div>
-      <div class="sub">${s.total_posted} commented · ${s.total_db_only} DB-only${archivedTag}</div>
+      <div class="sub">${s.total_posted} commented · ${s.total_db_only} DB-only</div>
+      <div class="sub">${escapeHtml(archivedLine)}</div>
     </div>
     <div class="card">
-      <div class="label">Comment Likes</div>
+      <div class="label"><span>Comment Likes</span><span>${s.comments_today}/${s.max_comments_per_day} today</span></div>
       <div class="val">${s.total_likes}</div>
       <div class="sub">${(s.avg_likes_overall ?? 0).toFixed(1)} avg/comment · ${s.total_replies ?? 0} replies</div>
+      <div class="sub">Rate: ${s.comments_this_hour}/${s.max_comments_per_hour} hr · Pool: ${s.bot_pool_today ?? 0}/${s.max_bot_pool_comments_per_day ?? 20}</div>
     </div>
     ${supaCard}
-    ${geminiCard}
-    <div class="card">
-      <div class="label"><span>El Chapo Pool</span><span>${poolPct}%</span></div>
-      <div class="val">${poolCount} / ${poolMax}</div>
-      <div class="bar-track"><div class="bar-fill" style="width:${poolPct}%;background:var(--amber)"></div></div>
-      <div class="sub">${poolSub}</div>
-    </div>
-    <div class="card">
-      <div class="label">Today (UTC)</div>
-      <div class="val">${s.chapters_today} ch · ${s.comments_today} cmt</div>
-      <div class="sub">Pool: ${s.bot_pool_chapters_today ?? 0}/${s.max_bot_pool_chapters_per_day ?? 20} ch · Hr: ${s.comments_this_hour}/${s.max_comments_per_hour}</div>
-    </div>
-    <div class="card" style="grid-column: 1 / -1;">
-      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
-        <div>
-          <div class="label" style="justify-content:flex-start;gap:10px;">
-            <span>Bot Controls</span>
-            <span style="text-transform:none;letter-spacing:0;">${s.shadowban_checked_at ? "Canary " + relativeTime(s.shadowban_checked_at) : ""}</span>
-          </div>
-          <div class="sub" style="margin-top:5px;">${escapeHtml(s.shadowban_note || "")}</div>
-        </div>
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-          ${commentsCtrl}
-          ${macCtrl}
-          ${allCtrl}
-        </div>
-      </div>
-    </div>
+    ${llmCard}
   `;
 
   // 14-Day Activity Chart
@@ -612,17 +692,13 @@ function render() {
       </div>`;
   }).join("");
 
-  // Top Channels Leaderboard + Queue Strip
-  const freeFetches = (pc.direct || 0) + (pc.cached || 0);
-  const totalFetches = freeFetches + (pc.supadata || 0);
-  const freePct = totalFetches ? Math.round((freeFetches / totalFetches) * 100) : 0;
-  document.getElementById("savingsSummary").textContent = `${freePct}% free transcripts`;
-
+  // Top Channels Leaderboard (clean, single-purpose)
   const topCh = [...DATA.channels]
     .filter(c => c.total_likes > 0)
     .sort((a, b) => b.total_likes - a.total_likes || b.avg_likes - a.avg_likes)
     .slice(0, 5);
   const maxLikes = Math.max(1, ...topCh.map(c => c.total_likes));
+  document.getElementById("leaderboardSub").textContent = topCh.length ? `Top ${topCh.length} of ${DATA.channels.length} channels` : "";
   document.getElementById("leaderboard").innerHTML = topCh.length
     ? topCh.map(c => `
         <div class="lb-row">
@@ -636,21 +712,13 @@ function render() {
         </div>`).join("")
     : `<div class="sub">No likes recorded yet.</div>`;
 
-  const qItems = DATA.queue_items || [];
-  const qc = s.queue_counts || {};
-  const totalPending = (qc.pending_live || 0) + (qc.pending_transcript || 0) + (qc.pending_publish || 0);
-  const failedCnt = qc.failed || 0;
-  if (!totalPending && !failedCnt) {
-    document.getElementById("queueStrip").innerHTML = `<span class="badge b-green">Queue Clear</span> 0 pending · 0 failed`;
-  } else {
-    const header = `${failedCnt ? `<span class="badge b-red">${failedCnt} Failed</span> ` : ""}${totalPending ? `<span class="badge b-bot">${totalPending} Pending</span>` : ""}`;
-    const listHtml = qItems.slice(0, 3).map(item => `
-      <div class="queue-item">
-        <span><a href="https://www.youtube.com/watch?v=${encodeURIComponent(item.video_id || "")}" target="_blank" rel="noopener">${escapeHtml(item.channel_name)}</a> — ${escapeHtml(String(item.title || "").slice(0, 40))}</span>
-        <span style="white-space:nowrap;">${escapeHtml(String(item.status || "").replace("pending_", ""))} (#${Number(item.retry_count) || 0})</span>
-      </div>`).join("");
-    document.getElementById("queueStrip").innerHTML = header + listHtml;
-  }
+  // El Chapo Pool capacity pill in Tabs Bar
+  const poolPct = Math.min(100, Math.round((poolCount / Math.max(1, poolMax)) * 100));
+  document.getElementById("poolPill").innerHTML = `
+    <span>El Chapo Pool: <strong>${poolCount}/${poolMax}</strong></span>
+    <span class="pool-mini-bar"><div style="width:${poolPct}%"></div></span>
+    <span>${poolCount >= poolMax ? "Full" : `${poolMax - poolCount} slots left`} · ${vipCount} VIP</span>
+  `;
 
   // Filter Bar with Live Counts
   const counts = {
@@ -692,7 +760,6 @@ function render() {
     if (sortBy === "total_videos") return (b.posted_count + b.db_only_count) - (a.posted_count + a.db_only_count);
     if (sortBy === "recent") return (b.last_posted_at || "").localeCompare(a.last_posted_at || "");
     if (sortBy === "name") return a.name.localeCompare(b.name);
-    // vip_first default
     if (a.is_bot_channel !== b.is_bot_channel) return a.is_bot_channel ? 1 : -1;
     return b.total_likes - a.total_likes || a.name.localeCompare(b.name);
   });
@@ -947,12 +1014,26 @@ function triggerDiscovery() {
 }
 
 function triggerHealth() {
-  dispatchWorkflow("el-chapo-maintenance.yml", { run_health: "true", run_discovery: "false" }, "Refresh Likes & Canary");
+  dispatchWorkflow("el-chapo-maintenance.yml", { run_health: "true", run_discovery: "false" }, "Check Canary & Likes");
 }
 
 function triggerBotRun() {
   dispatchWorkflow("chapter-bot.yml", { dry_run: "default", seed: "false", force_cloud: "true" }, "Run Cloud Cycle (DB-only)");
 }
+
+document.getElementById("opsCard").addEventListener("click", (e) => {
+  const opsBtn = e.target.closest("button[data-ops]");
+  if (opsBtn) {
+    dispatchDashboardAction({ action: opsBtn.dataset.ops });
+    return;
+  }
+  const trigBtn = e.target.closest("button[data-trigger]");
+  if (!trigBtn) return;
+  const t = trigBtn.dataset.trigger;
+  if (t === "health") triggerHealth();
+  else if (t === "bot_run") triggerBotRun();
+  else if (t === "discovery") triggerDiscovery();
+});
 
 document.getElementById("channelsBody").addEventListener("click", (e) => {
   const btn = e.target.closest("button[data-action]");
