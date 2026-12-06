@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T23:31:37.276553+00:00",
+  "generated_at": "2026-12-06T23:41:02.163798+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "cloud-failover",
+    "runner_label": "mac-local",
     "mac_heartbeat_utc": "2026-12-05T22:58:54Z",
     "supadata": {
       "plan": "Free (100/mo)",
@@ -38,6 +38,7 @@
     "total_posted": 60,
     "total_db_only": 211,
     "total_shared_library": 271,
+    "archived_transcripts_count": 1,
     "total_likes": 151,
     "total_replies": 9,
     "avg_likes_overall": 2.65,

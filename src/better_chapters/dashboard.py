@@ -26,6 +26,7 @@ from better_chapters.config import (
 from better_chapters.models import BOT_NAME, USER_OWNER, ChannelConfig, CommentMode
 from better_chapters.pipeline import ChapterPipeline
 from better_chapters.state import StateStore, atomic_write_text, utc_now
+from better_chapters.transcript_cache import TranscriptCacheClient
 from better_chapters.watcher import resolve_channel_public
 from better_chapters.youtube_client import YouTubeClient
 
@@ -70,6 +71,23 @@ def _fetch_supadata_usage(settings: Settings) -> dict[str, Any] | None:
         }
     except Exception as exc:  # noqa: BLE001
         logger.debug("Skipping Supadata /v1/me check: %s", exc)
+        return None
+
+
+def _fetch_archived_transcripts_count(settings: Settings) -> int | None:
+    """Count archived .json.xz transcripts in the private cache repo (returns count only)."""
+    if not settings.has_transcript_cache:
+        return None
+    try:
+        client = TranscriptCacheClient(
+            token=settings.transcript_cache_token.strip(),
+            repo=settings.transcript_cache_repo.strip(),
+            branch=settings.transcript_cache_branch,
+            timeout=5.0,
+        )
+        return client.count_archived()
+    except Exception as exc:  # noqa: BLE001
+        logger.debug("Skipping archived transcripts count check: %s", exc)
         return None
 
 
@@ -273,9 +291,16 @@ def build_dashboard_payload(
     }
 
     supadata_info = _fetch_supadata_usage(settings) if include_live_supadata else None
+    archived_transcripts_count = (
+        _fetch_archived_transcripts_count(settings) if include_live_supadata else None
+    )
 
     resolved_heartbeat = settings.mac_heartbeat_utc or None
-    if (resolved_heartbeat is None or supadata_info is None) and settings.dashboard_json_path.exists():
+    if (
+        resolved_heartbeat is None
+        or supadata_info is None
+        or archived_transcripts_count is None
+    ) and settings.dashboard_json_path.exists():
         try:
             prev_status = json.loads(settings.dashboard_json_path.read_text(encoding="utf-8")).get(
                 "status", {}
@@ -284,6 +309,10 @@ def build_dashboard_payload(
                 resolved_heartbeat = prev_status.get("mac_heartbeat_utc") or None
             if supadata_info is None:
                 supadata_info = prev_status.get("supadata") or None
+            if archived_transcripts_count is None:
+                prev_archived = prev_status.get("archived_transcripts_count")
+                if isinstance(prev_archived, int):
+                    archived_transcripts_count = prev_archived
         except Exception as exc:  # noqa: BLE001
             logger.debug("Could not read prior status from dashboard.json: %s", exc)
 
@@ -314,6 +343,7 @@ def build_dashboard_payload(
             "total_posted": total_posted,
             "total_db_only": total_db_only,
             "total_shared_library": total_shared_library,
+            "archived_transcripts_count": archived_transcripts_count,
             "total_likes": total_likes,
             "total_replies": total_replies,
             "avg_likes_overall": avg_likes_overall,

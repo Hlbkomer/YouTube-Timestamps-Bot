@@ -548,11 +548,14 @@ function render() {
       </div>` : "";
 
   const sharedTotal = s.total_shared_library ?? ((s.total_posted ?? 0) + (s.total_db_only ?? 0));
+  const archivedTag = (s.archived_transcripts_count !== null && s.archived_transcripts_count !== undefined)
+    ? ` · ${s.archived_transcripts_count} transcripts`
+    : "";
   document.getElementById("stats").innerHTML = `
     <div class="card">
       <div class="label">Shared Chapter DB</div>
       <div class="val">${sharedTotal}</div>
-      <div class="sub">${s.total_posted} commented · ${s.total_db_only} DB-only</div>
+      <div class="sub">${s.total_posted} commented · ${s.total_db_only} DB-only${archivedTag}</div>
     </div>
     <div class="card">
       <div class="label">Comment Likes</div>

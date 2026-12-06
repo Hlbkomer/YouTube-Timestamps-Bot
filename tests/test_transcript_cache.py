@@ -181,3 +181,29 @@ def test_chained_fetcher_uses_cache_and_falls_back_on_cache_error() -> None:
 def test_decode_rejects_corrupt_payload() -> None:
     with pytest.raises(TranscriptCacheError):
         decode_transcript_xz(base64.b64decode("bm90LXh6"))
+
+
+def test_count_archived_counts_only_transcript_xz_blobs() -> None:
+    def handler(request: httpx.Request) -> httpx.Response:
+        assert request.url.path.endswith("/git/trees/main")
+        return httpx.Response(
+            200,
+            json={
+                "tree": [
+                    {"path": "README.md", "type": "blob"},
+                    {"path": "transcripts", "type": "tree"},
+                    {"path": "transcripts/f", "type": "tree"},
+                    {"path": "transcripts/f/fqUX8m6BqkA.json.xz", "type": "blob"},
+                    {"path": "transcripts/7/7HxkY_QPg7U.json.xz", "type": "blob"},
+                    {"path": "transcripts/7/notes.txt", "type": "blob"},
+                ]
+            },
+        )
+
+    http = httpx.Client(transport=httpx.MockTransport(handler))
+    client = TranscriptCacheClient(
+        token="test-pat",
+        repo="Hlbkomer/YouTube-Transcripts-Private",
+        http_client=http,
+    )
+    assert client.count_archived() == 2

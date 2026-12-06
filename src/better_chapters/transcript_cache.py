@@ -234,3 +234,25 @@ class TranscriptCacheClient:
             f"GitHub cache PUT failed for {result.video_id} "
             f"(HTTP {put_resp.status_code}): {put_resp.text[:250]}"
         )
+
+    def count_archived(self) -> int:
+        """Return the number of .json.xz transcripts stored in the private repo."""
+        url = f"{GITHUB_API_BASE}/repos/{self.repo}/git/trees/{self.branch}"
+        resp = self._request("GET", url, params={"recursive": "1"})
+        if resp.status_code in (404, 409):
+            return 0
+        if resp.status_code >= 400:
+            raise TranscriptCacheError(
+                f"GitHub tree GET failed for {self.repo} (HTTP {resp.status_code}): {resp.text[:200]}"
+            )
+        tree = resp.json().get("tree")
+        if not isinstance(tree, list):
+            return 0
+        return sum(
+            1
+            for item in tree
+            if isinstance(item, dict)
+            and item.get("type") == "blob"
+            and str(item.get("path", "")).startswith("transcripts/")
+            and str(item.get("path", "")).endswith(".json.xz")
+        )
