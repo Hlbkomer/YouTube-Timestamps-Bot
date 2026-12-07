@@ -4,7 +4,7 @@
     "2026-12-03": 3,
     "2026-12-04": 4,
     "2026-12-06": 2,
-    "2026-12-07": 2
+    "2026-12-07": 3
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -35,6 +35,7 @@
       "UCBBU7zUOhR_qShfMV26UUCA": 1,
       "UCQeRaTukNYft1_6AZPACnog": 1,
       "UCRvqjQPSeaWn-uEx-w0XOIg": 1,
+      "UCVOdVp54jLrFhRUm4S29HeA": 1,
       "UCeDNCzyWtX6Y1ThbVuxbrtw": 1,
       "UCgiZs0J_0KaxmdccCUJuYdg": 1,
       "UCr78AIw8O_HGs2jMUAGEp_g": 1
@@ -46,7 +47,7 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 25
+    "2026-12-07": 27
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -56,7 +57,7 @@
     "2026-12-04": 3,
     "2026-12-05": 8,
     "2026-12-06": 1,
-    "2026-12-07": 6
+    "2026-12-07": 7
   },
   "hourly_comment_counts": {
     "2026-12-04T23": 3,
@@ -74,7 +75,8 @@
     "2026-12-07T19": 1,
     "2026-12-07T20": 1,
     "2026-12-07T21": 1,
-    "2026-12-07T22": 1
+    "2026-12-07T22": 1,
+    "2026-12-07T23": 1
   },
   "last_discovery_at": "2026-12-07T19:06:50.536654Z",
   "mac_runner_paused": false,
@@ -5957,14 +5959,21 @@
     "UwllHvA21Oc": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
+      "comment_id": "UgzxQt-GDcc5yzAPAu14AaABAg",
+      "estimated_cost_usd": 0.094674,
       "first_seen_at": "2026-12-07T16:01:02.229587Z",
-      "note": "Video is currently 'live'; will re-check later.",
-      "published_at": "2026-12-07T15:21:59Z",
+      "input_tokens": 103447,
+      "model": "gemini-3.8-flash",
+      "note": "Posted 38 chapters.",
+      "output_tokens": 4557,
+      "published_at": "2026-12-07T22:51:07Z",
       "retry_count": 27,
-      "shared_published": false,
-      "status": "pending_live",
+      "shared_published": true,
+      "status": "posted",
+      "thoughts_tokens": 2970,
       "title": "Ian Machado Garry, Eddie Hearn, David Benavidez, Malcolm Wellmaker, Weekend Recap | TAHS | 12/7/26",
-      "updated_at": "2026-12-07T22:31:24.340174Z",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-07T23:04:56.333359Z",
       "video_id": "UwllHvA21Oc"
     },
     "UxZNx4S1_OQ": {
@@ -9829,11 +9838,11 @@
       "first_seen_at": "2026-12-07T17:04:34.920056Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-07T16:55:30Z",
-      "retry_count": 22,
+      "retry_count": 23,
       "shared_published": false,
       "status": "pending_live",
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
-      "updated_at": "2026-12-07T22:48:09.914806Z",
+      "updated_at": "2026-12-07T23:04:56.333359Z",
       "video_id": "rFWsrp1tm1k"
     },
     "rSWiNE92xqM": {
@@ -10265,6 +10274,25 @@
       "title": "BISPING'S BELIEVE YOU ME Podcast: 697: This Has Gone Too Far!",
       "updated_at": "2026-11-29T17:47:44.423748Z",
       "video_id": "true9QgnaLY"
+    },
+    "tt93f15ofTE": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "estimated_cost_usd": 0.014768,
+      "first_seen_at": "2026-12-07T23:04:56.333359Z",
+      "input_tokens": 8206,
+      "model": "gemini-3.8-flash",
+      "note": "Published 24 chapters to shared DB only (Per-run comment cap reached (1).).",
+      "output_tokens": 2297,
+      "published_at": "2026-12-07T23:00:16Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1436,
+      "title": "Jesus Begins His Divine Mission | Jesus: His Life (S1, E2) | Full Episode",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-07T23:04:56.333359Z",
+      "video_id": "tt93f15ofTE"
     },
     "txKPn-lkMZU": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
