@@ -35,7 +35,7 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 2
+    "2026-12-07": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -10118,6 +10118,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T18:20:32.785490Z",
       "video_id": "wt2sI8OdmWs"
+    },
+    "wts_fE_rfDU": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.008014,
+      "first_seen_at": "2026-12-07T12:01:03.833168Z",
+      "input_tokens": 5215,
+      "model": "gemini-3.8-flash",
+      "note": "Published 10 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1094,
+      "published_at": "2026-12-07T11:30:12Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 723,
+      "title": "Bitcoin Dynamic DCA",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-07T12:01:03.833168Z",
+      "video_id": "wts_fE_rfDU"
     },
     "wxGF8K5Yk-0": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
