@@ -6401,6 +6401,19 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "bYTW6ZrLmyo"
     },
+    "bZ76ej-G7SY": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-07T02:15:35.598281Z",
+      "note": "Duration 70s is below minimum 900s.",
+      "published_at": "2026-12-07T01:49:03Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Alex Pereira vs Sergei Pavlovich",
+      "updated_at": "2026-12-07T02:15:35.598281Z",
+      "video_id": "bZ76ej-G7SY"
+    },
     "baPp2K_MQT0": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
