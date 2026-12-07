@@ -133,6 +133,11 @@
   table { width: 100%; border-collapse: collapse; min-width: 780px; }
   th, td { padding: 11px 13px; text-align: left; border-bottom: 1px solid var(--border); font-size: 13px; vertical-align: middle; }
   th { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; background: var(--surface2); }
+  th.sortable { cursor: pointer; user-select: none; white-space: nowrap; transition: color .15s; }
+  th.sortable:hover { color: var(--text); }
+  th.sortable.sorted { color: var(--amber); }
+  th.sortable .sort-ind { margin-left: 4px; font-size: 10px; opacity: .55; }
+  th.sortable.sorted .sort-ind { opacity: 1; }
   tr:last-child td { border-bottom: none; }
   a { color: #93c5fd; text-decoration: none; }
   a:hover { text-decoration: underline; }
@@ -296,16 +301,16 @@
     </div>
     <div class="table-wrap">
       <table>
-        <thead>
+        <thead id="videosHead">
           <tr>
-            <th>When</th>
-            <th>Channel</th>
-            <th>Video</th>
-            <th>Status</th>
-            <th>Source</th>
-            <th>Model</th>
-            <th>Cost</th>
-            <th>Likes</th>
+            <th class="sortable sorted" data-vsort="updated_at" aria-sort="descending">When<span class="sort-ind">▼</span></th>
+            <th class="sortable" data-vsort="channel_name" aria-sort="none">Channel<span class="sort-ind">⇅</span></th>
+            <th class="sortable" data-vsort="title" aria-sort="none">Video<span class="sort-ind">⇅</span></th>
+            <th class="sortable" data-vsort="status" aria-sort="none">Status<span class="sort-ind">⇅</span></th>
+            <th class="sortable" data-vsort="transcript_provider" aria-sort="none">Source<span class="sort-ind">⇅</span></th>
+            <th class="sortable" data-vsort="model" aria-sort="none">Model<span class="sort-ind">⇅</span></th>
+            <th class="sortable" data-vsort="estimated_cost_usd" aria-sort="none">Cost<span class="sort-ind">⇅</span></th>
+            <th class="sortable" data-vsort="like_count" aria-sort="none">Likes<span class="sort-ind">⇅</span></th>
             <th>Links</th>
           </tr>
         </thead>
@@ -358,6 +363,8 @@ let DATA = null;
 let TAB = "channels";
 let FILTER = "all";
 let VIDEO_FILTER = "all";
+let VIDEO_SORT_COL = "updated_at";
+let VIDEO_SORT_DIR = "desc";
 let ACTIVE_POLL_ID = 0;
 
 function getToken() { return localStorage.getItem(TOKEN_KEY) || ""; }
@@ -423,8 +430,37 @@ function setFilter(f) {
 
 function setVideoFilter(f) {
   VIDEO_FILTER = f;
+  if (f === "liked") {
+    VIDEO_SORT_COL = "like_count";
+    VIDEO_SORT_DIR = "desc";
+  } else if (VIDEO_SORT_COL === "like_count" && f !== "liked") {
+    VIDEO_SORT_COL = "updated_at";
+    VIDEO_SORT_DIR = "desc";
+  }
   document.querySelectorAll("#videoFilterBar button").forEach(b => b.classList.toggle("active", b.dataset.vfilter === f));
   renderVideos();
+}
+
+function setVideoSort(col) {
+  if (VIDEO_SORT_COL === col) {
+    VIDEO_SORT_DIR = VIDEO_SORT_DIR === "asc" ? "desc" : "asc";
+  } else {
+    VIDEO_SORT_COL = col;
+    const descDefault = col === "updated_at" || col === "estimated_cost_usd" || col === "like_count";
+    VIDEO_SORT_DIR = descDefault ? "desc" : "asc";
+  }
+  renderVideos();
+}
+
+function updateVideoSortHeaders() {
+  document.querySelectorAll("#videosHead th[data-vsort]").forEach(th => {
+    const col = th.dataset.vsort;
+    const isActive = col === VIDEO_SORT_COL;
+    th.classList.toggle("sorted", isActive);
+    th.setAttribute("aria-sort", isActive ? (VIDEO_SORT_DIR === "asc" ? "ascending" : "descending") : "none");
+    const ind = th.querySelector(".sort-ind");
+    if (ind) ind.textContent = isActive ? (VIDEO_SORT_DIR === "asc" ? "▲" : "▼") : "⇅";
+  });
 }
 
 async function loadData(bustCache = false) {
@@ -827,9 +863,30 @@ function renderVideos() {
     if (q && !(v.title.toLowerCase().includes(q) || v.channel_name.toLowerCase().includes(q) || v.video_id.toLowerCase().includes(q))) return false;
     return true;
   });
-  if (VIDEO_FILTER === "liked") {
-    vids = [...vids].sort((a, b) => (b.like_count || 0) - (a.like_count || 0));
-  }
+  updateVideoSortHeaders();
+  const dir = VIDEO_SORT_DIR === "asc" ? 1 : -1;
+  const numericCols = new Set(["estimated_cost_usd", "like_count"]);
+  vids = [...vids].sort((a, b) => {
+    const col = VIDEO_SORT_COL;
+    const av = a[col];
+    const bv = b[col];
+    const aEmpty = av === null || av === undefined || av === "";
+    const bEmpty = bv === null || bv === undefined || bv === "";
+    if (aEmpty && bEmpty) return (b.updated_at || "").localeCompare(a.updated_at || "");
+    if (aEmpty) return 1;
+    if (bEmpty) return -1;
+
+    let cmp = 0;
+    if (numericCols.has(col)) {
+      cmp = Number(av) - Number(bv);
+    } else if (col === "updated_at") {
+      cmp = new Date(av).getTime() - new Date(bv).getTime();
+    } else {
+      cmp = String(av).localeCompare(String(bv), undefined, { sensitivity: "base" });
+    }
+    if (cmp !== 0) return cmp * dir;
+    return (b.updated_at || "").localeCompare(a.updated_at || "");
+  });
 
   const tbody = document.getElementById("videosBody");
   if (!vids.length) {
@@ -1048,6 +1105,11 @@ document.getElementById("channelsBody").addEventListener("click", (e) => {
 document.getElementById("rejectedList").addEventListener("click", (e) => {
   const btn = e.target.closest("button[data-action='unblock_channel']");
   if (btn) dispatchDashboardAction({ action: "unblock_channel", channel_id: btn.dataset.cid });
+});
+
+document.getElementById("videosHead").addEventListener("click", (e) => {
+  const th = e.target.closest("th[data-vsort]");
+  if (th) setVideoSort(th.dataset.vsort);
 });
 
 updateConnectBtn();
