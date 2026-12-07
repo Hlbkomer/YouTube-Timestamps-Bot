@@ -10068,6 +10068,19 @@
       "updated_at": "2026-12-05T18:02:06.549847Z",
       "video_id": "wo6K0Bav3K0"
     },
+    "woUMGhL-2E4": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "first_seen_at": "2026-12-07T14:30:50.169062Z",
+      "note": "Supadata transcript not ready for woUMGhL-2E4: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable",
+      "published_at": "2026-12-07T14:26:42Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_transcript",
+      "title": "BREAKDOWN 284 s Matějem Peňázem: OKTAGON 99, UFC Saudská Arábie a komentáře",
+      "updated_at": "2026-12-07T14:30:50.169062Z",
+      "video_id": "woUMGhL-2E4"
+    },
     "wq0o8pFz_gc": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",

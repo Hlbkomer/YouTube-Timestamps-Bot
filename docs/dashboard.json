@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:01:26.469199+00:00",
+  "generated_at": "2026-12-07T14:31:13.058995+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,9 +9,9 @@
     "mac_heartbeat_utc": "2026-12-05T22:58:54Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 116,
+      "used_credits": 117,
       "max_credits": 200,
-      "remaining_credits": 84
+      "remaining_credits": 83
     },
     "gemini_usage": {
       "tracked_videos": 127,
@@ -50,7 +50,7 @@
     },
     "queue_counts": {
       "pending_live": 0,
-      "pending_transcript": 0,
+      "pending_transcript": 1,
       "pending_publish": 0,
       "failed": 0
     },
@@ -147,7 +147,17 @@
       "total": 3
     }
   ],
-  "queue_items": [],
+  "queue_items": [
+    {
+      "video_id": "woUMGhL-2E4",
+      "channel_name": "BD BREAKDOWN",
+      "title": "BREAKDOWN 284 s Matějem Peňázem: OKTAGON 99, UFC Saudská Arábie a komentáře",
+      "status": "pending_transcript",
+      "retry_count": 1,
+      "updated_at": "2026-12-07T14:30:50.169062+00:00",
+      "note": "Supadata transcript not ready for woUMGhL-2E4: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable"
+    }
+  ],
   "channels": [
     {
       "name": "PowerfulJRE",
