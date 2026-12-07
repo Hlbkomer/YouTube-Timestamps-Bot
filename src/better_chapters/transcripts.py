@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
+import json
 import logging
+from datetime import UTC, datetime, timedelta
+from pathlib import Path
 from typing import Any, NoReturn, Protocol
 
 import requests
@@ -12,9 +15,11 @@ from supadata.types import BatchJob, Transcript, TranscriptChunk, filter_dict_fo
 
 from better_chapters.config import Settings
 from better_chapters.models import TranscriptResult, TranscriptSegment, VideoMetadata
+from better_chapters.state import atomic_write_text, utc_now
 from better_chapters.transcript_cache import TranscriptCacheClient
 
 logger = logging.getLogger(__name__)
+DIRECT_PROVIDER_NAME = "youtube-transcript-api-direct"
 
 
 def resolve_preferred_languages(
@@ -374,11 +379,55 @@ class ChainedTranscriptFetcher:
         providers: list[TranscriptProvider],
         *,
         cache: TranscriptCacheClient | None = None,
+        direct_cooldown_path: Path | None = None,
+        direct_cooldown_hours: float = 48.0,
     ) -> None:
         if not providers:
             raise ValueError("At least one transcript provider must be configured.")
         self.providers = providers
         self.cache = cache
+        self.direct_cooldown_path = direct_cooldown_path
+        self.direct_cooldown_hours = max(0.0, float(direct_cooldown_hours))
+
+    def _active_direct_cooldown_until(self) -> datetime | None:
+        if self.direct_cooldown_path is None or self.direct_cooldown_hours <= 0:
+            return None
+        if not self.direct_cooldown_path.exists():
+            return None
+        try:
+            payload = json.loads(self.direct_cooldown_path.read_text(encoding="utf-8"))
+            raw_until = payload.get("paused_until_utc")
+            if not raw_until:
+                return None
+            until = datetime.fromisoformat(str(raw_until))
+            if until.tzinfo is None:
+                until = until.replace(tzinfo=UTC)
+            if utc_now() < until:
+                return until
+        except Exception as exc:  # noqa: BLE001
+            logger.debug("Ignoring unreadable direct cooldown file %s: %s", self.direct_cooldown_path, exc)
+        return None
+
+    def _record_direct_cooldown(self, reason: str) -> datetime | None:
+        if self.direct_cooldown_path is None or self.direct_cooldown_hours <= 0:
+            return None
+        now = utc_now()
+        until = now + timedelta(hours=self.direct_cooldown_hours)
+        payload = {
+            "blocked_at_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "paused_until_utc": until.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "cooldown_hours": self.direct_cooldown_hours,
+            "reason": reason[:300],
+        }
+        try:
+            atomic_write_text(
+                self.direct_cooldown_path,
+                json.dumps(payload, indent=2, sort_keys=True) + "\n",
+            )
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("Failed persisting direct transcript cooldown (%s); continuing.", exc)
+            return None
+        return until
 
     def fetch(self, video_id: str, languages: list[str] | None = None) -> TranscriptResult:
         langs = languages or ["en"]
@@ -402,8 +451,19 @@ class ChainedTranscriptFetcher:
                 )
 
         last_error: Exception | None = None
+        has_non_direct_fallback = any(p.name != DIRECT_PROVIDER_NAME for p in self.providers)
 
         for provider in self.providers:
+            if provider.name == DIRECT_PROVIDER_NAME and has_non_direct_fallback:
+                cooldown_until = self._active_direct_cooldown_until()
+                if cooldown_until is not None:
+                    logger.info(
+                        "Skipping %s for %s (IP cooldown active until %s); using fallback provider.",
+                        provider.name,
+                        video_id,
+                        cooldown_until.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    )
+                    continue
             try:
                 logger.info("Fetching transcript for %s via %s", video_id, provider.name)
                 result = provider.fetch(video_id, langs)
@@ -425,6 +485,19 @@ class ChainedTranscriptFetcher:
                 # no captions exist yet; stop immediately so we don't burn paid Supadata credits.
                 raise
             except (TranscriptBlockedError, requests.RequestException) as exc:
+                if (
+                    isinstance(exc, TranscriptBlockedError)
+                    and provider.name == DIRECT_PROVIDER_NAME
+                    and has_non_direct_fallback
+                ):
+                    until = self._record_direct_cooldown(str(exc))
+                    if until is not None:
+                        logger.warning(
+                            "Engaged %.0fh direct transcript cooldown until %s after IP block on %s.",
+                            self.direct_cooldown_hours,
+                            until.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                            video_id,
+                        )
                 logger.warning(
                     "Transcript provider %s failed/blocked for %s (%s); trying next provider.",
                     provider.name,
@@ -441,7 +514,7 @@ class ChainedTranscriptFetcher:
 def build_transcript_fetcher(settings: Settings) -> ChainedTranscriptFetcher:
     """Build the default provider chain: private cache first, then direct/proxy/API fallbacks."""
     providers: list[TranscriptProvider] = [
-        DirectYouTubeTranscriptProvider(name="youtube-transcript-api-direct")
+        DirectYouTubeTranscriptProvider(name=DIRECT_PROVIDER_NAME)
     ]
 
     if settings.webshare_proxy_username and settings.webshare_proxy_password:
@@ -471,4 +544,10 @@ def build_transcript_fetcher(settings: Settings) -> ChainedTranscriptFetcher:
             branch=settings.transcript_cache_branch,
         )
 
-    return ChainedTranscriptFetcher(providers, cache=cache)
+    cooldown_path = settings.state_file_path.parent / "direct_transcript_cooldown.json"
+    return ChainedTranscriptFetcher(
+        providers,
+        cache=cache,
+        direct_cooldown_path=cooldown_path,
+        direct_cooldown_hours=settings.direct_transcript_cooldown_hours,
+    )

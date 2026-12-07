@@ -75,6 +75,7 @@ class Settings(BaseSettings):
     transcript_proxy_url: str = ""
     webshare_proxy_username: str = ""
     webshare_proxy_password: str = ""
+    direct_transcript_cooldown_hours: float = Field(default=48.0, ge=0.0)
 
     # Shared chapters GitHub repository (for Safari extension instant lookup)
     shared_chapters_token: str = ""

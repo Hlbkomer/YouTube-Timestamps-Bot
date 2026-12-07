@@ -23,5 +23,6 @@ data/mac_runner.lock
 data/backlog_runner.log
 data/backlog_runner.lock
 data/backlog_state.json
+data/direct_transcript_cooldown.json
 data/clones/
 LOCAL_OPS.md
