@@ -26,6 +26,27 @@ def parse_iso8601_duration(duration: str) -> int:
     return days * 86400 + hours * 3600 + minutes * 60 + seconds
 
 
+_REGION_ALLOWLIST_MAX_COUNTRIES = 100
+_REGION_BLOCKLIST_THRESHOLD = 50
+
+
+def is_region_restricted(video: VideoMetadata) -> tuple[bool, str]:
+    """Return (True, reason) if a video is heavily geo-locked (e.g. US-only cable TV uploads)."""
+    if video.region_allowed and len(video.region_allowed) < _REGION_ALLOWLIST_MAX_COUNTRIES:
+        sample = ", ".join(video.region_allowed[:5])
+        suffix = "..." if len(video.region_allowed) > 5 else ""
+        return (
+            True,
+            f"Video is region-restricted to {len(video.region_allowed)} countries ({sample}{suffix}).",
+        )
+    if len(video.region_blocked) >= _REGION_BLOCKLIST_THRESHOLD:
+        return (
+            True,
+            f"Video is region-blocked in {len(video.region_blocked)} countries.",
+        )
+    return False, ""
+
+
 def check_video_eligibility(
     video: VideoMetadata,
     *,
@@ -65,5 +86,9 @@ def check_video_eligibility(
             VideoStatus.SKIPPED_TOO_SHORT,
             f"Duration {video.duration_seconds}s is below minimum {min_seconds}s.",
         )
+
+    restricted, reason = is_region_restricted(video)
+    if restricted:
+        return False, VideoStatus.SKIPPED_REGION_RESTRICTED, reason
 
     return True, None, "Eligible for chapter generation."

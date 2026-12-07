@@ -33,6 +33,7 @@ class VideoStatus(StrEnum):
     SKIPPED_HAS_CHAPTERS = "skipped_has_chapters"  # legacy (kept for state.json compatibility)
     SKIPPED_COMMENTS_DISABLED = "skipped_comments_disabled"
     SKIPPED_NO_TRANSCRIPT = "skipped_no_transcript"
+    SKIPPED_REGION_RESTRICTED = "skipped_region_restricted"
     FAILED = "failed"
 
 
@@ -46,6 +47,7 @@ TERMINAL_STATUSES: frozenset[VideoStatus] = frozenset(
         VideoStatus.SKIPPED_HAS_CHAPTERS,
         VideoStatus.SKIPPED_COMMENTS_DISABLED,
         VideoStatus.SKIPPED_NO_TRANSCRIPT,
+        VideoStatus.SKIPPED_REGION_RESTRICTED,
     }
 )
 
@@ -103,6 +105,8 @@ class VideoMetadata(BaseModel):
     default_language: str | None = None
     default_audio_language: str | None = None
     category_id: str | None = None
+    region_allowed: list[str] = Field(default_factory=list)
+    region_blocked: list[str] = Field(default_factory=list)
 
 
 class TranscriptSegment(BaseModel):

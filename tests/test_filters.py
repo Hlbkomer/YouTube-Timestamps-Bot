@@ -79,3 +79,48 @@ def test_check_video_eligibility() -> None:
     )
     assert ok is True
     assert status is None
+
+
+def test_check_video_eligibility_region_restrictions() -> None:
+    now = datetime(2026, 11, 29, 12, 0, tzinfo=UTC)
+
+    # US-only cable TV episode -> skipped
+    ok, status, reason = check_video_eligibility(
+        _make_video(region_allowed=["US"]),
+        min_duration_minutes=15,
+        max_age_hours=24,
+        now=now,
+    )
+    assert ok is False
+    assert status == VideoStatus.SKIPPED_REGION_RESTRICTED
+    assert "1 countries" in reason
+
+    # US + LatAm allowlist -> skipped
+    ok, status, _ = check_video_eligibility(
+        _make_video(region_allowed=["US", "MX", "BR", "AR", "CL", "CO"]),
+        min_duration_minutes=15,
+        max_age_hours=24,
+        now=now,
+    )
+    assert ok is False
+    assert status == VideoStatus.SKIPPED_REGION_RESTRICTED
+
+    # Blocked in 55 countries -> skipped
+    ok, status, _ = check_video_eligibility(
+        _make_video(region_blocked=[f"C{i:02d}" for i in range(55)]),
+        min_duration_minutes=15,
+        max_age_hours=24,
+        now=now,
+    )
+    assert ok is False
+    assert status == VideoStatus.SKIPPED_REGION_RESTRICTED
+
+    # Normal global video blocked in just 2 countries -> still eligible
+    ok, status, _ = check_video_eligibility(
+        _make_video(region_blocked=["RU", "BY"]),
+        min_duration_minutes=15,
+        max_age_hours=24,
+        now=now,
+    )
+    assert ok is True
+    assert status is None

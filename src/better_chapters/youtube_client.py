@@ -136,6 +136,14 @@ class YouTubeClient:
                     else datetime.now(UTC)
                 )
 
+                region_restriction = content_details.get("regionRestriction") or {}
+                region_allowed = [
+                    str(code).upper() for code in (region_restriction.get("allowed") or []) if code
+                ]
+                region_blocked = [
+                    str(code).upper() for code in (region_restriction.get("blocked") or []) if code
+                ]
+
                 results[vid] = VideoMetadata(
                     video_id=vid,
                     channel_id=snippet.get("channelId", ""),
@@ -148,6 +156,8 @@ class YouTubeClient:
                     default_language=snippet.get("defaultLanguage"),
                     default_audio_language=snippet.get("defaultAudioLanguage"),
                     category_id=snippet.get("categoryId"),
+                    region_allowed=region_allowed,
+                    region_blocked=region_blocked,
                 )
 
         return results
