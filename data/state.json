@@ -4448,6 +4448,19 @@
       "updated_at": "2026-12-05T18:16:07.573138Z",
       "video_id": "OVXli9YkY0o"
     },
+    "OWlSl5YboDg": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-07T17:20:02.705250Z",
+      "note": "Duration 45s is below minimum 900s.",
+      "published_at": "2026-12-07T17:06:29Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Be careful with your parlays. They CAN be profitable if done correctly but 99% of bettors do them IN",
+      "updated_at": "2026-12-07T17:20:02.705250Z",
+      "video_id": "OWlSl5YboDg"
+    },
     "OXVcfXkvxGs": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
@@ -5458,11 +5471,11 @@
       "first_seen_at": "2026-12-07T16:01:02.229587Z",
       "note": "Video is currently 'upcoming'; will re-check later.",
       "published_at": "2026-12-07T15:21:59Z",
-      "retry_count": 7,
+      "retry_count": 8,
       "shared_published": false,
       "status": "pending_live",
       "title": "Ian Machado Garry, Eddie Hearn, David Benavidez, Malcolm Wellmaker, Weekend Recap | TAHS | 12/7/26",
-      "updated_at": "2026-12-07T17:04:34.920056Z",
+      "updated_at": "2026-12-07T17:20:02.705250Z",
       "video_id": "UwllHvA21Oc"
     },
     "UxZNx4S1_OQ": {
@@ -8971,11 +8984,11 @@
       "first_seen_at": "2026-12-07T17:04:34.920056Z",
       "note": "Video is currently 'upcoming'; will re-check later.",
       "published_at": "2026-12-07T16:55:30Z",
-      "retry_count": 1,
+      "retry_count": 2,
       "shared_published": false,
       "status": "pending_live",
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
-      "updated_at": "2026-12-07T17:04:34.920056Z",
+      "updated_at": "2026-12-07T17:20:02.705250Z",
       "video_id": "rFWsrp1tm1k"
     },
     "rSWiNE92xqM": {
