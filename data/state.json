@@ -4,10 +4,10 @@
     "2026-12-03": 3,
     "2026-12-04": 4,
     "2026-12-06": 2,
-    "2026-12-07": 1
+    "2026-12-07": 2
   },
   "daily_bot_pool_counts": {
-    "2026-12-07": 1
+    "2026-12-07": 2
   },
   "daily_channel_comment_counts": {
     "2026-12-02": {
@@ -33,6 +33,7 @@
     },
     "2026-12-07": {
       "UCRvqjQPSeaWn-uEx-w0XOIg": 1,
+      "UCeDNCzyWtX6Y1ThbVuxbrtw": 1,
       "UCr78AIw8O_HGs2jMUAGEp_g": 1
     }
   },
@@ -42,7 +43,7 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 9
+    "2026-12-07": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -52,7 +53,7 @@
     "2026-12-04": 3,
     "2026-12-05": 8,
     "2026-12-06": 1,
-    "2026-12-07": 2
+    "2026-12-07": 3
   },
   "hourly_comment_counts": {
     "2026-12-04T23": 3,
@@ -66,7 +67,8 @@
     "2026-12-05T22": 1,
     "2026-12-06T18": 1,
     "2026-12-07T17": 1,
-    "2026-12-07T18": 1
+    "2026-12-07T18": 1,
+    "2026-12-07T19": 1
   },
   "last_discovery_at": "2026-12-07T19:06:50.536654Z",
   "mac_runner_paused": false,
@@ -1291,6 +1293,26 @@
       "title": "GTA 6 LIVE STREAM - (GAMEPLAY)",
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "5iM0qNBE27o"
+    },
+    "5m6AweChnys": {
+      "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
+      "channel_name": "STANDASHOW",
+      "comment_id": "UgziEQq4CP2MdTLlwHN4AaABAg",
+      "estimated_cost_usd": 0.012975,
+      "first_seen_at": "2026-12-07T19:08:34.497453Z",
+      "input_tokens": 9210,
+      "model": "gemini-3.8-flash",
+      "note": "Posted 15 chapters.",
+      "output_tokens": 1618,
+      "published_at": "2026-12-07T18:56:13Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "thoughts_tokens": 965,
+      "title": "LINDA BARTOŠOVÁ PROPAGUJE BEZDĚTNOST. A dělá to dobře...",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-07T19:08:34.497453Z",
+      "video_id": "5m6AweChnys"
     },
     "5mqE7UOgofo": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
@@ -5733,11 +5755,11 @@
       "first_seen_at": "2026-12-07T16:01:02.229587Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-07T15:21:59Z",
-      "retry_count": 14,
+      "retry_count": 15,
       "shared_published": false,
       "status": "pending_live",
       "title": "Ian Machado Garry, Eddie Hearn, David Benavidez, Malcolm Wellmaker, Weekend Recap | TAHS | 12/7/26",
-      "updated_at": "2026-12-07T18:51:49.275427Z",
+      "updated_at": "2026-12-07T19:08:34.497453Z",
       "video_id": "UwllHvA21Oc"
     },
     "UxZNx4S1_OQ": {
@@ -9493,11 +9515,11 @@
       "first_seen_at": "2026-12-07T17:04:34.920056Z",
       "note": "Video is currently 'upcoming'; will re-check later.",
       "published_at": "2026-12-07T16:55:30Z",
-      "retry_count": 8,
+      "retry_count": 9,
       "shared_published": false,
       "status": "pending_live",
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
-      "updated_at": "2026-12-07T18:51:49.275427Z",
+      "updated_at": "2026-12-07T19:08:34.497453Z",
       "video_id": "rFWsrp1tm1k"
     },
     "rSWiNE92xqM": {
