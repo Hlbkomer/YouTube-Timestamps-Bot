@@ -43,7 +43,7 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 10
+    "2026-12-07": 22
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -401,6 +401,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T18:24:47.457402Z",
       "video_id": "0eCTMVherxE"
+    },
+    "0sMrvv53e9Y": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.003248,
+      "first_seen_at": "2026-12-07T19:31:46.252508Z",
+      "input_tokens": 52396,
+      "model": "gpt-6-luna",
+      "note": "Published 48 chapters via OpenAI Batch API (DB-only).",
+      "output_tokens": 2513,
+      "published_at": "2026-02-10T18:00:02Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1376,
+      "title": "Joe Rogan Experience #2451 - Cheryl Hines",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-07T19:31:46.252508Z",
+      "video_id": "0sMrvv53e9Y"
     },
     "0xMBjMlDY9M": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -1080,6 +1099,25 @@
       "title": "🎧 Under ₹1,000 TWS - Spigen SA-TW P10 🎧",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "4hTsFu8ndp4"
+    },
+    "4lmiRzROTZg": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.003193,
+      "first_seen_at": "2026-12-07T19:31:46.252508Z",
+      "input_tokens": 53609,
+      "model": "gpt-6-luna",
+      "note": "Published 39 chapters via OpenAI Batch API (DB-only).",
+      "output_tokens": 2052,
+      "published_at": "2026-02-20T18:00:07Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1081,
+      "title": "Joe Rogan Experience #2458 - Matt McCusker",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-07T19:31:46.252508Z",
+      "video_id": "4lmiRzROTZg"
     },
     "4tMxiCEog-4": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
@@ -2673,6 +2711,25 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "BveKGK3CzkQ"
     },
+    "BvhFuEp55X0": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.002299,
+      "first_seen_at": "2026-12-07T19:31:46.252508Z",
+      "input_tokens": 38795,
+      "model": "gpt-6-luna",
+      "note": "Published 41 chapters via OpenAI Batch API (DB-only).",
+      "output_tokens": 1436,
+      "published_at": "2026-02-05T18:00:11Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 471,
+      "title": "Joe Rogan Experience #2449 - Raul Bilecky",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-07T19:31:46.252508Z",
+      "video_id": "BvhFuEp55X0"
+    },
     "C6jeqiKpflo": {
       "channel_id": "UCAuE2kmXd4bXA5IEA3hXhkA",
       "channel_name": "Mythen Metzger",
@@ -2726,6 +2783,25 @@
       "title": "Ranking Bookies for MMA",
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "CGyiYoNL7O4"
+    },
+    "CH5JoJ_-hic": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.003082,
+      "first_seen_at": "2026-12-07T19:31:46.252508Z",
+      "input_tokens": 48538,
+      "model": "gpt-6-luna",
+      "note": "Published 54 chapters via OpenAI Batch API (DB-only).",
+      "output_tokens": 2620,
+      "published_at": "2026-02-11T18:00:10Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1332,
+      "title": "Joe Rogan Experience #2452 - Roger Avary",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-07T19:31:46.252508Z",
+      "video_id": "CH5JoJ_-hic"
     },
     "CIHNeymndJo": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -2896,6 +2972,25 @@
       "title": "🚨 HOLY F**KING SH*T... \"I AM THE SENATE\" 🚨",
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "Ddir3NX2Ogg"
+    },
+    "Dnon-AsWnOQ": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.003181,
+      "first_seen_at": "2026-12-07T19:31:46.252508Z",
+      "input_tokens": 47738,
+      "model": "gpt-6-luna",
+      "note": "Published 35 chapters via OpenAI Batch API (DB-only).",
+      "output_tokens": 3175,
+      "published_at": "2026-02-04T18:00:15Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2370,
+      "title": "Joe Rogan Experience #2448 - Andrew Doyle",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-07T19:31:46.252508Z",
+      "video_id": "Dnon-AsWnOQ"
     },
     "DoClosH_W2M": {
       "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
@@ -5367,6 +5462,25 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "S_heizZNnrc"
     },
+    "Sbh7ymCkjuM": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.002739,
+      "first_seen_at": "2026-12-07T19:31:46.252508Z",
+      "input_tokens": 46324,
+      "model": "gpt-6-luna",
+      "note": "Published 50 chapters via OpenAI Batch API (DB-only).",
+      "output_tokens": 1692,
+      "published_at": "2026-02-18T18:00:35Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 594,
+      "title": "Joe Rogan Experience #2456 - Michael Jai White",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-07T19:31:46.252508Z",
+      "video_id": "Sbh7ymCkjuM"
+    },
     "Sk5KeNI99LI": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
       "channel_name": "Lucrative James",
@@ -5677,6 +5791,25 @@
       "title": "Carlos Prates ACCUSES Islam Makhachev for Going Back on Word, Wants to Retire Him After Morales Win",
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "UP1SD8NZA_A"
+    },
+    "UPfN2G0RyQM": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.002197,
+      "first_seen_at": "2026-12-07T19:31:46.252508Z",
+      "input_tokens": 34023,
+      "model": "gpt-6-luna",
+      "note": "Published 37 chapters via OpenAI Batch API (DB-only).",
+      "output_tokens": 1983,
+      "published_at": "2026-02-06T18:00:29Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1201,
+      "title": "Joe Rogan Experience #2450 - Tommy Wood",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-07T19:31:46.252508Z",
+      "video_id": "UPfN2G0RyQM"
     },
     "UTVKhlgoAaY": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
@@ -6546,6 +6679,25 @@
       "title": "THEY DO NOT UNDERSTAND MORALITY 😂😂😂",
       "updated_at": "2026-12-03T23:15:35.779298Z",
       "video_id": "ZqysU26sEng"
+    },
+    "ZyG8FSeTFKA": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.003323,
+      "first_seen_at": "2026-12-07T19:31:46.252508Z",
+      "input_tokens": 47806,
+      "model": "gpt-6-luna",
+      "note": "Published 38 chapters via OpenAI Batch API (DB-only).",
+      "output_tokens": 3732,
+      "published_at": "2026-02-24T18:00:40Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2832,
+      "title": "Joe Rogan Experience #2459 - Jim Breuer",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-07T19:31:46.252508Z",
+      "video_id": "ZyG8FSeTFKA"
     },
     "ZyPjOU9SHbU": {
       "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
@@ -7586,6 +7738,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T18:25:18.996843Z",
       "video_id": "fOTMWZNYg9g"
+    },
+    "f_neykptZPY": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.002986,
+      "first_seen_at": "2026-12-07T19:31:46.252508Z",
+      "input_tokens": 46789,
+      "model": "gpt-6-luna",
+      "note": "Published 36 chapters via OpenAI Batch API (DB-only).",
+      "output_tokens": 2586,
+      "published_at": "2026-02-17T18:00:42Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1731,
+      "title": "Joe Rogan Experience #2455 - Donnell Rawlings",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-07T19:31:46.252508Z",
+      "video_id": "f_neykptZPY"
     },
     "fddF7pRu9Fs": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -8699,6 +8870,25 @@
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "lThgcYiA0To"
     },
+    "lin3c35IyB0": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.002834,
+      "first_seen_at": "2026-12-07T19:31:46.252508Z",
+      "input_tokens": 47155,
+      "model": "gpt-6-luna",
+      "note": "Published 35 chapters via OpenAI Batch API (DB-only).",
+      "output_tokens": 1903,
+      "published_at": "2026-02-19T18:01:01Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1024,
+      "title": "Joe Rogan Experience #2457 - Michael Malice",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-07T19:31:46.252508Z",
+      "video_id": "lin3c35IyB0"
+    },
     "lvGOv539YIE": {
       "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
       "channel_name": "Gamers Nexus",
@@ -9399,6 +9589,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-04T21:15:36.943721Z",
       "video_id": "qEspKpIxArw"
+    },
+    "qFwiXyZHYbU": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.002398,
+      "first_seen_at": "2026-12-07T19:31:46.252508Z",
+      "input_tokens": 34432,
+      "model": "gpt-6-luna",
+      "note": "Published 36 chapters via OpenAI Batch API (DB-only).",
+      "output_tokens": 2704,
+      "published_at": "2026-02-13T18:00:57Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1891,
+      "title": "Joe Rogan Experience #2454 - Robert Malone, MD",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-07T19:31:46.252508Z",
+      "video_id": "qFwiXyZHYbU"
     },
     "qHIuk6xxqxs": {
       "channel_id": "UC4aJMVRrycBeOVEuidU4XVQ",
@@ -11049,6 +11258,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:47:08.320231Z",
       "video_id": "y-ywxPcQQ3I"
+    },
+    "y2SD_z61FRo": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.003153,
+      "first_seen_at": "2026-12-07T19:31:46.252508Z",
+      "input_tokens": 49060,
+      "model": "gpt-6-luna",
+      "note": "Published 39 chapters via OpenAI Batch API (DB-only).",
+      "output_tokens": 2800,
+      "published_at": "2026-02-12T18:01:07Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1880,
+      "title": "Joe Rogan Experience #2453 - Evan Hafer",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-07T19:31:46.252508Z",
+      "video_id": "y2SD_z61FRo"
     },
     "y9KNLlRE2HQ": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
