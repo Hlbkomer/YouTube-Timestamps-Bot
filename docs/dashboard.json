@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T23:26:24.101545+00:00",
+  "generated_at": "2026-12-07T23:36:44.576520+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "cloud-maintenance",
+    "runner_label": "mac-local",
     "mac_heartbeat_utc": "2026-12-07T23:22:59Z",
     "supadata": {
       "plan": "Free (100/mo)",
@@ -54,9 +54,9 @@
       "pending_publish": 0,
       "failed": 0
     },
-    "shadowban_detected": false,
-    "shadowban_note": "Healthy (anonymous-api-key): 2/3 recent comments visible.",
-    "shadowban_checked_at": "2026-12-07T23:26:23.121978+00:00",
+    "shadowban_detected": true,
+    "shadowban_note": "Paused manually from dashboard/CLI (Shared DB publishing stays active).",
+    "shadowban_checked_at": "2026-12-07T23:36:44.555622+00:00",
     "mac_runner_paused": false,
     "bot_paused": false,
     "last_discovery_at": "2026-12-07T19:06:50.536654+00:00"

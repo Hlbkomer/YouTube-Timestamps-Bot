@@ -80,9 +80,9 @@
   },
   "last_discovery_at": "2026-12-07T19:06:50.536654Z",
   "mac_runner_paused": false,
-  "shadowban_checked_at": "2026-12-07T23:26:23.121978Z",
-  "shadowban_detected": false,
-  "shadowban_note": "Healthy (anonymous-api-key): 2/3 recent comments visible.",
+  "shadowban_checked_at": "2026-12-07T23:36:44.555622Z",
+  "shadowban_detected": true,
+  "shadowban_note": "Paused manually from dashboard/CLI (Shared DB publishing stays active).",
   "shadowban_resumed_at": "2026-12-05T14:10:53.848440Z",
   "version": 1,
   "videos": {
