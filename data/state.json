@@ -59,7 +59,7 @@
     "2026-12-06T18": 1
   },
   "last_discovery_at": "2026-12-02T11:47:27.808078Z",
-  "mac_runner_paused": true,
+  "mac_runner_paused": false,
   "shadowban_checked_at": "2026-12-06T15:35:11.508168Z",
   "shadowban_detected": false,
   "shadowban_note": "Healthy (anonymous-api-key): 2/3 recent comments visible.",
