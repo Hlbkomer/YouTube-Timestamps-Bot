@@ -47,7 +47,7 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 30
+    "2026-12-07": 31
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -364,6 +364,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T16:03:08.693704Z",
       "video_id": "0MXllsmXWus"
+    },
+    "0U9gg0nbDqU": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.022091,
+      "first_seen_at": "2026-12-07T23:57:55.973746Z",
+      "input_tokens": 18740,
+      "model": "gemini-3.8-flash",
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2143,
+      "published_at": "2026-12-07T23:45:13Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1417,
+      "title": "Eddie Hearn RELISHES Chance to Debate Dana, Previews AJ vs Fury, Shakur Negotiations, Defends Saudi",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-07T23:57:55.973746Z",
+      "video_id": "0U9gg0nbDqU"
     },
     "0UFkfmRHSQY": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
@@ -3968,6 +3987,19 @@
       "title": "BLÍŽÍ SE KONEC ANO? Lidé ukázali, kde je Babišova slabina",
       "updated_at": "2026-12-02T21:01:05.332361Z",
       "video_id": "JmpDoZ5aEzk"
+    },
+    "JogH2dVWoKc": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-07T23:57:55.973746Z",
+      "note": "Duration 76s is below minimum 900s.",
+      "published_at": "2026-12-07T23:57:19Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "The Oliveira body-lock-to-back-take 🔥",
+      "updated_at": "2026-12-07T23:57:55.973746Z",
+      "video_id": "JogH2dVWoKc"
     },
     "JtbGgSwuE_U": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -9908,11 +9940,11 @@
       "first_seen_at": "2026-12-07T17:04:34.920056Z",
       "note": "Supadata transcript not ready for rFWsrp1tm1k: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable",
       "published_at": "2026-12-07T23:14:56Z",
-      "retry_count": 24,
+      "retry_count": 25,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
-      "updated_at": "2026-12-07T23:40:14.270393Z",
+      "updated_at": "2026-12-07T23:57:55.973746Z",
       "video_id": "rFWsrp1tm1k"
     },
     "rSWiNE92xqM": {
