@@ -4,7 +4,7 @@
     "2026-12-03": 3,
     "2026-12-04": 4,
     "2026-12-06": 2,
-    "2026-12-07": 3
+    "2026-12-07": 4
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -47,7 +47,7 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 27
+    "2026-12-07": 28
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5323,6 +5323,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T02:18:45.509587Z",
       "video_id": "RXdyoj1V_mA"
+    },
+    "Ra9R_egIXLQ": {
+      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "channel_name": "Latent Space",
+      "estimated_cost_usd": 0.029007,
+      "first_seen_at": "2026-12-07T23:23:01.168437Z",
+      "input_tokens": 25246,
+      "model": "gemini-3.8-flash",
+      "note": "Published 26 chapters to shared DB only (Hourly comment pacing cap reached (1/hr).).",
+      "output_tokens": 2686,
+      "published_at": "2026-12-07T22:57:31Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1756,
+      "title": "How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-07T23:23:01.168437Z",
+      "video_id": "Ra9R_egIXLQ"
     },
     "RhOddFeoM2A": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
