@@ -68,9 +68,9 @@
     "2026-12-07T17": 1,
     "2026-12-07T18": 1
   },
-  "last_discovery_at": "2026-12-02T11:47:27.808078Z",
+  "last_discovery_at": "2026-12-07T19:06:50.536654Z",
   "mac_runner_paused": false,
-  "shadowban_checked_at": "2026-12-07T16:20:05.043535Z",
+  "shadowban_checked_at": "2026-12-07T19:06:49.666668Z",
   "shadowban_detected": false,
   "shadowban_note": "Healthy (anonymous-api-key): 2/3 recent comments visible.",
   "shadowban_resumed_at": "2026-12-05T14:10:53.848440Z",
@@ -205,6 +205,32 @@
       "updated_at": "2026-12-06T18:38:49.143350Z",
       "video_id": "-ZIrxASqtn0"
     },
+    "-aL8XcfEbu0": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-19T20:00:30Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Build something big.",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "-aL8XcfEbu0"
+    },
+    "-hUJEO6dh0A": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-10-20T22:00:38Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "How The Steelers Survived Three Quarters Of Stalled Offense Ep 144",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "-hUJEO6dh0A"
+    },
     "-jOUO0KwD8I": {
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
       "channel_name": "BD BREAKDOWN",
@@ -250,13 +276,26 @@
       "updated_at": "2026-12-05T02:24:59.682295Z",
       "video_id": "-pIU3l5rdl8"
     },
+    "-qhvP7UGzU8": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-07T18:34:14Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Pearl Harbor's Family of Spies: The Germans Who Spied for Japan | HISTORY This Week",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "-qhvP7UGzU8"
+    },
     "-vrdnVWvCW8": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
       "comment_id": "UgzUJJYsyP3gNgH9ol54AaABAg",
       "first_seen_at": "2026-12-02T00:00:57.813692Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 26 chapters.",
       "published_at": "2026-12-01T22:15:09Z",
@@ -568,7 +607,7 @@
       "first_seen_at": "2026-12-05T20:56:32.622089Z",
       "input_tokens": 5375,
       "like_count": 2,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 12 chapters.",
       "output_tokens": 1483,
@@ -637,6 +676,19 @@
       "title": "Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "2hJkprFnzhY"
+    },
+    "2q3hhDDmgpQ": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-03T15:30:01Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Why ChatGPT and Claude Still Don’t Write Like Humans",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "2q3hhDDmgpQ"
     },
     "2rOd8Y-fN2Y": {
       "channel_id": "UC4aJMVRrycBeOVEuidU4XVQ",
@@ -1059,7 +1111,7 @@
       "comment_id": "UgxQm_UrwXbgiiOf3yp4AaABAg",
       "first_seen_at": "2026-12-01T17:06:38.473547Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 22 chapters.",
       "published_at": "2026-12-01T16:30:03Z",
@@ -1071,6 +1123,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-01T17:06:38.473547Z",
       "video_id": "4wEFKkTgeGM"
+    },
+    "4xotOyCmVHE": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-17T23:00:29Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Why The Bengals Looked Unstoppable Against Pittsburgh Ep 147",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "4xotOyCmVHE"
     },
     "4y5dZYmeBX8": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
@@ -1143,6 +1208,19 @@
       "updated_at": "2026-12-01T16:39:34.079906Z",
       "video_id": "5IOELKXSF3g"
     },
+    "5OszlMNUZD0": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-18T16:30:28Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "OpenAI’s Mark Chen: The Future Is Models Aligning Models",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "5OszlMNUZD0"
+    },
     "5PM-fDUzspA": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -1174,6 +1252,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-06T14:37:46.904192Z",
       "video_id": "5QQun2pDQEs"
+    },
+    "5SLCzk56hb8": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-01T15:30:03Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "How Spawn Uses Claude to Build Games and Run the Company",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "5SLCzk56hb8"
     },
     "5VpRuE8BJCA": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
@@ -1644,7 +1735,7 @@
       "comment_id": "Ugx_GovZGwV70g0TBgp4AaABAg",
       "first_seen_at": "2026-12-05T16:07:00.794965Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "published_at": "2026-12-05T15:30:24Z",
@@ -1678,7 +1769,7 @@
       "first_seen_at": "2026-12-06T18:34:46.908196Z",
       "input_tokens": 8202,
       "like_count": 2,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 29 chapters.",
       "output_tokens": 3517,
@@ -1708,6 +1799,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:53:51.163969Z",
       "video_id": "7SzYbqsUSog"
+    },
+    "7T05U37kI7I": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-10-18T21:02:32Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Footbahlin livestream | Steelers vs Buccaneers",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "7T05U37kI7I"
     },
     "7TNSLVv9RkI": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
@@ -2288,7 +2392,7 @@
       "first_seen_at": "2026-12-05T21:12:04.592981Z",
       "input_tokens": 7434,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "output_tokens": 1757,
@@ -2348,6 +2452,19 @@
       "title": "THIS CARTOON ENDED HIS CAREER 😂😂",
       "updated_at": "2026-12-04T17:15:35.746059Z",
       "video_id": "AjmLG_x2rnI"
+    },
+    "Am3QW0D46fU": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-01T23:00:21Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "The Young Money Crew Returns Ep 150",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "Am3QW0D46fU"
     },
     "AmiKVAHQVeY": {
       "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
@@ -2594,7 +2711,7 @@
       "comment_id": "UgydMD_7ffECrz6JEr54AaABAg",
       "first_seen_at": "2026-12-01T01:30:52.633962Z",
       "like_count": 18,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 32 chapters.",
       "published_at": "2026-12-01T01:15:30Z",
@@ -2606,6 +2723,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-01T01:45:33.881036Z",
       "video_id": "CIHNeymndJo"
+    },
+    "CT8fNLrjLJU": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-07T17:00:27Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Proof of a Treasure Chest? | The Curse of Oak Island",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "CT8fNLrjLJU"
     },
     "CUpdqilOHac": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -2891,6 +3021,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T18:03:50.285098Z",
       "video_id": "EvnLN8WETlM"
+    },
+    "F-mPAkW9QoE": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-30T15:30:00Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "OpenAI, Anthropic, and the Race to Build a Lasting Advantage",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "F-mPAkW9QoE"
     },
     "F3WAlwgBibU": {
       "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
@@ -3466,6 +3609,19 @@
       "updated_at": "2026-11-29T15:36:54.066046Z",
       "video_id": "J9ZC0dfmOGo"
     },
+    "JAjE8q2CIkI": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-06T17:00:13Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Why Do Grey Aliens Look Like Humans? | Ancient Aliens",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "JAjE8q2CIkI"
+    },
     "JGZgaVsB1iM": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -3587,7 +3743,7 @@
       "comment_id": "UgxoonQZV-UWO6-yPTt4AaABAg",
       "first_seen_at": "2026-11-30T20:00:58.226083Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 19 chapters.",
       "published_at": "2026-11-30T19:15:31Z",
@@ -3694,6 +3850,19 @@
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "K2uqIFvb6cM"
     },
+    "K46YeZ8YzBE": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-24T23:00:27Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Why Pittsburgh’s Offense Went Silent In Philly Ep 148",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "K46YeZ8YzBE"
+    },
     "K5maYvK9XKY": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
       "channel_name": "Benjamin Cowen",
@@ -3734,7 +3903,7 @@
       "first_seen_at": "2026-12-05T17:53:44.091327Z",
       "input_tokens": 34038,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 36 chapters.",
       "output_tokens": 4263,
@@ -3944,6 +4113,19 @@
       "updated_at": "2026-12-02T04:30:49.090842Z",
       "video_id": "LIxQa1i-_Po"
     },
+    "LJ-taQAy5ws": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-07T01:00:36Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "The Mystery Behind Cursed Places | The UnXplained (S1, E1) | Full Episode",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "LJ-taQAy5ws"
+    },
     "LOFS1idZE6s": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -4111,7 +4293,7 @@
       "comment_id": "UgzV2mv7cclQvuGXbwt4AaABAg",
       "first_seen_at": "2026-12-01T16:38:41.214092Z",
       "like_count": 4,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "published_at": "2026-12-01T09:34:20Z",
@@ -4155,6 +4337,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-11-29T21:57:10.220884Z",
       "video_id": "MxpP4B5Olw8"
+    },
+    "My0x4AyITVk": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-07T15:20:06Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "AI Is Changing the Future of Encryption",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "My0x4AyITVk"
     },
     "N11hRAZPupw": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
@@ -4570,7 +4765,7 @@
       "comment_id": "UgwlXyLP1qPtK3sp6Mh4AaABAg",
       "first_seen_at": "2026-12-05T15:06:03.170722Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 16 chapters.",
       "publicly_visible": true,
@@ -4602,6 +4797,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T20:20:02.216014Z",
       "video_id": "PHQvb10vKyk"
+    },
+    "PICOxPc2WdE": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-04T23:00:36Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "America's Growing Wealth Divide | Ultimate Guide to the Presidents (S1, E5) | Full Episode",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "PICOxPc2WdE"
     },
     "PTzREF97ptA": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
@@ -4884,7 +5092,7 @@
       "comment_id": "Ugz6vdMA8TX1JVRKwJp4AaABAg",
       "first_seen_at": "2026-11-29T15:31:59.327579Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 44 chapters.",
       "published_at": "2026-11-26T15:00:32Z",
@@ -4937,6 +5145,32 @@
       "title": "LANGLEBEPAPA hier, DER BEWEIS. DIE CHATS SIND ZU 100% ECHT! - Kuchen Talks #1324",
       "updated_at": "2026-12-06T18:37:41.139412Z",
       "video_id": "RhOddFeoM2A"
+    },
+    "Rn7K-KfMeuc": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-10-06T22:00:34Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Why The Steelers Got Punched In Cleveland And How To Respond Ep 142",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "Rn7K-KfMeuc"
+    },
+    "RwYz8XhZiu0": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-23T15:30:33Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "OpenAI’s Plan to Reinvent Drug Discovery",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "RwYz8XhZiu0"
     },
     "RxhG9QCs7bI": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
@@ -5059,7 +5293,7 @@
       "comment_id": "Ugw9hkzqpurs8zAjNnB4AaABAg",
       "first_seen_at": "2026-11-29T15:36:54.066046Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 35 chapters.",
       "published_at": "2026-10-20T18:59:05Z",
@@ -5292,6 +5526,19 @@
       "updated_at": "2026-12-01T05:30:49.714997Z",
       "video_id": "TdcqaWz07d0"
     },
+    "ThiWFfAIILg": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-05T01:00:28Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "The Pickers Hit Texas Gold | American Pickers (S4, E6) | Full Episode",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "ThiWFfAIILg"
+    },
     "TkfBrj1Jrcg": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
       "channel_name": "MorePegasus",
@@ -5317,6 +5564,19 @@
       "title": "Coffeezilla Just Got Cancelled… #519",
       "updated_at": "2026-11-29T15:54:53.373166Z",
       "video_id": "Tr5MvxUvCCs"
+    },
+    "TtOoLanFzGw": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-20T15:39:04Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Why AI Has DHH Working 16-Hour Days",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "TtOoLanFzGw"
     },
     "TyLeZz1O0TE": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
@@ -5621,6 +5881,19 @@
       "title": "💰 7 bets for UFC Paris! | UFC Paris Predictions 💰",
       "updated_at": "2026-12-05T00:38:29.808465Z",
       "video_id": "W-9IDk11R8E"
+    },
+    "W6YGlXnnCTM": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-05T19:00:37Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Most SHOCKING Alien Finds of 2026 | Ancient Aliens | Part 2",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "W6YGlXnnCTM"
     },
     "WENOoGVyGFY": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
@@ -5996,10 +6269,14 @@
       "estimated_cost_usd": 0.008043,
       "first_seen_at": "2026-12-07T17:04:34.920056Z",
       "input_tokens": 6279,
+      "like_count": 0,
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 7 chapters.",
       "output_tokens": 889,
+      "publicly_visible": true,
       "published_at": "2026-12-07T17:00:30Z",
+      "reply_count": 0,
       "retry_count": 0,
       "shared_published": true,
       "status": "posted",
@@ -6150,9 +6427,11 @@
       "estimated_cost_usd": 0.019225,
       "first_seen_at": "2026-12-07T18:05:41.531873Z",
       "input_tokens": 12643,
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 26 chapters.",
       "output_tokens": 2598,
+      "publicly_visible": false,
       "published_at": "2026-12-07T17:46:23Z",
       "retry_count": 0,
       "shared_published": true,
@@ -6188,7 +6467,7 @@
       "comment_id": "UgyHPfdJhEbenbTg7A14AaABAg",
       "first_seen_at": "2026-12-01T00:45:34.401304Z",
       "like_count": 8,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 15 chapters.",
       "published_at": "2026-12-01T00:42:42Z",
@@ -6301,6 +6580,19 @@
       "title": "Black Outs? Timeline Deviations? There Is A War For Your Attention | Hold The Golden Timeline",
       "updated_at": "2026-11-29T21:58:16.917286Z",
       "video_id": "_DPv3yptKAs"
+    },
+    "_EFi5y_ULE4": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-20T20:00:18Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "How one college football game nearly bankrupted DoorDash.",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "_EFi5y_ULE4"
     },
     "_OIIPFzf3-4": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
@@ -6415,6 +6707,19 @@
       "title": "Is He Wrong For This?",
       "updated_at": "2026-12-04T03:45:35.273809Z",
       "video_id": "_wew0Q4E2Hw"
+    },
+    "_xK-LmiAQTE": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-06T01:00:30Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Alien Tech Behind Deadly Weapons? | Ancient Aliens (S3, E9) | Full Episode",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "_xK-LmiAQTE"
     },
     "a2K-AHeZ3o0": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -6615,7 +6920,7 @@
       "comment_id": "UgzOfs1PRCapXQxldoZ4AaABAg",
       "first_seen_at": "2026-12-02T00:30:48.057018Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 18 chapters.",
       "publicly_visible": true,
@@ -6740,13 +7045,26 @@
       "updated_at": "2026-12-05T23:45:36.362535Z",
       "video_id": "cat24Pzh-pI"
     },
+    "ce9u329znpw": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-05T21:00:19Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "The Pickers Face Their Toughest Negotiations *Marathon* | American Pickers",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "ce9u329znpw"
+    },
     "cf1n4m2TajQ": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
       "comment_id": "UgyuVeW5aEcNSGiUu3V4AaABAg",
       "first_seen_at": "2026-11-29T14:12:21.406375Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 61 chapters.",
       "published_at": "2026-11-27T18:00:08Z",
@@ -6765,7 +7083,7 @@
       "comment_id": "UgyxlT8GL9OKY3-sVTF4AaABAg",
       "first_seen_at": "2026-11-29T14:12:21.406375Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 23 chapters.",
       "published_at": "2026-11-27T18:00:08Z",
@@ -6942,6 +7260,19 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "dpY7YzZo4kE"
     },
+    "dtH0_F5i01Q": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-08-28T22:00:13Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Big Ben: How many QBs should the Steelers keep, What will the O-line look like and more! Ep 137",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "dtH0_F5i01Q"
+    },
     "dwglHRc0OEI": {
       "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
       "channel_name": "Bigelow Podcast",
@@ -7019,7 +7350,7 @@
       "comment_id": "UgxawXDNi_YMsa-ZfNt4AaABAg",
       "first_seen_at": "2026-12-01T00:00:58.178063Z",
       "like_count": 52,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 62 chapters.",
       "published_at": "2026-11-30T22:15:05Z",
@@ -7044,6 +7375,19 @@
       "title": "Israel Adesanya Suffered INJURY During Fight vs Kopylov 🤕",
       "updated_at": "2026-12-06T18:01:03.935819Z",
       "video_id": "eH8Q0R7b7q0"
+    },
+    "eKfmN2CyvaE": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-10T23:00:17Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Steelers Bye Week Talk And A Bengals Reality Check Ep 146",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "eKfmN2CyvaE"
     },
     "ePByFbSGPIc": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -7137,7 +7481,7 @@
       "comment_id": "Ugxzdxy9OYWtnCpavrZ4AaABAg",
       "first_seen_at": "2026-11-30T13:24:11.586696Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 24 chapters.",
       "published_at": "2026-11-30T13:00:39Z",
@@ -7156,7 +7500,7 @@
       "comment_id": "Ugzb_Gk-R9XKmf1xJsl4AaABAg",
       "first_seen_at": "2026-12-04T19:15:33.696994Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 38 chapters.",
       "publicly_visible": true,
@@ -7261,7 +7605,7 @@
       "comment_id": "Ugz9tMMUQMHw-jkUT3B4AaABAg",
       "first_seen_at": "2026-12-01T18:15:35.114950Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 17 chapters.",
       "published_at": "2026-12-01T18:00:13Z",
@@ -7327,7 +7671,7 @@
       "comment_id": "Ugz-_rqbl148r51xYOJ4AaABAg",
       "first_seen_at": "2026-11-30T15:54:33.880629Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 31 chapters.",
       "published_at": "2026-11-30T15:00:15Z",
@@ -7365,6 +7709,19 @@
       "title": "Das Rätsel der Bronzeköpfe. Unheimliche Maschinen, die es gegeben haben soll",
       "updated_at": "2026-12-06T18:38:19.491812Z",
       "video_id": "g5K_XxsCRrA"
+    },
+    "gDW9An30_c0": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-19T15:30:01Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Why Nick Bostrom Thinks Superintelligence Could End Aging",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "gDW9An30_c0"
     },
     "gF09cRVoX_w": {
       "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
@@ -7405,6 +7762,19 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "gIsD3OJPIss"
     },
+    "gMrQqIy6bIg": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-05T19:00:37Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Sightings in the Renaissance Era | Ancient Aliens",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "gMrQqIy6bIg"
+    },
     "gU6yFAeDsJ0": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -7443,7 +7813,7 @@
       "comment_id": "UgwxczCdSBj2PkYBQVx4AaABAg",
       "first_seen_at": "2026-12-01T00:00:58.178063Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "published_at": "2026-11-30T21:00:23Z",
@@ -7469,13 +7839,26 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "gijywbkWYQU"
     },
+    "gizP3chH0o4": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-05T23:00:19Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "The 15-Year Hunt For Cursed Diamonds | Blood From a Stone | Special",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "gizP3chH0o4"
+    },
     "goWvs7GeCyo": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
       "comment_id": "UgzJCi_4rXUqDcSD5IZ4AaABAg",
       "first_seen_at": "2026-12-01T01:45:33.881036Z",
       "like_count": 5,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 13 chapters.",
       "published_at": "2026-12-01T01:45:00Z",
@@ -7715,6 +8098,19 @@
       "updated_at": "2026-12-03T13:15:37.778798Z",
       "video_id": "iCj1eOmtLfY"
     },
+    "iF_nmXXgQkc": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-06T20:00:35Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Could AI Finally Solve the Bigfoot Mystery? *Marathon* | The Proof Is Out There",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "iF_nmXXgQkc"
+    },
     "iJ3VBQcr71g": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -7740,6 +8136,19 @@
       "title": "Vikings, Ragnar, Berserkers, Valhalla & the Warriors of the Viking Age | Lex Fridman Podcast #495",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "iKx3gAODybU"
+    },
+    "iMbdW3FBV94": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-09-29T22:00:13Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "AFC North Win, New Steelers Identity, the Bungles Helped But We Will Take It! Ep 141",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "iMbdW3FBV94"
     },
     "iV5KpLniwVs": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -7864,13 +8273,26 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "jHT4iHJxzOI"
     },
+    "jKVjCc9wT1Q": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-06T23:00:14Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "The Origins of American BBQ | A Bite of History | Special",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "jKVjCc9wT1Q"
+    },
     "jMw7lVHwtIs": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
       "comment_id": "UgzMmdhBh_55cnED4XN4AaABAg",
       "first_seen_at": "2026-12-02T00:00:57.813692Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 15 chapters.",
       "published_at": "2026-12-01T23:47:05Z",
@@ -7993,6 +8415,32 @@
       "title": "Reptilian Alien Video Real? ‼️😲 - Jordan Wright Behind Mamdani",
       "updated_at": "2026-11-29T22:01:47.279461Z",
       "video_id": "k78xXqGtgJ0"
+    },
+    "kBJe4H_WobA": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-18T15:30:09Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "What It Takes to Build an AI That Actually Knows You",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "kBJe4H_WobA"
+    },
+    "kDnz4sY-6k0": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-03T22:00:23Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Win Over Browns and A Midseason Steelers Check-In w/Charlie Batch Ep 145",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "kDnz4sY-6k0"
     },
     "kIMI_eGKFIE": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -8514,7 +8962,7 @@
       "comment_id": "Ugz0glDp1HHNxGlf0iJ4AaABAg",
       "first_seen_at": "2026-12-04T19:15:33.696994Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 74 chapters.",
       "publicly_visible": true,
@@ -8572,6 +9020,32 @@
       "title": "🚨 TOTAL BLOODBATH... BUT I FIND YOUR LACK OF FAITH DISTURBING 🚨",
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "oLjUdRJ3LJo"
+    },
+    "oRmAbrpECkQ": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-18T20:30:27Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "John Schulman on Getting AI Models to Tell the Truth",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "oRmAbrpECkQ"
+    },
+    "oXqDllZfe5g": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-06T16:13:59Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Sam Altman on Why The Future is Getting Harder to Predict",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "oXqDllZfe5g"
     },
     "o_GCLFAVk-Y": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -8843,7 +9317,7 @@
       "comment_id": "UgzPl7o8Yp2VXIIVrWR4AaABAg",
       "first_seen_at": "2026-12-02T05:15:33.337801Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 19 chapters.",
       "publicly_visible": true,
@@ -8917,6 +9391,19 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "qHIuk6xxqxs"
     },
+    "qbSGP5VPiLg": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-07T17:00:38Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Boston Alien Abduction | Ancient Aliens",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "qbSGP5VPiLg"
+    },
     "qd-P2BkDIog": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
@@ -8955,7 +9442,7 @@
       "comment_id": "UgwDk6IY23_5xBVlS_Z4AaABAg",
       "first_seen_at": "2026-11-30T20:00:58.226083Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 16 chapters.",
       "published_at": "2026-11-30T19:00:26Z",
@@ -9051,7 +9538,7 @@
       "comment_id": "UgxXkJz1U6WppvOeg0V4AaABAg",
       "first_seen_at": "2026-12-01T13:15:36.648250Z",
       "like_count": 27,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 24 chapters.",
       "published_at": "2026-12-01T13:00:35Z",
@@ -9063,6 +9550,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-01T13:15:36.648250Z",
       "video_id": "rTkqGRLJU2c"
+    },
+    "ra1DU0i0NJw": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-09-15T22:00:19Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Big Ben & Santonio Holmes talk The Catch That Won A Super Bowl, Steelers Week 1 Win and More! Ep 139",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "ra1DU0i0NJw"
     },
     "rhQc2SPV3tQ": {
       "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
@@ -9285,7 +9785,7 @@
       "comment_id": "Ugy6uahGlH_NCxohj7t4AaABAg",
       "first_seen_at": "2026-11-30T15:54:33.880629Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 11 chapters.",
       "published_at": "2026-11-30T15:30:08Z",
@@ -9526,7 +10026,7 @@
       "comment_id": "UgyZlqpQrU0SdxLNH914AaABAg",
       "first_seen_at": "2026-11-30T16:41:41.907961Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "published_at": "2026-11-30T16:00:00Z",
@@ -9584,7 +10084,7 @@
       "comment_id": "Ugx3p80ZDhQX1OYOb9d4AaABAg",
       "first_seen_at": "2026-11-30T20:15:36.620895Z",
       "like_count": 6,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 18 chapters.",
       "published_at": "2026-11-30T18:00:38Z",
@@ -9661,7 +10161,7 @@
       "comment_id": "UgyThzod9KDSDWUfhF14AaABAg",
       "first_seen_at": "2026-12-01T17:06:38.473547Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 12 chapters.",
       "published_at": "2026-12-01T15:30:15Z",
@@ -9712,7 +10212,7 @@
       "comment_id": "Ugx8YHZ8oHxlHw7XaX14AaABAg",
       "first_seen_at": "2026-12-01T17:08:51.924649Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 20 chapters.",
       "published_at": "2026-12-01T15:00:27Z",
@@ -9868,7 +10368,7 @@
       "comment_id": "UgyAcMcwfIqADQ7s_CR4AaABAg",
       "first_seen_at": "2026-12-02T00:15:35.270385Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 18 chapters.",
       "published_at": "2026-12-01T21:45:07Z",
@@ -9927,6 +10427,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:52:38.954798Z",
       "video_id": "vamsa0e8y4Y"
+    },
+    "vbLFDuAKZE0": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-04T15:30:02Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "How Covenant Plans to Mass-Produce Long-Range Missiles",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "vbLFDuAKZE0"
     },
     "vh8FkZaQ06I": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -10468,6 +10981,19 @@
       "updated_at": "2026-12-01T04:30:51.066106Z",
       "video_id": "xRfcSeGMbZw"
     },
+    "xSx9F1lZlkQ": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-10-13T22:00:13Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "We Learned More From The Red Zone Than The Scoreboard Ep 143",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "xSx9F1lZlkQ"
+    },
     "x_iGXvD04KM": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV  ",
@@ -10605,6 +11131,19 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "yukM-KhDN3A"
     },
+    "yvUZevBjdXg": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-18T20:00:11Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Ben Silbermann on when a product is ready to ship.",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "yvUZevBjdXg"
+    },
     "yybTMhV5mP4": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
       "channel_name": "Michael Bisping Podcast",
@@ -10624,7 +11163,7 @@
       "comment_id": "UgxRAeV-UR4VoGcytk94AaABAg",
       "first_seen_at": "2026-12-02T00:15:35.270385Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-07T16:20:05.043535Z",
+      "metrics_updated_at": "2026-12-07T19:06:49.666668Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 12 chapters.",
       "published_at": "2026-12-01T21:15:27Z",
@@ -10662,6 +11201,32 @@
       "title": "Das Nordkorea mitten in Europa",
       "updated_at": "2026-12-06T18:34:46.908196Z",
       "video_id": "zNXG30YFVao"
+    },
+    "zO5w-uZWDJA": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-09-08T22:17:24Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Big Ben Rates the Steelers 53-Man Roster, Season Prediction and more! Ep 138",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "zO5w-uZWDJA"
+    },
+    "zP2MEEl-1Es": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-09-22T22:00:09Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Why The Steelers Offense Looked Stuck Against New England Ep. 140",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "zP2MEEl-1Es"
     },
     "zTtLJPIp6ss": {
       "channel_id": "UC4aJMVRrycBeOVEuidU4XVQ",
@@ -10701,6 +11266,32 @@
       "title": "ET Communication: Politicians, Lawyers, A.I. or Telepaths | Bigelow Podcast Ep. 3",
       "updated_at": "2026-11-29T15:36:54.066046Z",
       "video_id": "zawJJ1lHFvs"
+    },
+    "zgUM5KsJOE0": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-28T00:30:29Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Aaron Rodgers Airs Out Mike McCarthy As Pittsburgh Tries To Move On Ep 149",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "zgUM5KsJOE0"
+    },
+    "zh4cahlxM8g": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-07T19:08:31.362993Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-05T17:00:25Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Insane Con Generates MILLIONS | The UnBelievable with Dan Aykroyd",
+      "updated_at": "2026-12-07T19:08:31.362993Z",
+      "video_id": "zh4cahlxM8g"
     },
     "zhHJ3-aLxXE": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",

@@ -252,6 +252,36 @@ channels:
   languages:
   - de
   - en
+- name: Channel Seven
+  channel_id: UCF4VhaV3XKBtHmAvIo5b0-Q
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-07'
+  comment_mode: comment
+  category: wildcard
+  min_duration_minutes: 15
+  languages:
+  - en
+- name: HISTORY
+  channel_id: UC9MAhZQQd9egwWCxrwSIsJQ
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-07'
+  comment_mode: comment
+  category: science-history
+  min_duration_minutes: 15
+  languages:
+  - en
+- name: a16z
+  channel_id: UC9cn0TuPq4dnbTY-CBsm8XA
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-07'
+  comment_mode: comment
+  category: ai-dev
+  min_duration_minutes: 15
+  languages:
+  - en
 rejected_channels:
 - UC4aJMVRrycBeOVEuidU4XVQ
 - UCzwCEE_PchiBULMnAJqhGVg

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T18:51:55.469563+00:00",
+  "generated_at": "2026-12-07T19:08:32.181444+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "mac-local",
+    "runner_label": "cloud-maintenance",
     "mac_heartbeat_utc": "2026-12-07T18:51:48Z",
     "supadata": {
       "plan": "Free (100/mo)",
@@ -23,7 +23,7 @@
       "avg_cost_per_video": 0.0275
     },
     "vip_channels_count": 15,
-    "bot_pool_channels_count": 8,
+    "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
     "comments_today": 2,
     "max_comments_per_day": 8,
@@ -33,7 +33,7 @@
     "max_bot_pool_comments_per_day": 5,
     "bot_pool_chapters_today": 1,
     "max_bot_pool_chapters_per_day": 20,
-    "comments_this_hour": 1,
+    "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 62,
     "total_db_only": 218,
@@ -41,7 +41,7 @@
     "archived_transcripts_count": 22,
     "total_likes": 153,
     "total_replies": 9,
-    "avg_likes_overall": 2.64,
+    "avg_likes_overall": 2.59,
     "provider_counts": {
       "direct": 180,
       "supadata": 93,
@@ -56,10 +56,10 @@
     },
     "shadowban_detected": false,
     "shadowban_note": "Healthy (anonymous-api-key): 2/3 recent comments visible.",
-    "shadowban_checked_at": "2026-12-07T16:20:05.043535+00:00",
+    "shadowban_checked_at": "2026-12-07T19:06:49.666668+00:00",
     "mac_runner_paused": false,
     "bot_paused": false,
-    "last_discovery_at": "2026-12-02T11:47:27.808078+00:00"
+    "last_discovery_at": "2026-12-07T19:06:50.536654+00:00"
   },
   "daily_history": [
     {
@@ -633,7 +633,7 @@
       "db_only_count": 1,
       "total_likes": 0,
       "avg_likes": 0.0,
-      "checked_comments": 0,
+      "checked_comments": 1,
       "last_posted_at": "2026-12-07T17:04:34.920056+00:00"
     },
     {
@@ -681,6 +681,72 @@
       "avg_likes": 0.0,
       "checked_comments": 0,
       "last_posted_at": null
+    },
+    {
+      "name": "Channel Seven",
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "url": "https://www.youtube.com/channel/UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "enabled": true,
+      "added_by": "el-chapo-boto",
+      "is_bot_channel": true,
+      "added_at": "2026-12-07",
+      "comment_mode": "comment",
+      "category": "wildcard",
+      "min_duration_minutes": 15,
+      "languages": [
+        "en"
+      ],
+      "comments_today": 0,
+      "posted_count": 0,
+      "db_only_count": 0,
+      "total_likes": 0,
+      "avg_likes": 0.0,
+      "checked_comments": 0,
+      "last_posted_at": null
+    },
+    {
+      "name": "HISTORY",
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "url": "https://www.youtube.com/channel/UC9MAhZQQd9egwWCxrwSIsJQ",
+      "enabled": true,
+      "added_by": "el-chapo-boto",
+      "is_bot_channel": true,
+      "added_at": "2026-12-07",
+      "comment_mode": "comment",
+      "category": "science-history",
+      "min_duration_minutes": 15,
+      "languages": [
+        "en"
+      ],
+      "comments_today": 0,
+      "posted_count": 0,
+      "db_only_count": 0,
+      "total_likes": 0,
+      "avg_likes": 0.0,
+      "checked_comments": 0,
+      "last_posted_at": null
+    },
+    {
+      "name": "a16z",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "url": "https://www.youtube.com/channel/UC9cn0TuPq4dnbTY-CBsm8XA",
+      "enabled": true,
+      "added_by": "el-chapo-boto",
+      "is_bot_channel": true,
+      "added_at": "2026-12-07",
+      "comment_mode": "comment",
+      "category": "ai-dev",
+      "min_duration_minutes": 15,
+      "languages": [
+        "en"
+      ],
+      "comments_today": 0,
+      "posted_count": 0,
+      "db_only_count": 0,
+      "total_likes": 0,
+      "avg_likes": 0.0,
+      "checked_comments": 0,
+      "last_posted_at": null
     }
   ],
   "recent_videos": [
@@ -694,7 +760,7 @@
       "comment_id": "UgwaZilZQTys7wLW4Nh4AaABAg",
       "like_count": null,
       "reply_count": null,
-      "publicly_visible": null,
+      "publicly_visible": false,
       "transcript_provider": "youtube-transcript-api-direct",
       "chapters_count": 26,
       "shared_published": true,
@@ -712,9 +778,9 @@
       "status": "posted",
       "updated_at": "2026-12-07T17:04:34.920056+00:00",
       "comment_id": "Ugz84LF3ObhBxVWu86V4AaABAg",
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
+      "like_count": 0,
+      "reply_count": 0,
+      "publicly_visible": true,
       "transcript_provider": "youtube-transcript-api-direct",
       "chapters_count": 7,
       "shared_published": true,
