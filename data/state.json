@@ -47,7 +47,7 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 28
+    "2026-12-07": 30
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4453,6 +4453,25 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "M5D8_MxdrNA"
     },
+    "M8m8YptZ6gU": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.014873,
+      "first_seen_at": "2026-12-07T23:40:14.270393Z",
+      "input_tokens": 9275,
+      "model": "gemini-3.8-flash",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2111,
+      "published_at": "2026-12-07T23:15:06Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1512,
+      "title": "Should Israel Adesanya RETIRE After Loss to Kopylov? Ariel Helwani Reacts to 5th STRAIGHT LOSS",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-07T23:40:14.270393Z",
+      "video_id": "M8m8YptZ6gU"
+    },
     "MK1dWdXVXkk": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
@@ -5548,6 +5567,25 @@
       "title": "Comment TRUE if you could relate to this | Raj Shamani #Shorts #genz",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "SImVhqhSQik"
+    },
+    "SVvsVt8DU1g": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.018188,
+      "first_seen_at": "2026-12-07T23:40:14.270393Z",
+      "input_tokens": 13001,
+      "model": "gemini-3.8-flash",
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2250,
+      "published_at": "2026-12-07T22:49:02Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1493,
+      "title": "Ian Garry Wants Shavkat in Kazakhstan, FIRES BACK at Criticism, Explains Relationship w/ Dana White",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-07T23:40:14.270393Z",
+      "video_id": "SVvsVt8DU1g"
     },
     "S_heizZNnrc": {
       "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
@@ -9868,13 +9906,13 @@
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
       "first_seen_at": "2026-12-07T17:04:34.920056Z",
-      "note": "Video is currently 'live'; will re-check later.",
-      "published_at": "2026-12-07T16:55:30Z",
-      "retry_count": 23,
+      "note": "Supadata transcript not ready for rFWsrp1tm1k: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable",
+      "published_at": "2026-12-07T23:14:56Z",
+      "retry_count": 24,
       "shared_published": false,
-      "status": "pending_live",
+      "status": "pending_transcript",
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
-      "updated_at": "2026-12-07T23:04:56.333359Z",
+      "updated_at": "2026-12-07T23:40:14.270393Z",
       "video_id": "rFWsrp1tm1k"
     },
     "rSWiNE92xqM": {

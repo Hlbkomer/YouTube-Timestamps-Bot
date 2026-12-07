@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-07T23:36:44.576520+00:00",
+  "generated_at": "2026-12-07T23:41:16.871716+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-07T23:22:59Z",
+    "mac_heartbeat_utc": "2026-12-07T23:40:12Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 128,
+      "used_credits": 131,
       "max_credits": 200,
-      "remaining_credits": 72
+      "remaining_credits": 69
     },
     "gemini_usage": {
-      "tracked_videos": 152,
-      "total_input_tokens": 5997923,
-      "total_output_tokens": 492214,
-      "total_thoughts_tokens": 318159,
-      "total_cost_usd": 3.8824,
-      "today_cost_usd": 0.3785,
-      "avg_cost_per_video": 0.0255
+      "tracked_videos": 154,
+      "total_input_tokens": 6020199,
+      "total_output_tokens": 496575,
+      "total_thoughts_tokens": 321164,
+      "total_cost_usd": 3.9155,
+      "today_cost_usd": 0.4116,
+      "avg_cost_per_video": 0.0254
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
     "comments_today": 7,
     "max_comments_per_day": 8,
-    "chapters_today": 28,
+    "chapters_today": 30,
     "max_chapters_per_day": 60,
     "bot_pool_today": 2,
     "max_bot_pool_comments_per_day": 5,
@@ -36,21 +36,21 @@
     "comments_this_hour": 1,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 232,
-    "total_shared_library": 299,
-    "archived_transcripts_count": 29,
+    "total_db_only": 234,
+    "total_shared_library": 301,
+    "archived_transcripts_count": 31,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.47,
     "provider_counts": {
       "direct": 192,
-      "supadata": 100,
+      "supadata": 102,
       "shared": 7,
       "cached": 0
     },
     "queue_counts": {
-      "pending_live": 1,
-      "pending_transcript": 0,
+      "pending_live": 0,
+      "pending_transcript": 1,
       "pending_publish": 0,
       "failed": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-07",
       "comments": 7,
-      "db_only": 21,
-      "total": 28
+      "db_only": 23,
+      "total": 30
     }
   ],
   "queue_items": [
@@ -152,10 +152,10 @@
       "video_id": "rFWsrp1tm1k",
       "channel_name": "Post Disclosure World",
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
-      "status": "pending_live",
-      "retry_count": 23,
-      "updated_at": "2026-12-07T23:04:56.333359+00:00",
-      "note": "Video is currently 'live'; will re-check later."
+      "status": "pending_transcript",
+      "retry_count": 24,
+      "updated_at": "2026-12-07T23:40:14.270393+00:00",
+      "note": "Supadata transcript not ready for rFWsrp1tm1k: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable"
     }
   ],
   "channels": [
@@ -197,7 +197,7 @@
       ],
       "comments_today": 1,
       "posted_count": 11,
-      "db_only_count": 7,
+      "db_only_count": 9,
       "total_likes": 24,
       "avg_likes": 2.4,
       "checked_comments": 10,
@@ -741,6 +741,46 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "M8m8YptZ6gU",
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "title": "Should Israel Adesanya RETIRE After Loss to Kopylov? Ariel Helwani Reacts to 5th STRAIGHT LOSS",
+      "status": "published_db_only",
+      "updated_at": "2026-12-07T23:40:14.270393+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 15,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 9275,
+      "output_tokens": 2111,
+      "estimated_cost_usd": 0.014873,
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
+    {
+      "video_id": "SVvsVt8DU1g",
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "title": "Ian Garry Wants Shavkat in Kazakhstan, FIRES BACK at Criticism, Explains Relationship w/ Dana White",
+      "status": "published_db_only",
+      "updated_at": "2026-12-07T23:40:14.270393+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 19,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 13001,
+      "output_tokens": 2250,
+      "estimated_cost_usd": 0.018188,
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "Ra9R_egIXLQ",
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
@@ -2700,46 +2740,6 @@
       "output_tokens": 2930,
       "estimated_cost_usd": 0.007855,
       "note": "Published 58 chapters to shared library (gpt-6-luna batch)."
-    },
-    {
-      "video_id": "_UduwgMDR-0",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2502 - David Paulides",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T20:19:33.916535+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 36,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 33983,
-      "output_tokens": 2233,
-      "estimated_cost_usd": 0.004515,
-      "note": "Published 36 chapters to shared library (gpt-6-luna batch)."
-    },
-    {
-      "video_id": "4OKNS5j0lSY",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2503 - Eric Weinstein",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T20:19:10.053878+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 45,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 41351,
-      "output_tokens": 2211,
-      "estimated_cost_usd": 0.005241,
-      "note": "Published 45 chapters to shared library (gpt-6-luna batch)."
     }
   ],
   "rejected_channel_items": [
