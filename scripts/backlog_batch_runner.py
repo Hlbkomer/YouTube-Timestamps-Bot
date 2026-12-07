@@ -23,11 +23,12 @@ import base64
 import fcntl
 import json
 import os
+import random
 import re
 import subprocess
 import sys
 import time
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Any
 
@@ -724,6 +725,20 @@ def _run_daily_drip(settings: Settings, state: dict[str, Any], openai_key: str, 
         _log(f"Daily drip already completed for {today} ({completed}/{target_total} done); idling.")
         return
 
+    paused_until_raw = state.get("paused_until_utc")
+    if not force and paused_until_raw:
+        try:
+            paused_until = datetime.fromisoformat(str(paused_until_raw))
+            if paused_until.tzinfo is None:
+                paused_until = paused_until.replace(tzinfo=UTC)
+            if utc_now() < paused_until:
+                _log(f"Backlog drip paused until {paused_until_raw}; idling.")
+                return
+            state["paused_until_utc"] = None
+            _save_backlog_state(state)
+        except ValueError:
+            pass
+
     mac_paused, bot_paused = _read_bot_pause_flags()
     if mac_paused or bot_paused:
         _log(
@@ -798,10 +813,11 @@ def _run_daily_drip(settings: Settings, state: dict[str, Any], openai_key: str, 
                 except Exception as exc:  # noqa: BLE001
                     _log(f"  [{idx + 1}/{len(candidates)}] Corrupt local cache for {video.video_id}: {exc}")
 
-        # 2. Otherwise fetch directly on residential IP with polite delay
+        # 2. Otherwise fetch directly on residential IP with randomized jitter
         if transcript is None:
             if direct_fetches > 0 and delay_sec > 0:
-                time.sleep(delay_sec)
+                jittered = random.uniform(delay_sec * 0.75, delay_sec * 1.4)
+                time.sleep(jittered)
             preferred_langs = resolve_preferred_languages(video, ["en"])
             try:
                 transcript = direct.fetch(video.video_id, preferred_langs)
@@ -811,7 +827,12 @@ def _run_daily_drip(settings: Settings, state: dict[str, Any], openai_key: str, 
                     f"({len(transcript.segments)} segs, lang={transcript.language}) — {video.title[:50]}"
                 )
             except TranscriptBlockedError as exc:
-                _log(f"  CIRCUIT BREAKER: IpBlocked/throttle on {video.video_id}: {exc}. Stopping drip now!")
+                cooldown_until = (utc_now() + timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M:%SZ")
+                state["paused_until_utc"] = cooldown_until
+                _log(
+                    f"  CIRCUIT BREAKER: IpBlocked/throttle on {video.video_id}: {exc}. "
+                    f"Pausing backlog drips for 48h until {cooldown_until}!"
+                )
                 break
             except (TranscriptNotReadyError, TranscriptUnavailableError) as exc:
                 _log(f"  [{idx + 1}/{len(candidates)}] Skipping {video.video_id} (no captions): {exc}")
@@ -893,6 +914,7 @@ def _cmd_configure(args: argparse.Namespace) -> int:
         "total_cost_usd": 0.0 if args.reset else float(existing.get("total_cost_usd", 0.0)),
         "batches_completed": 0 if args.reset else int(existing.get("batches_completed", 0)),
         "last_drip_date": None if args.reset else existing.get("last_drip_date"),
+        "paused_until_utc": None if args.reset else existing.get("paused_until_utc"),
         "pending_batch": None if args.reset else existing.get("pending_batch"),
         "skipped_ids": [] if args.reset else list(existing.get("skipped_ids") or []),
     }
@@ -907,10 +929,12 @@ def _cmd_status() -> int:
         print("No backlog campaign configured.")
         return 0
     pending = state.get("pending_batch")
+    paused_until = state.get("paused_until_utc")
     print(
         f"Campaign: {state.get('channel_name')} ({state.get('channel_id')}) | "
         f"enabled={state.get('enabled')} | progress={state.get('completed_count', 0)}/{state.get('target_total', 0)} | "
         f"daily_limit={state.get('daily_limit')} | last_drip={state.get('last_drip_date')} | "
+        f"paused_until={paused_until or 'none'} | "
         f"cost=${float(state.get('total_cost_usd', 0.0)):.4f} | "
         f"pending_batch={pending['batch_id'] if pending else 'none'}"
     )
