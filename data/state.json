@@ -32,6 +32,7 @@
       "UCKGMHVipEvuZudhHD05FOYA": 1
     },
     "2026-12-07": {
+      "UCRvqjQPSeaWn-uEx-w0XOIg": 1,
       "UCr78AIw8O_HGs2jMUAGEp_g": 1
     }
   },
@@ -41,7 +42,7 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 8
+    "2026-12-07": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -51,7 +52,7 @@
     "2026-12-04": 3,
     "2026-12-05": 8,
     "2026-12-06": 1,
-    "2026-12-07": 1
+    "2026-12-07": 2
   },
   "hourly_comment_counts": {
     "2026-12-04T23": 3,
@@ -64,7 +65,8 @@
     "2026-12-05T21": 1,
     "2026-12-05T22": 1,
     "2026-12-06T18": 1,
-    "2026-12-07T17": 1
+    "2026-12-07T17": 1,
+    "2026-12-07T18": 1
   },
   "last_discovery_at": "2026-12-02T11:47:27.808078Z",
   "mac_runner_paused": false,
@@ -5469,13 +5471,13 @@
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
       "first_seen_at": "2026-12-07T16:01:02.229587Z",
-      "note": "Video is currently 'upcoming'; will re-check later.",
+      "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-07T15:21:59Z",
-      "retry_count": 10,
+      "retry_count": 11,
       "shared_published": false,
       "status": "pending_live",
       "title": "Ian Machado Garry, Eddie Hearn, David Benavidez, Malcolm Wellmaker, Weekend Recap | TAHS | 12/7/26",
-      "updated_at": "2026-12-07T17:50:28.632619Z",
+      "updated_at": "2026-12-07T18:05:41.531873Z",
       "video_id": "UwllHvA21Oc"
     },
     "UxZNx4S1_OQ": {
@@ -6140,6 +6142,26 @@
       "title": "FUNNIEST VIDEO OF THE YEAR WTF 😂😂😂",
       "updated_at": "2026-12-06T17:15:34.533625Z",
       "video_id": "ZInmbcL413M"
+    },
+    "ZOhxuPP4Hk0": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "comment_id": "UgwaZilZQTys7wLW4Nh4AaABAg",
+      "estimated_cost_usd": 0.019225,
+      "first_seen_at": "2026-12-07T18:05:41.531873Z",
+      "input_tokens": 12643,
+      "model": "gemini-3.8-flash",
+      "note": "Posted 26 chapters.",
+      "output_tokens": 2598,
+      "published_at": "2026-12-07T17:46:23Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "thoughts_tokens": 1706,
+      "title": "Benjamin Cowen: Investing Through the Cycles - ITC Conference 2026",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-07T18:05:41.531873Z",
+      "video_id": "ZOhxuPP4Hk0"
     },
     "ZP_AJspYnMQ": {
       "channel_id": "UChsyBFKTWZ2Tn066JgdORuw",
@@ -8984,11 +9006,11 @@
       "first_seen_at": "2026-12-07T17:04:34.920056Z",
       "note": "Video is currently 'upcoming'; will re-check later.",
       "published_at": "2026-12-07T16:55:30Z",
-      "retry_count": 4,
+      "retry_count": 5,
       "shared_published": false,
       "status": "pending_live",
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
-      "updated_at": "2026-12-07T17:50:28.632619Z",
+      "updated_at": "2026-12-07T18:05:41.531873Z",
       "video_id": "rFWsrp1tm1k"
     },
     "rSWiNE92xqM": {
