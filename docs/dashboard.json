@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T16:49:27.947241+00:00",
+  "generated_at": "2026-12-07T17:04:55.209871+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-07T16:49:20Z",
+    "mac_heartbeat_utc": "2026-12-07T17:04:33Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 121,
@@ -14,42 +14,42 @@
       "remaining_credits": 79
     },
     "gemini_usage": {
-      "tracked_videos": 131,
-      "total_input_tokens": 5257197,
-      "total_output_tokens": 442598,
-      "total_thoughts_tokens": 287166,
-      "total_cost_usd": 3.6257,
-      "today_cost_usd": 0.1218,
-      "avg_cost_per_video": 0.0277
+      "tracked_videos": 132,
+      "total_input_tokens": 5263476,
+      "total_output_tokens": 443487,
+      "total_thoughts_tokens": 287846,
+      "total_cost_usd": 3.6337,
+      "today_cost_usd": 0.1298,
+      "avg_cost_per_video": 0.0275
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 8,
     "max_bot_pool_channels": 30,
-    "comments_today": 0,
+    "comments_today": 1,
     "max_comments_per_day": 8,
-    "chapters_today": 7,
+    "chapters_today": 8,
     "max_chapters_per_day": 60,
-    "bot_pool_today": 0,
+    "bot_pool_today": 1,
     "max_bot_pool_comments_per_day": 5,
-    "bot_pool_chapters_today": 0,
+    "bot_pool_chapters_today": 1,
     "max_bot_pool_chapters_per_day": 20,
-    "comments_this_hour": 0,
+    "comments_this_hour": 1,
     "max_comments_per_hour": 1,
-    "total_posted": 60,
+    "total_posted": 61,
     "total_db_only": 218,
-    "total_shared_library": 278,
-    "archived_transcripts_count": 8,
+    "total_shared_library": 279,
+    "archived_transcripts_count": 9,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.64,
     "provider_counts": {
-      "direct": 178,
+      "direct": 179,
       "supadata": 93,
       "shared": 7,
       "cached": 0
     },
     "queue_counts": {
-      "pending_live": 1,
+      "pending_live": 2,
       "pending_transcript": 0,
       "pending_publish": 0,
       "failed": 0
@@ -142,9 +142,9 @@
     },
     {
       "date": "2026-12-07",
-      "comments": 0,
+      "comments": 1,
       "db_only": 7,
-      "total": 7
+      "total": 8
     }
   ],
   "queue_items": [
@@ -153,8 +153,17 @@
       "channel_name": "The Ariel Helwani Show",
       "title": "Ian Machado Garry, Eddie Hearn, David Benavidez, Malcolm Wellmaker, Weekend Recap | TAHS | 12/7/26",
       "status": "pending_live",
-      "retry_count": 6,
-      "updated_at": "2026-12-07T16:49:21.868023+00:00",
+      "retry_count": 7,
+      "updated_at": "2026-12-07T17:04:34.920056+00:00",
+      "note": "Video is currently 'upcoming'; will re-check later."
+    },
+    {
+      "video_id": "rFWsrp1tm1k",
+      "channel_name": "Post Disclosure World",
+      "title": "UFO Disclosure IS Coming | Christopher Sharp",
+      "status": "pending_live",
+      "retry_count": 1,
+      "updated_at": "2026-12-07T17:04:34.920056+00:00",
       "note": "Video is currently 'upcoming'; will re-check later."
     }
   ],
@@ -619,13 +628,13 @@
         "de",
         "en"
       ],
-      "comments_today": 0,
-      "posted_count": 0,
+      "comments_today": 1,
+      "posted_count": 1,
       "db_only_count": 1,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 0,
-      "last_posted_at": null
+      "last_posted_at": "2026-12-07T17:04:34.920056+00:00"
     },
     {
       "name": "Mythen Metzger",
@@ -675,6 +684,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "YdmK2Se5BW0",
+      "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
+      "channel_name": "KuchenTV",
+      "title": "LANGLEBEPAPA INTERVIEW mit ANWALT NAZARI / REVED VERLIERT gegen JAY RIDDLE - Cake News #392",
+      "status": "posted",
+      "updated_at": "2026-12-07T17:04:34.920056+00:00",
+      "comment_id": "Ugz84LF3ObhBxVWu86V4AaABAg",
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 7,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 6279,
+      "output_tokens": 889,
+      "estimated_cost_usd": 0.008043,
+      "note": "Posted 7 chapters."
+    },
     {
       "video_id": "WoTZ1IyJTDU",
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -2654,26 +2683,6 @@
       "output_tokens": 4003,
       "estimated_cost_usd": 0.05183,
       "note": "Published 44 chapters to shared library (JRE backlog batch)."
-    },
-    {
-      "video_id": "q8HRqmkEKWw",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2520 - Tommy Lee",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T18:12:01.702174+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 34,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 46236,
-      "output_tokens": 3242,
-      "estimated_cost_usd": 0.033048,
-      "note": "Published 34 chapters to shared library (JRE backlog batch)."
     }
   ],
   "rejected_channel_items": [

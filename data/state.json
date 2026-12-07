@@ -3,9 +3,12 @@
   "daily_bot_pool_chapter_counts": {
     "2026-12-03": 3,
     "2026-12-04": 4,
-    "2026-12-06": 2
+    "2026-12-06": 2,
+    "2026-12-07": 1
   },
-  "daily_bot_pool_counts": {},
+  "daily_bot_pool_counts": {
+    "2026-12-07": 1
+  },
   "daily_channel_comment_counts": {
     "2026-12-02": {
       "UCQeRaTukNYft1_6AZPACnog": 1,
@@ -27,6 +30,9 @@
     },
     "2026-12-06": {
       "UCKGMHVipEvuZudhHD05FOYA": 1
+    },
+    "2026-12-07": {
+      "UCr78AIw8O_HGs2jMUAGEp_g": 1
     }
   },
   "daily_chapter_counts": {
@@ -35,7 +41,7 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 7
+    "2026-12-07": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -44,7 +50,8 @@
     "2026-12-02": 9,
     "2026-12-04": 3,
     "2026-12-05": 8,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-07": 1
   },
   "hourly_comment_counts": {
     "2026-12-04T23": 3,
@@ -56,7 +63,8 @@
     "2026-12-05T20": 1,
     "2026-12-05T21": 1,
     "2026-12-05T22": 1,
-    "2026-12-06T18": 1
+    "2026-12-06T18": 1,
+    "2026-12-07T17": 1
   },
   "last_discovery_at": "2026-12-02T11:47:27.808078Z",
   "mac_runner_paused": false,
@@ -5450,11 +5458,11 @@
       "first_seen_at": "2026-12-07T16:01:02.229587Z",
       "note": "Video is currently 'upcoming'; will re-check later.",
       "published_at": "2026-12-07T15:21:59Z",
-      "retry_count": 6,
+      "retry_count": 7,
       "shared_published": false,
       "status": "pending_live",
       "title": "Ian Machado Garry, Eddie Hearn, David Benavidez, Malcolm Wellmaker, Weekend Recap | TAHS | 12/7/26",
-      "updated_at": "2026-12-07T16:49:21.868023Z",
+      "updated_at": "2026-12-07T17:04:34.920056Z",
       "video_id": "UwllHvA21Oc"
     },
     "UxZNx4S1_OQ": {
@@ -5965,6 +5973,26 @@
       "title": "The Downfall of Jensen Huang: NVIDIA’s Greed & Corruption",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "YYU_geUwQoA"
+    },
+    "YdmK2Se5BW0": {
+      "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
+      "channel_name": "KuchenTV",
+      "comment_id": "Ugz84LF3ObhBxVWu86V4AaABAg",
+      "estimated_cost_usd": 0.008043,
+      "first_seen_at": "2026-12-07T17:04:34.920056Z",
+      "input_tokens": 6279,
+      "model": "gemini-3.8-flash",
+      "note": "Posted 7 chapters.",
+      "output_tokens": 889,
+      "published_at": "2026-12-07T17:00:30Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "thoughts_tokens": 680,
+      "title": "LANGLEBEPAPA INTERVIEW mit ANWALT NAZARI / REVED VERLIERT gegen JAY RIDDLE - Cake News #392",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-07T17:04:34.920056Z",
+      "video_id": "YdmK2Se5BW0"
     },
     "YdzaDnUJvQE": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -8936,6 +8964,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-06T14:07:11.792263Z",
       "video_id": "qrKuqmJmz0Q"
+    },
+    "rFWsrp1tm1k": {
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "first_seen_at": "2026-12-07T17:04:34.920056Z",
+      "note": "Video is currently 'upcoming'; will re-check later.",
+      "published_at": "2026-12-07T16:55:30Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_live",
+      "title": "UFO Disclosure IS Coming | Christopher Sharp",
+      "updated_at": "2026-12-07T17:04:34.920056Z",
+      "video_id": "rFWsrp1tm1k"
     },
     "rSWiNE92xqM": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
