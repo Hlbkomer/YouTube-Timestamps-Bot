@@ -35,7 +35,7 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 6
+    "2026-12-07": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5609,6 +5609,25 @@
       "title": "Cooking Dinner for $100‼️🤣🤣🤣",
       "updated_at": "2026-12-07T03:45:34.665405Z",
       "video_id": "WfLdGDaT8Uo"
+    },
+    "WoTZ1IyJTDU": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.015963,
+      "first_seen_at": "2026-12-07T15:45:36.261692Z",
+      "input_tokens": 11186,
+      "model": "gemini-3.8-flash",
+      "note": "Published 23 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 2764,
+      "published_at": "2026-12-07T15:30:37Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1879,
+      "title": "Asmongold Girlfriend Situation Just Went Nuclear..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-07T15:45:36.261692Z",
+      "video_id": "WoTZ1IyJTDU"
     },
     "WqJ9ykpWlso": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
