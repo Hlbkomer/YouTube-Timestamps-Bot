@@ -3667,6 +3667,19 @@
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "K2uqIFvb6cM"
     },
+    "K5maYvK9XKY": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-07T16:11:55.959533Z",
+      "note": "Duration 40s is below minimum 900s.",
+      "published_at": "2026-12-07T15:59:27Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "I Just Look At The Risk Level, Instead Of Obsessing Where The Bottom Is",
+      "updated_at": "2026-12-07T16:11:55.959533Z",
+      "video_id": "K5maYvK9XKY"
+    },
     "KBNfvk5Ali0": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -5420,11 +5433,11 @@
       "first_seen_at": "2026-12-07T16:01:02.229587Z",
       "note": "Video is currently 'upcoming'; will re-check later.",
       "published_at": "2026-12-07T15:21:59Z",
-      "retry_count": 1,
+      "retry_count": 2,
       "shared_published": false,
       "status": "pending_live",
       "title": "Ian Machado Garry, Eddie Hearn, David Benavidez, Malcolm Wellmaker, Weekend Recap | TAHS | 12/7/26",
-      "updated_at": "2026-12-07T16:01:02.229587Z",
+      "updated_at": "2026-12-07T16:11:55.959533Z",
       "video_id": "UwllHvA21Oc"
     },
     "UxZNx4S1_OQ": {
