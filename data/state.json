@@ -34,6 +34,7 @@
     "2026-12-07": {
       "UCRvqjQPSeaWn-uEx-w0XOIg": 1,
       "UCeDNCzyWtX6Y1ThbVuxbrtw": 1,
+      "UCgiZs0J_0KaxmdccCUJuYdg": 1,
       "UCr78AIw8O_HGs2jMUAGEp_g": 1
     }
   },
@@ -43,7 +44,7 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 22
+    "2026-12-07": 23
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -53,7 +54,7 @@
     "2026-12-04": 3,
     "2026-12-05": 8,
     "2026-12-06": 1,
-    "2026-12-07": 3
+    "2026-12-07": 4
   },
   "hourly_comment_counts": {
     "2026-12-04T23": 3,
@@ -68,7 +69,8 @@
     "2026-12-06T18": 1,
     "2026-12-07T17": 1,
     "2026-12-07T18": 1,
-    "2026-12-07T19": 1
+    "2026-12-07T19": 1,
+    "2026-12-07T20": 1
   },
   "last_discovery_at": "2026-12-07T19:06:50.536654Z",
   "mac_runner_paused": false,
@@ -1483,6 +1485,26 @@
       "title": "Danger of Superintelligent AI | Lex Fridman Podcast #506",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "69lmLakvDdE"
+    },
+    "6DH4vQMAX2s": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "comment_id": "UgzF9yr0nZfRHZgR8nl4AaABAg",
+      "estimated_cost_usd": 0.014162,
+      "first_seen_at": "2026-12-07T20:16:03.298216Z",
+      "input_tokens": 7423,
+      "model": "gemini-3.8-flash",
+      "note": "Posted 20 chapters.",
+      "output_tokens": 2292,
+      "published_at": "2026-12-07T19:15:13Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "thoughts_tokens": 1544,
+      "title": "This MoistCr1TiKaL Situation Is Genuinely SAD‼️☠️ - Moistcritcial Charlie Penguinz0 vs Andypants",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-07T20:16:03.298216Z",
+      "video_id": "6DH4vQMAX2s"
     },
     "6JYM3TFoqyk": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -4156,6 +4178,19 @@
       "updated_at": "2026-12-05T02:19:21.334289Z",
       "video_id": "Kx7sy1Evczk"
     },
+    "L3HA-SeP1wo": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-07T20:16:03.298216Z",
+      "note": "Duration 83s is below minimum 900s.",
+      "published_at": "2026-12-07T20:03:14Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Sam Altman.",
+      "updated_at": "2026-12-07T20:16:03.298216Z",
+      "video_id": "L3HA-SeP1wo"
+    },
     "L4zDcvwV7Fk": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -5888,11 +5923,11 @@
       "first_seen_at": "2026-12-07T16:01:02.229587Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-07T15:21:59Z",
-      "retry_count": 18,
+      "retry_count": 19,
       "shared_published": false,
       "status": "pending_live",
       "title": "Ian Machado Garry, Eddie Hearn, David Benavidez, Malcolm Wellmaker, Weekend Recap | TAHS | 12/7/26",
-      "updated_at": "2026-12-07T19:59:19.012236Z",
+      "updated_at": "2026-12-07T20:16:03.298216Z",
       "video_id": "UwllHvA21Oc"
     },
     "UxZNx4S1_OQ": {
@@ -9724,11 +9759,11 @@
       "first_seen_at": "2026-12-07T17:04:34.920056Z",
       "note": "Video is currently 'upcoming'; will re-check later.",
       "published_at": "2026-12-07T16:55:30Z",
-      "retry_count": 12,
+      "retry_count": 13,
       "shared_published": false,
       "status": "pending_live",
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
-      "updated_at": "2026-12-07T19:59:19.012236Z",
+      "updated_at": "2026-12-07T20:16:03.298216Z",
       "video_id": "rFWsrp1tm1k"
     },
     "rSWiNE92xqM": {
