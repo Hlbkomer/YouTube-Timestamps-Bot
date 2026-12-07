@@ -35,7 +35,7 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 5
+    "2026-12-07": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2388,6 +2388,25 @@
       "title": "Machado Garry vs Amosov",
       "updated_at": "2026-12-01T22:30:48.567876Z",
       "video_id": "BBAT-YQqXVI"
+    },
+    "BElc7ygyR-4": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.012107,
+      "first_seen_at": "2026-12-07T15:15:39.089611Z",
+      "input_tokens": 6043,
+      "model": "gemini-3.8-flash",
+      "note": "Published 10 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 2020,
+      "published_at": "2026-12-07T15:00:13Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1647,
+      "title": "EUROPE HAS OFFICIALLY HIT THE TURNING POINT... BAHAHAHAHAHAHA.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-07T15:15:39.089611Z",
+      "video_id": "BElc7ygyR-4"
     },
     "BI8p37KykSU": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
