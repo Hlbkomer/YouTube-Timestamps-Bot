@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.hlbkomer.better-chapters-backlog</string>
+
+  <!-- Replace <PATH_TO_REPO> and <YOUR_HOME> before copying to ~/Library/LaunchAgents/ -->
+  <key>ProgramArguments</key>
+  <array>
+    <string>&lt;PATH_TO_REPO&gt;/.venv/bin/python</string>
+    <string>&lt;PATH_TO_REPO&gt;/scripts/backlog_batch_runner.py</string>
+    <string>run</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>&lt;PATH_TO_REPO&gt;</string>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+    <key>HOME</key>
+    <string>&lt;YOUR_HOME&gt;</string>
+  </dict>
+
+  <!-- Checks hourly: collects finished OpenAI Batches promptly, drips transcripts strictly <= 1x/day -->
+  <key>StartInterval</key>
+  <integer>3600</integer>
+
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>StandardOutPath</key>
+  <string>&lt;PATH_TO_REPO&gt;/data/backlog_runner.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>&lt;PATH_TO_REPO&gt;/data/backlog_runner.log</string>
+</dict>
+</plist>
