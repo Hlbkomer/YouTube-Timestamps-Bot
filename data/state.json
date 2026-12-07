@@ -32,6 +32,7 @@
       "UCKGMHVipEvuZudhHD05FOYA": 1
     },
     "2026-12-07": {
+      "UCBBU7zUOhR_qShfMV26UUCA": 1,
       "UCRvqjQPSeaWn-uEx-w0XOIg": 1,
       "UCeDNCzyWtX6Y1ThbVuxbrtw": 1,
       "UCgiZs0J_0KaxmdccCUJuYdg": 1,
@@ -44,7 +45,7 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 23
+    "2026-12-07": 24
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -54,7 +55,7 @@
     "2026-12-04": 3,
     "2026-12-05": 8,
     "2026-12-06": 1,
-    "2026-12-07": 4
+    "2026-12-07": 5
   },
   "hourly_comment_counts": {
     "2026-12-04T23": 3,
@@ -70,7 +71,8 @@
     "2026-12-07T17": 1,
     "2026-12-07T18": 1,
     "2026-12-07T19": 1,
-    "2026-12-07T20": 1
+    "2026-12-07T20": 1,
+    "2026-12-07T21": 1
   },
   "last_discovery_at": "2026-12-07T19:06:50.536654Z",
   "mac_runner_paused": false,
@@ -5923,11 +5925,11 @@
       "first_seen_at": "2026-12-07T16:01:02.229587Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-07T15:21:59Z",
-      "retry_count": 22,
+      "retry_count": 23,
       "shared_published": false,
       "status": "pending_live",
       "title": "Ian Machado Garry, Eddie Hearn, David Benavidez, Malcolm Wellmaker, Weekend Recap | TAHS | 12/7/26",
-      "updated_at": "2026-12-07T21:06:45.997772Z",
+      "updated_at": "2026-12-07T21:23:32.824706Z",
       "video_id": "UwllHvA21Oc"
     },
     "UxZNx4S1_OQ": {
@@ -6358,6 +6360,26 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-11-29T18:43:26.739967Z",
       "video_id": "Xq4QJm7zCZg"
+    },
+    "Xs86MHxiGWU": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "comment_id": "Ugyxba1rGpp6jWsUbWd4AaABAg",
+      "estimated_cost_usd": 0.010842,
+      "first_seen_at": "2026-12-07T21:23:32.824706Z",
+      "input_tokens": 7696,
+      "model": "gemini-3.8-flash",
+      "note": "Posted 12 chapters.",
+      "output_tokens": 1352,
+      "published_at": "2026-12-07T21:00:25Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "thoughts_tokens": 913,
+      "title": "BIGGEST TWIST OF THE CENTURY… OMG.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-07T21:23:32.824706Z",
+      "video_id": "Xs86MHxiGWU"
     },
     "XyXBwO5jYpw": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
@@ -8760,6 +8782,19 @@
       "updated_at": "2026-12-06T23:30:51.965463Z",
       "video_id": "kxMGp3bEVpw"
     },
+    "l-eZ0Rex4Es": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-07T21:23:32.824706Z",
+      "note": "Duration 66s is below minimum 900s.",
+      "published_at": "2026-12-07T21:08:15Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Ethyn Ewing vs Kyler Phillips",
+      "updated_at": "2026-12-07T21:23:32.824706Z",
+      "video_id": "l-eZ0Rex4Es"
+    },
     "l-ysxkzIjSs": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -9759,11 +9794,11 @@
       "first_seen_at": "2026-12-07T17:04:34.920056Z",
       "note": "Video is currently 'upcoming'; will re-check later.",
       "published_at": "2026-12-07T16:55:30Z",
-      "retry_count": 16,
+      "retry_count": 17,
       "shared_published": false,
       "status": "pending_live",
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
-      "updated_at": "2026-12-07T21:06:45.997772Z",
+      "updated_at": "2026-12-07T21:23:32.824706Z",
       "video_id": "rFWsrp1tm1k"
     },
     "rSWiNE92xqM": {

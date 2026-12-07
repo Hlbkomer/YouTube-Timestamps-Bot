@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-07T21:06:52.581546+00:00",
+  "generated_at": "2026-12-07T21:24:00.201749+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-07T21:06:44Z",
+    "mac_heartbeat_utc": "2026-12-07T21:23:31Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 123,
+      "used_credits": 124,
       "max_credits": 200,
-      "remaining_credits": 77
+      "remaining_credits": 76
     },
     "gemini_usage": {
-      "tracked_videos": 147,
-      "total_input_tokens": 5839417,
-      "total_output_tokens": 479191,
-      "total_thoughts_tokens": 309844,
-      "total_cost_usd": 3.7147,
-      "today_cost_usd": 0.2108,
-      "avg_cost_per_video": 0.0253
+      "tracked_videos": 148,
+      "total_input_tokens": 5847113,
+      "total_output_tokens": 480543,
+      "total_thoughts_tokens": 310757,
+      "total_cost_usd": 3.7255,
+      "today_cost_usd": 0.2217,
+      "avg_cost_per_video": 0.0252
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
-    "comments_today": 4,
+    "comments_today": 5,
     "max_comments_per_day": 8,
-    "chapters_today": 23,
+    "chapters_today": 24,
     "max_chapters_per_day": 60,
     "bot_pool_today": 2,
     "max_bot_pool_comments_per_day": 5,
     "bot_pool_chapters_today": 2,
     "max_bot_pool_chapters_per_day": 20,
-    "comments_this_hour": 0,
+    "comments_this_hour": 1,
     "max_comments_per_hour": 1,
-    "total_posted": 64,
+    "total_posted": 65,
     "total_db_only": 230,
-    "total_shared_library": 294,
-    "archived_transcripts_count": 24,
+    "total_shared_library": 295,
+    "archived_transcripts_count": 25,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.59,
     "provider_counts": {
       "direct": 192,
-      "supadata": 95,
+      "supadata": 96,
       "shared": 7,
       "cached": 0
     },
@@ -142,9 +142,9 @@
     },
     {
       "date": "2026-12-07",
-      "comments": 4,
+      "comments": 5,
       "db_only": 19,
-      "total": 23
+      "total": 24
     }
   ],
   "queue_items": [
@@ -153,8 +153,8 @@
       "channel_name": "The Ariel Helwani Show",
       "title": "Ian Machado Garry, Eddie Hearn, David Benavidez, Malcolm Wellmaker, Weekend Recap | TAHS | 12/7/26",
       "status": "pending_live",
-      "retry_count": 22,
-      "updated_at": "2026-12-07T21:06:45.997772+00:00",
+      "retry_count": 23,
+      "updated_at": "2026-12-07T21:23:32.824706+00:00",
       "note": "Video is currently 'live'; will re-check later."
     },
     {
@@ -162,8 +162,8 @@
       "channel_name": "Post Disclosure World",
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
       "status": "pending_live",
-      "retry_count": 16,
-      "updated_at": "2026-12-07T21:06:45.997772+00:00",
+      "retry_count": 17,
+      "updated_at": "2026-12-07T21:23:32.824706+00:00",
       "note": "Video is currently 'upcoming'; will re-check later."
     }
   ],
@@ -248,13 +248,13 @@
       "languages": [
         "en"
       ],
-      "comments_today": 0,
-      "posted_count": 6,
+      "comments_today": 1,
+      "posted_count": 7,
       "db_only_count": 8,
       "total_likes": 7,
       "avg_likes": 1.17,
       "checked_comments": 6,
-      "last_posted_at": "2026-12-05T21:12:04.592981+00:00"
+      "last_posted_at": "2026-12-07T21:23:32.824706+00:00"
     },
     {
       "name": "Nuxanor",
@@ -750,6 +750,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "Xs86MHxiGWU",
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "title": "BIGGEST TWIST OF THE CENTURY… OMG.",
+      "status": "posted",
+      "updated_at": "2026-12-07T21:23:32.824706+00:00",
+      "comment_id": "Ugyxba1rGpp6jWsUbWd4AaABAg",
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 12,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 7696,
+      "output_tokens": 1352,
+      "estimated_cost_usd": 0.010842,
+      "note": "Posted 12 chapters."
+    },
     {
       "video_id": "6DH4vQMAX2s",
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
@@ -2729,26 +2749,6 @@
       "output_tokens": 6331,
       "estimated_cost_usd": 0.050427,
       "note": "Published 72 chapters to shared library (JRE backlog batch)."
-    },
-    {
-      "video_id": "GZCmYrgOZU0",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2506 - Michelle Thaller",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T18:23:02.188343+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 32,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 47326,
-      "output_tokens": 4003,
-      "estimated_cost_usd": 0.050506,
-      "note": "Published 32 chapters to shared library (JRE backlog batch)."
     }
   ],
   "rejected_channel_items": [
