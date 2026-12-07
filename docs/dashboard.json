@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T20:33:22.126064+00:00",
+  "generated_at": "2026-12-07T20:50:06.942371+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-07T20:33:14Z",
+    "mac_heartbeat_utc": "2026-12-07T20:49:59Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 123,
@@ -153,8 +153,8 @@
       "channel_name": "The Ariel Helwani Show",
       "title": "Ian Machado Garry, Eddie Hearn, David Benavidez, Malcolm Wellmaker, Weekend Recap | TAHS | 12/7/26",
       "status": "pending_live",
-      "retry_count": 20,
-      "updated_at": "2026-12-07T20:33:15.816137+00:00",
+      "retry_count": 21,
+      "updated_at": "2026-12-07T20:50:00.362165+00:00",
       "note": "Video is currently 'live'; will re-check later."
     },
     {
@@ -162,8 +162,8 @@
       "channel_name": "Post Disclosure World",
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
       "status": "pending_live",
-      "retry_count": 14,
-      "updated_at": "2026-12-07T20:33:15.816137+00:00",
+      "retry_count": 15,
+      "updated_at": "2026-12-07T20:50:00.362165+00:00",
       "note": "Video is currently 'upcoming'; will re-check later."
     }
   ],
