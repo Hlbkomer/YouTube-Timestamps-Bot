@@ -35,7 +35,7 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 1
+    "2026-12-07": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4013,6 +4013,25 @@
       "title": "HASAN AS DARTH VADER IS INSANE 😂😂",
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "M5D8_MxdrNA"
+    },
+    "MK1dWdXVXkk": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "estimated_cost_usd": 0.014743,
+      "first_seen_at": "2026-12-07T05:01:04.698048Z",
+      "input_tokens": 9662,
+      "model": "gemini-3.8-flash",
+      "note": "Published 18 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1999,
+      "published_at": "2026-12-07T05:00:16Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1338,
+      "title": "UFO... Something VERY Dark Is Happening❗😲 - Aliens, UFO, Why Files, Joe Rogan, Skinwalker, TikToks",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-07T05:01:04.698048Z",
+      "video_id": "MK1dWdXVXkk"
     },
     "MNuNpDbFXjI": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
