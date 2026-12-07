@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:11:59.963408+00:00",
+  "generated_at": "2026-12-07T16:15:38.698145+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -153,8 +153,8 @@
       "channel_name": "The Ariel Helwani Show",
       "title": "Ian Machado Garry, Eddie Hearn, David Benavidez, Malcolm Wellmaker, Weekend Recap | TAHS | 12/7/26",
       "status": "pending_live",
-      "retry_count": 2,
-      "updated_at": "2026-12-07T16:11:55.959533+00:00",
+      "retry_count": 3,
+      "updated_at": "2026-12-07T16:15:35.707066+00:00",
       "note": "Video is currently 'upcoming'; will re-check later."
     }
   ],
