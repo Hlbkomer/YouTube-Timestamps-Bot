@@ -2951,6 +2951,19 @@
       "updated_at": "2026-11-29T22:01:47.279461Z",
       "video_id": "Fk2nN-BaPLc"
     },
+    "Frowr0WSqI8": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-07T00:01:05.696658Z",
+      "note": "Duration 92s is below minimum 900s.",
+      "published_at": "2026-12-07T00:00:03Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Charles Oliveira vs Diego Lopes",
+      "updated_at": "2026-12-07T00:01:05.696658Z",
+      "video_id": "Frowr0WSqI8"
+    },
     "FtbcMT31Wkc": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
