@@ -3351,6 +3351,19 @@
       "updated_at": "2026-12-03T13:30:50.197584Z",
       "video_id": "G1pEjNJunc8"
     },
+    "GJde87koZLU": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-07T22:48:09.914806Z",
+      "note": "Duration 66s is below minimum 900s.",
+      "published_at": "2026-12-07T22:35:50Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Brandon Moreno vs Charles Johnson",
+      "updated_at": "2026-12-07T22:48:09.914806Z",
+      "video_id": "GJde87koZLU"
+    },
     "GMwihA5jnhY": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -9816,11 +9829,11 @@
       "first_seen_at": "2026-12-07T17:04:34.920056Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-07T16:55:30Z",
-      "retry_count": 21,
+      "retry_count": 22,
       "shared_published": false,
       "status": "pending_live",
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
-      "updated_at": "2026-12-07T22:31:24.340174Z",
+      "updated_at": "2026-12-07T22:48:09.914806Z",
       "video_id": "rFWsrp1tm1k"
     },
     "rSWiNE92xqM": {
