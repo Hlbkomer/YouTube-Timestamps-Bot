@@ -34,7 +34,8 @@
     "2026-12-03": 19,
     "2026-12-04": 16,
     "2026-12-05": 15,
-    "2026-12-06": 18
+    "2026-12-06": 18,
+    "2026-12-07": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8694,6 +8695,25 @@
       "title": "Dating Culture,WhatsApp Migration &Cloud Storage, Postpaid vs Prepaid Plans, AI &Software Ecosystems",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "qHIuk6xxqxs"
+    },
+    "qd-P2BkDIog": {
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "estimated_cost_usd": 0.008339,
+      "first_seen_at": "2026-12-07T01:45:38.130987Z",
+      "input_tokens": 5079,
+      "model": "gemini-3.8-flash",
+      "note": "Published 12 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1208,
+      "published_at": "2026-12-07T01:40:09Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 774,
+      "title": "Jay Stratton Drops MASSIVE UFO BOMBSHELL",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-07T01:45:38.130987Z",
+      "video_id": "qd-P2BkDIog"
     },
     "qjPcaZf_plo": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
