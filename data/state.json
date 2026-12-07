@@ -33,6 +33,7 @@
     },
     "2026-12-07": {
       "UCBBU7zUOhR_qShfMV26UUCA": 1,
+      "UCQeRaTukNYft1_6AZPACnog": 1,
       "UCRvqjQPSeaWn-uEx-w0XOIg": 1,
       "UCeDNCzyWtX6Y1ThbVuxbrtw": 1,
       "UCgiZs0J_0KaxmdccCUJuYdg": 1,
@@ -45,7 +46,7 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 24
+    "2026-12-07": 25
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -55,7 +56,7 @@
     "2026-12-04": 3,
     "2026-12-05": 8,
     "2026-12-06": 1,
-    "2026-12-07": 5
+    "2026-12-07": 6
   },
   "hourly_comment_counts": {
     "2026-12-04T23": 3,
@@ -72,7 +73,8 @@
     "2026-12-07T18": 1,
     "2026-12-07T19": 1,
     "2026-12-07T20": 1,
-    "2026-12-07T21": 1
+    "2026-12-07T21": 1,
+    "2026-12-07T22": 1
   },
   "last_discovery_at": "2026-12-07T19:06:50.536654Z",
   "mac_runner_paused": false,
@@ -3189,6 +3191,26 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "F3WAlwgBibU"
     },
+    "FA6fjAK5KAo": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "comment_id": "Ugx5_QJp6nHOdnnQb1R4AaABAg",
+      "estimated_cost_usd": 0.018424,
+      "first_seen_at": "2026-12-07T22:14:11.945380Z",
+      "input_tokens": 13911,
+      "model": "gemini-3.8-flash",
+      "note": "Posted 25 chapters.",
+      "output_tokens": 2131,
+      "published_at": "2026-12-07T22:00:13Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "thoughts_tokens": 1240,
+      "title": "LeBron thought he could run a school..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-07T22:14:11.945380Z",
+      "video_id": "FA6fjAK5KAo"
+    },
     "FE8To1gW1Jw": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "channel_name": "Latent Space",
@@ -5925,11 +5947,11 @@
       "first_seen_at": "2026-12-07T16:01:02.229587Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-07T15:21:59Z",
-      "retry_count": 25,
+      "retry_count": 26,
       "shared_published": false,
       "status": "pending_live",
       "title": "Ian Machado Garry, Eddie Hearn, David Benavidez, Malcolm Wellmaker, Weekend Recap | TAHS | 12/7/26",
-      "updated_at": "2026-12-07T21:57:26.236857Z",
+      "updated_at": "2026-12-07T22:14:11.945380Z",
       "video_id": "UwllHvA21Oc"
     },
     "UxZNx4S1_OQ": {
@@ -9792,13 +9814,13 @@
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
       "first_seen_at": "2026-12-07T17:04:34.920056Z",
-      "note": "Video is currently 'upcoming'; will re-check later.",
+      "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-07T16:55:30Z",
-      "retry_count": 19,
+      "retry_count": 20,
       "shared_published": false,
       "status": "pending_live",
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
-      "updated_at": "2026-12-07T21:57:26.236857Z",
+      "updated_at": "2026-12-07T22:14:11.945380Z",
       "video_id": "rFWsrp1tm1k"
     },
     "rSWiNE92xqM": {

@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-07T21:57:32.780060+00:00",
+  "generated_at": "2026-12-07T22:14:44.852983+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-07T21:57:24Z",
+    "mac_heartbeat_utc": "2026-12-07T22:14:10Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 124,
+      "used_credits": 125,
       "max_credits": 200,
-      "remaining_credits": 76
+      "remaining_credits": 75
     },
     "gemini_usage": {
-      "tracked_videos": 148,
-      "total_input_tokens": 5847113,
-      "total_output_tokens": 480543,
-      "total_thoughts_tokens": 310757,
-      "total_cost_usd": 3.7255,
-      "today_cost_usd": 0.2217,
-      "avg_cost_per_video": 0.0252
+      "tracked_videos": 149,
+      "total_input_tokens": 5861024,
+      "total_output_tokens": 482674,
+      "total_thoughts_tokens": 311997,
+      "total_cost_usd": 3.744,
+      "today_cost_usd": 0.2401,
+      "avg_cost_per_video": 0.0251
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
-    "comments_today": 5,
+    "comments_today": 6,
     "max_comments_per_day": 8,
-    "chapters_today": 24,
+    "chapters_today": 25,
     "max_chapters_per_day": 60,
     "bot_pool_today": 2,
     "max_bot_pool_comments_per_day": 5,
@@ -35,16 +35,16 @@
     "max_bot_pool_chapters_per_day": 20,
     "comments_this_hour": 1,
     "max_comments_per_hour": 1,
-    "total_posted": 65,
+    "total_posted": 66,
     "total_db_only": 230,
-    "total_shared_library": 295,
-    "archived_transcripts_count": 25,
+    "total_shared_library": 296,
+    "archived_transcripts_count": 26,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.59,
     "provider_counts": {
       "direct": 192,
-      "supadata": 96,
+      "supadata": 97,
       "shared": 7,
       "cached": 0
     },
@@ -142,9 +142,9 @@
     },
     {
       "date": "2026-12-07",
-      "comments": 5,
+      "comments": 6,
       "db_only": 19,
-      "total": 24
+      "total": 25
     }
   ],
   "queue_items": [
@@ -153,8 +153,8 @@
       "channel_name": "The Ariel Helwani Show",
       "title": "Ian Machado Garry, Eddie Hearn, David Benavidez, Malcolm Wellmaker, Weekend Recap | TAHS | 12/7/26",
       "status": "pending_live",
-      "retry_count": 25,
-      "updated_at": "2026-12-07T21:57:26.236857+00:00",
+      "retry_count": 26,
+      "updated_at": "2026-12-07T22:14:11.945380+00:00",
       "note": "Video is currently 'live'; will re-check later."
     },
     {
@@ -162,9 +162,9 @@
       "channel_name": "Post Disclosure World",
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
       "status": "pending_live",
-      "retry_count": 19,
-      "updated_at": "2026-12-07T21:57:26.236857+00:00",
-      "note": "Video is currently 'upcoming'; will re-check later."
+      "retry_count": 20,
+      "updated_at": "2026-12-07T22:14:11.945380+00:00",
+      "note": "Video is currently 'live'; will re-check later."
     }
   ],
   "channels": [
@@ -226,13 +226,13 @@
       "languages": [
         "en"
       ],
-      "comments_today": 0,
-      "posted_count": 11,
+      "comments_today": 1,
+      "posted_count": 12,
       "db_only_count": 16,
       "total_likes": 81,
       "avg_likes": 8.1,
       "checked_comments": 10,
-      "last_posted_at": "2026-12-05T17:53:44.091327+00:00"
+      "last_posted_at": "2026-12-07T22:14:11.945380+00:00"
     },
     {
       "name": "Nux Taku",
@@ -750,6 +750,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "FA6fjAK5KAo",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "LeBron thought he could run a school..",
+      "status": "posted",
+      "updated_at": "2026-12-07T22:14:11.945380+00:00",
+      "comment_id": "Ugx5_QJp6nHOdnnQb1R4AaABAg",
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 25,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 13911,
+      "output_tokens": 2131,
+      "estimated_cost_usd": 0.018424,
+      "note": "Posted 25 chapters."
+    },
     {
       "video_id": "Xs86MHxiGWU",
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -2729,26 +2749,6 @@
       "output_tokens": 5696,
       "estimated_cost_usd": 0.062979,
       "note": "Published 54 chapters to shared library (JRE backlog batch)."
-    },
-    {
-      "video_id": "OMxdrALf8D4",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "JRE MMA Show #179 with Josh Thompson & \"Big\" John McCarthy",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T18:24:01.789927+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 72,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 59827,
-      "output_tokens": 6331,
-      "estimated_cost_usd": 0.050427,
-      "note": "Published 72 chapters to shared library (JRE backlog batch)."
     }
   ],
   "rejected_channel_items": [
