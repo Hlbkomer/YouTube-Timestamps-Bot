@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T07:31:25.011391+00:00",
+  "generated_at": "2026-12-08T09:17:09.364282+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "cloud-failover",
-    "mac_heartbeat_utc": "2026-12-08T06:42:41Z",
+    "runner_label": "mac-local",
+    "mac_heartbeat_utc": "2026-12-08T09:16:57Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 140,
