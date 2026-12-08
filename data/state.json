@@ -2259,6 +2259,19 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "9HX3qHETW_o"
     },
+    "9NGmw2fq3NI": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "first_seen_at": "2026-12-08T03:04:32.946786Z",
+      "note": "Duration 62s is below minimum 900s.",
+      "published_at": "2026-12-08T02:59:14Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "She started tweaking 🤣🤣",
+      "updated_at": "2026-12-08T03:04:32.946786Z",
+      "video_id": "9NGmw2fq3NI"
+    },
     "9UI-STqpCBo": {
       "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
       "channel_name": "STANDASHOW",
@@ -3540,6 +3553,19 @@
       "title": "Jeff Kaplan: World of Warcraft, Overwatch, Blizzard, and Future of Gaming | Lex Fridman Podcast #493",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "H9rF1CSSh-w"
+    },
+    "HCAeA_IEatA": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "first_seen_at": "2026-12-08T03:04:32.946786Z",
+      "note": "Duration 75s is below minimum 900s.",
+      "published_at": "2026-12-08T02:56:19Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "UFO Sighting in Denver Colorado ‼️😲",
+      "updated_at": "2026-12-08T03:04:32.946786Z",
+      "video_id": "HCAeA_IEatA"
     },
     "HCsnvF86ZAs": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
