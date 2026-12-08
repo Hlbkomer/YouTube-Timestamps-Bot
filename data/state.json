@@ -8350,13 +8350,13 @@
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
       "first_seen_at": "2026-12-08T15:45:40.840349Z",
-      "note": "Video is currently 'live'; will re-check later.",
+      "note": "Blocked: Supadata API error for fV6--8fvSlo: Invalid Request | error: invalid-request | details: This live stream has just ended and YouTube is still processing the recording. Transcripts are available once processing finishes. | documentationUrl: https://docs.supadata.ai/errors/invalid-request",
       "published_at": "2026-12-08T15:30:28Z",
-      "retry_count": 24,
+      "retry_count": 25,
       "shared_published": false,
-      "status": "pending_live",
+      "status": "pending_transcript",
       "title": "Viddal Riley IN STUDIO, Da’Mazion Vanhouter, Mairon Santos, More | The Ariel Helwani Show | 12/8/26",
-      "updated_at": "2026-12-08T21:15:32.856910Z",
+      "updated_at": "2026-12-08T21:30:47.583026Z",
       "video_id": "fV6--8fvSlo"
     },
     "f_neykptZPY": {
