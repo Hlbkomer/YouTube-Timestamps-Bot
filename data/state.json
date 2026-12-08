@@ -62,7 +62,6 @@
     "2026-12-07": 7
   },
   "hourly_comment_counts": {
-    "2026-12-05T20": 1,
     "2026-12-05T21": 1,
     "2026-12-05T22": 1,
     "2026-12-06T18": 1,
@@ -8340,11 +8339,11 @@
       "first_seen_at": "2026-12-08T15:45:40.840349Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-08T15:30:28Z",
-      "retry_count": 22,
+      "retry_count": 23,
       "shared_published": false,
       "status": "pending_live",
       "title": "Viddal Riley IN STUDIO, Da’Mazion Vanhouter, Mairon Santos, More | The Ariel Helwani Show | 12/8/26",
-      "updated_at": "2026-12-08T20:45:39.953636Z",
+      "updated_at": "2026-12-08T21:00:56.170546Z",
       "video_id": "fV6--8fvSlo"
     },
     "f_neykptZPY": {
