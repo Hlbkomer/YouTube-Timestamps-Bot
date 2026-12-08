@@ -49,7 +49,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 22
+    "2026-12-08": 23
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6873,6 +6873,19 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "XyXBwO5jYpw"
     },
+    "XzmnACCpNJs": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-08T22:45:34.199314Z",
+      "note": "Duration 257s is below minimum 900s.",
+      "published_at": "2026-12-08T22:30:13Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Dana White Reveals He APOLOGIZED to Barack Obama After Josh Hokit Freedom 250 Incident, Ariel Reacts",
+      "updated_at": "2026-12-08T22:45:34.199314Z",
+      "video_id": "XzmnACCpNJs"
+    },
     "Y3iYBpeIgSU": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -12310,14 +12323,20 @@
     "zQinhCNbDhI": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.032456,
       "first_seen_at": "2026-12-08T22:15:34.530637Z",
-      "note": "Supadata transcript not ready for zQinhCNbDhI: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable",
+      "input_tokens": 22805,
+      "model": "gemini-3.8-flash",
+      "note": "Published 38 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 4094,
       "published_at": "2026-12-08T22:00:21Z",
       "retry_count": 2,
-      "shared_published": false,
-      "status": "pending_transcript",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2670,
       "title": "Viddal Riley on STALKING Benavidez, Defending Title vs Jake Paul, Hints KSI Return, Leaving BOXXER",
-      "updated_at": "2026-12-08T22:30:46.327776Z",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T22:45:34.199314Z",
       "video_id": "zQinhCNbDhI"
     },
     "zTtLJPIp6ss": {
