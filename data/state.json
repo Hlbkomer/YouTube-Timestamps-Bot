@@ -49,7 +49,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 18
+    "2026-12-08": 19
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8341,11 +8341,11 @@
       "first_seen_at": "2026-12-08T15:45:40.840349Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-08T15:30:28Z",
-      "retry_count": 16,
+      "retry_count": 17,
       "shared_published": false,
       "status": "pending_live",
       "title": "Viddal Riley IN STUDIO, Da’Mazion Vanhouter, Mairon Santos, More | The Ariel Helwani Show | 12/8/26",
-      "updated_at": "2026-12-08T19:15:38.371870Z",
+      "updated_at": "2026-12-08T19:30:46.860706Z",
       "video_id": "fV6--8fvSlo"
     },
     "f_neykptZPY": {
@@ -8672,6 +8672,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-01T01:45:33.881036Z",
       "video_id": "goWvs7GeCyo"
+    },
+    "gqeNN2q3OB4": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "estimated_cost_usd": 0.019387,
+      "first_seen_at": "2026-12-08T19:30:46.860706Z",
+      "input_tokens": 10944,
+      "model": "gemini-3.8-flash",
+      "note": "Published 21 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 2981,
+      "published_at": "2026-12-08T19:15:01Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2189,
+      "title": "Gamers WON.. 97% of Players Have QUIT GTA 6 Already‼️😭 - Asmongold, xQC on GTA 6 Gameplay PS5 & Xbox",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T19:30:46.860706Z",
+      "video_id": "gqeNN2q3OB4"
     },
     "gqhGi1-816U": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",

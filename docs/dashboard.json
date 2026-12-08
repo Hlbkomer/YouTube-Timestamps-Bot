@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:16:11.980631+00:00",
+  "generated_at": "2026-12-08T19:31:29.201019+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,17 +9,17 @@
     "mac_heartbeat_utc": "2026-12-08T12:28:55Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 151,
+      "used_credits": 152,
       "max_credits": 200,
-      "remaining_credits": 49
+      "remaining_credits": 48
     },
     "gemini_usage": {
-      "tracked_videos": 173,
-      "total_input_tokens": 6256711,
-      "total_output_tokens": 537682,
-      "total_thoughts_tokens": 349757,
-      "total_cost_usd": 4.2391,
-      "today_cost_usd": 0.3016,
+      "tracked_videos": 174,
+      "total_input_tokens": 6267655,
+      "total_output_tokens": 540663,
+      "total_thoughts_tokens": 351946,
+      "total_cost_usd": 4.2585,
+      "today_cost_usd": 0.321,
       "avg_cost_per_video": 0.0245
     },
     "vip_channels_count": 15,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 18,
+    "chapters_today": 19,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 253,
-    "total_shared_library": 320,
-    "archived_transcripts_count": 50,
+    "total_db_only": 254,
+    "total_shared_library": 321,
+    "archived_transcripts_count": 51,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.47,
     "provider_counts": {
       "direct": 192,
-      "supadata": 121,
+      "supadata": 122,
       "shared": 7,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-08",
       "comments": 0,
-      "db_only": 18,
-      "total": 18
+      "db_only": 19,
+      "total": 19
     }
   ],
   "queue_items": [
@@ -153,8 +153,8 @@
       "channel_name": "The Ariel Helwani Show",
       "title": "Viddal Riley IN STUDIO, Da’Mazion Vanhouter, Mairon Santos, More | The Ariel Helwani Show | 12/8/26",
       "status": "pending_live",
-      "retry_count": 16,
-      "updated_at": "2026-12-08T19:15:38.371870+00:00",
+      "retry_count": 17,
+      "updated_at": "2026-12-08T19:30:46.860706+00:00",
       "note": "Video is currently 'live'; will re-check later."
     }
   ],
@@ -417,7 +417,7 @@
       ],
       "comments_today": 0,
       "posted_count": 8,
-      "db_only_count": 10,
+      "db_only_count": 11,
       "total_likes": 3,
       "avg_likes": 0.38,
       "checked_comments": 8,
@@ -741,6 +741,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "gqeNN2q3OB4",
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "title": "Gamers WON.. 97% of Players Have QUIT GTA 6 Already‼️😭 - Asmongold, xQC on GTA 6 Gameplay PS5 & Xbox",
+      "status": "published_db_only",
+      "updated_at": "2026-12-08T19:30:46.860706+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 21,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 10944,
+      "output_tokens": 2981,
+      "estimated_cost_usd": 0.019387,
+      "note": "Published 21 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "M0Mvb8CqP1s",
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
@@ -2720,26 +2740,6 @@
       "output_tokens": 1310,
       "estimated_cost_usd": 0.005149,
       "note": "Published 35 chapters to shared library (gpt-6-luna batch)."
-    },
-    {
-      "video_id": "znQB0FumtV8",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2492 - Ari Shaffir",
-      "status": "published_db_only",
-      "updated_at": "2026-12-06T14:00:48.309630+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 53,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 48164,
-      "output_tokens": 2525,
-      "estimated_cost_usd": 0.006079,
-      "note": "Published 53 chapters to shared library (gpt-6-luna batch)."
     }
   ],
   "rejected_channel_items": [
