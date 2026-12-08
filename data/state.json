@@ -5,7 +5,7 @@
     "2026-12-04": 4,
     "2026-12-06": 2,
     "2026-12-07": 4,
-    "2026-12-08": 2
+    "2026-12-08": 4
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -49,7 +49,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 11
+    "2026-12-08": 14
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -949,6 +949,19 @@
       "updated_at": "2026-12-06T18:34:46.908196Z",
       "video_id": "3eJ2KhzWZVM"
     },
+    "3p1gnAW6UP0": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-08T16:30:47.540146Z",
+      "note": "Duration 71s is below minimum 900s.",
+      "published_at": "2026-12-08T16:11:59Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Cody Haddon vs Chris Gutierrez",
+      "updated_at": "2026-12-08T16:30:47.540146Z",
+      "video_id": "3p1gnAW6UP0"
+    },
     "3sE2xC2FxHc": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -1534,6 +1547,25 @@
       "title": "Bright Light Appears… UFO encounter [part 1] #ufo #ufos #starseed",
       "updated_at": "2026-11-29T21:58:16.917286Z",
       "video_id": "62Z5g8WntaM"
+    },
+    "65nweBcUoVU": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.010977,
+      "first_seen_at": "2026-12-08T16:30:47.540146Z",
+      "input_tokens": 5019,
+      "model": "gemini-3.8-flash",
+      "note": "Published 10 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 2167,
+      "published_at": "2026-12-08T16:15:05Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1800,
+      "title": "THE \"BLACKNESS\" SITUATION JUST GOT UGLY... HOLY SH*T.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T16:30:47.540146Z",
+      "video_id": "65nweBcUoVU"
     },
     "67ja2Ojh7JE": {
       "channel_id": "UCAuE2kmXd4bXA5IEA3hXhkA",
@@ -3899,6 +3931,25 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "J0n6WXjZvPE"
     },
+    "J37tk0fUb4E": {
+      "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
+      "channel_name": "STANDASHOW",
+      "estimated_cost_usd": 0.009496,
+      "first_seen_at": "2026-12-08T16:30:47.540146Z",
+      "input_tokens": 6247,
+      "model": "gemini-3.8-flash",
+      "note": "Published 9 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1283,
+      "published_at": "2026-12-08T16:17:01Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 863,
+      "title": "RINGO ČECH OBTĚŽOVAL NOVINÁŘKU. Nabídl jí orál za obraz v hodnotě 100 000 Kč",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T16:30:47.540146Z",
+      "video_id": "J37tk0fUb4E"
+    },
     "J3SIbt2s28Y": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -5565,6 +5616,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-07T23:23:01.168437Z",
       "video_id": "Ra9R_egIXLQ"
+    },
+    "RgKcyG61-3Y": {
+      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "channel_name": "Latent Space",
+      "estimated_cost_usd": 0.017796,
+      "first_seen_at": "2026-12-08T16:30:47.540146Z",
+      "input_tokens": 8028,
+      "model": "gemini-3.8-flash",
+      "note": "Published 20 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 3140,
+      "published_at": "2026-12-08T16:00:27Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2357,
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T16:30:47.540146Z",
+      "video_id": "RgKcyG61-3Y"
     },
     "RhOddFeoM2A": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
@@ -8164,11 +8234,11 @@
       "first_seen_at": "2026-12-08T15:45:40.840349Z",
       "note": "Video is currently 'upcoming'; will re-check later.",
       "published_at": "2026-12-08T15:30:28Z",
-      "retry_count": 3,
+      "retry_count": 4,
       "shared_published": false,
       "status": "pending_live",
       "title": "Viddal Riley IN STUDIO, Da’Mazion Vanhouter, Mairon Santos, More | The Ariel Helwani Show | 12/8/26",
-      "updated_at": "2026-12-08T16:15:35.825441Z",
+      "updated_at": "2026-12-08T16:30:47.540146Z",
       "video_id": "fV6--8fvSlo"
     },
     "f_neykptZPY": {
