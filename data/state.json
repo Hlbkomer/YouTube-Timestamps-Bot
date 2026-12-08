@@ -5,7 +5,7 @@
     "2026-12-04": 4,
     "2026-12-06": 2,
     "2026-12-07": 4,
-    "2026-12-08": 5
+    "2026-12-08": 6
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -49,7 +49,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 17
+    "2026-12-08": 18
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4725,6 +4725,25 @@
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "Lm3at3skzTA"
     },
+    "M0Mvb8CqP1s": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "estimated_cost_usd": 0.011882,
+      "first_seen_at": "2026-12-08T19:15:38.371870Z",
+      "input_tokens": 5523,
+      "model": "gemini-3.8-flash",
+      "note": "Published 15 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 2064,
+      "published_at": "2026-12-08T19:00:21Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1519,
+      "title": "EXPLOSIVE Experiments Reveal Phenomenon | The Secret of Skinwalker Ranch",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T19:15:38.371870Z",
+      "video_id": "M0Mvb8CqP1s"
+    },
     "M5D8_MxdrNA": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -6435,6 +6454,19 @@
       "title": "Contact Initiated at Paranormal Hot Spot (Boardcamp Crystal Mine, AR) #starseed #ce5 #ufo #ufos",
       "updated_at": "2026-11-29T21:58:16.917286Z",
       "video_id": "VEQjSNdMjGI"
+    },
+    "VNIcsOta8_s": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-08T19:15:38.371870Z",
+      "note": "Duration 58s is below minimum 900s.",
+      "published_at": "2026-12-08T19:07:59Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Pereira's leg kicks could be a game changer in this match up",
+      "updated_at": "2026-12-08T19:15:38.371870Z",
+      "video_id": "VNIcsOta8_s"
     },
     "VW51nbVTxW8": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -8309,11 +8341,11 @@
       "first_seen_at": "2026-12-08T15:45:40.840349Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-08T15:30:28Z",
-      "retry_count": 15,
+      "retry_count": 16,
       "shared_published": false,
       "status": "pending_live",
       "title": "Viddal Riley IN STUDIO, Da’Mazion Vanhouter, Mairon Santos, More | The Ariel Helwani Show | 12/8/26",
-      "updated_at": "2026-12-08T19:01:02.312772Z",
+      "updated_at": "2026-12-08T19:15:38.371870Z",
       "video_id": "fV6--8fvSlo"
     },
     "f_neykptZPY": {
@@ -9788,6 +9820,19 @@
       "title": "BELIEVE YOU ME Podcast: 702 Ft. Josh Hokit, Brandon Moreno & Raul Rosas Jr",
       "updated_at": "2026-11-29T17:47:44.423748Z",
       "video_id": "nwcK_uHah8Y"
+    },
+    "o0sJkXlExW0": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-08T19:15:38.371870Z",
+      "note": "Duration 62s is below minimum 900s.",
+      "published_at": "2026-12-08T19:00:35Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "The Arctic's MOST DANGEROUS Predator | Mountain Men: Wild North",
+      "updated_at": "2026-12-08T19:15:38.371870Z",
+      "video_id": "o0sJkXlExW0"
     },
     "o33qsiVAT1U": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
