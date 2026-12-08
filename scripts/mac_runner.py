@@ -148,6 +148,29 @@ def _sync_pull() -> bool:
     res = _run(["git", "pull", "--rebase", "origin", "main"], timeout=60)
     if res.returncode == 0:
         return True
+
+    # Auto-recover if the ONLY rebase conflict is derived docs/dashboard.json
+    # (e.g., an unpushed heartbeat-only commit colliding with Cloud Failover commits).
+    cont_env = dict(_base_env())
+    cont_env["GIT_EDITOR"] = "true"
+    for _ in range(10):
+        conflicts = [
+            p.strip()
+            for p in _run(["git", "diff", "--name-only", "--diff-filter=U"]).stdout.splitlines()
+            if p.strip()
+        ]
+        if conflicts != ["docs/dashboard.json"]:
+            break
+        _log("Auto-resolving pull rebase conflict on derived docs/dashboard.json...")
+        # During rebase, --ours is upstream origin/main; take upstream and skip if commit is empty.
+        _run(["git", "checkout", "--ours", "docs/dashboard.json"])
+        _run(["git", "add", "docs/dashboard.json"])
+        staged = _run(["git", "diff", "--cached", "--name-only"]).stdout.strip()
+        step_cmd = ["git", "rebase", "--continue"] if staged else ["git", "rebase", "--skip"]
+        step = _run(step_cmd, env=cont_env, timeout=60)
+        if step.returncode == 0:
+            return True
+
     _log(f"git pull --rebase failed: {res.stderr.strip()}")
     _run(["git", "rebase", "--abort"])
     return False
