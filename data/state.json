@@ -5,7 +5,7 @@
     "2026-12-04": 4,
     "2026-12-06": 2,
     "2026-12-07": 4,
-    "2026-12-08": 6
+    "2026-12-08": 7
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -49,7 +49,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 23
+    "2026-12-08": 24
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -62,7 +62,6 @@
     "2026-12-07": 7
   },
   "hourly_comment_counts": {
-    "2026-12-05T22": 1,
     "2026-12-06T18": 1,
     "2026-12-07T17": 1,
     "2026-12-07T18": 1,
@@ -1029,6 +1028,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:39:12.014965Z",
       "video_id": "48-88TXFLf0"
+    },
+    "49hyhhb4YrI": {
+      "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
+      "channel_name": "Channel Seven",
+      "estimated_cost_usd": 0.019047,
+      "first_seen_at": "2026-12-08T23:00:59.959218Z",
+      "input_tokens": 15768,
+      "model": "gemini-3.8-flash",
+      "note": "Published 24 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 3073,
+      "published_at": "2026-12-08T23:00:09Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2180,
+      "title": "How The Steelers Beat The Texans With Defense And Discipline Ep 151",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T23:00:59.959218Z",
+      "video_id": "49hyhhb4YrI"
     },
     "4GuNg3WT6E0": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
