@@ -1578,6 +1578,19 @@
       "updated_at": "2026-12-02T20:01:09.058858Z",
       "video_id": "6JYM3TFoqyk"
     },
+    "6MfI8UqYJIM": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-08T06:25:57.472829Z",
+      "note": "Duration 68s is below minimum 900s.",
+      "published_at": "2026-12-08T06:09:21Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Malcolm Wellmaker vs John Yannis",
+      "updated_at": "2026-12-08T06:25:57.472829Z",
+      "video_id": "6MfI8UqYJIM"
+    },
     "6OLjgHv5Is8": {
       "channel_id": "UCAuE2kmXd4bXA5IEA3hXhkA",
       "channel_name": "Mythen Metzger",
@@ -6920,11 +6933,11 @@
       "first_seen_at": "2026-12-08T03:37:55.702394Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-08T05:00:08Z",
-      "retry_count": 10,
+      "retry_count": 11,
       "shared_published": false,
       "status": "pending_live",
       "title": "BISPING'S BELIEVE YOU ME Podcast: 712:  UFC 335 Preview Pereira-Pavlovich",
-      "updated_at": "2026-12-08T06:09:12.511447Z",
+      "updated_at": "2026-12-08T06:25:57.472829Z",
       "video_id": "ZU5xsfIv8wc"
     },
     "Z_SK9pdYHS0": {
