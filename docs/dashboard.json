@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T05:19:03.502576+00:00",
+  "generated_at": "2026-12-08T05:35:47.695716+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-08T05:18:56Z",
+    "mac_heartbeat_utc": "2026-12-08T05:35:40Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 139,
@@ -153,8 +153,8 @@
       "channel_name": "Michael Bisping Podcast",
       "title": "BISPING'S BELIEVE YOU ME Podcast: 712:  UFC 335 Preview Pereira-Pavlovich",
       "status": "pending_live",
-      "retry_count": 7,
-      "updated_at": "2026-12-08T05:18:58.051585+00:00",
+      "retry_count": 8,
+      "updated_at": "2026-12-08T05:35:41.988389+00:00",
       "note": "Video is currently 'live'; will re-check later."
     }
   ],
