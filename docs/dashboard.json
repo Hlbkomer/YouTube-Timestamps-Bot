@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-07T23:58:39.953327+00:00",
+  "generated_at": "2026-12-08T00:15:50.932193+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-07T23:57:54Z",
+    "mac_heartbeat_utc": "2026-12-08T00:15:18Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 133,
+      "used_credits": 134,
       "max_credits": 200,
-      "remaining_credits": 67
+      "remaining_credits": 66
     },
     "gemini_usage": {
-      "tracked_videos": 155,
-      "total_input_tokens": 6038939,
-      "total_output_tokens": 498718,
-      "total_thoughts_tokens": 322581,
-      "total_cost_usd": 3.9376,
-      "today_cost_usd": 0.4337,
+      "tracked_videos": 156,
+      "total_input_tokens": 6057879,
+      "total_output_tokens": 500694,
+      "total_thoughts_tokens": 323556,
+      "total_cost_usd": 3.9592,
+      "today_cost_usd": 0.0216,
       "avg_cost_per_video": 0.0254
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
-    "comments_today": 7,
+    "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 31,
+    "chapters_today": 1,
     "max_chapters_per_day": 60,
-    "bot_pool_today": 2,
+    "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
-    "bot_pool_chapters_today": 4,
+    "bot_pool_chapters_today": 0,
     "max_bot_pool_chapters_per_day": 20,
-    "comments_this_hour": 1,
+    "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 235,
-    "total_shared_library": 302,
-    "archived_transcripts_count": 32,
+    "total_db_only": 236,
+    "total_shared_library": 303,
+    "archived_transcripts_count": 33,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.47,
     "provider_counts": {
       "direct": 192,
-      "supadata": 103,
+      "supadata": 104,
       "shared": 7,
       "cached": 0
     },
     "queue_counts": {
       "pending_live": 0,
-      "pending_transcript": 1,
+      "pending_transcript": 0,
       "pending_publish": 0,
       "failed": 0
     },
@@ -62,12 +62,6 @@
     "last_discovery_at": "2026-12-07T19:06:50.536654+00:00"
   },
   "daily_history": [
-    {
-      "date": "2026-11-24",
-      "comments": 0,
-      "db_only": 0,
-      "total": 0
-    },
     {
       "date": "2026-11-25",
       "comments": 0,
@@ -145,19 +139,15 @@
       "comments": 7,
       "db_only": 24,
       "total": 31
-    }
-  ],
-  "queue_items": [
+    },
     {
-      "video_id": "rFWsrp1tm1k",
-      "channel_name": "Post Disclosure World",
-      "title": "UFO Disclosure IS Coming | Christopher Sharp",
-      "status": "pending_transcript",
-      "retry_count": 25,
-      "updated_at": "2026-12-07T23:57:55.973746+00:00",
-      "note": "Supadata transcript not ready for rFWsrp1tm1k: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable"
+      "date": "2026-12-08",
+      "comments": 0,
+      "db_only": 1,
+      "total": 1
     }
   ],
+  "queue_items": [],
   "channels": [
     {
       "name": "PowerfulJRE",
@@ -195,7 +185,7 @@
       "languages": [
         "en"
       ],
-      "comments_today": 1,
+      "comments_today": 0,
       "posted_count": 11,
       "db_only_count": 10,
       "total_likes": 24,
@@ -217,7 +207,7 @@
       "languages": [
         "en"
       ],
-      "comments_today": 1,
+      "comments_today": 0,
       "posted_count": 12,
       "db_only_count": 16,
       "total_likes": 81,
@@ -239,7 +229,7 @@
       "languages": [
         "en"
       ],
-      "comments_today": 1,
+      "comments_today": 0,
       "posted_count": 7,
       "db_only_count": 8,
       "total_likes": 7,
@@ -373,7 +363,7 @@
       ],
       "comments_today": 0,
       "posted_count": 4,
-      "db_only_count": 3,
+      "db_only_count": 4,
       "total_likes": 11,
       "avg_likes": 2.75,
       "checked_comments": 4,
@@ -415,7 +405,7 @@
       "languages": [
         "en"
       ],
-      "comments_today": 1,
+      "comments_today": 0,
       "posted_count": 8,
       "db_only_count": 9,
       "total_likes": 3,
@@ -529,7 +519,7 @@
         "sk",
         "en"
       ],
-      "comments_today": 1,
+      "comments_today": 0,
       "posted_count": 2,
       "db_only_count": 2,
       "total_likes": 1,
@@ -573,7 +563,7 @@
       "languages": [
         "en"
       ],
-      "comments_today": 1,
+      "comments_today": 0,
       "posted_count": 1,
       "db_only_count": 3,
       "total_likes": 0,
@@ -619,7 +609,7 @@
         "de",
         "en"
       ],
-      "comments_today": 1,
+      "comments_today": 0,
       "posted_count": 1,
       "db_only_count": 1,
       "total_likes": 0,
@@ -741,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "rFWsrp1tm1k",
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "title": "UFO Disclosure IS Coming | Christopher Sharp",
+      "status": "published_db_only",
+      "updated_at": "2026-12-08T00:15:19.252898+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 25,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 18940,
+      "output_tokens": 1976,
+      "estimated_cost_usd": 0.021615,
+      "note": "Published 25 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "0U9gg0nbDqU",
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -2720,26 +2730,6 @@
       "output_tokens": 3226,
       "estimated_cost_usd": 0.006126,
       "note": "Published 37 chapters to shared library (gpt-6-luna batch)."
-    },
-    {
-      "video_id": "KBNfvk5Ali0",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2500 - Scott Horton",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T20:20:27.672789+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 39,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 42338,
-      "output_tokens": 2351,
-      "estimated_cost_usd": 0.005409,
-      "note": "Published 39 chapters to shared library (gpt-6-luna batch)."
     }
   ],
   "rejected_channel_items": [

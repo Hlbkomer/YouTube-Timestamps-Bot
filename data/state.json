@@ -47,7 +47,8 @@
     "2026-12-04": 16,
     "2026-12-05": 15,
     "2026-12-06": 18,
-    "2026-12-07": 31
+    "2026-12-07": 31,
+    "2026-12-08": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -60,7 +61,6 @@
     "2026-12-07": 7
   },
   "hourly_comment_counts": {
-    "2026-12-04T23": 3,
     "2026-12-05T00": 1,
     "2026-12-05T15": 1,
     "2026-12-05T16": 1,
@@ -9937,14 +9937,20 @@
     "rFWsrp1tm1k": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
+      "estimated_cost_usd": 0.021615,
       "first_seen_at": "2026-12-07T17:04:34.920056Z",
-      "note": "Supadata transcript not ready for rFWsrp1tm1k: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable",
+      "input_tokens": 18940,
+      "model": "gemini-3.8-flash",
+      "note": "Published 25 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1976,
       "published_at": "2026-12-07T23:14:56Z",
       "retry_count": 25,
-      "shared_published": false,
-      "status": "pending_transcript",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 975,
       "title": "UFO Disclosure IS Coming | Christopher Sharp",
-      "updated_at": "2026-12-07T23:57:55.973746Z",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T00:15:19.252898Z",
       "video_id": "rFWsrp1tm1k"
     },
     "rSWiNE92xqM": {
