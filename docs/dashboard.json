@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-08T06:42:48.732713+00:00",
+  "generated_at": "2026-12-08T07:31:25.011391+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "mac-local",
+    "runner_label": "cloud-failover",
     "mac_heartbeat_utc": "2026-12-08T06:42:41Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 139,
+      "used_credits": 140,
       "max_credits": 200,
-      "remaining_credits": 61
+      "remaining_credits": 60
     },
     "gemini_usage": {
-      "tracked_videos": 161,
-      "total_input_tokens": 6097334,
-      "total_output_tokens": 511268,
-      "total_thoughts_tokens": 331279,
-      "total_cost_usd": 4.0243,
-      "today_cost_usd": 0.0868,
+      "tracked_videos": 162,
+      "total_input_tokens": 6129366,
+      "total_output_tokens": 513010,
+      "total_thoughts_tokens": 332388,
+      "total_cost_usd": 4.0549,
+      "today_cost_usd": 0.1173,
       "avg_cost_per_video": 0.025
     },
     "vip_channels_count": 15,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 6,
+    "chapters_today": 7,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,20 +36,20 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 241,
-    "total_shared_library": 308,
-    "archived_transcripts_count": 38,
+    "total_db_only": 242,
+    "total_shared_library": 309,
+    "archived_transcripts_count": 39,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.47,
     "provider_counts": {
       "direct": 192,
-      "supadata": 109,
+      "supadata": 110,
       "shared": 7,
       "cached": 0
     },
     "queue_counts": {
-      "pending_live": 1,
+      "pending_live": 0,
       "pending_transcript": 0,
       "pending_publish": 0,
       "failed": 0
@@ -143,21 +143,11 @@
     {
       "date": "2026-12-08",
       "comments": 0,
-      "db_only": 6,
-      "total": 6
+      "db_only": 7,
+      "total": 7
     }
   ],
-  "queue_items": [
-    {
-      "video_id": "ZU5xsfIv8wc",
-      "channel_name": "Michael Bisping Podcast",
-      "title": "BISPING'S BELIEVE YOU ME Podcast: 712:  UFC 335 Preview Pereira-Pavlovich",
-      "status": "pending_live",
-      "retry_count": 12,
-      "updated_at": "2026-12-08T06:42:42.439029+00:00",
-      "note": "Video is currently 'live'; will re-check later."
-    }
-  ],
+  "queue_items": [],
   "channels": [
     {
       "name": "PowerfulJRE",
@@ -351,7 +341,7 @@
       ],
       "comments_today": 0,
       "posted_count": 0,
-      "db_only_count": 0,
+      "db_only_count": 1,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 0,
@@ -741,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "ZU5xsfIv8wc",
+      "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
+      "channel_name": "Michael Bisping Podcast",
+      "title": "BISPING'S BELIEVE YOU ME Podcast: 712:  UFC 335 Preview Pereira-Pavlovich",
+      "status": "published_db_only",
+      "updated_at": "2026-12-08T07:30:51.044552+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 16,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 32032,
+      "output_tokens": 1742,
+      "estimated_cost_usd": 0.030557,
+      "note": "Published 16 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "N3adM3X1iLU",
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
@@ -2720,26 +2730,6 @@
       "output_tokens": 3241,
       "estimated_cost_usd": 0.006059,
       "note": "Published 48 chapters to shared library (gpt-6-luna batch)."
-    },
-    {
-      "video_id": "A0VImEWSZBQ",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "JRE MMA Show 178 with Dan Hardy",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T20:23:02.440685+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 43,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 50939,
-      "output_tokens": 2482,
-      "estimated_cost_usd": 0.006335,
-      "note": "Published 43 chapters to shared library (gpt-6-luna batch)."
     }
   ],
   "rejected_channel_items": [
