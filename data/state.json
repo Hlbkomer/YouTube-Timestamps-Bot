@@ -4416,6 +4416,19 @@
       "updated_at": "2026-12-05T17:53:44.091327Z",
       "video_id": "KHOW3Bl7XNU"
     },
+    "KHbVDCpytdo": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-08T23:45:35.362583Z",
+      "note": "Duration 437s is below minimum 900s.",
+      "published_at": "2026-12-08T23:30:20Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Shakur Stevenson SIGNS With Matchroom Boxing, Throws Shade at Zuffa; Ariel Helwani Reacts",
+      "updated_at": "2026-12-08T23:45:35.362583Z",
+      "video_id": "KHbVDCpytdo"
+    },
     "KIY0np5KDfE": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
