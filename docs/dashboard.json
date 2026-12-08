@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:01:05.636838+00:00",
+  "generated_at": "2026-12-08T22:15:49.869061+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,9 +9,9 @@
     "mac_heartbeat_utc": "2026-12-08T12:28:55Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 155,
+      "used_credits": 156,
       "max_credits": 200,
-      "remaining_credits": 45
+      "remaining_credits": 44
     },
     "gemini_usage": {
       "tracked_videos": 177,
@@ -50,7 +50,7 @@
     },
     "queue_counts": {
       "pending_live": 0,
-      "pending_transcript": 0,
+      "pending_transcript": 1,
       "pending_publish": 0,
       "failed": 0
     },
@@ -147,7 +147,17 @@
       "total": 22
     }
   ],
-  "queue_items": [],
+  "queue_items": [
+    {
+      "video_id": "zQinhCNbDhI",
+      "channel_name": "The Ariel Helwani Show",
+      "title": "Viddal Riley on STALKING Benavidez, Defending Title vs Jake Paul, Hints KSI Return, Leaving BOXXER",
+      "status": "pending_transcript",
+      "retry_count": 1,
+      "updated_at": "2026-12-08T22:15:34.530637+00:00",
+      "note": "Supadata transcript not ready for zQinhCNbDhI: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable"
+    }
+  ],
   "channels": [
     {
       "name": "PowerfulJRE",

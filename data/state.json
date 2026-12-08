@@ -12307,6 +12307,19 @@
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "zP2MEEl-1Es"
     },
+    "zQinhCNbDhI": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-08T22:15:34.530637Z",
+      "note": "Supadata transcript not ready for zQinhCNbDhI: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable",
+      "published_at": "2026-12-08T22:00:21Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_transcript",
+      "title": "Viddal Riley on STALKING Benavidez, Defending Title vs Jake Paul, Hints KSI Return, Leaving BOXXER",
+      "updated_at": "2026-12-08T22:15:34.530637Z",
+      "video_id": "zQinhCNbDhI"
+    },
     "zTtLJPIp6ss": {
       "channel_id": "UC4aJMVRrycBeOVEuidU4XVQ",
       "channel_name": "Siva Bharani Udaya Selvan",
