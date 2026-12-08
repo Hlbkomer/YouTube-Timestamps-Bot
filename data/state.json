@@ -48,7 +48,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 5
+    "2026-12-08": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4689,6 +4689,25 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "N11hRAZPupw"
     },
+    "N3adM3X1iLU": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "estimated_cost_usd": 0.014871,
+      "first_seen_at": "2026-12-08T05:01:37.237599Z",
+      "input_tokens": 9958,
+      "model": "gemini-3.8-flash",
+      "note": "Published 21 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1974,
+      "published_at": "2026-12-08T05:00:36Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1202,
+      "title": "UFO... FAA is Freaking Out Millions NOW❗😲 - Aliens, UFO, Why Files, Joe Rogan, Skinwalker, TikToks",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T05:01:37.237599Z",
+      "video_id": "N3adM3X1iLU"
+    },
     "N8zNdtCLJmA": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
@@ -6899,13 +6918,13 @@
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
       "channel_name": "Michael Bisping Podcast",
       "first_seen_at": "2026-12-08T03:37:55.702394Z",
-      "note": "Video is currently 'upcoming'; will re-check later.",
-      "published_at": "2026-12-08T03:03:59Z",
-      "retry_count": 5,
+      "note": "Video is currently 'live'; will re-check later.",
+      "published_at": "2026-12-08T05:00:08Z",
+      "retry_count": 6,
       "shared_published": false,
       "status": "pending_live",
       "title": "BISPING'S BELIEVE YOU ME Podcast: 712:  UFC 335 Preview Pereira-Pavlovich",
-      "updated_at": "2026-12-08T04:44:52.915291Z",
+      "updated_at": "2026-12-08T05:01:37.237599Z",
       "video_id": "ZU5xsfIv8wc"
     },
     "Z_SK9pdYHS0": {

@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-08T04:44:58.184300+00:00",
+  "generated_at": "2026-12-08T05:02:19.426160+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-08T04:44:51Z",
+    "mac_heartbeat_utc": "2026-12-08T05:01:36Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 138,
+      "used_credits": 139,
       "max_credits": 200,
-      "remaining_credits": 62
+      "remaining_credits": 61
     },
     "gemini_usage": {
-      "tracked_videos": 160,
-      "total_input_tokens": 6087376,
-      "total_output_tokens": 509294,
-      "total_thoughts_tokens": 330077,
-      "total_cost_usd": 4.0095,
-      "today_cost_usd": 0.0719,
-      "avg_cost_per_video": 0.0251
+      "tracked_videos": 161,
+      "total_input_tokens": 6097334,
+      "total_output_tokens": 511268,
+      "total_thoughts_tokens": 331279,
+      "total_cost_usd": 4.0243,
+      "today_cost_usd": 0.0868,
+      "avg_cost_per_video": 0.025
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 5,
+    "chapters_today": 6,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 240,
-    "total_shared_library": 307,
-    "archived_transcripts_count": 37,
+    "total_db_only": 241,
+    "total_shared_library": 308,
+    "archived_transcripts_count": 38,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.47,
     "provider_counts": {
       "direct": 192,
-      "supadata": 108,
+      "supadata": 109,
       "shared": 7,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-08",
       "comments": 0,
-      "db_only": 5,
-      "total": 5
+      "db_only": 6,
+      "total": 6
     }
   ],
   "queue_items": [
@@ -153,9 +153,9 @@
       "channel_name": "Michael Bisping Podcast",
       "title": "BISPING'S BELIEVE YOU ME Podcast: 712:  UFC 335 Preview Pereira-Pavlovich",
       "status": "pending_live",
-      "retry_count": 5,
-      "updated_at": "2026-12-08T04:44:52.915291+00:00",
-      "note": "Video is currently 'upcoming'; will re-check later."
+      "retry_count": 6,
+      "updated_at": "2026-12-08T05:01:37.237599+00:00",
+      "note": "Video is currently 'live'; will re-check later."
     }
   ],
   "channels": [
@@ -417,7 +417,7 @@
       ],
       "comments_today": 0,
       "posted_count": 8,
-      "db_only_count": 9,
+      "db_only_count": 10,
       "total_likes": 3,
       "avg_likes": 0.38,
       "checked_comments": 8,
@@ -741,6 +741,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "N3adM3X1iLU",
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "title": "UFO... FAA is Freaking Out Millions NOW❗😲 - Aliens, UFO, Why Files, Joe Rogan, Skinwalker, TikToks",
+      "status": "published_db_only",
+      "updated_at": "2026-12-08T05:01:37.237599+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 21,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 9958,
+      "output_tokens": 1974,
+      "estimated_cost_usd": 0.014871,
+      "note": "Published 21 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "e3fFwoMCRKE",
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -2720,26 +2740,6 @@
       "output_tokens": 2482,
       "estimated_cost_usd": 0.006335,
       "note": "Published 43 chapters to shared library (gpt-6-luna batch)."
-    },
-    {
-      "video_id": "sKwq7mpBTrY",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2495 - Tim Burchett",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T20:22:36.725551+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 34,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 43439,
-      "output_tokens": 2812,
-      "estimated_cost_usd": 0.00575,
-      "note": "Published 34 chapters to shared library (gpt-6-luna batch)."
     }
   ],
   "rejected_channel_items": [
