@@ -49,7 +49,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 25
+    "2026-12-08": 26
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -10095,6 +10095,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-06T13:15:34.228194Z",
       "video_id": "obGlo0zM36Y"
+    },
+    "oeayKRYLf5c": {
+      "channel_id": "UCdl_gZZR6BtKi45eHFGAduw",
+      "channel_name": "iFL TV",
+      "estimated_cost_usd": 0.017024,
+      "first_seen_at": "2026-12-08T23:26:56.829553Z",
+      "input_tokens": 11418,
+      "model": "gemini-3.8-flash",
+      "note": "Published 24 chapters to shared library.",
+      "output_tokens": 2256,
+      "published_at": "2026-12-08T21:31:22Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1365,
+      "title": "'YOU ARE F****** EMBARRASSING...' - EDDIE HEARN EXPLODES ON DANA WHITE, SIGNS SHAKUR, FURY v JOSHUA",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T23:26:56.829553Z",
+      "video_id": "oeayKRYLf5c"
     },
     "of3Tf0U6wFY": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
