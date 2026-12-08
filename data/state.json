@@ -5,7 +5,7 @@
     "2026-12-04": 4,
     "2026-12-06": 2,
     "2026-12-07": 4,
-    "2026-12-08": 4
+    "2026-12-08": 5
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -49,7 +49,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 14
+    "2026-12-08": 15
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -251,6 +251,25 @@
       "title": "OKTAGON 98 s Taborem a UFC Katar a BJP prohra s Mariánem Šustrem | BREAKDOWN 282",
       "updated_at": "2026-12-01T16:39:34.079906Z",
       "video_id": "-jOUO0KwD8I"
+    },
+    "-kr2TjUjwbE": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "estimated_cost_usd": 0.013135,
+      "first_seen_at": "2026-12-08T17:15:35.629977Z",
+      "input_tokens": 7659,
+      "model": "gemini-3.8-flash",
+      "note": "Published 16 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1971,
+      "published_at": "2026-12-08T17:00:22Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1352,
+      "title": "Alien Influence in the Civil War | Ancient Aliens",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T17:15:35.629977Z",
+      "video_id": "-kr2TjUjwbE"
     },
     "-l54oe6gBf4": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -3747,6 +3766,19 @@
       "title": "Bitcoin: The Blueprint for a Crash",
       "updated_at": "2026-12-05T02:19:21.334289Z",
       "video_id": "HqfuQ7TZhDM"
+    },
+    "HqgS4PBNJdY": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-08T17:15:35.629977Z",
+      "note": "Duration 46s is below minimum 900s.",
+      "published_at": "2026-12-08T17:00:06Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Mark Hyman rarely snacks.",
+      "updated_at": "2026-12-08T17:15:35.629977Z",
+      "video_id": "HqgS4PBNJdY"
     },
     "HyDsf1DFEKI": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -8233,11 +8265,11 @@
       "first_seen_at": "2026-12-08T15:45:40.840349Z",
       "note": "Video is currently 'upcoming'; will re-check later.",
       "published_at": "2026-12-08T15:30:28Z",
-      "retry_count": 7,
+      "retry_count": 8,
       "shared_published": false,
       "status": "pending_live",
       "title": "Viddal Riley IN STUDIO, Da’Mazion Vanhouter, Mairon Santos, More | The Ariel Helwani Show | 12/8/26",
-      "updated_at": "2026-12-08T17:00:57.346040Z",
+      "updated_at": "2026-12-08T17:15:35.629977Z",
       "video_id": "fV6--8fvSlo"
     },
     "f_neykptZPY": {
