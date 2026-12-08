@@ -49,7 +49,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 15
+    "2026-12-08": 16
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3313,6 +3313,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T18:03:50.285098Z",
       "video_id": "EvnLN8WETlM"
+    },
+    "F-gt2as9ZFs": {
+      "channel_id": "UCAuE2kmXd4bXA5IEA3hXhkA",
+      "channel_name": "Mythen Metzger",
+      "first_seen_at": "2026-12-08T18:15:39.818022Z",
+      "note": "Duration 54s is below minimum 900s.",
+      "published_at": "2026-12-08T18:13:04Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "08.12.2026: Neues Video in meiner neuen Kanalheimat",
+      "updated_at": "2026-12-08T18:15:39.818022Z",
+      "video_id": "F-gt2as9ZFs"
     },
     "F-mPAkW9QoE": {
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
@@ -7549,6 +7562,25 @@
       "updated_at": "2026-12-01T21:01:03.383175Z",
       "video_id": "bQWm2A2UN9w"
     },
+    "bS7CtHGEGjc": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.046905,
+      "first_seen_at": "2026-12-08T18:15:39.818022Z",
+      "input_tokens": 42865,
+      "model": "gemini-3.8-flash",
+      "note": "Published 36 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 3935,
+      "published_at": "2026-12-08T18:00:20Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2526,
+      "title": "Joe Rogan Experience #2593 - Dave Stewart",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T18:15:39.818022Z",
+      "video_id": "bS7CtHGEGjc"
+    },
     "bSUnGNnVqIA": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -8277,11 +8309,11 @@
       "first_seen_at": "2026-12-08T15:45:40.840349Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-08T15:30:28Z",
-      "retry_count": 11,
+      "retry_count": 12,
       "shared_published": false,
       "status": "pending_live",
       "title": "Viddal Riley IN STUDIO, Da’Mazion Vanhouter, Mairon Santos, More | The Ariel Helwani Show | 12/8/26",
-      "updated_at": "2026-12-08T18:01:08.891952Z",
+      "updated_at": "2026-12-08T18:15:39.818022Z",
       "video_id": "fV6--8fvSlo"
     },
     "f_neykptZPY": {
@@ -10332,6 +10364,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-08T00:15:19.252898Z",
       "video_id": "rFWsrp1tm1k"
+    },
+    "rJhersrqO_I": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "first_seen_at": "2026-12-08T18:15:39.818022Z",
+      "note": "Duration 771s is below minimum 900s.",
+      "published_at": "2026-12-08T18:00:40Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Cops tried EVERYTHING on this guy..",
+      "updated_at": "2026-12-08T18:15:39.818022Z",
+      "video_id": "rJhersrqO_I"
     },
     "rSWiNE92xqM": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",

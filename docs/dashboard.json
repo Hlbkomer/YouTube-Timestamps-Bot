@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-08T18:12:05.072485+00:00",
+  "generated_at": "2026-12-08T18:16:26.110762+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "cloud-maintenance",
+    "runner_label": "cloud-failover",
     "mac_heartbeat_utc": "2026-12-08T12:28:55Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 148,
+      "used_credits": 149,
       "max_credits": 200,
-      "remaining_credits": 52
+      "remaining_credits": 51
     },
     "gemini_usage": {
-      "tracked_videos": 170,
-      "total_input_tokens": 6196667,
-      "total_output_tokens": 529243,
-      "total_thoughts_tokens": 343721,
-      "total_cost_usd": 4.1653,
-      "today_cost_usd": 0.2278,
-      "avg_cost_per_video": 0.0245
+      "tracked_videos": 171,
+      "total_input_tokens": 6239532,
+      "total_output_tokens": 533178,
+      "total_thoughts_tokens": 346247,
+      "total_cost_usd": 4.2122,
+      "today_cost_usd": 0.2747,
+      "avg_cost_per_video": 0.0246
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 15,
+    "chapters_today": 16,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 250,
-    "total_shared_library": 317,
-    "archived_transcripts_count": 47,
+    "total_db_only": 251,
+    "total_shared_library": 318,
+    "archived_transcripts_count": 48,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.47,
     "provider_counts": {
       "direct": 192,
-      "supadata": 118,
+      "supadata": 119,
       "shared": 7,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-08",
       "comments": 0,
-      "db_only": 15,
-      "total": 15
+      "db_only": 16,
+      "total": 16
     }
   ],
   "queue_items": [
@@ -153,8 +153,8 @@
       "channel_name": "The Ariel Helwani Show",
       "title": "Viddal Riley IN STUDIO, Da’Mazion Vanhouter, Mairon Santos, More | The Ariel Helwani Show | 12/8/26",
       "status": "pending_live",
-      "retry_count": 11,
-      "updated_at": "2026-12-08T18:01:08.891952+00:00",
+      "retry_count": 12,
+      "updated_at": "2026-12-08T18:15:39.818022+00:00",
       "note": "Video is currently 'live'; will re-check later."
     }
   ],
@@ -175,7 +175,7 @@
       ],
       "comments_today": 0,
       "posted_count": 2,
-      "db_only_count": 160,
+      "db_only_count": 161,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 1,
@@ -741,6 +741,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "bS7CtHGEGjc",
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "title": "Joe Rogan Experience #2593 - Dave Stewart",
+      "status": "published_db_only",
+      "updated_at": "2026-12-08T18:15:39.818022+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 36,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 42865,
+      "output_tokens": 3935,
+      "estimated_cost_usd": 0.046905,
+      "note": "Published 36 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "-kr2TjUjwbE",
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
@@ -2720,26 +2740,6 @@
       "output_tokens": 3289,
       "estimated_cost_usd": 0.021494,
       "note": "Published 19 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
-    },
-    {
-      "video_id": "Ylu0o0_Nwcc",
-      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
-      "channel_name": "SKizzle",
-      "title": "Nobody Would Believe if it Wasn't Recorded‼️😨 - Skinwalker, Trail Cam, UFO, Ghosts, Nukes Top 5",
-      "status": "published_db_only",
-      "updated_at": "2026-12-06T05:30:48.078350+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 10,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 7929,
-      "output_tokens": 2210,
-      "estimated_cost_usd": 0.014234,
-      "note": "Published 10 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
     }
   ],
   "rejected_channel_items": [
