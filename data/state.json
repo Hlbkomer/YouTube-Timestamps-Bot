@@ -49,7 +49,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 20
+    "2026-12-08": 22
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8349,14 +8349,20 @@
     "fV6--8fvSlo": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.069961,
       "first_seen_at": "2026-12-08T15:45:40.840349Z",
-      "note": "Blocked: Supadata API error for fV6--8fvSlo: Invalid Request | error: invalid-request | details: This live stream has just ended and YouTube is still processing the recording. Transcripts are available once processing finishes. | documentationUrl: https://docs.supadata.ai/errors/invalid-request",
-      "published_at": "2026-12-08T15:30:28Z",
+      "input_tokens": 75402,
+      "model": "gemini-3.8-flash",
+      "note": "Published 53 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 3576,
+      "published_at": "2026-12-08T21:40:00Z",
       "retry_count": 25,
-      "shared_published": false,
-      "status": "pending_transcript",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1344,
       "title": "Viddal Riley IN STUDIO, Da’Mazion Vanhouter, Mairon Santos, More | The Ariel Helwani Show | 12/8/26",
-      "updated_at": "2026-12-08T21:30:47.583026Z",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T21:45:39.870479Z",
       "video_id": "fV6--8fvSlo"
     },
     "f_neykptZPY": {
@@ -12016,6 +12022,38 @@
       "title": "We Learned More From The Red Zone Than The Scoreboard Ep 143",
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "xSx9F1lZlkQ"
+    },
+    "xTDZNhktNEw": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "first_seen_at": "2026-12-08T21:45:39.870479Z",
+      "note": "Duration 746s is below minimum 900s.",
+      "published_at": "2026-12-08T21:27:26Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "What the f*ck is AOC doing..",
+      "updated_at": "2026-12-08T21:45:39.870479Z",
+      "video_id": "xTDZNhktNEw"
+    },
+    "xZQyQsRZ13o": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.012344,
+      "first_seen_at": "2026-12-08T21:45:39.870479Z",
+      "input_tokens": 9238,
+      "model": "gemini-3.8-flash",
+      "note": "Published 14 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1444,
+      "published_at": "2026-12-08T21:32:36Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 918,
+      "title": "Ariel Helwani GOES OFF on Dana White For His Absence During Joshua vs Fury Build Up; BIG FAILURE?",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T21:45:39.870479Z",
+      "video_id": "xZQyQsRZ13o"
     },
     "x_iGXvD04KM": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
