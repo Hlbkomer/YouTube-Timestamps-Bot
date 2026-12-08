@@ -49,7 +49,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 19
+    "2026-12-08": 20
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3763,6 +3763,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:55:45.914450Z",
       "video_id": "HMe3rYJi-DE"
+    },
+    "HRAqPspUjk8": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-08T21:15:32.856910Z",
+      "note": "Duration 51s is below minimum 900s.",
+      "published_at": "2026-12-08T21:08:02Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Jacqueline Cavalcanti vs Michelle Montague",
+      "updated_at": "2026-12-08T21:15:32.856910Z",
+      "video_id": "HRAqPspUjk8"
     },
     "HZ2mgrfC2Sc": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -8339,11 +8352,11 @@
       "first_seen_at": "2026-12-08T15:45:40.840349Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-08T15:30:28Z",
-      "retry_count": 23,
+      "retry_count": 24,
       "shared_published": false,
       "status": "pending_live",
       "title": "Viddal Riley IN STUDIO, Da’Mazion Vanhouter, Mairon Santos, More | The Ariel Helwani Show | 12/8/26",
-      "updated_at": "2026-12-08T21:00:56.170546Z",
+      "updated_at": "2026-12-08T21:15:32.856910Z",
       "video_id": "fV6--8fvSlo"
     },
     "f_neykptZPY": {
@@ -10027,6 +10040,25 @@
       "title": "SHURJOKA, HALT DEIN EKELHAFTES LÜGENMAUL - Kuchen Talks #1325",
       "updated_at": "2026-12-06T18:37:41.139412Z",
       "video_id": "of3Tf0U6wFY"
+    },
+    "ok3DxAVJ8D0": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.009259,
+      "first_seen_at": "2026-12-08T21:15:32.856910Z",
+      "input_tokens": 5910,
+      "model": "gemini-3.8-flash",
+      "note": "Published 8 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1287,
+      "published_at": "2026-12-08T21:00:32Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 992,
+      "title": "IT'S NEVER BEEN DONE BEFORE... HAHAHAHAHAHAHA.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T21:15:32.856910Z",
+      "video_id": "ok3DxAVJ8D0"
     },
     "ou2hxM9-zIE": {
       "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
