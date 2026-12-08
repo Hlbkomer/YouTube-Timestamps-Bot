@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:01:40.615700+00:00",
+  "generated_at": "2026-12-08T23:16:07.103115+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,25 +9,25 @@
     "mac_heartbeat_utc": "2026-12-08T12:28:55Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 159,
+      "used_credits": 160,
       "max_credits": 200,
-      "remaining_credits": 41
+      "remaining_credits": 40
     },
     "gemini_usage": {
-      "tracked_videos": 179,
-      "total_input_tokens": 6396778,
-      "total_output_tokens": 554137,
-      "total_thoughts_tokens": 360050,
-      "total_cost_usd": 4.4016,
-      "today_cost_usd": 0.464,
-      "avg_cost_per_video": 0.0246
+      "tracked_videos": 180,
+      "total_input_tokens": 6404448,
+      "total_output_tokens": 555736,
+      "total_thoughts_tokens": 361120,
+      "total_cost_usd": 4.4134,
+      "today_cost_usd": 0.4758,
+      "avg_cost_per_video": 0.0245
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 24,
+    "chapters_today": 25,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 259,
-    "total_shared_library": 326,
-    "archived_transcripts_count": 56,
+    "total_db_only": 260,
+    "total_shared_library": 327,
+    "archived_transcripts_count": 57,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.47,
     "provider_counts": {
       "direct": 192,
-      "supadata": 127,
+      "supadata": 128,
       "shared": 7,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-08",
       "comments": 0,
-      "db_only": 24,
-      "total": 24
+      "db_only": 25,
+      "total": 25
     }
   ],
   "queue_items": [],
@@ -187,7 +187,7 @@
       ],
       "comments_today": 0,
       "posted_count": 11,
-      "db_only_count": 16,
+      "db_only_count": 17,
       "total_likes": 24,
       "avg_likes": 2.4,
       "checked_comments": 10,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "9ulxQXPz-P0",
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "title": "Mairon Santos Explains Why He CALLED OUT Renato Moicano, Reveals Brutal Details of UFC Saudi Travels",
+      "status": "published_db_only",
+      "updated_at": "2026-12-08T23:15:36.527392+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 14,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 7670,
+      "output_tokens": 1599,
+      "estimated_cost_usd": 0.011749,
+      "note": "Published 14 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "49hyhhb4YrI",
       "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2397,
       "estimated_cost_usd": 0.004948,
       "note": "Published 31 chapters to shared library (gpt-6-luna batch)."
-    },
-    {
-      "video_id": "k2D-xNI7XgY",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2486 - Luis J Gomez",
-      "status": "published_db_only",
-      "updated_at": "2026-12-06T14:04:29.564403+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 54,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 49999,
-      "output_tokens": 2737,
-      "estimated_cost_usd": 0.006368,
-      "note": "Published 54 chapters to shared library (gpt-6-luna batch)."
     }
   ],
   "rejected_channel_items": [

@@ -49,7 +49,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 24
+    "2026-12-08": 25
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2491,6 +2491,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-06T14:12:04.827169Z",
       "video_id": "9uhx6ApHD-8"
+    },
+    "9ulxQXPz-P0": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.011749,
+      "first_seen_at": "2026-12-08T23:15:36.527392Z",
+      "input_tokens": 7670,
+      "model": "gemini-3.8-flash",
+      "note": "Published 14 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1599,
+      "published_at": "2026-12-08T23:00:32Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1070,
+      "title": "Mairon Santos Explains Why He CALLED OUT Renato Moicano, Reveals Brutal Details of UFC Saudi Travels",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T23:15:36.527392Z",
+      "video_id": "9ulxQXPz-P0"
     },
     "A0VImEWSZBQ": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -7313,6 +7332,19 @@
       "updated_at": "2026-12-04T12:00:57.558955Z",
       "video_id": "_7w-fd6GSNo"
     },
+    "_8fEeXdG5wI": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-08T23:15:36.527392Z",
+      "note": "Video is region-restricted to 22 countries (AR, BO, BR, BZ, CL...).",
+      "published_at": "2026-12-08T23:00:28Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_region_restricted",
+      "title": "Something Unseen Stalks The Ranch | The Secret of Skinwalker Ranch (S2, E10) | Full Episode",
+      "updated_at": "2026-12-08T23:15:36.527392Z",
+      "video_id": "_8fEeXdG5wI"
+    },
     "_BF0dqcOWzw": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -10917,6 +10949,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T16:06:51.108263Z",
       "video_id": "t6Jrww8kG24"
+    },
+    "tDHjiN2yw80": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-08T23:15:36.527392Z",
+      "note": "Duration 62s is below minimum 900s.",
+      "published_at": "2026-12-08T23:08:06Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Chase Hooper vs Chris Padilla",
+      "updated_at": "2026-12-08T23:15:36.527392Z",
+      "video_id": "tDHjiN2yw80"
     },
     "tWLGN2nj3ec": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
