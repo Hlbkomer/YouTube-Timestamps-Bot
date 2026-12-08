@@ -48,7 +48,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 3
+    "2026-12-08": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1009,6 +1009,19 @@
       "title": "BABIŠOVI KLESAJÍ PREFERENCE. Kdo bude příští premiér?",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "4K5uFmkIuu4"
+    },
+    "4KmHirh4ANg": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-08T01:23:34.304514Z",
+      "note": "Video is region-restricted to 22 countries (AR, BO, BR, BZ, CL...).",
+      "published_at": "2026-12-08T01:00:06Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_region_restricted",
+      "title": "The Race to Reinvent Air Travel | The Machines That Built America (S1, E2) | Full Episode",
+      "updated_at": "2026-12-08T01:23:34.304514Z",
+      "video_id": "4KmHirh4ANg"
     },
     "4OKNS5j0lSY": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -7758,6 +7771,25 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "e2CTBOamMr4"
     },
+    "e3fFwoMCRKE": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.011969,
+      "first_seen_at": "2026-12-08T01:23:34.304514Z",
+      "input_tokens": 8378,
+      "model": "gemini-3.8-flash",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2297,
+      "published_at": "2026-12-08T01:15:36Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1941,
+      "title": "Malcolm Wellmaker Believes He’s Fighting for UFC Career, Brutally Honest on 3-Fight Losing Streak",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T01:23:34.304514Z",
+      "video_id": "e3fFwoMCRKE"
+    },
     "e9UzRDyERh0": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -8679,6 +8711,25 @@
       "title": "Marco Tulio vs Jun Yong Park",
       "updated_at": "2026-12-04T20:15:34.170870Z",
       "video_id": "j-x1GvK9gAQ"
+    },
+    "j2S98t_uyDM": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.009697,
+      "first_seen_at": "2026-12-08T01:23:34.304514Z",
+      "input_tokens": 5799,
+      "model": "gemini-3.8-flash",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1426,
+      "published_at": "2026-12-08T01:00:29Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 967,
+      "title": "Why gaming is about to change forever..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T01:23:34.304514Z",
+      "video_id": "j2S98t_uyDM"
     },
     "jB-LGQEm43w": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
