@@ -49,7 +49,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 8
+    "2026-12-08": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -368,6 +368,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T18:21:43.549968Z",
       "video_id": "0CrBPwS8OqU"
+    },
+    "0HR_nW9V2Uk": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.021335,
+      "first_seen_at": "2026-12-08T14:00:59.043038Z",
+      "input_tokens": 14292,
+      "model": "gemini-3.8-flash",
+      "note": "Published 23 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 2831,
+      "published_at": "2026-12-08T13:57:09Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1777,
+      "title": "Nejlepší karta v historii nebo zklamání! Reakce a hodnocení OKTAGON 100 | Breakdown Reakce",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T14:00:59.043038Z",
+      "video_id": "0HR_nW9V2Uk"
     },
     "0MXllsmXWus": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",

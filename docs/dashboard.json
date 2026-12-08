@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:46:07.124691+00:00",
+  "generated_at": "2026-12-08T14:01:51.839010+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,25 +9,25 @@
     "mac_heartbeat_utc": "2026-12-08T12:28:55Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 141,
+      "used_credits": 142,
       "max_credits": 200,
-      "remaining_credits": 59
+      "remaining_credits": 58
     },
     "gemini_usage": {
-      "tracked_videos": 163,
-      "total_input_tokens": 6139003,
-      "total_output_tokens": 514678,
-      "total_thoughts_tokens": 333431,
-      "total_cost_usd": 4.0684,
-      "today_cost_usd": 0.1308,
-      "avg_cost_per_video": 0.025
+      "tracked_videos": 164,
+      "total_input_tokens": 6153295,
+      "total_output_tokens": 517509,
+      "total_thoughts_tokens": 335208,
+      "total_cost_usd": 4.0897,
+      "today_cost_usd": 0.1521,
+      "avg_cost_per_video": 0.0249
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 8,
+    "chapters_today": 9,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 243,
-    "total_shared_library": 310,
-    "archived_transcripts_count": 40,
+    "total_db_only": 244,
+    "total_shared_library": 311,
+    "archived_transcripts_count": 41,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.47,
     "provider_counts": {
       "direct": 192,
-      "supadata": 111,
+      "supadata": 112,
       "shared": 7,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-08",
       "comments": 0,
-      "db_only": 8,
-      "total": 8
+      "db_only": 9,
+      "total": 9
     }
   ],
   "queue_items": [],
@@ -431,7 +431,7 @@
       ],
       "comments_today": 0,
       "posted_count": 2,
-      "db_only_count": 5,
+      "db_only_count": 6,
       "total_likes": 4,
       "avg_likes": 2.0,
       "checked_comments": 2,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "0HR_nW9V2Uk",
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "title": "Nejlepší karta v historii nebo zklamání! Reakce a hodnocení OKTAGON 100 | Breakdown Reakce",
+      "status": "published_db_only",
+      "updated_at": "2026-12-08T14:00:59.043038+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 23,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 14292,
+      "output_tokens": 2831,
+      "estimated_cost_usd": 0.021335,
+      "note": "Published 23 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "FD152a51BRg",
       "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
@@ -2710,26 +2730,6 @@
       "output_tokens": 1483,
       "estimated_cost_usd": 0.009593,
       "note": "Posted 12 chapters."
-    },
-    {
-      "video_id": "wH2Nd8oHixo",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2493 - Protect Our Parks 16",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T20:24:05.996823+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 52,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 65108,
-      "output_tokens": 3939,
-      "estimated_cost_usd": 0.00848,
-      "note": "Published 52 chapters to shared library (gpt-6-luna batch)."
     }
   ],
   "rejected_channel_items": [
