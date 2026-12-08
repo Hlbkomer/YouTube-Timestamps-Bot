@@ -48,7 +48,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 1
+    "2026-12-08": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3509,6 +3509,25 @@
       "title": "Jeff Kaplan: World of Warcraft, Overwatch, Blizzard, and Future of Gaming | Lex Fridman Podcast #493",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "H9rF1CSSh-w"
+    },
+    "HCsnvF86ZAs": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.011664,
+      "first_seen_at": "2026-12-08T00:32:29.646649Z",
+      "input_tokens": 7282,
+      "model": "gemini-3.8-flash",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1654,
+      "published_at": "2026-12-08T00:15:12Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1165,
+      "title": "‘ENOUGH With the Ian Machado Garry Disrespect!’ - Ariel Helwani GOES OFF on Garry Critics",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T00:32:29.646649Z",
+      "video_id": "HCsnvF86ZAs"
     },
     "HHuIcNUFpbI": {
       "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
