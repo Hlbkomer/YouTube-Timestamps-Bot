@@ -7453,6 +7453,19 @@
       "updated_at": "2026-12-05T15:56:42.675399Z",
       "video_id": "cLm9Vu2iNQU"
     },
+    "cLqy8jjj2Xg": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-08T01:57:45.089186Z",
+      "note": "Duration 118s is below minimum 900s.",
+      "published_at": "2026-12-08T01:45:03Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Ian Garry Calls Hunter Campbell His Boss 👀",
+      "updated_at": "2026-12-08T01:57:45.089186Z",
+      "video_id": "cLqy8jjj2Xg"
+    },
     "cat24Pzh-pI": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
