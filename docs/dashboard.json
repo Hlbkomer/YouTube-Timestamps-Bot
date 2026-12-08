@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-08T00:32:52.899144+00:00",
+  "generated_at": "2026-12-08T00:50:11.448987+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-08T00:32:28Z",
+    "mac_heartbeat_utc": "2026-12-08T00:49:30Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 135,
+      "used_credits": 136,
       "max_credits": 200,
-      "remaining_credits": 65
+      "remaining_credits": 64
     },
     "gemini_usage": {
-      "tracked_videos": 157,
-      "total_input_tokens": 6065161,
-      "total_output_tokens": 502348,
-      "total_thoughts_tokens": 324721,
-      "total_cost_usd": 3.9708,
-      "today_cost_usd": 0.0333,
-      "avg_cost_per_video": 0.0253
+      "tracked_videos": 158,
+      "total_input_tokens": 6073199,
+      "total_output_tokens": 505571,
+      "total_thoughts_tokens": 327169,
+      "total_cost_usd": 3.9878,
+      "today_cost_usd": 0.0502,
+      "avg_cost_per_video": 0.0252
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 2,
+    "chapters_today": 3,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 237,
-    "total_shared_library": 304,
-    "archived_transcripts_count": 34,
+    "total_db_only": 238,
+    "total_shared_library": 305,
+    "archived_transcripts_count": 35,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.47,
     "provider_counts": {
       "direct": 192,
-      "supadata": 105,
+      "supadata": 106,
       "shared": 7,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-08",
       "comments": 0,
-      "db_only": 2,
-      "total": 2
+      "db_only": 3,
+      "total": 3
     }
   ],
   "queue_items": [],
@@ -187,7 +187,7 @@
       ],
       "comments_today": 0,
       "posted_count": 11,
-      "db_only_count": 11,
+      "db_only_count": 12,
       "total_likes": 24,
       "avg_likes": 2.4,
       "checked_comments": 10,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "-l54oe6gBf4",
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "title": "David Benavidez REACTS to Latest KO Win, Guarantees Jai Opetaia is Next, Says He’s Top 3 P4P",
+      "status": "published_db_only",
+      "updated_at": "2026-12-08T00:49:31.520703+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 20,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 8038,
+      "output_tokens": 3223,
+      "estimated_cost_usd": 0.016957,
+      "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "HCsnvF86ZAs",
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2299,
       "estimated_cost_usd": 0.004893,
       "note": "Published 26 chapters to shared library (gpt-6-luna batch)."
-    },
-    {
-      "video_id": "1WVv39tLlzg",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2498 - Brendan Schaub",
-      "status": "published_db_only",
-      "updated_at": "2026-12-05T20:21:20.818974+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 29,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 50196,
-      "output_tokens": 2105,
-      "estimated_cost_usd": 0.006072,
-      "note": "Published 29 chapters to shared library (gpt-6-luna batch)."
     }
   ],
   "rejected_channel_items": [

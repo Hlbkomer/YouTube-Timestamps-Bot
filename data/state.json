@@ -48,7 +48,7 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 2
+    "2026-12-08": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -253,6 +253,25 @@
       "title": "OKTAGON 98 s Taborem a UFC Katar a BJP prohra s Mariánem Šustrem | BREAKDOWN 282",
       "updated_at": "2026-12-01T16:39:34.079906Z",
       "video_id": "-jOUO0KwD8I"
+    },
+    "-l54oe6gBf4": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.016957,
+      "first_seen_at": "2026-12-08T00:49:31.520703Z",
+      "input_tokens": 8038,
+      "model": "gemini-3.8-flash",
+      "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3223,
+      "published_at": "2026-12-08T00:45:29Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2448,
+      "title": "David Benavidez REACTS to Latest KO Win, Guarantees Jai Opetaia is Next, Says He’s Top 3 P4P",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-08T00:49:31.520703Z",
+      "video_id": "-l54oe6gBf4"
     },
     "-nrkCLQ2l9Q": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
