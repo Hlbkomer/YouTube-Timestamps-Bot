@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:45:47.097815+00:00",
+  "generated_at": "2026-12-08T16:54:48.417822+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -153,8 +153,8 @@
       "channel_name": "The Ariel Helwani Show",
       "title": "Viddal Riley IN STUDIO, Da’Mazion Vanhouter, Mairon Santos, More | The Ariel Helwani Show | 12/8/26",
       "status": "pending_live",
-      "retry_count": 5,
-      "updated_at": "2026-12-08T16:45:40.514851+00:00",
+      "retry_count": 6,
+      "updated_at": "2026-12-08T16:54:42.249923+00:00",
       "note": "Video is currently 'upcoming'; will re-check later."
     }
   ],
