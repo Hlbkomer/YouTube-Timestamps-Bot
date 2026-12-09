@@ -64,7 +64,6 @@
     "2026-12-07": 7
   },
   "hourly_comment_counts": {
-    "2026-12-06T18": 1,
     "2026-12-07T17": 1,
     "2026-12-07T18": 1,
     "2026-12-07T19": 1,
@@ -11502,6 +11501,19 @@
       "title": "“We didn’t have that final euphoric peak.”",
       "updated_at": "2026-12-08T19:01:02.312772Z",
       "video_id": "te7HLxlUhx8"
+    },
+    "tnWiE7wpD8c": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-09T19:11:42.715379Z",
+      "note": "Duration 51s is below minimum 900s.",
+      "published_at": "2026-12-09T19:07:50Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Angela Hill vs Shanelle Dyer",
+      "updated_at": "2026-12-09T19:11:42.715379Z",
+      "video_id": "tnWiE7wpD8c"
     },
     "true9QgnaLY": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
