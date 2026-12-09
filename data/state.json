@@ -6,7 +6,7 @@
     "2026-12-06": 2,
     "2026-12-07": 4,
     "2026-12-08": 7,
-    "2026-12-09": 1
+    "2026-12-09": 2
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -51,7 +51,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 10
+    "2026-12-09": 12
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3901,6 +3901,25 @@
       "updated_at": "2026-12-01T23:15:35.506630Z",
       "video_id": "HZ2mgrfC2Sc"
     },
+    "Hctv7c0tqoc": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "estimated_cost_usd": 0.017803,
+      "first_seen_at": "2026-12-09T16:04:00.321071Z",
+      "input_tokens": 13757,
+      "model": "gemini-3.8-flash",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1996,
+      "published_at": "2026-12-09T16:00:48Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1439,
+      "title": "How Amca Is Bringing the SpaceX Playbook to American Manufacturing",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T16:04:00.321071Z",
+      "video_id": "Hctv7c0tqoc"
+    },
     "HqfuQ7TZhDM": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
       "channel_name": "Benjamin Cowen",
@@ -4583,6 +4602,25 @@
       "title": "Cooking with Reducto’s CEO: Why PDFs Still Break AI — Adit Abraham",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "KgqWyVVH4Oc"
+    },
+    "KkpSVPoZZtY": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.01362,
+      "first_seen_at": "2026-12-09T16:04:00.321071Z",
+      "input_tokens": 10515,
+      "model": "gemini-3.8-flash",
+      "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1529,
+      "published_at": "2026-12-09T15:30:02Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 999,
+      "title": "New Twitch CEO Just Destroyed Only Fans Streamer..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T16:04:00.321071Z",
+      "video_id": "KkpSVPoZZtY"
     },
     "KmZKA_DG4-0": {
       "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
