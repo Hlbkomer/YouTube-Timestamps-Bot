@@ -51,7 +51,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 21
+    "2026-12-09": 22
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5076,6 +5076,19 @@
       "updated_at": "2026-12-07T23:40:14.270393Z",
       "video_id": "M8m8YptZ6gU"
     },
+    "MIJHJ6Innpg": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-09T23:24:52.646685Z",
+      "note": "Video is region-restricted to 1 countries (US).",
+      "published_at": "2026-12-09T23:00:25Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_region_restricted",
+      "title": "2012: The End of the World? | Ancient Aliens (S4, E2) | Full Episode",
+      "updated_at": "2026-12-09T23:24:52.646685Z",
+      "video_id": "MIJHJ6Innpg"
+    },
     "MK1dWdXVXkk": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
@@ -9729,6 +9742,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-06T14:03:09.617844Z",
       "video_id": "jNOQadUbo-k"
+    },
+    "jS6RHoVa2vg": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.012608,
+      "first_seen_at": "2026-12-09T23:24:52.646685Z",
+      "input_tokens": 7130,
+      "model": "gemini-3.8-flash",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1936,
+      "published_at": "2026-12-09T23:15:28Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1384,
+      "title": "Devin Haney on Why Shakur Fight Fell Through, FIRES BACK at Liam Paro, Why He Signed With DAZN",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-09T23:24:52.646685Z",
+      "video_id": "jS6RHoVa2vg"
     },
     "jdbyN9vu2vo": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
