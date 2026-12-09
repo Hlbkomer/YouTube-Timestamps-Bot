@@ -51,7 +51,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 14
+    "2026-12-09": 16
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -696,6 +696,25 @@
       "updated_at": "2026-12-03T19:30:46.804141Z",
       "video_id": "1ufzB3nB98Y"
     },
+    "1w9YGvf8S4Q": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.013,
+      "first_seen_at": "2026-12-09T18:20:12.753831Z",
+      "input_tokens": 7239,
+      "model": "gemini-3.8-flash",
+      "note": "Published 18 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2019,
+      "published_at": "2026-12-09T18:00:11Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1372,
+      "title": "WAVE OF BANS UNDER NEW MAGA TWITCH CEO... HAHAHAHA.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T18:20:12.753831Z",
+      "video_id": "1w9YGvf8S4Q"
+    },
     "20hDdwJpTzM": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -708,6 +727,19 @@
       "title": "BEST MUSIC VIDEO EVER MADE 😂😂",
       "updated_at": "2026-11-30T15:54:33.880629Z",
       "video_id": "20hDdwJpTzM"
+    },
+    "2ATpLsuh39c": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-09T18:20:12.753831Z",
+      "note": "Duration 67s is below minimum 900s.",
+      "published_at": "2026-12-09T18:08:17Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "The educated lead hand of Ethyn Ewing",
+      "updated_at": "2026-12-09T18:20:12.753831Z",
+      "video_id": "2ATpLsuh39c"
     },
     "2AgUU7ADswE": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -7765,6 +7797,19 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "_ret5fxNmcI"
     },
+    "_uR2wCFgkC0": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "first_seen_at": "2026-12-09T18:20:12.753831Z",
+      "note": "Duration 738s is below minimum 900s.",
+      "published_at": "2026-12-09T18:00:31Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "If GTA 6 and Spider-Man were one game",
+      "updated_at": "2026-12-09T18:20:12.753831Z",
+      "video_id": "_uR2wCFgkC0"
+    },
     "_wew0Q4E2Hw": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
@@ -9994,6 +10039,25 @@
       "title": "Who you got winning this one?",
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "lThgcYiA0To"
+    },
+    "l_bK8d5cq-Y": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.062652,
+      "first_seen_at": "2026-12-09T18:20:12.753831Z",
+      "input_tokens": 52306,
+      "model": "gemini-3.8-flash",
+      "note": "Published 49 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 6246,
+      "published_at": "2026-12-09T18:00:28Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 4382,
+      "title": "Joe Rogan Experience #2594 - Luke Reagan",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T18:20:12.753831Z",
+      "video_id": "l_bK8d5cq-Y"
     },
     "lin3c35IyB0": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
