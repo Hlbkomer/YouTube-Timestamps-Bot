@@ -12002,6 +12002,19 @@
       "updated_at": "2026-12-07T12:01:03.833168Z",
       "video_id": "wts_fE_rfDU"
     },
+    "ww_0nTZpCpg": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-09T00:39:21.102477Z",
+      "note": "Duration 92s is below minimum 900s.",
+      "published_at": "2026-12-09T00:30:36Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Viddal Riley's Plan to Fight Jake Paul 👊",
+      "updated_at": "2026-12-09T00:39:21.102477Z",
+      "video_id": "ww_0nTZpCpg"
+    },
     "wxGF8K5Yk-0": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "channel_name": "Latent Space",
