@@ -51,7 +51,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 9
+    "2026-12-09": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4169,6 +4169,19 @@
       "updated_at": "2026-11-29T15:36:54.066046Z",
       "video_id": "J9ZC0dfmOGo"
     },
+    "JAQJ_zhtlZw": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-09T15:46:37.186806Z",
+      "note": "Channel is configured to skip livestreams and livestream VODs.",
+      "published_at": "2026-12-09T15:36:06Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_livestream",
+      "title": "Devin Haney, Roman Kopylov, George Lockhart, Adam Smith, Fury-AJ Presser Reaction, OTN | 12/9/26",
+      "updated_at": "2026-12-09T15:46:37.186806Z",
+      "video_id": "JAQJ_zhtlZw"
+    },
     "JAjE8q2CIkI": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
       "channel_name": "HISTORY",
@@ -6354,6 +6367,25 @@
       "title": "Aliens are Coming in 2027, Bashar Prediction‼️😲",
       "updated_at": "2026-12-03T03:15:38.218582Z",
       "video_id": "TyLeZz1O0TE"
+    },
+    "U1YKKffMu6Y": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.013941,
+      "first_seen_at": "2026-12-09T15:46:37.186806Z",
+      "input_tokens": 7266,
+      "model": "gemini-3.8-flash",
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2661,
+      "published_at": "2026-12-09T15:30:21Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2050,
+      "title": "MindsEye is f**ked now..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T15:46:37.186806Z",
+      "video_id": "U1YKKffMu6Y"
     },
     "U9gIxt8J_uk": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
