@@ -685,6 +685,19 @@
       "updated_at": "2026-12-03T16:01:02.330258Z",
       "video_id": "2CmrycAERgY"
     },
+    "2GtVjF_08k0": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "first_seen_at": "2026-12-09T04:33:41.546417Z",
+      "note": "Duration 66s is below minimum 900s.",
+      "published_at": "2026-12-09T04:15:30Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "UFO Sighting Revealed by Captain ‼️😲",
+      "updated_at": "2026-12-09T04:33:41.546417Z",
+      "video_id": "2GtVjF_08k0"
+    },
     "2HwFguwpOXE": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -4740,6 +4753,19 @@
       "title": "Comment 💯 if you feel this is true | Raj Shamani #Shorts #mindset",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "LVtNmHRsviE"
+    },
+    "LawkY1WfSbo": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "first_seen_at": "2026-12-09T04:33:41.546417Z",
+      "note": "Duration 40s is below minimum 900s.",
+      "published_at": "2026-12-09T04:12:49Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Asking Girls Out is a humiliation Ritual ‼️☠️",
+      "updated_at": "2026-12-09T04:33:41.546417Z",
+      "video_id": "LawkY1WfSbo"
     },
     "Lb_1d68vx-g": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
