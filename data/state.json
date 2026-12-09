@@ -6,7 +6,7 @@
     "2026-12-06": 2,
     "2026-12-07": 4,
     "2026-12-08": 7,
-    "2026-12-09": 2
+    "2026-12-09": 4
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -51,7 +51,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 12
+    "2026-12-09": 14
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2663,6 +2663,19 @@
       "updated_at": "2026-12-06T20:45:35.964936Z",
       "video_id": "AKYTSVQDsPQ"
     },
+    "AMTfk4nUYsg": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-09T17:11:49.588395Z",
+      "note": "Duration 22s is below minimum 900s.",
+      "published_at": "2026-12-09T17:00:17Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Work like hell.",
+      "updated_at": "2026-12-09T17:11:49.588395Z",
+      "video_id": "AMTfk4nUYsg"
+    },
     "ANyMV5uZi-o": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
       "channel_name": "MorePegasus",
@@ -3788,6 +3801,25 @@
       "title": "Jeff Kaplan: World of Warcraft, Overwatch, Blizzard, and Future of Gaming | Lex Fridman Podcast #493",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "H9rF1CSSh-w"
+    },
+    "HBkyVr5Yeb4": {
+      "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
+      "channel_name": "KuchenTV",
+      "estimated_cost_usd": 0.020744,
+      "first_seen_at": "2026-12-09T17:11:49.588395Z",
+      "input_tokens": 11175,
+      "model": "gemini-3.8-flash",
+      "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3975,
+      "published_at": "2026-12-09T17:00:18Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 3176,
+      "title": "REVED wurde von JAY RIDDLE vor GERICHT ZERSTÖRT - Kuchen Talks #1327",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T17:11:49.588395Z",
+      "video_id": "HBkyVr5Yeb4"
     },
     "HCAeA_IEatA": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
@@ -6193,6 +6225,25 @@
       "updated_at": "2026-12-05T00:14:25.931372Z",
       "video_id": "Sl4nqcapjyM"
     },
+    "SnaaRG-9YZE": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "estimated_cost_usd": 0.012175,
+      "first_seen_at": "2026-12-09T17:11:49.588395Z",
+      "input_tokens": 4538,
+      "model": "gemini-3.8-flash",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2339,
+      "published_at": "2026-12-09T17:00:25Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1890,
+      "title": "Washington DC's ULTIMATE UFO Whistleblowers | Ancient Aliens",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T17:11:49.588395Z",
+      "video_id": "SnaaRG-9YZE"
+    },
     "SrGDKChP6C0": {
       "channel_id": "UCAuE2kmXd4bXA5IEA3hXhkA",
       "channel_name": "Mythen Metzger",
@@ -6858,6 +6909,19 @@
       "updated_at": "2026-12-01T02:30:48.137157Z",
       "video_id": "WqJ9ykpWlso"
     },
+    "WwzHvFEo4Kg": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-09T17:11:49.588395Z",
+      "note": "Duration 31s is below minimum 900s.",
+      "published_at": "2026-12-09T16:59:46Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "New Series \"Strange Fortunes with Kevin Bacon\" | The HISTORY Channel",
+      "updated_at": "2026-12-09T17:11:49.588395Z",
+      "video_id": "WwzHvFEo4Kg"
+    },
     "X06bUsabmVI": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -7082,6 +7146,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-07T21:23:32.824706Z",
       "video_id": "Xs86MHxiGWU"
+    },
+    "Xv2ULj14dto": {
+      "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
+      "channel_name": "STANDASHOW",
+      "first_seen_at": "2026-12-09T17:11:49.588395Z",
+      "note": "Duration 830s is below minimum 900s.",
+      "published_at": "2026-12-09T17:00:11Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "SVLÉKACÍ APLIKACE JSOU NELEGÁLNÍ. Evropská unie zakázala AI, která generuje deepfake",
+      "updated_at": "2026-12-09T17:11:49.588395Z",
+      "video_id": "Xv2ULj14dto"
     },
     "XyXBwO5jYpw": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
@@ -12079,6 +12156,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T20:24:05.996823Z",
       "video_id": "wH2Nd8oHixo"
+    },
+    "wME5yrWUCl8": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-09T17:11:49.588395Z",
+      "note": "Duration 609s is below minimum 900s.",
+      "published_at": "2026-12-09T17:00:04Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Discovery Proves Existence of Money Pit! | The Curse of Oak Island",
+      "updated_at": "2026-12-09T17:11:49.588395Z",
+      "video_id": "wME5yrWUCl8"
     },
     "wRJ2N8qBPs0": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
