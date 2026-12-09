@@ -34,6 +34,7 @@ class VideoStatus(StrEnum):
     SKIPPED_COMMENTS_DISABLED = "skipped_comments_disabled"
     SKIPPED_NO_TRANSCRIPT = "skipped_no_transcript"
     SKIPPED_REGION_RESTRICTED = "skipped_region_restricted"
+    SKIPPED_LIVESTREAM = "skipped_livestream"
     FAILED = "failed"
 
 
@@ -48,6 +49,7 @@ TERMINAL_STATUSES: frozenset[VideoStatus] = frozenset(
         VideoStatus.SKIPPED_COMMENTS_DISABLED,
         VideoStatus.SKIPPED_NO_TRANSCRIPT,
         VideoStatus.SKIPPED_REGION_RESTRICTED,
+        VideoStatus.SKIPPED_LIVESTREAM,
     }
 )
 
@@ -64,6 +66,7 @@ class ChannelConfig(BaseModel):
     category: str | None = None
     min_duration_minutes: int | None = None
     max_comments_per_day: int | None = None
+    skip_livestreams: bool = False
     languages: list[str] = Field(default_factory=lambda: ["en"])
 
     @property
@@ -102,6 +105,7 @@ class VideoMetadata(BaseModel):
     published_at: datetime
     duration_seconds: int
     live_broadcast_content: str = "none"  # "none", "live", "upcoming"
+    was_livestream: bool = False
     default_language: str | None = None
     default_audio_language: str | None = None
     category_id: str | None = None

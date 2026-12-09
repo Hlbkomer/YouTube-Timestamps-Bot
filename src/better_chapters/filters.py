@@ -52,6 +52,7 @@ def check_video_eligibility(
     *,
     min_duration_minutes: int,
     max_age_hours: int,
+    skip_livestreams: bool = False,
     now: datetime | None = None,
 ) -> tuple[bool, VideoStatus | None, str]:
     """Determine if a video should have chapters generated.
@@ -59,6 +60,15 @@ def check_video_eligibility(
     Returns (is_eligible, non_eligible_status, reason).
     """
     current_time = now or datetime.now(UTC)
+
+    if skip_livestreams and (
+        video.live_broadcast_content in ("live", "upcoming") or video.was_livestream
+    ):
+        return (
+            False,
+            VideoStatus.SKIPPED_LIVESTREAM,
+            "Channel is configured to skip livestreams and livestream VODs.",
+        )
 
     if video.live_broadcast_content in ("live", "upcoming"):
         return (

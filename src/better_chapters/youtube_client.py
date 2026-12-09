@@ -115,7 +115,7 @@ class YouTubeClient:
                 response = (
                     service.videos()
                     .list(
-                        part="snippet,contentDetails",
+                        part="snippet,contentDetails,liveStreamingDetails",
                         id=",".join(batch),
                         maxResults=50,
                     )
@@ -153,6 +153,7 @@ class YouTubeClient:
                     published_at=published_at,
                     duration_seconds=parse_iso8601_duration(content_details.get("duration", "")),
                     live_broadcast_content=snippet.get("liveBroadcastContent", "none"),
+                    was_livestream=bool(item.get("liveStreamingDetails")),
                     default_language=snippet.get("defaultLanguage"),
                     default_audio_language=snippet.get("defaultAudioLanguage"),
                     category_id=snippet.get("categoryId"),

@@ -32,6 +32,7 @@ channels:
   comment_mode: comment
   category: mma-sports
   min_duration_minutes: 15
+  skip_livestreams: true
   languages:
   - en
 - name: Asmongold TV

@@ -198,6 +198,8 @@ def save_channels_file(path: Path, data: ChannelsFile) -> None:
             item["min_duration_minutes"] = ch.min_duration_minutes
         if ch.max_comments_per_day is not None:
             item["max_comments_per_day"] = ch.max_comments_per_day
+        if ch.skip_livestreams:
+            item["skip_livestreams"] = True
         item["languages"] = list(ch.languages or ["en"])
         serialized_channels.append(item)
 

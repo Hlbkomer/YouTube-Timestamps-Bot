@@ -124,3 +124,50 @@ def test_check_video_eligibility_region_restrictions() -> None:
     )
     assert ok is True
     assert status is None
+
+
+def test_check_video_eligibility_skip_livestreams() -> None:
+    now = datetime(2026, 11, 29, 12, 0, tzinfo=UTC)
+
+    # Finished livestream VOD is allowed by default
+    ok, status, _ = check_video_eligibility(
+        _make_video(was_livestream=True),
+        min_duration_minutes=15,
+        max_age_hours=24,
+        now=now,
+    )
+    assert ok is True
+    assert status is None
+
+    # Finished livestream VOD is skipped when skip_livestreams=True
+    ok, status, _ = check_video_eligibility(
+        _make_video(was_livestream=True),
+        min_duration_minutes=15,
+        max_age_hours=24,
+        skip_livestreams=True,
+        now=now,
+    )
+    assert ok is False
+    assert status == VideoStatus.SKIPPED_LIVESTREAM
+
+    # Active livestream is immediately skipped (not pending_live) when skip_livestreams=True
+    ok, status, _ = check_video_eligibility(
+        _make_video(live_broadcast_content="live"),
+        min_duration_minutes=15,
+        max_age_hours=24,
+        skip_livestreams=True,
+        now=now,
+    )
+    assert ok is False
+    assert status == VideoStatus.SKIPPED_LIVESTREAM
+
+    # Regular split-up upload still passes when skip_livestreams=True
+    ok, status, _ = check_video_eligibility(
+        _make_video(was_livestream=False, live_broadcast_content="none"),
+        min_duration_minutes=15,
+        max_age_hours=24,
+        skip_livestreams=True,
+        now=now,
+    )
+    assert ok is True
+    assert status is None

@@ -489,6 +489,7 @@ class ChapterPipeline:
                 video,
                 min_duration_minutes=min_dur,
                 max_age_hours=self.settings.max_video_age_hours,
+                skip_livestreams=channel.skip_livestreams,
                 now=current_time,
             )
 
