@@ -51,7 +51,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 20
+    "2026-12-09": 21
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -10678,6 +10678,25 @@
       "title": "SHURJOKA, HALT DEIN EKELHAFTES LÜGENMAUL - Kuchen Talks #1325",
       "updated_at": "2026-12-06T18:37:41.139412Z",
       "video_id": "of3Tf0U6wFY"
+    },
+    "ohNMfDXtmgA": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.017381,
+      "first_seen_at": "2026-12-09T23:07:40.160425Z",
+      "input_tokens": 10186,
+      "model": "gemini-3.8-flash",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2638,
+      "published_at": "2026-12-09T22:46:00Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2113,
+      "title": "Anthony Joshua & Tyson Fury GO OFF at ‘AMAZING’ Press Conference; Ariel Helwani Reacts",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-09T23:07:40.160425Z",
+      "video_id": "ohNMfDXtmgA"
     },
     "ok3DxAVJ8D0": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
