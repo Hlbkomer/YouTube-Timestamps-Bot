@@ -50,7 +50,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 3
+    "2026-12-09": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -122,6 +122,25 @@
       "title": "Comment YES if this motivated you | Raj Shamani #Shorts",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "-1WPtWvXPmU"
+    },
+    "-AP0rd8x2_E": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.014195,
+      "first_seen_at": "2026-12-09T06:47:55.487836Z",
+      "input_tokens": 11862,
+      "model": "gemini-3.8-flash",
+      "note": "Published 25 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2242,
+      "published_at": "2026-12-09T06:14:10Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1290,
+      "title": "Everyone should know about this..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T06:47:55.487836Z",
+      "video_id": "-AP0rd8x2_E"
     },
     "-FdDPFt5VMM": {
       "channel_id": "UCRIhV3w6H2i_NmnYrovWo5g",
