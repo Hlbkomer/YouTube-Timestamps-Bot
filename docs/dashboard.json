@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-09T14:04:57.534706+00:00",
+  "generated_at": "2026-12-09T14:22:14.174147+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-09T14:04:13Z",
+    "mac_heartbeat_utc": "2026-12-09T14:21:36Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 168,
+      "used_credits": 169,
       "max_credits": 200,
-      "remaining_credits": 32
+      "remaining_credits": 31
     },
     "gemini_usage": {
-      "tracked_videos": 188,
-      "total_input_tokens": 6492639,
-      "total_output_tokens": 572237,
-      "total_thoughts_tokens": 371827,
-      "total_cost_usd": 4.5334,
-      "today_cost_usd": 0.103,
+      "tracked_videos": 189,
+      "total_input_tokens": 6503896,
+      "total_output_tokens": 574566,
+      "total_thoughts_tokens": 373511,
+      "total_cost_usd": 4.5506,
+      "today_cost_usd": 0.1202,
       "avg_cost_per_video": 0.0241
     },
     "vip_channels_count": 15,
@@ -27,24 +27,24 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 7,
+    "chapters_today": 8,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
-    "bot_pool_chapters_today": 0,
+    "bot_pool_chapters_today": 1,
     "max_bot_pool_chapters_per_day": 20,
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 268,
-    "total_shared_library": 335,
-    "archived_transcripts_count": 65,
+    "total_db_only": 269,
+    "total_shared_library": 336,
+    "archived_transcripts_count": 66,
     "total_likes": 153,
     "total_replies": 9,
-    "avg_likes_overall": 2.47,
+    "avg_likes_overall": 2.35,
     "provider_counts": {
       "direct": 192,
-      "supadata": 136,
+      "supadata": 137,
       "shared": 7,
       "cached": 0
     },
@@ -56,7 +56,7 @@
     },
     "shadowban_detected": true,
     "shadowban_note": "Paused (anonymous-api-key): 2/3 recent comments visible. Click Resume on dashboard when ready.",
-    "shadowban_checked_at": "2026-12-08T18:12:03.990447+00:00",
+    "shadowban_checked_at": "2026-12-09T14:21:37.150344+00:00",
     "mac_runner_paused": false,
     "bot_paused": false,
     "last_discovery_at": "2026-12-07T19:06:50.536654+00:00"
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-09",
       "comments": 0,
-      "db_only": 7,
-      "total": 7
+      "db_only": 8,
+      "total": 8
     }
   ],
   "queue_items": [],
@@ -189,8 +189,8 @@
       "posted_count": 11,
       "db_only_count": 18,
       "total_likes": 24,
-      "avg_likes": 2.4,
-      "checked_comments": 10,
+      "avg_likes": 2.18,
+      "checked_comments": 11,
       "last_posted_at": "2026-12-07T23:04:56.333359+00:00"
     },
     {
@@ -475,7 +475,7 @@
       ],
       "comments_today": 0,
       "posted_count": 0,
-      "db_only_count": 3,
+      "db_only_count": 4,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 0,
@@ -523,8 +523,8 @@
       "posted_count": 2,
       "db_only_count": 3,
       "total_likes": 1,
-      "avg_likes": 1.0,
-      "checked_comments": 1,
+      "avg_likes": 0.5,
+      "checked_comments": 2,
       "last_posted_at": "2026-12-07T19:08:34.497453+00:00"
     },
     {
@@ -568,7 +568,7 @@
       "db_only_count": 5,
       "total_likes": 0,
       "avg_likes": 0.0,
-      "checked_comments": 0,
+      "checked_comments": 1,
       "last_posted_at": "2026-12-07T18:05:41.531873+00:00"
     },
     {
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "cbYdH6mIgOA",
+      "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
+      "channel_name": "Gamers Nexus",
+      "title": "Downgrade: Fractal Torrent 2 Case Review, Thermal Benchmarks, Acoustics, & Fan Tests",
+      "status": "published_db_only",
+      "updated_at": "2026-12-09T14:21:42.545464+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 22,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 11257,
+      "output_tokens": 2329,
+      "estimated_cost_usd": 0.017177,
+      "note": "Published 22 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "-jXARmzCvk0",
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
@@ -1479,8 +1499,8 @@
       "status": "posted",
       "updated_at": "2026-12-07T23:04:56.333359+00:00",
       "comment_id": "UgzxQt-GDcc5yzAPAu14AaABAg",
-      "like_count": null,
-      "reply_count": null,
+      "like_count": 0,
+      "reply_count": 0,
       "publicly_visible": false,
       "transcript_provider": "supadata",
       "chapters_count": 38,
@@ -1819,8 +1839,8 @@
       "status": "posted",
       "updated_at": "2026-12-07T19:08:34.497453+00:00",
       "comment_id": "UgziEQq4CP2MdTLlwHN4AaABAg",
-      "like_count": null,
-      "reply_count": null,
+      "like_count": 0,
+      "reply_count": 0,
       "publicly_visible": null,
       "transcript_provider": "supadata",
       "chapters_count": 15,
@@ -1839,8 +1859,8 @@
       "status": "posted",
       "updated_at": "2026-12-07T18:05:41.531873+00:00",
       "comment_id": "UgwaZilZQTys7wLW4Nh4AaABAg",
-      "like_count": null,
-      "reply_count": null,
+      "like_count": 0,
+      "reply_count": 0,
       "publicly_visible": false,
       "transcript_provider": "youtube-transcript-api-direct",
       "chapters_count": 26,
@@ -2710,26 +2730,6 @@
       "output_tokens": 1774,
       "estimated_cost_usd": 0.003802,
       "note": "Published 28 chapters to shared library (gpt-6-luna batch)."
-    },
-    {
-      "video_id": "wRJ2N8qBPs0",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2478 - Theo Von",
-      "status": "published_db_only",
-      "updated_at": "2026-12-06T14:10:23.419325+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 52,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 47703,
-      "output_tokens": 2450,
-      "estimated_cost_usd": 0.005995,
-      "note": "Published 52 chapters to shared library (gpt-6-luna batch)."
     }
   ],
   "rejected_channel_items": [
