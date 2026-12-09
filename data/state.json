@@ -50,7 +50,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 2
+    "2026-12-09": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -447,6 +447,25 @@
       "title": "Luke Riley vs Gabriel Santos",
       "updated_at": "2026-12-02T19:30:52.286986Z",
       "video_id": "0UFkfmRHSQY"
+    },
+    "0a1_cV74p3c": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "estimated_cost_usd": 0.011192,
+      "first_seen_at": "2026-12-09T05:23:51.826969Z",
+      "input_tokens": 11030,
+      "model": "gemini-3.8-flash",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1588,
+      "published_at": "2026-12-09T05:00:17Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1043,
+      "title": "NO WAY… They’re Preparing BILLIONS❗😢 America, Canada, UK, Iran, China, Russia, France, Trump, Memes",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T05:23:51.826969Z",
+      "video_id": "0a1_cV74p3c"
     },
     "0bYOsIvRGAs": {
       "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
