@@ -50,7 +50,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 4
+    "2026-12-09": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8322,6 +8322,25 @@
       "title": "Israel Adesanya Suffered INJURY During Fight vs Kopylov 🤕",
       "updated_at": "2026-12-06T18:01:03.935819Z",
       "video_id": "eH8Q0R7b7q0"
+    },
+    "eJ3ujlVlI4w": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.018388,
+      "first_seen_at": "2026-12-09T11:32:38.605269Z",
+      "input_tokens": 12907,
+      "model": "gemini-3.8-flash",
+      "note": "Published 24 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2322,
+      "published_at": "2026-12-09T11:18:46Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1408,
+      "title": "The Macro Outlook: What Comes Next? - ITC Conference 2026",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T11:32:38.605269Z",
+      "video_id": "eJ3ujlVlI4w"
     },
     "eKfmN2CyvaE": {
       "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
