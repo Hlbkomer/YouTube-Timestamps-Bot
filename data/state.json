@@ -50,7 +50,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 5
+    "2026-12-09": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -9236,6 +9236,25 @@
       "title": "Emporio Almani bei GMF🔥",
       "updated_at": "2026-12-06T18:38:49.143350Z",
       "video_id": "iiZX5wgM-NM"
+    },
+    "im0OmGL3AEs": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.012208,
+      "first_seen_at": "2026-12-09T13:30:12.259522Z",
+      "input_tokens": 7017,
+      "model": "gemini-3.8-flash",
+      "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1852,
+      "published_at": "2026-12-09T13:00:29Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1378,
+      "title": "What happened to him?",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T13:30:12.259522Z",
+      "video_id": "im0OmGL3AEs"
     },
     "inrnVpGsKN4": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
