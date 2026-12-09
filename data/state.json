@@ -6,7 +6,7 @@
     "2026-12-06": 2,
     "2026-12-07": 4,
     "2026-12-08": 7,
-    "2026-12-09": 4
+    "2026-12-09": 5
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -51,7 +51,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 18
+    "2026-12-09": 19
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8559,6 +8559,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-08T01:23:34.304514Z",
       "video_id": "e3fFwoMCRKE"
+    },
+    "e8KMWPymrIg": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "estimated_cost_usd": 0.021474,
+      "first_seen_at": "2026-12-09T21:09:49.652312Z",
+      "input_tokens": 17027,
+      "model": "gemini-3.8-flash",
+      "note": "Published 22 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2321,
+      "published_at": "2026-12-09T21:00:06Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1492,
+      "title": "Most Astonishing True Stories of 2026 | The UnBelievable with Dan Aykroyd",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-09T21:09:49.652312Z",
+      "video_id": "e8KMWPymrIg"
     },
     "e9UzRDyERh0": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
