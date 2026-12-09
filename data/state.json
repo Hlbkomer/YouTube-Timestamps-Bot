@@ -51,7 +51,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 19
+    "2026-12-09": 20
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3466,6 +3466,25 @@
       "title": "AI MĚ ZACHRÁNILA. Tři měsíce doktoři hledali, ChatGPT to vyřešil za 5 minut",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "EobQ9wFZn8Q"
+    },
+    "ErToRynH75s": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.014702,
+      "first_seen_at": "2026-12-09T21:26:58.396346Z",
+      "input_tokens": 10708,
+      "model": "gemini-3.8-flash",
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1779,
+      "published_at": "2026-12-09T21:00:28Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1048,
+      "title": "THIS HAS NEVER BEEN DONE BEFORE... HOLY F***ING SH*T.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-09T21:26:58.396346Z",
+      "video_id": "ErToRynH75s"
     },
     "EvnLN8WETlM": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",

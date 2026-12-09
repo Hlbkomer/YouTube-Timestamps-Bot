@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T21:10:20.198588+00:00",
+  "generated_at": "2026-12-09T21:27:27.619275+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-09T21:09:48Z",
+    "mac_heartbeat_utc": "2026-12-09T21:26:57Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 179,
@@ -14,20 +14,20 @@
       "remaining_credits": 21
     },
     "gemini_usage": {
-      "tracked_videos": 200,
-      "total_input_tokens": 6683459,
-      "total_output_tokens": 605579,
-      "total_thoughts_tokens": 395937,
-      "total_cost_usd": 4.7975,
-      "today_cost_usd": 0.3671,
-      "avg_cost_per_video": 0.024
+      "tracked_videos": 201,
+      "total_input_tokens": 6694167,
+      "total_output_tokens": 607358,
+      "total_thoughts_tokens": 396985,
+      "total_cost_usd": 4.8122,
+      "today_cost_usd": 0.3818,
+      "avg_cost_per_video": 0.0239
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 19,
+    "chapters_today": 20,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 280,
-    "total_shared_library": 347,
-    "archived_transcripts_count": 77,
+    "total_db_only": 281,
+    "total_shared_library": 348,
+    "archived_transcripts_count": 78,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.35,
     "provider_counts": {
-      "direct": 193,
+      "direct": 194,
       "supadata": 147,
       "shared": 7,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-09",
       "comments": 0,
-      "db_only": 19,
-      "total": 19
+      "db_only": 20,
+      "total": 20
     }
   ],
   "queue_items": [],
@@ -231,7 +231,7 @@
       ],
       "comments_today": 0,
       "posted_count": 7,
-      "db_only_count": 11,
+      "db_only_count": 12,
       "total_likes": 7,
       "avg_likes": 1.0,
       "checked_comments": 7,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "ErToRynH75s",
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "title": "THIS HAS NEVER BEEN DONE BEFORE... HOLY F***ING SH*T.",
+      "status": "published_db_only",
+      "updated_at": "2026-12-09T21:26:58.396346+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 19,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 10708,
+      "output_tokens": 1779,
+      "estimated_cost_usd": 0.014702,
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "e8KMWPymrIg",
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2141,
       "estimated_cost_usd": 0.004859,
       "note": "Published 30 chapters to shared library (gpt-6-luna batch)."
-    },
-    {
-      "video_id": "I3xg_pQj-4M",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2468 - Luke Grimes",
-      "status": "published_db_only",
-      "updated_at": "2026-12-06T14:37:11.269377+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 42,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 48579,
-      "output_tokens": 2884,
-      "estimated_cost_usd": 0.0063,
-      "note": "Published 42 chapters to shared library (gpt-6-luna batch)."
     }
   ],
   "rejected_channel_items": [
