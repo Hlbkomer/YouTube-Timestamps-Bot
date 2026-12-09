@@ -5070,6 +5070,19 @@
       "updated_at": "2026-12-05T02:19:21.334289Z",
       "video_id": "MNuNpDbFXjI"
     },
+    "Mgu058_RDj8": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-09T20:19:05.100114Z",
+      "note": "Duration 65s is below minimum 900s.",
+      "published_at": "2026-12-09T20:11:48Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Nilson Rojas vs Roque Conceicao",
+      "updated_at": "2026-12-09T20:19:05.100114Z",
+      "video_id": "Mgu058_RDj8"
+    },
     "MhKtf5IyV7Q": {
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
       "channel_name": "BD BREAKDOWN",
@@ -10412,6 +10425,19 @@
       "title": "The Stock Market's Q4 Reckoning",
       "updated_at": "2026-12-05T02:19:21.334289Z",
       "video_id": "o33qsiVAT1U"
+    },
+    "o39hL--IahE": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-09T20:19:05.100114Z",
+      "note": "Duration 586s is below minimum 900s.",
+      "published_at": "2026-12-09T20:00:30Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Lost Expeditions, Vanished Colonies & Missing Relics | History's Mystery Files (S1)",
+      "updated_at": "2026-12-09T20:19:05.100114Z",
+      "video_id": "o39hL--IahE"
     },
     "o6oRGN4WBbo": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
