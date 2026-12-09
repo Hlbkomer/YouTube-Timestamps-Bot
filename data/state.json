@@ -50,7 +50,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 6
+    "2026-12-09": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -266,6 +266,25 @@
       "title": "OKTAGON 98 s Taborem a UFC Katar a BJP prohra s Mariánem Šustrem | BREAKDOWN 282",
       "updated_at": "2026-12-01T16:39:34.079906Z",
       "video_id": "-jOUO0KwD8I"
+    },
+    "-jXARmzCvk0": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.022216,
+      "first_seen_at": "2026-12-09T14:04:14.764791Z",
+      "input_tokens": 18681,
+      "model": "gemini-3.8-flash",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2188,
+      "published_at": "2026-12-09T13:32:28Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1510,
+      "title": "O100, vyhořelý Izzy, polská tragédie, Robova reakce na výzvy a setkání s Kinclem | Breakdown NEWS",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T14:04:14.764791Z",
+      "video_id": "-jXARmzCvk0"
     },
     "-kr2TjUjwbE": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
