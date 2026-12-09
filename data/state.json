@@ -50,7 +50,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 1
+    "2026-12-09": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6836,6 +6836,19 @@
       "updated_at": "2026-12-06T18:34:46.908196Z",
       "video_id": "Xlk-lt4Ycy4"
     },
+    "Xohv7DUZxbs": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-09T01:12:47.350030Z",
+      "note": "Duration 384s is below minimum 900s.",
+      "published_at": "2026-12-09T01:00:17Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Jon Jones TURNS HIS BACK on Gable Steveson After Loss? Ariel Helwani Reacts",
+      "updated_at": "2026-12-09T01:12:47.350030Z",
+      "video_id": "Xohv7DUZxbs"
+    },
     "Xou5WMlNzU4": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
       "channel_name": "KuchenTV",
@@ -7399,6 +7412,19 @@
       "title": "How one college football game nearly bankrupted DoorDash.",
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "_EFi5y_ULE4"
+    },
+    "_JMJYQiYv6I": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-09T01:12:47.350030Z",
+      "note": "Video is region-restricted to 22 countries (AR, BO, BR, BZ, CL...).",
+      "published_at": "2026-12-09T01:00:37Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_region_restricted",
+      "title": "Can This Ancient Code Be Cracked? | History's Greatest Mysteries (S3, E9) | Full Episode",
+      "updated_at": "2026-12-09T01:12:47.350030Z",
+      "video_id": "_JMJYQiYv6I"
     },
     "_OIIPFzf3-4": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
@@ -8245,6 +8271,25 @@
       "title": "Steelers Bye Week Talk And A Bengals Reality Check Ep 146",
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "eKfmN2CyvaE"
+    },
+    "eL3fa2W483Q": {
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "estimated_cost_usd": 0.011486,
+      "first_seen_at": "2026-12-09T01:12:47.350030Z",
+      "input_tokens": 6428,
+      "model": "gemini-3.8-flash",
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2266,
+      "published_at": "2026-12-09T01:08:33Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1546,
+      "title": "Lue Elizondo Drops a Truly BIZARRE Revelation",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T01:12:47.350030Z",
+      "video_id": "eL3fa2W483Q"
     },
     "ePByFbSGPIc": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
