@@ -49,7 +49,8 @@
     "2026-12-05": 15,
     "2026-12-06": 18,
     "2026-12-07": 31,
-    "2026-12-08": 26
+    "2026-12-08": 26,
+    "2026-12-09": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -9918,6 +9919,25 @@
       "title": "FFmpeg: The Incredible Technology Behind Video on the Internet | Lex Fridman Podcast #496",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "nepKKz-MzFM"
+    },
+    "nhvnqVCVyh8": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.013337,
+      "first_seen_at": "2026-12-09T00:05:28.414247Z",
+      "input_tokens": 8848,
+      "model": "gemini-3.8-flash",
+      "note": "Published 21 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1787,
+      "published_at": "2026-12-09T00:00:03Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1167,
+      "title": "Da’Mazion Vanhouter on Signing with Zuffa Boxing, Moses Itauma Comparisons, Next Heavyweight Great?",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T00:05:28.414247Z",
+      "video_id": "nhvnqVCVyh8"
     },
     "nwcK_uHah8Y": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",

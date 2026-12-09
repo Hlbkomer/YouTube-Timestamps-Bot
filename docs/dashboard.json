@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-08T23:48:48.586650+00:00",
+  "generated_at": "2026-12-09T00:06:01.816486+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-08T23:48:39Z",
+    "mac_heartbeat_utc": "2026-12-09T00:05:27Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 161,
+      "used_credits": 162,
       "max_credits": 200,
-      "remaining_credits": 39
+      "remaining_credits": 38
     },
     "gemini_usage": {
-      "tracked_videos": 181,
-      "total_input_tokens": 6415866,
-      "total_output_tokens": 557992,
-      "total_thoughts_tokens": 362485,
-      "total_cost_usd": 4.4304,
-      "today_cost_usd": 0.4928,
-      "avg_cost_per_video": 0.0245
+      "tracked_videos": 182,
+      "total_input_tokens": 6424714,
+      "total_output_tokens": 559779,
+      "total_thoughts_tokens": 363652,
+      "total_cost_usd": 4.4437,
+      "today_cost_usd": 0.0133,
+      "avg_cost_per_video": 0.0244
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 26,
+    "chapters_today": 1,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
-    "bot_pool_chapters_today": 7,
+    "bot_pool_chapters_today": 0,
     "max_bot_pool_chapters_per_day": 20,
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 261,
-    "total_shared_library": 328,
-    "archived_transcripts_count": 58,
+    "total_db_only": 262,
+    "total_shared_library": 329,
+    "archived_transcripts_count": 59,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.47,
     "provider_counts": {
       "direct": 192,
-      "supadata": 129,
+      "supadata": 130,
       "shared": 7,
       "cached": 0
     },
@@ -62,12 +62,6 @@
     "last_discovery_at": "2026-12-07T19:06:50.536654+00:00"
   },
   "daily_history": [
-    {
-      "date": "2026-11-25",
-      "comments": 0,
-      "db_only": 0,
-      "total": 0
-    },
     {
       "date": "2026-11-26",
       "comments": 0,
@@ -145,6 +139,12 @@
       "comments": 0,
       "db_only": 26,
       "total": 26
+    },
+    {
+      "date": "2026-12-09",
+      "comments": 0,
+      "db_only": 1,
+      "total": 1
     }
   ],
   "queue_items": [],
@@ -187,7 +187,7 @@
       ],
       "comments_today": 0,
       "posted_count": 11,
-      "db_only_count": 17,
+      "db_only_count": 18,
       "total_likes": 24,
       "avg_likes": 2.4,
       "checked_comments": 10,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "nhvnqVCVyh8",
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "title": "Da’Mazion Vanhouter on Signing with Zuffa Boxing, Moses Itauma Comparisons, Next Heavyweight Great?",
+      "status": "published_db_only",
+      "updated_at": "2026-12-09T00:05:28.414247+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 21,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 8848,
+      "output_tokens": 1787,
+      "estimated_cost_usd": 0.013337,
+      "note": "Published 21 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "oeayKRYLf5c",
       "channel_id": "UCdl_gZZR6BtKi45eHFGAduw",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2257,
       "estimated_cost_usd": 0.004346,
       "note": "Published 33 chapters to shared library (gpt-6-luna batch)."
-    },
-    {
-      "video_id": "efJ1-q3XxVc",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2484 - David Cross",
-      "status": "published_db_only",
-      "updated_at": "2026-12-06T14:05:39.754334+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 34,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 37756,
-      "output_tokens": 2177,
-      "estimated_cost_usd": 0.004864,
-      "note": "Published 34 chapters to shared library (gpt-6-luna batch)."
     }
   ],
   "rejected_channel_items": [
