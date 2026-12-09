@@ -51,7 +51,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 17
+    "2026-12-09": 18
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2980,6 +2980,25 @@
       "title": "Die Jagd auf Pädokriminelle im Internet",
       "updated_at": "2026-12-06T18:34:46.908196Z",
       "video_id": "BPlGTaqHCYg"
+    },
+    "BQhnPEVjh9Y": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.015737,
+      "first_seen_at": "2026-12-09T20:52:30.292175Z",
+      "input_tokens": 6127,
+      "model": "gemini-3.8-flash",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2971,
+      "published_at": "2026-12-09T20:30:29Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2322,
+      "title": "Hasan thought I’d take the bait..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T20:52:30.292175Z",
+      "video_id": "BQhnPEVjh9Y"
     },
     "BTJw3QSioAQ": {
       "channel_id": "UCAuE2kmXd4bXA5IEA3hXhkA",
