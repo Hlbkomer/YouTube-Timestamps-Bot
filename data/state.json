@@ -51,7 +51,7 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 16
+    "2026-12-09": 17
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -9816,6 +9816,25 @@
       "title": "Bitcoin and Thematic ETFs",
       "updated_at": "2026-12-05T02:19:21.334289Z",
       "video_id": "kSEUoL-VPI4"
+    },
+    "koNXO_ylVMk": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "estimated_cost_usd": 0.015297,
+      "first_seen_at": "2026-12-09T19:45:11.155990Z",
+      "input_tokens": 11016,
+      "model": "gemini-3.8-flash",
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1876,
+      "published_at": "2026-12-09T19:15:26Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1164,
+      "title": "We're DONE... Watch if YouTube shows You This‼️😲 - GenZ & American Women, Memes Try Not To Laugh",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-09T19:45:11.155990Z",
+      "video_id": "koNXO_ylVMk"
     },
     "kouwTSseOEk": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
