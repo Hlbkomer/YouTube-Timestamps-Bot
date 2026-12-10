@@ -7,7 +7,7 @@
     "2026-12-07": 4,
     "2026-12-08": 7,
     "2026-12-09": 5,
-    "2026-12-10": 2
+    "2026-12-10": 3
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -53,7 +53,7 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 16
+    "2026-12-10": 17
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5345,6 +5345,25 @@
       "title": "AI Is Changing the Future of Encryption",
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "My0x4AyITVk"
+    },
+    "N-GXRvV8g6c": {
+      "channel_id": "UCAuE2kmXd4bXA5IEA3hXhkA",
+      "channel_name": "Mythen Metzger",
+      "estimated_cost_usd": 0.011284,
+      "first_seen_at": "2026-12-10T18:30:53.985972Z",
+      "input_tokens": 7331,
+      "model": "gemini-3.8-flash",
+      "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2193,
+      "published_at": "2026-12-10T18:15:26Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1744,
+      "title": "Unheimliche und rätselhafte Vorfälle: Wie erklärt ihr euch das?",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T18:30:53.985972Z",
+      "video_id": "N-GXRvV8g6c"
     },
     "N11hRAZPupw": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",

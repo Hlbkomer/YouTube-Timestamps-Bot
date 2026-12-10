@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T18:14:12.993464+00:00",
+  "generated_at": "2026-12-10T18:31:32.918444+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-10T18:13:20Z",
+    "mac_heartbeat_utc": "2026-12-10T18:30:52Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 183,
@@ -14,36 +14,36 @@
       "remaining_credits": 17
     },
     "gemini_usage": {
-      "tracked_videos": 220,
-      "total_input_tokens": 6923509,
-      "total_output_tokens": 645595,
-      "total_thoughts_tokens": 423791,
-      "total_cost_usd": 5.1188,
-      "today_cost_usd": 0.2616,
-      "avg_cost_per_video": 0.0233
+      "tracked_videos": 221,
+      "total_input_tokens": 6930840,
+      "total_output_tokens": 647788,
+      "total_thoughts_tokens": 425535,
+      "total_cost_usd": 5.1301,
+      "today_cost_usd": 0.2729,
+      "avg_cost_per_video": 0.0232
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 16,
+    "chapters_today": 17,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
-    "bot_pool_chapters_today": 2,
+    "bot_pool_chapters_today": 3,
     "max_bot_pool_chapters_per_day": 20,
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 300,
-    "total_shared_library": 367,
-    "archived_transcripts_count": 97,
+    "total_db_only": 301,
+    "total_shared_library": 368,
+    "archived_transcripts_count": 98,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.35,
     "provider_counts": {
-      "direct": 209,
+      "direct": 210,
       "supadata": 151,
       "shared": 7,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-10",
       "comments": 0,
-      "db_only": 16,
-      "total": 16
+      "db_only": 17,
+      "total": 17
     }
   ],
   "queue_items": [],
@@ -634,7 +634,7 @@
       ],
       "comments_today": 0,
       "posted_count": 0,
-      "db_only_count": 1,
+      "db_only_count": 2,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 0,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "N-GXRvV8g6c",
+      "channel_id": "UCAuE2kmXd4bXA5IEA3hXhkA",
+      "channel_name": "Mythen Metzger",
+      "title": "Unheimliche und rätselhafte Vorfälle: Wie erklärt ihr euch das?",
+      "status": "published_db_only",
+      "updated_at": "2026-12-10T18:30:53.985972+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 11,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 7331,
+      "output_tokens": 2193,
+      "estimated_cost_usd": 0.011284,
+      "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "3SgEFvDzIxs",
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -2710,26 +2730,6 @@
       "output_tokens": 1997,
       "estimated_cost_usd": 0.013643,
       "note": "Published 16 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
-    },
-    {
-      "video_id": "1WakWKXbP1Q",
-      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
-      "channel_name": "SKizzle",
-      "title": "Gamers WON... GTA 6 Boycott & PlayStation CANCELS‼️😭 - Asmongold, Moist Critical on GTA 6 PS5 & Xbox",
-      "status": "published_db_only",
-      "updated_at": "2026-12-06T19:30:49.629377+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 17,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 11363,
-      "output_tokens": 1680,
-      "estimated_cost_usd": 0.014822,
-      "note": "Published 17 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
     }
   ],
   "rejected_channel_items": [
