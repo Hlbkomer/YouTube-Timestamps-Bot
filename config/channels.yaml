@@ -244,7 +244,7 @@ channels:
   - en
 - name: SSYNIC
   channel_id: UCm3kyBa06IbgVi7xSPWluwA
-  enabled: false
+  enabled: true
   added_by: el-chapo-boto
   added_at: '2026-12-06'
   comment_mode: comment
