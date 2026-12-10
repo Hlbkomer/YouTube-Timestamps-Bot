@@ -52,7 +52,7 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 1
+    "2026-12-10": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -356,6 +356,19 @@
       "title": "I Woke up my Wife at 5 am to play UNO ‼️😭",
       "updated_at": "2026-12-05T02:24:59.682295Z",
       "video_id": "-pIU3l5rdl8"
+    },
+    "-qIOZak1lns": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "first_seen_at": "2026-12-10T00:32:45.866802Z",
+      "note": "Duration 820s is below minimum 900s.",
+      "published_at": "2026-12-10T00:00:24Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "What is even going on here..",
+      "updated_at": "2026-12-10T00:32:45.866802Z",
+      "video_id": "-qIOZak1lns"
     },
     "-qhvP7UGzU8": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
@@ -9813,6 +9826,25 @@
       "title": "THEY MADE THE CRAZIEST EDIT OF ME 😂😂",
       "updated_at": "2026-12-09T14:21:42.545464Z",
       "video_id": "jdbyN9vu2vo"
+    },
+    "jgauNwHNvI8": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.014397,
+      "first_seen_at": "2026-12-10T00:32:45.866802Z",
+      "input_tokens": 8586,
+      "model": "gemini-3.8-flash",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2122,
+      "published_at": "2026-12-10T00:15:13Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1489,
+      "title": "Roman Kopylov Expected More Out of Adesanya But Doesn’t Think He Should Retire, Explains Double Hook",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T00:32:45.866802Z",
+      "video_id": "jgauNwHNvI8"
     },
     "js_vk2MOvXE": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
