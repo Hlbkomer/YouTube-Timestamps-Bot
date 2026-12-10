@@ -6,7 +6,8 @@
     "2026-12-06": 2,
     "2026-12-07": 4,
     "2026-12-08": 7,
-    "2026-12-09": 5
+    "2026-12-09": 5,
+    "2026-12-10": 1
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -52,7 +53,7 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 9
+    "2026-12-10": 11
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5250,6 +5251,25 @@
       "updated_at": "2026-12-01T16:38:41.214092Z",
       "video_id": "MhKtf5IyV7Q"
     },
+    "MlasZDbo5YQ": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "estimated_cost_usd": 0.017263,
+      "first_seen_at": "2026-12-10T15:45:39.202133Z",
+      "input_tokens": 13631,
+      "model": "gemini-3.8-flash",
+      "note": "Published 22 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 2850,
+      "published_at": "2026-12-10T15:30:22Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2012,
+      "title": "Why AI Could Create More Biotech Companies Than Ever",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-10T15:45:39.202133Z",
+      "video_id": "MlasZDbo5YQ"
+    },
     "MlwuPsbW58Y": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
       "channel_name": "KuchenTV",
@@ -6086,6 +6106,25 @@
       "title": "Corporate Is Becoming The Villain For The Youth | Sandeep Das | FO595 Raj Shamani",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "R3a6Ds5fjbw"
+    },
+    "RKI1TkLNQMA": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.013459,
+      "first_seen_at": "2026-12-10T15:45:39.202133Z",
+      "input_tokens": 10320,
+      "model": "gemini-3.8-flash",
+      "note": "Published 14 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1525,
+      "published_at": "2026-12-10T15:30:33Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 977,
+      "title": "Shoe0nHead Just Destroyed Hasan & GTA 6…",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-10T15:45:39.202133Z",
+      "video_id": "RKI1TkLNQMA"
     },
     "RSZ2Apn4kL0": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
