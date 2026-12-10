@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T18:48:55.270665+00:00",
+  "generated_at": "2026-12-10T19:06:25.083151+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-10T18:48:10Z",
+    "mac_heartbeat_utc": "2026-12-10T19:05:31Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 183,
@@ -14,12 +14,12 @@
       "remaining_credits": 17
     },
     "gemini_usage": {
-      "tracked_videos": 222,
-      "total_input_tokens": 6937589,
-      "total_output_tokens": 650969,
-      "total_thoughts_tokens": 428139,
-      "total_cost_usd": 5.1454,
-      "today_cost_usd": 0.2882,
+      "tracked_videos": 223,
+      "total_input_tokens": 6981742,
+      "total_output_tokens": 655106,
+      "total_thoughts_tokens": 430888,
+      "total_cost_usd": 5.1802,
+      "today_cost_usd": 0.323,
       "avg_cost_per_video": 0.0232
     },
     "vip_channels_count": 15,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 18,
+    "chapters_today": 19,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 302,
-    "total_shared_library": 369,
-    "archived_transcripts_count": 99,
+    "total_db_only": 303,
+    "total_shared_library": 370,
+    "archived_transcripts_count": 100,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.35,
     "provider_counts": {
-      "direct": 211,
+      "direct": 212,
       "supadata": 151,
       "shared": 7,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-10",
       "comments": 0,
-      "db_only": 18,
-      "total": 18
+      "db_only": 19,
+      "total": 19
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 12,
-      "db_only_count": 22,
+      "db_only_count": 23,
       "total_likes": 81,
       "avg_likes": 7.36,
       "checked_comments": 11,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "3Vw1AJnyHzA",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "Blizzard has lost their minds..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-10T19:05:33.040276+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 36,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 44153,
+      "output_tokens": 4137,
+      "estimated_cost_usd": 0.034778,
+      "note": "Published 36 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "rOPAk0hD82o",
       "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2734,
       "estimated_cost_usd": 0.013337,
       "note": "Published 21 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
-    },
-    {
-      "video_id": "2AgUU7ADswE",
-      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
-      "channel_name": "Nux Taku",
-      "title": "NO ONE F**KING SAW THIS COMING... HAHAHAHAHA.",
-      "status": "published_db_only",
-      "updated_at": "2026-12-06T21:15:37.849070+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 16,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 6725,
-      "output_tokens": 1653,
-      "estimated_cost_usd": 0.011243,
-      "note": "Published 16 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
     }
   ],
   "rejected_channel_items": [

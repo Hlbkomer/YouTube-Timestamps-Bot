@@ -53,7 +53,7 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 18
+    "2026-12-10": 19
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -66,7 +66,6 @@
     "2026-12-07": 7
   },
   "hourly_comment_counts": {
-    "2026-12-07T18": 1,
     "2026-12-07T19": 1,
     "2026-12-07T20": 1,
     "2026-12-07T21": 1,
@@ -1084,6 +1083,25 @@
       "title": "Ian Garry Fires Back at Dana White, Blames Islam Makhachev for Not Fighting, Dismisses Interim Title",
       "updated_at": "2026-12-01T21:01:03.383175Z",
       "video_id": "3TOAdE5xOig"
+    },
+    "3Vw1AJnyHzA": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.034778,
+      "first_seen_at": "2026-12-10T19:05:33.040276Z",
+      "input_tokens": 44153,
+      "model": "gemini-3.8-flash",
+      "note": "Published 36 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 4137,
+      "published_at": "2026-12-10T18:50:46Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2749,
+      "title": "Blizzard has lost their minds..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T19:05:33.040276Z",
+      "video_id": "3Vw1AJnyHzA"
     },
     "3eJ2KhzWZVM": {
       "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
@@ -8250,6 +8268,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-06T14:07:51.030677Z",
       "video_id": "aYt_2KoP4v4"
+    },
+    "atUsu_OnCus": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-10T19:05:33.040276Z",
+      "note": "Duration 14s is below minimum 900s.",
+      "published_at": "2026-12-10T19:03:25Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "The key to riches 🔑",
+      "updated_at": "2026-12-10T19:05:33.040276Z",
+      "video_id": "atUsu_OnCus"
     },
     "avY3bV5yxMM": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
