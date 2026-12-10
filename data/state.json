@@ -7,7 +7,7 @@
     "2026-12-07": 4,
     "2026-12-08": 7,
     "2026-12-09": 5,
-    "2026-12-10": 5
+    "2026-12-10": 6
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -53,7 +53,7 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 22
+    "2026-12-10": 24
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -66,7 +66,6 @@
     "2026-12-07": 7
   },
   "hourly_comment_counts": {
-    "2026-12-07T21": 1,
     "2026-12-07T22": 1,
     "2026-12-07T23": 1
   },
@@ -3100,6 +3099,25 @@
       "updated_at": "2026-12-09T20:52:30.292175Z",
       "video_id": "BQhnPEVjh9Y"
     },
+    "BSh9_j5MtOA": {
+      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "channel_name": "Latent Space",
+      "estimated_cost_usd": 0.019418,
+      "first_seen_at": "2026-12-10T22:11:24.716950Z",
+      "input_tokens": 11760,
+      "model": "gemini-3.8-flash",
+      "note": "Published 24 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2826,
+      "published_at": "2026-12-10T21:50:44Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1935,
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T22:11:24.716950Z",
+      "video_id": "BSh9_j5MtOA"
+    },
     "BTJw3QSioAQ": {
       "channel_id": "UCAuE2kmXd4bXA5IEA3hXhkA",
       "channel_name": "Mythen Metzger",
@@ -3477,6 +3495,19 @@
       "title": "JENSEN HUANG NALETĚL ČÍNSKÉ ŠPIONCE. Z Nvidie zmizely čipy za miliardy a šéf odešel",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "DoClosH_W2M"
+    },
+    "DsS6EUQMvlE": {
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "first_seen_at": "2026-12-10T22:11:24.716950Z",
+      "note": "Duration 600s is below minimum 900s.",
+      "published_at": "2026-12-10T22:10:01Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Jeremy Corbell Makes an EXPLOSIVE UFO PREDICTION",
+      "updated_at": "2026-12-10T22:11:24.716950Z",
+      "video_id": "DsS6EUQMvlE"
     },
     "DvsrZqYxJBM": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -8101,6 +8132,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T20:19:33.916535Z",
       "video_id": "_UduwgMDR-0"
+    },
+    "_ceE_4LS4cQ": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.016477,
+      "first_seen_at": "2026-12-10T22:11:24.716950Z",
+      "input_tokens": 12739,
+      "model": "gemini-3.8-flash",
+      "note": "Published 26 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1846,
+      "published_at": "2026-12-10T21:52:19Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 813,
+      "title": "Cem Karsan: Fireside Chat with David Lin - ITC Conference 2026",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T22:11:24.716950Z",
+      "video_id": "_ceE_4LS4cQ"
     },
     "_k9l-Qx3YvY": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
