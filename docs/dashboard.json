@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T01:23:51.879754+00:00",
+  "generated_at": "2026-12-10T01:41:08.728010+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-10T01:23:43Z",
+    "mac_heartbeat_utc": "2026-12-10T01:40:30Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 179,
@@ -14,12 +14,12 @@
       "remaining_credits": 21
     },
     "gemini_usage": {
-      "tracked_videos": 207,
-      "total_input_tokens": 6745379,
-      "total_output_tokens": 618981,
-      "total_thoughts_tokens": 405520,
-      "total_cost_usd": 4.8916,
-      "today_cost_usd": 0.0345,
+      "tracked_videos": 208,
+      "total_input_tokens": 6756186,
+      "total_output_tokens": 621246,
+      "total_thoughts_tokens": 407196,
+      "total_cost_usd": 4.9056,
+      "today_cost_usd": 0.0485,
       "avg_cost_per_video": 0.0236
     },
     "vip_channels_count": 15,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 3,
+    "chapters_today": 4,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 287,
-    "total_shared_library": 354,
-    "archived_transcripts_count": 84,
+    "total_db_only": 288,
+    "total_shared_library": 355,
+    "archived_transcripts_count": 85,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.35,
     "provider_counts": {
-      "direct": 200,
+      "direct": 201,
       "supadata": 147,
       "shared": 7,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-10",
       "comments": 0,
-      "db_only": 3,
-      "total": 3
+      "db_only": 4,
+      "total": 4
     }
   ],
   "queue_items": [],
@@ -187,7 +187,7 @@
       ],
       "comments_today": 0,
       "posted_count": 11,
-      "db_only_count": 23,
+      "db_only_count": 24,
       "total_likes": 24,
       "avg_likes": 2.18,
       "checked_comments": 11,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "ODll5_Hramw",
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "title": "George Lockhart Takes Full Accountability For Joseph Parker’s Cocaine Test, Struggles with Addiction",
+      "status": "published_db_only",
+      "updated_at": "2026-12-10T01:40:31.549748+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 16,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 10807,
+      "output_tokens": 2265,
+      "estimated_cost_usd": 0.014018,
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "Qg4rJwFhloo",
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2644,
       "estimated_cost_usd": 0.004825,
       "note": "Published 39 chapters to shared library (gpt-6-luna batch)."
-    },
-    {
-      "video_id": "vNkXIKijzcg",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2462 - Aaron Siri",
-      "status": "published_db_only",
-      "updated_at": "2026-12-06T14:42:02.800422+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 34,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 41170,
-      "output_tokens": 2998,
-      "estimated_cost_usd": 0.005616,
-      "note": "Published 34 chapters to shared library (gpt-6-luna batch)."
     }
   ],
   "rejected_channel_items": [
