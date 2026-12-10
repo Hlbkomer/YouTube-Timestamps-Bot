@@ -52,7 +52,7 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 2
+    "2026-12-10": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5912,6 +5912,25 @@
       "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "Qe9d9dWyED0"
+    },
+    "Qg4rJwFhloo": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.010543,
+      "first_seen_at": "2026-12-10T00:49:52.005883Z",
+      "input_tokens": 7779,
+      "model": "gemini-3.8-flash",
+      "note": "Published 10 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1905,
+      "published_at": "2026-12-10T00:45:27Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1658,
+      "title": "Ariel Helwani GOES NUCLEAR on ‘Mouthpiece’ Mike Coppinger For LYING About UFC 199 Incident",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T00:49:52.005883Z",
+      "video_id": "Qg4rJwFhloo"
     },
     "QhyJdBSlfTM": {
       "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
