@@ -52,7 +52,7 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 4
+    "2026-12-10": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -12421,6 +12421,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-06T17:45:34.606920Z",
       "video_id": "w-qJVSKI0zk"
+    },
+    "w2-owFmWBhE": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.01413,
+      "first_seen_at": "2026-12-10T01:57:47.176919Z",
+      "input_tokens": 11545,
+      "model": "gemini-3.8-flash",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1459,
+      "published_at": "2026-12-10T01:45:25Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1064,
+      "title": "‘Voice of Boxing’ Adam Smith Breaks Down Tyson Fury vs Anthony Joshua; Could This Be it For Both?",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T01:57:47.176919Z",
+      "video_id": "w2-owFmWBhE"
     },
     "w6efA6diTYc": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
