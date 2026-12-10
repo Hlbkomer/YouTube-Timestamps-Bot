@@ -66,7 +66,6 @@
     "2026-12-07": 7
   },
   "hourly_comment_counts": {
-    "2026-12-07T20": 1,
     "2026-12-07T21": 1,
     "2026-12-07T22": 1,
     "2026-12-07T23": 1
@@ -6527,6 +6526,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-07T23:40:14.270393Z",
       "video_id": "SVvsVt8DU1g"
+    },
+    "SXNGXsqwwH4": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-10T21:04:10.946035Z",
+      "note": "Video is region-restricted to 1 countries (US).",
+      "published_at": "2026-12-10T21:00:18Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_region_restricted",
+      "title": "$90,000 Treasures & Hot Rod Gold *Marathon* | American Pickers",
+      "updated_at": "2026-12-10T21:04:10.946035Z",
+      "video_id": "SXNGXsqwwH4"
     },
     "S_heizZNnrc": {
       "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
