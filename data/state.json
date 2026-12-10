@@ -53,7 +53,7 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 14
+    "2026-12-10": 16
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -66,7 +66,6 @@
     "2026-12-07": 7
   },
   "hourly_comment_counts": {
-    "2026-12-07T17": 1,
     "2026-12-07T18": 1,
     "2026-12-07T19": 1,
     "2026-12-07T20": 1,
@@ -1053,6 +1052,25 @@
       "title": "UFC 335 Oliveira vs Lopes | Full Card Betting Breakdown",
       "updated_at": "2026-12-06T08:00:56.502644Z",
       "video_id": "3NBPsBp_2D0"
+    },
+    "3SgEFvDzIxs": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.038252,
+      "first_seen_at": "2026-12-10T18:13:21.777737Z",
+      "input_tokens": 38432,
+      "model": "gemini-3.8-flash",
+      "note": "Published 24 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2514,
+      "published_at": "2026-12-10T18:00:02Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1783,
+      "title": "Joe Rogan Experience #2595 - Jessica Jackson & Josh Dubin",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T18:13:21.777737Z",
+      "video_id": "3SgEFvDzIxs"
     },
     "3TOAdE5xOig": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -10531,6 +10549,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-07T19:31:46.252508Z",
       "video_id": "lin3c35IyB0"
+    },
+    "lsumueG15V4": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.009459,
+      "first_seen_at": "2026-12-10T18:13:21.777737Z",
+      "input_tokens": 6222,
+      "model": "gemini-3.8-flash",
+      "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1278,
+      "published_at": "2026-12-10T18:00:06Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 826,
+      "title": "ELON MUSK JUST WENT SCORTCHED EARTH... BAHAHAHAHAHAHAHA.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T18:13:21.777737Z",
+      "video_id": "lsumueG15V4"
     },
     "lvGOv539YIE": {
       "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
