@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:16:10.385335+00:00",
+  "generated_at": "2026-12-10T13:31:33.299384+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,25 +9,25 @@
     "mac_heartbeat_utc": "2026-12-10T10:35:51Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 180,
+      "used_credits": 181,
       "max_credits": 200,
-      "remaining_credits": 20
+      "remaining_credits": 19
     },
     "gemini_usage": {
-      "tracked_videos": 212,
-      "total_input_tokens": 6791544,
-      "total_output_tokens": 627256,
-      "total_thoughts_tokens": 411340,
-      "total_cost_usd": 4.9547,
-      "today_cost_usd": 0.0975,
-      "avg_cost_per_video": 0.0234
+      "tracked_videos": 213,
+      "total_input_tokens": 6802997,
+      "total_output_tokens": 628566,
+      "total_thoughts_tokens": 412169,
+      "total_cost_usd": 4.9682,
+      "today_cost_usd": 0.1111,
+      "avg_cost_per_video": 0.0233
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 8,
+    "chapters_today": 9,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 292,
-    "total_shared_library": 359,
-    "archived_transcripts_count": 89,
+    "total_db_only": 293,
+    "total_shared_library": 360,
+    "archived_transcripts_count": 90,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.35,
     "provider_counts": {
       "direct": 204,
-      "supadata": 148,
+      "supadata": 149,
       "shared": 7,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-10",
       "comments": 0,
-      "db_only": 8,
-      "total": 8
+      "db_only": 9,
+      "total": 9
     }
   ],
   "queue_items": [],
@@ -431,7 +431,7 @@
       ],
       "comments_today": 0,
       "posted_count": 2,
-      "db_only_count": 7,
+      "db_only_count": 8,
       "total_likes": 4,
       "avg_likes": 2.0,
       "checked_comments": 2,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "rUEFeEabpt4",
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "title": "Rozbor UFC 335: Oliveira vs Lopes / Pavlovich vs Pereira | Breakdown Preview",
+      "status": "published_db_only",
+      "updated_at": "2026-12-10T13:30:49.250322+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 12,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 11453,
+      "output_tokens": 1310,
+      "estimated_cost_usd": 0.013502,
+      "note": "Published 12 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "w_D7oCravg0",
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
@@ -2710,26 +2730,6 @@
       "output_tokens": 4974,
       "estimated_cost_usd": 0.028545,
       "note": "Published 42 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
-    },
-    {
-      "video_id": "JUELMyr-pi0",
-      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
-      "channel_name": "Asmongold TV",
-      "title": "Cops have to put up with THIS??",
-      "status": "published_db_only",
-      "updated_at": "2026-12-06T15:45:35.187034+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 12,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 5590,
-      "output_tokens": 2065,
-      "estimated_cost_usd": 0.011936,
-      "note": "Published 12 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
     }
   ],
   "rejected_channel_items": [
