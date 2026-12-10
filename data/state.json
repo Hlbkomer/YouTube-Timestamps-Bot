@@ -7,7 +7,7 @@
     "2026-12-07": 4,
     "2026-12-08": 7,
     "2026-12-09": 5,
-    "2026-12-10": 3
+    "2026-12-10": 4
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -53,7 +53,7 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 17
+    "2026-12-10": 18
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -11582,6 +11582,25 @@
       "title": "Cops tried EVERYTHING on this guy..",
       "updated_at": "2026-12-08T18:15:39.818022Z",
       "video_id": "rJhersrqO_I"
+    },
+    "rOPAk0hD82o": {
+      "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
+      "channel_name": "Simplicissimus",
+      "estimated_cost_usd": 0.015292,
+      "first_seen_at": "2026-12-10T18:48:11.451260Z",
+      "input_tokens": 6749,
+      "model": "gemini-3.8-flash",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3181,
+      "published_at": "2026-12-10T18:31:40Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2604,
+      "title": "Das dunkle Geheimnis der Big-Mac-Packung",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T18:48:11.451260Z",
+      "video_id": "rOPAk0hD82o"
     },
     "rSWiNE92xqM": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
