@@ -13409,6 +13409,19 @@
       "updated_at": "2026-12-05T18:19:05.953782Z",
       "video_id": "wyceothkkzQ"
     },
+    "x-YoyaGowDY": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-10T23:35:45.181423Z",
+      "note": "Duration 140s is below minimum 900s.",
+      "published_at": "2026-12-10T23:26:07Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Devin Haney vs Shakur Stevenson? 🤔",
+      "updated_at": "2026-12-10T23:35:45.181423Z",
+      "video_id": "x-YoyaGowDY"
+    },
     "x04pr4QLl7o": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
