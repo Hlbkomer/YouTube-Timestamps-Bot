@@ -2004,6 +2004,19 @@
       "updated_at": "2026-11-29T21:58:16.917286Z",
       "video_id": "6wlZQXy9i5g"
     },
+    "7-m331B3FjM": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-10T19:23:02.834689Z",
+      "note": "Duration 607s is below minimum 900s.",
+      "published_at": "2026-12-10T19:00:25Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Can Broc Cut Through The Skin of a Walrus? | Mountain Men: Wild North",
+      "updated_at": "2026-12-10T19:23:02.834689Z",
+      "video_id": "7-m331B3FjM"
+    },
     "70KmZbbGKVo": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -9637,6 +9650,19 @@
       "title": "Dvojnásobný olympionik Klammert o kariéře, Krpálkovi a judu v MMA | BREAKDOWN Speciál",
       "updated_at": "2026-12-01T16:39:34.079906Z",
       "video_id": "hApVay-lUZ4"
+    },
+    "hGv96hcF7Js": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-10T19:23:02.834689Z",
+      "note": "Duration 80s is below minimum 900s.",
+      "published_at": "2026-12-10T19:00:22Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Man With Mysterious Power | The UnBelievable with Dan Aykroyd",
+      "updated_at": "2026-12-10T19:23:02.834689Z",
+      "video_id": "hGv96hcF7Js"
     },
     "hMVZ-bYD4lM": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
