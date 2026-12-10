@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T00:50:22.925562+00:00",
+  "generated_at": "2026-12-10T00:54:01.708706+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "mac-local",
+    "runner_label": "cloud-dashboard",
     "mac_heartbeat_utc": "2026-12-10T00:49:50Z",
     "supadata": {
       "plan": "Free (100/mo)",
@@ -644,7 +644,7 @@
       "name": "SSYNIC",
       "channel_id": "UCm3kyBa06IbgVi7xSPWluwA",
       "url": "https://www.youtube.com/channel/UCm3kyBa06IbgVi7xSPWluwA",
-      "enabled": true,
+      "enabled": false,
       "added_by": "el-chapo-boto",
       "is_bot_channel": true,
       "added_at": "2026-12-06",
