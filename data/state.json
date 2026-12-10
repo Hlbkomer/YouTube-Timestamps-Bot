@@ -7,7 +7,7 @@
     "2026-12-07": 4,
     "2026-12-08": 7,
     "2026-12-09": 5,
-    "2026-12-10": 1
+    "2026-12-10": 2
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -53,7 +53,7 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 12
+    "2026-12-10": 14
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6205,6 +6205,25 @@
       "updated_at": "2026-12-07T23:23:01.168437Z",
       "video_id": "Ra9R_egIXLQ"
     },
+    "RfF8k51ZRFU": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "estimated_cost_usd": 0.015755,
+      "first_seen_at": "2026-12-10T17:21:56.559928Z",
+      "input_tokens": 11266,
+      "model": "gemini-3.8-flash",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1948,
+      "published_at": "2026-12-10T17:15:06Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1308,
+      "title": "Gamers WON.. 97% of Players Have QUIT GTA 6 Already‼️😭 - Asmongold, xQC on GTA 6 Gameplay PS5 & Xbox",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T17:21:56.559928Z",
+      "video_id": "RfF8k51ZRFU"
+    },
     "RgKcyG61-3Y": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "channel_name": "Latent Space",
@@ -10266,6 +10285,25 @@
       "updated_at": "2026-11-29T18:43:49.183968Z",
       "video_id": "kppOakwIWNg"
     },
+    "kqZ8JSyvFnM": {
+      "channel_id": "UCm3kyBa06IbgVi7xSPWluwA",
+      "channel_name": "SSYNIC",
+      "estimated_cost_usd": 0.046682,
+      "first_seen_at": "2026-12-10T17:21:56.559928Z",
+      "input_tokens": 33747,
+      "model": "gemini-3.8-flash",
+      "note": "Published 45 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 5699,
+      "published_at": "2026-12-10T17:06:54Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 3898,
+      "title": "GIB MA FEUER #123 - YOLOLARY über Onlyfans, Geld, Stalker, Amalia, DMs, Twitch uvm",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T17:21:56.559928Z",
+      "video_id": "kqZ8JSyvFnM"
+    },
     "krjgBGi6Nes": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
@@ -11443,6 +11481,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-06T14:07:11.792263Z",
       "video_id": "qrKuqmJmz0Q"
+    },
+    "qrvfXwGx5n4": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "first_seen_at": "2026-12-10T17:21:56.559928Z",
+      "note": "Duration 58s is below minimum 900s.",
+      "published_at": "2026-12-10T17:00:00Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Ship before it feels ready",
+      "updated_at": "2026-12-10T17:21:56.559928Z",
+      "video_id": "qrvfXwGx5n4"
     },
     "rFWsrp1tm1k": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
