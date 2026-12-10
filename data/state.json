@@ -53,7 +53,7 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 21
+    "2026-12-10": 22
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -12050,6 +12050,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-09T15:12:23.436135Z",
       "video_id": "sOAU496wWM0"
+    },
+    "sRgEj89uRj8": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.009476,
+      "first_seen_at": "2026-12-10T21:20:55.027063Z",
+      "input_tokens": 6050,
+      "model": "gemini-3.8-flash",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1317,
+      "published_at": "2026-12-10T21:00:02Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 819,
+      "title": "HASAN IS DEAD... HOLY SH*T.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T21:20:55.027063Z",
+      "video_id": "sRgEj89uRj8"
     },
     "se9y1sJlRec": {
       "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
