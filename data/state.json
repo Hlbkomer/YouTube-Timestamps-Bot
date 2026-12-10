@@ -52,7 +52,7 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 7
+    "2026-12-10": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -12693,6 +12693,25 @@
       "title": "⚡️Anthropic: Know Before You IPO — Tanay Jaipuria, Wing VC",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "wX8nDtGIfYA"
+    },
+    "w_D7oCravg0": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.013764,
+      "first_seen_at": "2026-12-10T11:15:43.540443Z",
+      "input_tokens": 8257,
+      "model": "gemini-3.8-flash",
+      "note": "Published 13 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 2019,
+      "published_at": "2026-12-10T10:36:14Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1520,
+      "title": "NFA Live with Benjamin Cowen, Rob Wolff, Guy Turner - ITC Conference 2026",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-10T11:15:43.540443Z",
+      "video_id": "w_D7oCravg0"
     },
     "wapeAtrRJ5U": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
