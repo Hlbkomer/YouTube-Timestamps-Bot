@@ -7,7 +7,7 @@
     "2026-12-07": 4,
     "2026-12-08": 7,
     "2026-12-09": 5,
-    "2026-12-10": 4
+    "2026-12-10": 5
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -53,7 +53,7 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 19
+    "2026-12-10": 20
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -66,7 +66,6 @@
     "2026-12-07": 7
   },
   "hourly_comment_counts": {
-    "2026-12-07T19": 1,
     "2026-12-07T20": 1,
     "2026-12-07T21": 1,
     "2026-12-07T22": 1,
@@ -6955,6 +6954,19 @@
       "updated_at": "2026-11-29T15:54:53.373166Z",
       "video_id": "UXlFGRRhGRY"
     },
+    "UcoX_rzPAYs": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-10T20:13:15.912530Z",
+      "note": "Duration 64s is below minimum 900s.",
+      "published_at": "2026-12-10T20:12:00Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Junior Tafa vs Quentin Pasley",
+      "updated_at": "2026-12-10T20:13:15.912530Z",
+      "video_id": "UcoX_rzPAYs"
+    },
     "UdxX35SWZ4Y": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
       "channel_name": "Michael Bisping Podcast",
@@ -9013,6 +9025,19 @@
       "updated_at": "2026-12-09T01:12:47.350030Z",
       "video_id": "eL3fa2W483Q"
     },
+    "eOjvhy8Igq4": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-10T20:13:15.912530Z",
+      "note": "Duration 83s is below minimum 900s.",
+      "published_at": "2026-12-10T20:00:52Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "The Legendary Holy Grail | History's Mystery Files",
+      "updated_at": "2026-12-10T20:13:15.912530Z",
+      "video_id": "eOjvhy8Igq4"
+    },
     "ePByFbSGPIc": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -9481,6 +9506,25 @@
       "title": "UFO Sighting in England? ‼️😲",
       "updated_at": "2026-12-10T03:38:11.832520Z",
       "video_id": "gadsRbkLleY"
+    },
+    "gfNbM6M4xrc": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "estimated_cost_usd": 0.010696,
+      "first_seen_at": "2026-12-10T20:13:15.912530Z",
+      "input_tokens": 6992,
+      "model": "gemini-3.8-flash",
+      "note": "Published 7 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1454,
+      "published_at": "2026-12-10T20:00:30Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1178,
+      "title": "Most Shocking Archeological Discoveries of 2026 | Mysteries Unearthed with Danny Trejo | Part 1",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T20:13:15.912530Z",
+      "video_id": "gfNbM6M4xrc"
     },
     "gfbgmkM5ZEQ": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
