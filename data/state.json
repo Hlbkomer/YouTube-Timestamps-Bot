@@ -52,7 +52,7 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 6
+    "2026-12-10": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2331,6 +2331,25 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "8EPO4JsrKH4"
     },
+    "8Gxnd45Faxk": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "estimated_cost_usd": 0.012659,
+      "first_seen_at": "2026-12-10T05:01:58.957436Z",
+      "input_tokens": 10164,
+      "model": "gemini-3.8-flash",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1343,
+      "published_at": "2026-12-10T05:00:21Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 799,
+      "title": "UFO... Millions Are Starting To FREAK OUT❗😲 - Aliens, UFO, Why Files, Joe Rogan, Skinwalker, TikToks",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T05:01:58.957436Z",
+      "video_id": "8Gxnd45Faxk"
+    },
     "8KUS1fiohtk": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -3240,6 +3259,19 @@
       "title": "McDonald's Secret Meal Plan ‼️😭 (Limited Time)",
       "updated_at": "2026-11-29T22:01:47.279461Z",
       "video_id": "CyAB7ZAXbvk"
+    },
+    "D04zbG0MW-Y": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-10T05:01:58.957436Z",
+      "note": "Duration 44s is below minimum 900s.",
+      "published_at": "2026-12-10T04:53:48Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“If you disagree… just call each other out.”",
+      "updated_at": "2026-12-10T05:01:58.957436Z",
+      "video_id": "D04zbG0MW-Y"
     },
     "D0s70SuXTGU": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
