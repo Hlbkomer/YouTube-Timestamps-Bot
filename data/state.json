@@ -53,7 +53,7 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 20
+    "2026-12-10": 21
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -11402,6 +11402,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T18:21:16.510302Z",
       "video_id": "pb3lyT4T6Hk"
+    },
+    "pnthEQywdNY": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.012492,
+      "first_seen_at": "2026-12-10T20:47:00.246023Z",
+      "input_tokens": 8516,
+      "model": "gemini-3.8-flash",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2104,
+      "published_at": "2026-12-10T20:28:22Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1665,
+      "title": "FEDERAL CHARGES Brought Against James Krause, Minner, Molina, and Dulgarian; Betting Expert Explains",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T20:47:00.246023Z",
+      "video_id": "pnthEQywdNY"
     },
     "prSEP6gvGH0": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
