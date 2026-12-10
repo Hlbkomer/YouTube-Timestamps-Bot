@@ -51,7 +51,8 @@
     "2026-12-06": 18,
     "2026-12-07": 31,
     "2026-12-08": 26,
-    "2026-12-09": 23
+    "2026-12-09": 23,
+    "2026-12-10": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3988,6 +3989,25 @@
       "title": "Jacqueline Cavalcanti vs Michelle Montague",
       "updated_at": "2026-12-08T21:15:32.856910Z",
       "video_id": "HRAqPspUjk8"
+    },
+    "HYbvwgwt_uU": {
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "estimated_cost_usd": 0.009536,
+      "first_seen_at": "2026-12-10T00:15:45.811227Z",
+      "input_tokens": 5650,
+      "model": "gemini-3.8-flash",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1413,
+      "published_at": "2026-12-10T00:11:07Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 884,
+      "title": "Jeremy Corbell Drops a Truly BIZARRE Revelation",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-10T00:15:45.811227Z",
+      "video_id": "HYbvwgwt_uU"
     },
     "HZ2mgrfC2Sc": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
