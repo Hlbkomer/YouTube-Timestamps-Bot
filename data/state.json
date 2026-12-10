@@ -12008,6 +12008,19 @@
       "updated_at": "2026-11-29T17:47:44.423748Z",
       "video_id": "uBipJjkFFRY"
     },
+    "uC_GdW8Ixy8": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-10T14:15:39.579379Z",
+      "note": "Duration 52s is below minimum 900s.",
+      "published_at": "2026-12-10T14:00:25Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“Jumping back into the Cryptoverse.”",
+      "updated_at": "2026-12-10T14:15:39.579379Z",
+      "video_id": "uC_GdW8Ixy8"
+    },
     "uEBKa_5tbA4": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
