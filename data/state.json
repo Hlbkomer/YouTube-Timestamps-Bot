@@ -9827,6 +9827,19 @@
       "updated_at": "2026-12-08T01:23:34.304514Z",
       "video_id": "j2S98t_uyDM"
     },
+    "jAnTd9nBcsU": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-10T04:45:15.676758Z",
+      "note": "Older than 24h on first discovery.",
+      "published_at": "2026-12-08T21:19:18Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_old",
+      "title": "“Is this on-chain thing bullish or bearish?”",
+      "updated_at": "2026-12-10T04:45:15.676758Z",
+      "video_id": "jAnTd9nBcsU"
+    },
     "jB-LGQEm43w": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
