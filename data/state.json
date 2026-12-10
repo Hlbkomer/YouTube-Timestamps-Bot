@@ -8215,6 +8215,19 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "bdIoODXsu8k"
     },
+    "bigOW6Li1Ek": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-10T02:31:29.347925Z",
+      "note": "Duration 116s is below minimum 900s.",
+      "published_at": "2026-12-10T02:15:24Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Dana White & Eddie Hearn FACE OFF 😱",
+      "updated_at": "2026-12-10T02:31:29.347925Z",
+      "video_id": "bigOW6Li1Ek"
+    },
     "bxhUVcFkgyw": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
