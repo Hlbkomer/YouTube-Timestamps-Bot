@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T16:31:22.119963+00:00",
+  "generated_at": "2026-12-10T16:48:24.811897+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-10T16:31:15Z",
+    "mac_heartbeat_utc": "2026-12-10T16:48:00Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 183,
@@ -14,20 +14,20 @@
       "remaining_credits": 17
     },
     "gemini_usage": {
-      "tracked_videos": 215,
-      "total_input_tokens": 6826948,
-      "total_output_tokens": 632941,
-      "total_thoughts_tokens": 415158,
-      "total_cost_usd": 4.9989,
-      "today_cost_usd": 0.1418,
-      "avg_cost_per_video": 0.0233
+      "tracked_videos": 216,
+      "total_input_tokens": 6833842,
+      "total_output_tokens": 634156,
+      "total_thoughts_tokens": 415976,
+      "total_cost_usd": 5.0087,
+      "today_cost_usd": 0.1515,
+      "avg_cost_per_video": 0.0232
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 11,
+    "chapters_today": 12,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 295,
-    "total_shared_library": 362,
-    "archived_transcripts_count": 92,
+    "total_db_only": 296,
+    "total_shared_library": 363,
+    "archived_transcripts_count": 93,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.35,
     "provider_counts": {
-      "direct": 204,
+      "direct": 205,
       "supadata": 151,
       "shared": 7,
       "cached": 0
@@ -56,7 +56,7 @@
     },
     "shadowban_detected": true,
     "shadowban_note": "Paused (anonymous-api-key): 2/3 recent comments visible. Click Resume on dashboard when ready.",
-    "shadowban_checked_at": "2026-12-09T20:45:26.273630+00:00",
+    "shadowban_checked_at": "2026-12-10T16:48:01.462914+00:00",
     "mac_runner_paused": false,
     "bot_paused": false,
     "last_discovery_at": "2026-12-07T19:06:50.536654+00:00"
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-10",
       "comments": 0,
-      "db_only": 11,
-      "total": 11
+      "db_only": 12,
+      "total": 12
     }
   ],
   "queue_items": [],
@@ -431,7 +431,7 @@
       ],
       "comments_today": 0,
       "posted_count": 2,
-      "db_only_count": 8,
+      "db_only_count": 9,
       "total_likes": 4,
       "avg_likes": 2.0,
       "checked_comments": 2,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "aEUzTZ-wHB8",
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "title": "Velký posun v kauze kolem Vémoly! Co to znamená a v jaké fázi případu jsme? | Breakdown Reakce",
+      "status": "published_db_only",
+      "updated_at": "2026-12-10T16:48:02.639967+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 9,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 6894,
+      "output_tokens": 1215,
+      "estimated_cost_usd": 0.009727,
+      "note": "Published 9 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "MlasZDbo5YQ",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2591,
       "estimated_cost_usd": 0.016625,
       "note": "Published 21 chapters to shared library."
-    },
-    {
-      "video_id": "w-qJVSKI0zk",
-      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
-      "channel_name": "Latent Space",
-      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "status": "published_db_only",
-      "updated_at": "2026-12-06T17:45:34.606920+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 23,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 25558,
-      "output_tokens": 3075,
-      "estimated_cost_usd": 0.0307,
-      "note": "Published 23 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
     }
   ],
   "rejected_channel_items": [
