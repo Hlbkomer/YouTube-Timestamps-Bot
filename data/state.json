@@ -4566,6 +4566,19 @@
       "updated_at": "2026-12-06T18:38:19.491812Z",
       "video_id": "JJ_FipiI9lU"
     },
+    "JKVKcHHt3vQ": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "first_seen_at": "2026-12-11T04:03:29.171739Z",
+      "note": "Duration 32s is below minimum 900s.",
+      "published_at": "2026-12-11T03:52:29Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Alex Jones on Water Turning the Frogs GAY ‼️🌈",
+      "updated_at": "2026-12-11T04:03:29.171739Z",
+      "video_id": "JKVKcHHt3vQ"
+    },
     "JUELMyr-pi0": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -6382,6 +6395,19 @@
       "title": "LANGLEBEPAPA hier, DER BEWEIS. DIE CHATS SIND ZU 100% ECHT! - Kuchen Talks #1324",
       "updated_at": "2026-12-06T18:37:41.139412Z",
       "video_id": "RhOddFeoM2A"
+    },
+    "RmSPIJleQb0": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "first_seen_at": "2026-12-11T04:03:29.171739Z",
+      "note": "Duration 71s is below minimum 900s.",
+      "published_at": "2026-12-11T03:49:09Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "New York City is GTA 7‼️☠️☠️",
+      "updated_at": "2026-12-11T04:03:29.171739Z",
+      "video_id": "RmSPIJleQb0"
     },
     "Rn7K-KfMeuc": {
       "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
