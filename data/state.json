@@ -7,7 +7,8 @@
     "2026-12-07": 4,
     "2026-12-08": 7,
     "2026-12-09": 5,
-    "2026-12-10": 6
+    "2026-12-10": 6,
+    "2026-12-11": 1
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -42,6 +43,9 @@
       "UCeDNCzyWtX6Y1ThbVuxbrtw": 1,
       "UCgiZs0J_0KaxmdccCUJuYdg": 1,
       "UCr78AIw8O_HGs2jMUAGEp_g": 1
+    },
+    "2026-12-11": {
+      "UCz3SOWhRElo3dh4qAEa5_Og": 1
     }
   },
   "daily_chapter_counts": {
@@ -54,7 +58,7 @@
     "2026-12-08": 26,
     "2026-12-09": 23,
     "2026-12-10": 24,
-    "2026-12-11": 5
+    "2026-12-11": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -64,9 +68,12 @@
     "2026-12-04": 3,
     "2026-12-05": 8,
     "2026-12-06": 1,
-    "2026-12-07": 7
+    "2026-12-07": 7,
+    "2026-12-11": 1
   },
-  "hourly_comment_counts": {},
+  "hourly_comment_counts": {
+    "2026-12-11T15": 1
+  },
   "last_discovery_at": "2026-12-07T19:06:50.536654Z",
   "mac_runner_paused": false,
   "shadowban_checked_at": "2026-12-11T15:38:21.868883Z",
@@ -6337,6 +6344,25 @@
       "updated_at": "2026-12-10T15:45:39.202133Z",
       "video_id": "RKI1TkLNQMA"
     },
+    "RN0RgOeBXNE": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "estimated_cost_usd": 0.021881,
+      "first_seen_at": "2026-12-11T15:47:24.769464Z",
+      "input_tokens": 16464,
+      "model": "gemini-3.8-flash",
+      "note": "Published 23 chapters to shared DB only (Per-run comment cap reached (1).).",
+      "output_tokens": 2542,
+      "published_at": "2026-12-11T15:30:33Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1641,
+      "title": "AI Is Fast to Try and Slow to Adopt. Here’s Why.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-11T15:47:24.769464Z",
+      "video_id": "RN0RgOeBXNE"
+    },
     "RSZ2Apn4kL0": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
       "channel_name": "Nuxanor",
@@ -12091,6 +12117,26 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T17:51:41.807313Z",
       "video_id": "rnt0wEc9YmI"
+    },
+    "rovRrdtA-Ag": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "comment_id": "UgykHkjjRrMUmn9TNbl4AaABAg",
+      "estimated_cost_usd": 0.010495,
+      "first_seen_at": "2026-12-11T15:47:24.769464Z",
+      "input_tokens": 8798,
+      "model": "gemini-3.8-flash",
+      "note": "Posted 12 chapters.",
+      "output_tokens": 1039,
+      "published_at": "2026-12-11T15:37:10Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "thoughts_tokens": 473,
+      "title": "Hořký konec v OKTAGONu! Surdu se opřel do promotéra! Novotný reaguje | Breakdown Reakce",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-11T15:47:24.769464Z",
+      "video_id": "rovRrdtA-Ag"
     },
     "rsC3sf7EXV8": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
