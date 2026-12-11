@@ -54,7 +54,7 @@
     "2026-12-08": 26,
     "2026-12-09": 23,
     "2026-12-10": 24,
-    "2026-12-11": 1
+    "2026-12-11": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5585,6 +5585,25 @@
       "title": "BREAKDOWN 283: RFA 35, PML 22 a Komentáře",
       "updated_at": "2026-12-01T16:39:34.079906Z",
       "video_id": "NP2OirROL6I"
+    },
+    "NQugRxfNVEo": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "estimated_cost_usd": 0.015455,
+      "first_seen_at": "2026-12-11T05:10:13.450159Z",
+      "input_tokens": 9817,
+      "model": "gemini-3.8-flash",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2158,
+      "published_at": "2026-12-11T05:00:23Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1531,
+      "title": "Everyone is Starting To See What's Happening in America & Canada... And It's Making People Angry",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-11T05:10:13.450159Z",
+      "video_id": "NQugRxfNVEo"
     },
     "NYFGCESmikA": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
