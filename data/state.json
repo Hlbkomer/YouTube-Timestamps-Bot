@@ -53,7 +53,8 @@
     "2026-12-07": 31,
     "2026-12-08": 26,
     "2026-12-09": 23,
-    "2026-12-10": 24
+    "2026-12-10": 24,
+    "2026-12-11": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1463,14 +1464,20 @@
     "518_fCgmidk": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.032428,
       "first_seen_at": "2026-12-11T01:32:45.223902Z",
-      "note": "youtube-transcript-api-direct found no transcript yet for 518_fCgmidk: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=518_fCgmidk! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "input_tokens": 25712,
+      "model": "gemini-3.8-flash",
+      "note": "Published 34 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3505,
       "published_at": "2026-12-11T01:09:57Z",
       "retry_count": 1,
-      "shared_published": false,
-      "status": "pending_transcript",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2275,
       "title": "I can explain..",
-      "updated_at": "2026-12-11T01:32:45.223902Z",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-11T01:49:30.596673Z",
       "video_id": "518_fCgmidk"
     },
     "51ds7IU7ZL8": {
