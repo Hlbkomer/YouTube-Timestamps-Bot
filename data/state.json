@@ -3746,6 +3746,21 @@
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "F-mPAkW9QoE"
     },
+    "F1mSmv7yA9k": {
+      "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
+      "channel_name": "KuchenTV",
+      "first_seen_at": "2026-12-11T18:01:07.488162Z",
+      "model": "gemini-3.8-flash",
+      "note": "Published 21 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "published_at": "2026-12-11T17:00:24Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "ANNE WÜNSCHE ist die SCHRECKLICHSTE MUTTER EVER - Kuchen Talks #1328",
+      "transcript_provider": "shared-chapters",
+      "updated_at": "2026-12-11T18:01:07.488162Z",
+      "video_id": "F1mSmv7yA9k"
+    },
     "F3WAlwgBibU": {
       "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
       "channel_name": "Raj Shamani",
@@ -5947,6 +5962,21 @@
       "title": "A Massive Purge Has Begun! Powerful Techniques For Psychic Protection & Sovereignty | Laura Van Tyne",
       "updated_at": "2026-11-29T21:58:16.917286Z",
       "video_id": "OkqjB0Q-mV4"
+    },
+    "OxS5YetSmPQ": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "first_seen_at": "2026-12-11T18:01:07.488162Z",
+      "model": "gemini-3.8-flash",
+      "note": "Published 14 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "published_at": "2026-12-11T16:00:09Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "title": "This instantly backfired..",
+      "transcript_provider": "shared-chapters",
+      "updated_at": "2026-12-11T18:01:07.488162Z",
+      "video_id": "OxS5YetSmPQ"
     },
     "P735f1xlpL0": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
@@ -13922,6 +13952,19 @@
       "title": "TAKHLE UŽ NE! Co teď po druhé KO prohře čeká Jiřího Procházku? | Breakdown Reakce",
       "updated_at": "2026-12-01T16:39:34.079906Z",
       "video_id": "yPVYQO51jGo"
+    },
+    "yYWIsjbwSBo": {
+      "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
+      "channel_name": "Lucrative James",
+      "first_seen_at": "2026-12-11T18:01:07.488162Z",
+      "note": "Duration 131s is below minimum 900s.",
+      "published_at": "2026-12-11T17:14:12Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "MMA is the most profitable sport for betting 💰\r \r Shout out  @alexmonahan",
+      "updated_at": "2026-12-11T18:01:07.488162Z",
+      "video_id": "yYWIsjbwSBo"
     },
     "y_M_Ma4vkPg": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",

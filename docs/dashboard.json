@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T17:13:01.021206+00:00",
+  "generated_at": "2026-12-11T18:01:22.344371+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "cloud-dashboard",
-    "mac_heartbeat_utc": "2026-12-11T17:12:04Z",
+    "runner_label": "cloud-failover",
+    "mac_heartbeat_utc": "2026-12-11T17:13:20Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 185,
@@ -36,8 +36,8 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 69,
-    "total_db_only": 316,
-    "total_shared_library": 385,
+    "total_db_only": 318,
+    "total_shared_library": 387,
     "archived_transcripts_count": 117,
     "total_likes": 153,
     "total_replies": 9,
@@ -45,7 +45,7 @@
     "provider_counts": {
       "direct": 225,
       "supadata": 153,
-      "shared": 7,
+      "shared": 9,
       "cached": 0
     },
     "queue_counts": {
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-11",
       "comments": 2,
-      "db_only": 8,
-      "total": 10
+      "db_only": 10,
+      "total": 12
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 12,
-      "db_only_count": 25,
+      "db_only_count": 26,
       "total_likes": 81,
       "avg_likes": 7.36,
       "checked_comments": 11,
@@ -611,7 +611,7 @@
       ],
       "comments_today": 0,
       "posted_count": 1,
-      "db_only_count": 2,
+      "db_only_count": 3,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 1,
@@ -731,6 +731,46 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "F1mSmv7yA9k",
+      "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
+      "channel_name": "KuchenTV",
+      "title": "ANNE WÜNSCHE ist die SCHRECKLICHSTE MUTTER EVER - Kuchen Talks #1328",
+      "status": "published_db_only",
+      "updated_at": "2026-12-11T18:01:07.488162+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "shared-chapters",
+      "chapters_count": 21,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": null,
+      "output_tokens": null,
+      "estimated_cost_usd": null,
+      "note": "Published 21 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
+    {
+      "video_id": "OxS5YetSmPQ",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "This instantly backfired..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-11T18:01:07.488162+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "shared-chapters",
+      "chapters_count": 14,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": null,
+      "output_tokens": null,
+      "estimated_cost_usd": null,
+      "note": "Published 14 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "QfeVVXfujXE",
       "channel_id": "UC-RMsF5CDKeaREuHUmAlR5Q",
@@ -2690,46 +2730,6 @@
       "output_tokens": 1692,
       "estimated_cost_usd": 0.002739,
       "note": "Published 50 chapters via OpenAI Batch API (DB-only)."
-    },
-    {
-      "video_id": "UPfN2G0RyQM",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2450 - Tommy Wood",
-      "status": "published_db_only",
-      "updated_at": "2026-12-07T19:31:46.252508+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 37,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 34023,
-      "output_tokens": 1983,
-      "estimated_cost_usd": 0.002197,
-      "note": "Published 37 chapters via OpenAI Batch API (DB-only)."
-    },
-    {
-      "video_id": "ZyG8FSeTFKA",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2459 - Jim Breuer",
-      "status": "published_db_only",
-      "updated_at": "2026-12-07T19:31:46.252508+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 38,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 47806,
-      "output_tokens": 3732,
-      "estimated_cost_usd": 0.003323,
-      "note": "Published 38 chapters via OpenAI Batch API (DB-only)."
     }
   ],
   "rejected_channel_items": [
