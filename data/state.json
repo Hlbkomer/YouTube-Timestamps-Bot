@@ -59,7 +59,7 @@
     "2026-12-08": 26,
     "2026-12-09": 23,
     "2026-12-10": 24,
-    "2026-12-11": 9
+    "2026-12-11": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6254,6 +6254,25 @@
       "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "Qe9d9dWyED0"
+    },
+    "QfeVVXfujXE": {
+      "channel_id": "UC-RMsF5CDKeaREuHUmAlR5Q",
+      "channel_name": "Platinum Mike Perry",
+      "estimated_cost_usd": 0.006738,
+      "first_seen_at": "2026-12-11T17:12:59.324132Z",
+      "input_tokens": 4514,
+      "model": "gemini-3.8-flash",
+      "note": "Published 7 chapters to shared library.",
+      "output_tokens": 894,
+      "published_at": "2026-12-11T15:02:27Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 654,
+      "title": "Mike Perry Predicts UFC 335 | Oliveira vs. Lopes, Pereira vs. Pavlovich & More",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-11T17:12:59.324132Z",
+      "video_id": "QfeVVXfujXE"
     },
     "Qg4rJwFhloo": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
