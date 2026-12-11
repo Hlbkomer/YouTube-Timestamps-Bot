@@ -54,7 +54,7 @@
     "2026-12-08": 26,
     "2026-12-09": 23,
     "2026-12-10": 24,
-    "2026-12-11": 3
+    "2026-12-11": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -11743,6 +11743,25 @@
       "title": "Dating Culture,WhatsApp Migration &Cloud Storage, Postpaid vs Prepaid Plans, AI &Software Ecosystems",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "qHIuk6xxqxs"
+    },
+    "qPDybUrE06k": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.015613,
+      "first_seen_at": "2026-12-11T13:32:35.217195Z",
+      "input_tokens": 8287,
+      "model": "gemini-3.8-flash",
+      "note": "Published 18 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2506,
+      "published_at": "2026-12-11T13:00:05Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1839,
+      "title": "Bitcoin: Dubious Speculation",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-11T13:32:35.217195Z",
+      "video_id": "qPDybUrE06k"
     },
     "qbSGP5VPiLg": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
