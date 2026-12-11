@@ -59,7 +59,7 @@
     "2026-12-08": 26,
     "2026-12-09": 23,
     "2026-12-10": 24,
-    "2026-12-11": 13
+    "2026-12-11": 14
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4575,6 +4575,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T16:02:22.600498Z",
       "video_id": "J3SIbt2s28Y"
+    },
+    "J6o6D542-bw": {
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "estimated_cost_usd": 0.008485,
+      "first_seen_at": "2026-12-11T23:45:38.474408Z",
+      "input_tokens": 4668,
+      "model": "gemini-3.8-flash",
+      "note": "Published 13 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1329,
+      "published_at": "2026-12-11T23:36:28Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 864,
+      "title": "Jay Stratton Drops a Truly BIZARRE Revelation",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-11T23:45:38.474408Z",
+      "video_id": "J6o6D542-bw"
     },
     "J9UkXnWNrn0": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
