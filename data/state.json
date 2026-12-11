@@ -54,7 +54,7 @@
     "2026-12-08": 26,
     "2026-12-09": 23,
     "2026-12-10": 24,
-    "2026-12-11": 4
+    "2026-12-11": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6200,6 +6200,19 @@
       "title": "Be careful betting on this fight ⚠️",
       "updated_at": "2026-12-01T05:00:58.894113Z",
       "video_id": "QXF3tbYcRao"
+    },
+    "QaovBQ64T_4": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-11T15:13:25.595347Z",
+      "note": "Duration 50s is below minimum 900s.",
+      "published_at": "2026-12-11T14:42:17Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“Listen to other people’s opinions as well.”",
+      "updated_at": "2026-12-11T15:13:25.595347Z",
+      "video_id": "QaovBQ64T_4"
     },
     "Qe9d9dWyED0": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
@@ -13848,6 +13861,25 @@
       "title": "GTA VI LEAKS JUST DESTROYED THE WHOLE COMPANY... HAHAHAHAHA.",
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "ypW-tllkq5g"
+    },
+    "yqpXCvNrWBo": {
+      "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
+      "channel_name": "Nuxanor",
+      "estimated_cost_usd": 0.047507,
+      "first_seen_at": "2026-12-11T15:13:25.595347Z",
+      "input_tokens": 47893,
+      "model": "gemini-3.8-flash",
+      "note": "Published 34 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3090,
+      "published_at": "2026-12-11T15:00:05Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1792,
+      "title": "🚨 HOLY F**K... THIS HAS NEVER HAPPENED BEFORE 🚨",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-11T15:13:25.595347Z",
+      "video_id": "yqpXCvNrWBo"
     },
     "yukM-KhDN3A": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
