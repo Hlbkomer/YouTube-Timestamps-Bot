@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:14:06.563780+00:00",
+  "generated_at": "2026-12-11T15:38:21.890724+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -54,9 +54,9 @@
       "pending_publish": 0,
       "failed": 0
     },
-    "shadowban_detected": true,
-    "shadowban_note": "Paused (anonymous-api-key): 2/3 recent comments visible. Click Resume on dashboard when ready.",
-    "shadowban_checked_at": "2026-12-10T22:30:56.816279+00:00",
+    "shadowban_detected": false,
+    "shadowban_note": "Manually reset via CLI.",
+    "shadowban_checked_at": "2026-12-11T15:38:21.868883+00:00",
     "mac_runner_paused": false,
     "bot_paused": false,
     "last_discovery_at": "2026-12-07T19:06:50.536654+00:00"
