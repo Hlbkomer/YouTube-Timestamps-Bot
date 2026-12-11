@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-11T16:38:47.318061+00:00",
+  "generated_at": "2026-12-11T17:01:07.368633+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-11T16:38:40Z",
+    "runner_label": "cloud-dashboard",
+    "mac_heartbeat_utc": "2026-12-11T16:55:23Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 183,
+      "used_credits": 184,
       "max_credits": 200,
-      "remaining_credits": 17
+      "remaining_credits": 16
     },
     "gemini_usage": {
-      "tracked_videos": 236,
-      "total_input_tokens": 7194035,
-      "total_output_tokens": 687260,
-      "total_thoughts_tokens": 451659,
-      "total_cost_usd": 5.4582,
-      "today_cost_usd": 0.2095,
+      "tracked_videos": 237,
+      "total_input_tokens": 7210680,
+      "total_output_tokens": 689446,
+      "total_thoughts_tokens": 453256,
+      "total_cost_usd": 5.4788,
+      "today_cost_usd": 0.2301,
       "avg_cost_per_video": 0.0231
     },
     "vip_channels_count": 15,
@@ -27,24 +27,24 @@
     "max_bot_pool_channels": 30,
     "comments_today": 2,
     "max_comments_per_day": 8,
-    "chapters_today": 8,
+    "chapters_today": 9,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
     "bot_pool_chapters_today": 1,
     "max_bot_pool_chapters_per_day": 20,
-    "comments_this_hour": 1,
+    "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 69,
-    "total_db_only": 314,
-    "total_shared_library": 383,
-    "archived_transcripts_count": 113,
+    "total_db_only": 315,
+    "total_shared_library": 384,
+    "archived_transcripts_count": 114,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.35,
     "provider_counts": {
       "direct": 225,
-      "supadata": 151,
+      "supadata": 152,
       "shared": 7,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-11",
       "comments": 2,
-      "db_only": 6,
-      "total": 8
+      "db_only": 7,
+      "total": 9
     }
   ],
   "queue_items": [],
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "8zjPDdLGsG4",
+      "channel_id": "UC74aMxjWUPWpRRZX0zYxSZw",
+      "channel_name": "Spinnin Backfist MMA Show",
+      "title": "UFC 335 PREVIEW: Dana White/Eddie Hearn Crash Out + Fury/Joshua  Presser Debacle And UFC Cleveland",
+      "status": "published_db_only",
+      "updated_at": "2026-12-11T17:01:05.501693+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 16,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 16645,
+      "output_tokens": 2186,
+      "estimated_cost_usd": 0.020681,
+      "note": "Published 16 chapters to shared library."
+    },
     {
       "video_id": "o2TEXwwVK0A",
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2586,
       "estimated_cost_usd": 0.002986,
       "note": "Published 36 chapters via OpenAI Batch API (DB-only)."
-    },
-    {
-      "video_id": "lin3c35IyB0",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2457 - Michael Malice",
-      "status": "published_db_only",
-      "updated_at": "2026-12-07T19:31:46.252508+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 35,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 47155,
-      "output_tokens": 1903,
-      "estimated_cost_usd": 0.002834,
-      "note": "Published 35 chapters via OpenAI Batch API (DB-only)."
     }
   ],
   "rejected_channel_items": [

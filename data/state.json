@@ -59,7 +59,7 @@
     "2026-12-08": 26,
     "2026-12-09": 23,
     "2026-12-10": 24,
-    "2026-12-11": 8
+    "2026-12-11": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2525,6 +2525,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-03T16:15:40.533810Z",
       "video_id": "8vZEy71xyoU"
+    },
+    "8zjPDdLGsG4": {
+      "channel_id": "UC74aMxjWUPWpRRZX0zYxSZw",
+      "channel_name": "Spinnin Backfist MMA Show",
+      "estimated_cost_usd": 0.020681,
+      "first_seen_at": "2026-12-11T17:01:05.501693Z",
+      "input_tokens": 16645,
+      "model": "gemini-3.8-flash",
+      "note": "Published 16 chapters to shared library.",
+      "output_tokens": 2186,
+      "published_at": "2026-12-09T22:30:37Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1597,
+      "title": "UFC 335 PREVIEW: Dana White/Eddie Hearn Crash Out + Fury/Joshua  Presser Debacle And UFC Cleveland",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-11T17:01:05.501693Z",
+      "video_id": "8zjPDdLGsG4"
     },
     "90B2WCPUrRo": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
