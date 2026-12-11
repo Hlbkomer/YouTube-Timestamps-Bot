@@ -45,6 +45,7 @@
       "UCr78AIw8O_HGs2jMUAGEp_g": 1
     },
     "2026-12-11": {
+      "UCjuKQCmKlCtrPL2wl1uIphQ": 1,
       "UCz3SOWhRElo3dh4qAEa5_Og": 1
     }
   },
@@ -58,7 +59,7 @@
     "2026-12-08": 26,
     "2026-12-09": 23,
     "2026-12-10": 24,
-    "2026-12-11": 7
+    "2026-12-11": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -69,10 +70,11 @@
     "2026-12-05": 8,
     "2026-12-06": 1,
     "2026-12-07": 7,
-    "2026-12-11": 1
+    "2026-12-11": 2
   },
   "hourly_comment_counts": {
-    "2026-12-11T15": 1
+    "2026-12-11T15": 1,
+    "2026-12-11T16": 1
   },
   "last_discovery_at": "2026-12-07T19:06:50.536654Z",
   "mac_runner_paused": false,
@@ -11239,6 +11241,26 @@
       "title": "The Arctic's MOST DANGEROUS Predator | Mountain Men: Wild North",
       "updated_at": "2026-12-08T19:15:38.371870Z",
       "video_id": "o0sJkXlExW0"
+    },
+    "o2TEXwwVK0A": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "comment_id": "UgyZjtkGZaqPc-GHaIJ4AaABAg",
+      "estimated_cost_usd": 0.012996,
+      "first_seen_at": "2026-12-11T16:04:54.635052Z",
+      "input_tokens": 10358,
+      "model": "gemini-3.8-flash",
+      "note": "Posted 15 chapters.",
+      "output_tokens": 1394,
+      "published_at": "2026-12-11T15:30:17Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "posted",
+      "thoughts_tokens": 845,
+      "title": "Emiru Asmongold Situation Just Got Worse…",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-11T16:04:54.635052Z",
+      "video_id": "o2TEXwwVK0A"
     },
     "o33qsiVAT1U": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",

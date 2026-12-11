@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T15:48:15.882156+00:00",
+  "generated_at": "2026-12-11T16:05:21.736434+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-11T15:47:23Z",
+    "mac_heartbeat_utc": "2026-12-11T16:04:53Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 183,
@@ -14,20 +14,20 @@
       "remaining_credits": 17
     },
     "gemini_usage": {
-      "tracked_videos": 235,
-      "total_input_tokens": 7183677,
-      "total_output_tokens": 685866,
-      "total_thoughts_tokens": 450814,
-      "total_cost_usd": 5.4452,
-      "today_cost_usd": 0.1965,
-      "avg_cost_per_video": 0.0232
+      "tracked_videos": 236,
+      "total_input_tokens": 7194035,
+      "total_output_tokens": 687260,
+      "total_thoughts_tokens": 451659,
+      "total_cost_usd": 5.4582,
+      "today_cost_usd": 0.2095,
+      "avg_cost_per_video": 0.0231
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
-    "comments_today": 1,
+    "comments_today": 2,
     "max_comments_per_day": 8,
-    "chapters_today": 7,
+    "chapters_today": 8,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -35,15 +35,15 @@
     "max_bot_pool_chapters_per_day": 20,
     "comments_this_hour": 1,
     "max_comments_per_hour": 1,
-    "total_posted": 68,
+    "total_posted": 69,
     "total_db_only": 314,
-    "total_shared_library": 382,
-    "archived_transcripts_count": 112,
+    "total_shared_library": 383,
+    "archived_transcripts_count": 113,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.35,
     "provider_counts": {
-      "direct": 224,
+      "direct": 225,
       "supadata": 151,
       "shared": 7,
       "cached": 0
@@ -142,9 +142,9 @@
     },
     {
       "date": "2026-12-11",
-      "comments": 1,
+      "comments": 2,
       "db_only": 6,
-      "total": 7
+      "total": 8
     }
   ],
   "queue_items": [],
@@ -295,13 +295,13 @@
       "languages": [
         "en"
       ],
-      "comments_today": 0,
-      "posted_count": 4,
+      "comments_today": 1,
+      "posted_count": 5,
       "db_only_count": 8,
       "total_likes": 1,
       "avg_likes": 0.25,
       "checked_comments": 4,
-      "last_posted_at": "2026-12-05T16:07:00.794965+00:00"
+      "last_posted_at": "2026-12-11T16:04:54.635052+00:00"
     },
     {
       "name": "Lucrative James",
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "o2TEXwwVK0A",
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "title": "Emiru Asmongold Situation Just Got Worse…",
+      "status": "posted",
+      "updated_at": "2026-12-11T16:04:54.635052+00:00",
+      "comment_id": "UgyZjtkGZaqPc-GHaIJ4AaABAg",
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 15,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 10358,
+      "output_tokens": 1394,
+      "estimated_cost_usd": 0.012996,
+      "note": "Posted 15 chapters."
+    },
     {
       "video_id": "RN0RgOeBXNE",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
@@ -2710,26 +2730,6 @@
       "output_tokens": 1903,
       "estimated_cost_usd": 0.002834,
       "note": "Published 35 chapters via OpenAI Batch API (DB-only)."
-    },
-    {
-      "video_id": "qFwiXyZHYbU",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2454 - Robert Malone, MD",
-      "status": "published_db_only",
-      "updated_at": "2026-12-07T19:31:46.252508+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 36,
-      "shared_published": true,
-      "model": "gpt-6-luna",
-      "input_tokens": 34432,
-      "output_tokens": 2704,
-      "estimated_cost_usd": 0.002398,
-      "note": "Published 36 chapters via OpenAI Batch API (DB-only)."
     }
   ],
   "rejected_channel_items": [
