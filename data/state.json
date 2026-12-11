@@ -6153,6 +6153,19 @@
       "updated_at": "2026-12-02T02:15:32.998820Z",
       "video_id": "PxfQis8TsLo"
     },
+    "Q-r1rEid0S0": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-11T19:15:36.564571Z",
+      "note": "Duration 835s is below minimum 900s.",
+      "published_at": "2026-12-11T19:00:28Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Underground Anomaly Reveals Man Made Structure | The Curse of Oak Island",
+      "updated_at": "2026-12-11T19:15:36.564571Z",
+      "video_id": "Q-r1rEid0S0"
+    },
     "Q1N-OLQhXxE": {
       "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
       "channel_name": "STANDASHOW",
