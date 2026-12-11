@@ -7161,6 +7161,19 @@
       "updated_at": "2026-12-09T15:46:37.186806Z",
       "video_id": "U1YKKffMu6Y"
     },
+    "U8OdWEXP9do": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-11T20:15:38.086574Z",
+      "note": "Duration 490s is below minimum 900s.",
+      "published_at": "2026-12-11T20:00:18Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "The Monsters that Come at Christmas | Haunted History",
+      "updated_at": "2026-12-11T20:15:38.086574Z",
+      "video_id": "U8OdWEXP9do"
+    },
     "U9gIxt8J_uk": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -12497,6 +12510,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-10T21:20:55.027063Z",
       "video_id": "sRgEj89uRj8"
+    },
+    "sSRGpLuHKh4": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-11T20:15:38.086574Z",
+      "note": "Video is region-restricted to 1 countries (US).",
+      "published_at": "2026-12-11T20:00:10Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_region_restricted",
+      "title": "Are We Evolving Through Extraterrestrial Technology? *Marathon* | Ancient Aliens",
+      "updated_at": "2026-12-11T20:15:38.086574Z",
+      "video_id": "sSRGpLuHKh4"
     },
     "se9y1sJlRec": {
       "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
