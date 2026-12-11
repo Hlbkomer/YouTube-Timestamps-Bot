@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T06:17:33.369912+00:00",
+  "generated_at": "2026-12-11T06:35:06.459993+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-11T06:17:25Z",
+    "mac_heartbeat_utc": "2026-12-11T06:34:10Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 183,
@@ -14,20 +14,20 @@
       "remaining_credits": 17
     },
     "gemini_usage": {
-      "tracked_videos": 230,
-      "total_input_tokens": 7063328,
-      "total_output_tokens": 670316,
-      "total_thoughts_tokens": 441104,
-      "total_cost_usd": 5.2966,
-      "today_cost_usd": 0.0479,
-      "avg_cost_per_video": 0.023
+      "tracked_videos": 231,
+      "total_input_tokens": 7102235,
+      "total_output_tokens": 676689,
+      "total_thoughts_tokens": 445069,
+      "total_cost_usd": 5.3497,
+      "today_cost_usd": 0.101,
+      "avg_cost_per_video": 0.0232
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 2,
+    "chapters_today": 3,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,21 +36,21 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 67,
-    "total_db_only": 310,
-    "total_shared_library": 377,
-    "archived_transcripts_count": 107,
+    "total_db_only": 311,
+    "total_shared_library": 378,
+    "archived_transcripts_count": 108,
     "total_likes": 153,
     "total_replies": 9,
     "avg_likes_overall": 2.35,
     "provider_counts": {
-      "direct": 219,
+      "direct": 220,
       "supadata": 151,
       "shared": 7,
       "cached": 0
     },
     "queue_counts": {
       "pending_live": 0,
-      "pending_transcript": 1,
+      "pending_transcript": 0,
       "pending_publish": 0,
       "failed": 0
     },
@@ -143,21 +143,11 @@
     {
       "date": "2026-12-11",
       "comments": 0,
-      "db_only": 2,
-      "total": 2
+      "db_only": 3,
+      "total": 3
     }
   ],
-  "queue_items": [
-    {
-      "video_id": "Zei2ZoXRvHU",
-      "channel_name": "Asmongold TV",
-      "title": "I Watched the Game Awards 2026",
-      "status": "pending_transcript",
-      "retry_count": 2,
-      "updated_at": "2026-12-11T06:17:26.409959+00:00",
-      "note": "youtube-transcript-api-direct found no transcript yet for Zei2ZoXRvHU: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Zei2ZoXRvHU! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
-    }
-  ],
+  "queue_items": [],
   "channels": [
     {
       "name": "PowerfulJRE",
@@ -219,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 12,
-      "db_only_count": 24,
+      "db_only_count": 25,
       "total_likes": 81,
       "avg_likes": 7.36,
       "checked_comments": 11,
@@ -741,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "Zei2ZoXRvHU",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "I Watched the Game Awards 2026",
+      "status": "published_db_only",
+      "updated_at": "2026-12-11T06:34:11.258363+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 67,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 38907,
+      "output_tokens": 6373,
+      "estimated_cost_usd": 0.053079,
+      "note": "Published 67 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "NQugRxfNVEo",
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
@@ -2720,26 +2730,6 @@
       "output_tokens": 889,
       "estimated_cost_usd": 0.008043,
       "note": "Posted 7 chapters."
-    },
-    {
-      "video_id": "WoTZ1IyJTDU",
-      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
-      "channel_name": "MorePegasus",
-      "title": "Asmongold Girlfriend Situation Just Went Nuclear..",
-      "status": "published_db_only",
-      "updated_at": "2026-12-07T15:45:36.261692+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 23,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 11186,
-      "output_tokens": 2764,
-      "estimated_cost_usd": 0.015963,
-      "note": "Published 23 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
     }
   ],
   "rejected_channel_items": [

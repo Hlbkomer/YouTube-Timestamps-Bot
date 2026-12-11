@@ -54,7 +54,7 @@
     "2026-12-08": 26,
     "2026-12-09": 23,
     "2026-12-10": 24,
-    "2026-12-11": 2
+    "2026-12-11": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8033,14 +8033,20 @@
     "Zei2ZoXRvHU": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.053079,
       "first_seen_at": "2026-12-11T06:00:41.594531Z",
-      "note": "youtube-transcript-api-direct found no transcript yet for Zei2ZoXRvHU: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Zei2ZoXRvHU! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "input_tokens": 38907,
+      "model": "gemini-3.8-flash",
+      "note": "Published 67 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 6373,
       "published_at": "2026-12-11T05:44:35Z",
       "retry_count": 2,
-      "shared_published": false,
-      "status": "pending_transcript",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 3965,
       "title": "I Watched the Game Awards 2026",
-      "updated_at": "2026-12-11T06:17:26.409959Z",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-11T06:34:11.258363Z",
       "video_id": "Zei2ZoXRvHU"
     },
     "ZmejzHXudq0": {
