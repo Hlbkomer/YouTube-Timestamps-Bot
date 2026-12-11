@@ -10567,6 +10567,19 @@
       "updated_at": "2026-12-05T02:19:21.334289Z",
       "video_id": "kSEUoL-VPI4"
     },
+    "kngAigbnIes": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-11T14:56:40.020551Z",
+      "note": "Channel is configured to skip livestreams and livestream VODs.",
+      "published_at": "2026-12-11T14:40:44Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_livestream",
+      "title": "Eddie Hearn Rattles Dana White, Fury-Joshua Finally Here, BMF Title Dead? | The Craic | 12/11/26",
+      "updated_at": "2026-12-11T14:56:40.020551Z",
+      "video_id": "kngAigbnIes"
+    },
     "koNXO_ylVMk": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
