@@ -59,7 +59,7 @@
     "2026-12-08": 26,
     "2026-12-09": 23,
     "2026-12-10": 24,
-    "2026-12-11": 10
+    "2026-12-11": 12
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4404,6 +4404,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-06T04:15:34.693978Z",
       "video_id": "IeCEMjHmd4Q"
+    },
+    "ImRC4wovd08": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.020756,
+      "first_seen_at": "2026-12-11T18:15:44.286708Z",
+      "input_tokens": 11210,
+      "model": "gemini-3.8-flash",
+      "note": "Published 25 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 3293,
+      "published_at": "2026-12-11T18:00:26Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2359,
+      "title": "WATCH EVERYONE REALIZE I WAS RIGHT ALL ALONG... BAHAHAHAHAHA.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-11T18:15:44.286708Z",
+      "video_id": "ImRC4wovd08"
     },
     "IsCQwOXi6XI": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -14087,6 +14106,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-02T00:15:35.270385Z",
       "video_id": "z5lVTQyXOFc"
+    },
+    "zBhEoGRhM0s": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.051336,
+      "first_seen_at": "2026-12-11T18:15:44.286708Z",
+      "input_tokens": 39163,
+      "model": "gemini-3.8-flash",
+      "note": "Published 45 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 5857,
+      "published_at": "2026-12-11T18:00:10Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 4101,
+      "title": "JRE MMA Show #190 with Arman Tsarukyan",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-11T18:15:44.286708Z",
+      "video_id": "zBhEoGRhM0s"
     },
     "zIVMw9gG_es": {
       "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
