@@ -3774,6 +3774,19 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "F3WAlwgBibU"
     },
+    "F5OAtR53ihU": {
+      "channel_id": "UCAuE2kmXd4bXA5IEA3hXhkA",
+      "channel_name": "Mythen Metzger",
+      "first_seen_at": "2026-12-11T18:30:59.238494Z",
+      "note": "Duration 54s is below minimum 900s.",
+      "published_at": "2026-12-11T18:23:44Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "11 12 2026 Neues Video in meiner neuen Kanalheimat",
+      "updated_at": "2026-12-11T18:30:59.238494Z",
+      "video_id": "F5OAtR53ihU"
+    },
     "FA6fjAK5KAo": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
