@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T05:44:01.897508+00:00",
+  "generated_at": "2026-12-11T06:00:48.900345+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-11T05:43:55Z",
+    "mac_heartbeat_utc": "2026-12-11T06:00:40Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 183,
@@ -50,7 +50,7 @@
     },
     "queue_counts": {
       "pending_live": 0,
-      "pending_transcript": 0,
+      "pending_transcript": 1,
       "pending_publish": 0,
       "failed": 0
     },
@@ -147,7 +147,17 @@
       "total": 2
     }
   ],
-  "queue_items": [],
+  "queue_items": [
+    {
+      "video_id": "Zei2ZoXRvHU",
+      "channel_name": "Asmongold TV",
+      "title": "I Watched the Game Awards 2026",
+      "status": "pending_transcript",
+      "retry_count": 1,
+      "updated_at": "2026-12-11T06:00:41.594531+00:00",
+      "note": "youtube-transcript-api-direct found no transcript yet for Zei2ZoXRvHU: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Zei2ZoXRvHU! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
+    }
+  ],
   "channels": [
     {
       "name": "PowerfulJRE",
