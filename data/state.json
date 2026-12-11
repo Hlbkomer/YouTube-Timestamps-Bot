@@ -6031,6 +6031,19 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "Q3j0E4eRF54"
     },
+    "Q8Gg5Jz10H4": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-11T03:13:25.945836Z",
+      "note": "Duration 44s is below minimum 900s.",
+      "published_at": "2026-12-11T02:55:35Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“This is an opportunity.”",
+      "updated_at": "2026-12-11T03:13:25.945836Z",
+      "video_id": "Q8Gg5Jz10H4"
+    },
     "QAf_mNSuOaw": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
