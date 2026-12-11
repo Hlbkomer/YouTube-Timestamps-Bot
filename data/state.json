@@ -10202,6 +10202,19 @@
       "updated_at": "2026-12-06T14:43:51.247635Z",
       "video_id": "huJVFuLmpd0"
     },
+    "huju47klF4U": {
+      "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "channel_name": "HISTORY",
+      "first_seen_at": "2026-12-11T23:01:04.836643Z",
+      "note": "Video is region-restricted to 22 countries (AR, BO, BR, BZ, CL...).",
+      "published_at": "2026-12-11T23:00:28Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_region_restricted",
+      "title": "Rise of the Roaring Twenties | Ultimate Guide to the Presidents (S1, E6) | Full Episode",
+      "updated_at": "2026-12-11T23:01:04.836643Z",
+      "video_id": "huju47klF4U"
+    },
     "hxWHVkGOnIo": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
       "channel_name": "Benjamin Cowen",
