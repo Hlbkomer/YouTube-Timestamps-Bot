@@ -59,7 +59,7 @@
     "2026-12-08": 26,
     "2026-12-09": 23,
     "2026-12-10": 24,
-    "2026-12-11": 12
+    "2026-12-11": 13
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3700,6 +3700,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-09T21:26:58.396346Z",
       "video_id": "ErToRynH75s"
+    },
+    "EtZreP8QVcY": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "estimated_cost_usd": 0.014563,
+      "first_seen_at": "2026-12-11T19:30:50.297617Z",
+      "input_tokens": 10327,
+      "model": "gemini-3.8-flash",
+      "note": "Published 16 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1818,
+      "published_at": "2026-12-11T19:15:21Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1224,
+      "title": "Watch if YouTube shows you this video‼️☠️ - Being Ugly Is A Humiliation Ritual, Gen Z,  Lookmaxing",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-11T19:30:50.297617Z",
+      "video_id": "EtZreP8QVcY"
     },
     "EvnLN8WETlM": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
