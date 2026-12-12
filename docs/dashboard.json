@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:16:50.417475+00:00",
+  "generated_at": "2026-12-12T19:17:27.522868+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -373,7 +373,7 @@
       "name": "Lily Nova Starseed",
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
       "url": "https://www.youtube.com/channel/UCSM1TupMl-BlCpWJNvVCiFw",
-      "enabled": true,
+      "enabled": false,
       "added_by": "el-chapo-boto",
       "is_bot_channel": true,
       "added_at": "2026-11-29",

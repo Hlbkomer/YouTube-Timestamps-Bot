@@ -118,7 +118,7 @@ channels:
   - en
 - name: Lily Nova Starseed
   channel_id: UCSM1TupMl-BlCpWJNvVCiFw
-  enabled: true
+  enabled: false
   added_by: el-chapo-boto
   added_at: '2026-11-29'
   comment_mode: comment
