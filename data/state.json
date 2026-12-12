@@ -13998,11 +13998,11 @@
       "first_seen_at": "2026-12-12T04:01:03.226401Z",
       "note": "Supadata transcript not ready for xLjTBNoJFeM: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable",
       "published_at": "2026-12-12T03:51:51Z",
-      "retry_count": 1,
+      "retry_count": 2,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "Anthony Joshua DOMINATES Tyson Fury; Did Fight Live Up to Hype? What’s Next? Ariel Helwani Reaction",
-      "updated_at": "2026-12-12T04:01:03.226401Z",
+      "updated_at": "2026-12-12T04:15:36.632615Z",
       "video_id": "xLjTBNoJFeM"
     },
     "xRfcSeGMbZw": {

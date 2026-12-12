@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:01:19.234543+00:00",
+  "generated_at": "2026-12-12T04:15:49.792121+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,9 +9,9 @@
     "mac_heartbeat_utc": "2026-12-11T17:13:20Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 192,
+      "used_credits": 193,
       "max_credits": 200,
-      "remaining_credits": 8
+      "remaining_credits": 7
     },
     "gemini_usage": {
       "tracked_videos": 244,
@@ -153,8 +153,8 @@
       "channel_name": "The Ariel Helwani Show",
       "title": "Anthony Joshua DOMINATES Tyson Fury; Did Fight Live Up to Hype? What’s Next? Ariel Helwani Reaction",
       "status": "pending_transcript",
-      "retry_count": 1,
-      "updated_at": "2026-12-12T04:01:03.226401+00:00",
+      "retry_count": 2,
+      "updated_at": "2026-12-12T04:15:36.632615+00:00",
       "note": "Supadata transcript not ready for xLjTBNoJFeM: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable"
     }
   ],
