@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:31:02.436529+00:00",
+  "generated_at": "2026-12-12T09:45:47.969665+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -153,8 +153,8 @@
       "channel_name": "Asmongold TV",
       "title": "I Played Path of Exile 2 at Launch",
       "status": "pending_transcript",
-      "retry_count": 7,
-      "updated_at": "2026-12-12T09:30:55.793025+00:00",
+      "retry_count": 8,
+      "updated_at": "2026-12-12T09:45:38.334891+00:00",
       "note": "Blocked: Supadata rate-limited for BQlO05A7m54"
     }
   ],
