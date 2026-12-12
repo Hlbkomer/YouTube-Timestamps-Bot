@@ -3183,11 +3183,11 @@
       "first_seen_at": "2026-12-12T08:01:00.448428Z",
       "note": "Blocked: Supadata rate-limited for BQlO05A7m54",
       "published_at": "2026-12-12T07:23:17Z",
-      "retry_count": 9,
+      "retry_count": 10,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "I Played Path of Exile 2 at Launch",
-      "updated_at": "2026-12-12T10:01:03.685063Z",
+      "updated_at": "2026-12-12T10:15:42.562349Z",
       "video_id": "BQlO05A7m54"
     },
     "BSh9_j5MtOA": {
@@ -7821,11 +7821,11 @@
       "first_seen_at": "2026-12-12T10:01:03.685063Z",
       "note": "Blocked: Supadata rate-limited for XMQhYratzp0",
       "published_at": "2026-12-12T10:00:08Z",
-      "retry_count": 1,
+      "retry_count": 2,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "Matěj Peňáz o poslední výhře, kritice, Engizekovi/Pukačovi, plánech do budoucna | Breakdown Speciál",
-      "updated_at": "2026-12-12T10:01:03.685063Z",
+      "updated_at": "2026-12-12T10:15:42.562349Z",
       "video_id": "XMQhYratzp0"
     },
     "Xd_DCJho7OM": {
