@@ -65,7 +65,7 @@
     "2026-12-09": 23,
     "2026-12-10": 24,
     "2026-12-11": 14,
-    "2026-12-12": 8
+    "2026-12-12": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -7522,6 +7522,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-06T14:32:26.332998Z",
       "video_id": "UlRHECIUNng"
+    },
+    "UmdN2Fu70yM": {
+      "channel_id": "UC71vsoCXoJm1AvWhWJV_1lw",
+      "channel_name": "THIRD EYE DROPS with Michael Phillip",
+      "estimated_cost_usd": 0.038218,
+      "first_seen_at": "2026-12-12T21:23:11.600648Z",
+      "input_tokens": 35637,
+      "model": "gemini-3.8-flash",
+      "note": "Published 25 chapters to shared library.",
+      "output_tokens": 3064,
+      "published_at": "2026-12-11T15:36:52Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2123,
+      "title": "UFO Professor: \"They Took Me Out Of My Body\": Time Travel & Consciousness | Dr. Michael Masters",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-12T21:23:11.600648Z",
+      "video_id": "UmdN2Fu70yM"
     },
     "Un78sPq5nbg": {
       "channel_id": "UChIs72whgZI9w6d6FhwGGHA",

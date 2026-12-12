@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:12:42.597316+00:00",
+  "generated_at": "2026-12-12T21:23:18.252443+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -14,12 +14,12 @@
       "remaining_credits": 0
     },
     "gemini_usage": {
-      "tracked_videos": 252,
-      "total_input_tokens": 7396913,
-      "total_output_tokens": 723803,
-      "total_thoughts_tokens": 477316,
-      "total_cost_usd": 5.7388,
-      "today_cost_usd": 0.1204,
+      "tracked_videos": 253,
+      "total_input_tokens": 7432550,
+      "total_output_tokens": 726867,
+      "total_thoughts_tokens": 479439,
+      "total_cost_usd": 5.777,
+      "today_cost_usd": 0.1586,
       "avg_cost_per_video": 0.0228
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 2,
     "max_comments_per_day": 8,
-    "chapters_today": 8,
+    "chapters_today": 9,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 327,
-    "total_shared_library": 399,
+    "total_db_only": 328,
+    "total_shared_library": 400,
     "archived_transcripts_count": 129,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.36,
     "provider_counts": {
-      "direct": 229,
+      "direct": 230,
       "supadata": 162,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-12",
       "comments": 2,
-      "db_only": 6,
-      "total": 8
+      "db_only": 7,
+      "total": 9
     }
   ],
   "queue_items": [],
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "UmdN2Fu70yM",
+      "channel_id": "UC71vsoCXoJm1AvWhWJV_1lw",
+      "channel_name": "THIRD EYE DROPS with Michael Phillip",
+      "title": "UFO Professor: \"They Took Me Out Of My Body\": Time Travel & Consciousness | Dr. Michael Masters",
+      "status": "published_db_only",
+      "updated_at": "2026-12-12T21:23:11.600648+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 25,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 35637,
+      "output_tokens": 3064,
+      "estimated_cost_usd": 0.038218,
+      "note": "Published 25 chapters to shared library."
+    },
     {
       "video_id": "d1y9ISjZf08",
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2111,
       "estimated_cost_usd": 0.014873,
       "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "SVvsVt8DU1g",
-      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "Ian Garry Wants Shavkat in Kazakhstan, FIRES BACK at Criticism, Explains Relationship w/ Dana White",
-      "status": "published_db_only",
-      "updated_at": "2026-12-07T23:40:14.270393+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 19,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 13001,
-      "output_tokens": 2250,
-      "estimated_cost_usd": 0.018188,
-      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
