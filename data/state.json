@@ -7174,6 +7174,19 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "SxFJ5QGNxwo"
     },
+    "T5fPX-aqkjc": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-12T22:19:19.858845Z",
+      "note": "Duration 480s is below minimum 900s.",
+      "published_at": "2026-12-12T22:00:23Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Stock Weakness Through End of Year",
+      "updated_at": "2026-12-12T22:19:19.858845Z",
+      "video_id": "T5fPX-aqkjc"
+    },
     "TFPcE46dNP4": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
