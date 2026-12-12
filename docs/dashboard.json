@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:16:04.472302+00:00",
+  "generated_at": "2026-12-12T08:01:14.439128+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,9 +9,9 @@
     "mac_heartbeat_utc": "2026-12-11T17:13:20Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 195,
+      "used_credits": 196,
       "max_credits": 200,
-      "remaining_credits": 5
+      "remaining_credits": 4
     },
     "gemini_usage": {
       "tracked_videos": 246,
@@ -50,7 +50,7 @@
     },
     "queue_counts": {
       "pending_live": 0,
-      "pending_transcript": 0,
+      "pending_transcript": 1,
       "pending_publish": 0,
       "failed": 0
     },
@@ -147,7 +147,17 @@
       "total": 4
     }
   ],
-  "queue_items": [],
+  "queue_items": [
+    {
+      "video_id": "BQlO05A7m54",
+      "channel_name": "Asmongold TV",
+      "title": "I Played Path of Exile 2 at Launch",
+      "status": "pending_transcript",
+      "retry_count": 1,
+      "updated_at": "2026-12-12T08:01:00.448428+00:00",
+      "note": "Supadata transcript not ready for BQlO05A7m54: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable"
+    }
+  ],
   "channels": [
     {
       "name": "PowerfulJRE",
