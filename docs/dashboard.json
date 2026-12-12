@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:15:54.457937+00:00",
+  "generated_at": "2026-12-12T14:30:53.652699+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -153,17 +153,17 @@
       "channel_name": "Asmongold TV",
       "title": "I Played Path of Exile 2 at Launch",
       "status": "pending_transcript",
-      "retry_count": 26,
-      "updated_at": "2026-12-12T14:15:42.884136+00:00",
-      "note": "Blocked: Supadata rate-limited for BQlO05A7m54"
+      "retry_count": 27,
+      "updated_at": "2026-12-12T14:30:48.038991+00:00",
+      "note": "Blocked: Supadata blocked/rate-limited for BQlO05A7m54: Limit Exceeded | error: limit-exceeded | details: Request rate limit on current plan was exceeded. | documentationUrl: https://docs.supadata.ai/errors/limit-exceeded"
     },
     {
       "video_id": "XMQhYratzp0",
       "channel_name": "BD BREAKDOWN",
       "title": "Matěj Peňáz o poslední výhře, kritice, Engizekovi/Pukačovi, plánech do budoucna | Breakdown Speciál",
       "status": "pending_transcript",
-      "retry_count": 18,
-      "updated_at": "2026-12-12T14:15:42.884136+00:00",
+      "retry_count": 19,
+      "updated_at": "2026-12-12T14:30:48.038991+00:00",
       "note": "Blocked: Supadata rate-limited for XMQhYratzp0"
     }
   ],
