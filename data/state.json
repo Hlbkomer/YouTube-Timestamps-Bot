@@ -59,7 +59,8 @@
     "2026-12-08": 26,
     "2026-12-09": 23,
     "2026-12-10": 24,
-    "2026-12-11": 14
+    "2026-12-11": 14,
+    "2026-12-12": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -11016,6 +11017,25 @@
       "title": "Blueprint for Survival: National Pandemic Centers & Solving Homelessness | Bigelow Podcast Ep. 9",
       "updated_at": "2026-11-29T15:36:54.066046Z",
       "video_id": "lJ9M3Uk8D1s"
+    },
+    "lNECx0vulMQ": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.012991,
+      "first_seen_at": "2026-12-12T01:01:06.067449Z",
+      "input_tokens": 5692,
+      "model": "gemini-3.8-flash",
+      "note": "Published 14 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 2326,
+      "published_at": "2026-12-12T01:00:11Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1833,
+      "title": "What the f*ck did I just watch..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-12T01:01:06.067449Z",
+      "video_id": "lNECx0vulMQ"
     },
     "lOqm7UGEbwo": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
