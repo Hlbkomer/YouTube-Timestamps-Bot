@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:15:49.792121+00:00",
+  "generated_at": "2026-12-12T04:31:18.523481+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,25 +9,25 @@
     "mac_heartbeat_utc": "2026-12-11T17:13:20Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 193,
+      "used_credits": 194,
       "max_credits": 200,
-      "remaining_credits": 7
+      "remaining_credits": 6
     },
     "gemini_usage": {
-      "tracked_videos": 244,
-      "total_input_tokens": 7298173,
-      "total_output_tokens": 706448,
-      "total_thoughts_tokens": 465330,
-      "total_cost_usd": 5.6082,
-      "today_cost_usd": 0.0275,
-      "avg_cost_per_video": 0.023
+      "tracked_videos": 245,
+      "total_input_tokens": 7305382,
+      "total_output_tokens": 708150,
+      "total_thoughts_tokens": 466320,
+      "total_cost_usd": 5.62,
+      "today_cost_usd": 0.0393,
+      "avg_cost_per_video": 0.0229
     },
     "vip_channels_count": 15,
     "bot_pool_channels_count": 11,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 2,
+    "chapters_today": 3,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,21 +36,21 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 69,
-    "total_db_only": 324,
-    "total_shared_library": 393,
-    "archived_transcripts_count": 123,
+    "total_db_only": 325,
+    "total_shared_library": 394,
+    "archived_transcripts_count": 124,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.36,
     "provider_counts": {
       "direct": 225,
-      "supadata": 159,
+      "supadata": 160,
       "shared": 9,
       "cached": 0
     },
     "queue_counts": {
       "pending_live": 0,
-      "pending_transcript": 1,
+      "pending_transcript": 0,
       "pending_publish": 0,
       "failed": 0
     },
@@ -143,21 +143,11 @@
     {
       "date": "2026-12-12",
       "comments": 0,
-      "db_only": 2,
-      "total": 2
+      "db_only": 3,
+      "total": 3
     }
   ],
-  "queue_items": [
-    {
-      "video_id": "xLjTBNoJFeM",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "Anthony Joshua DOMINATES Tyson Fury; Did Fight Live Up to Hype? What’s Next? Ariel Helwani Reaction",
-      "status": "pending_transcript",
-      "retry_count": 2,
-      "updated_at": "2026-12-12T04:15:36.632615+00:00",
-      "note": "Supadata transcript not ready for xLjTBNoJFeM: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable"
-    }
-  ],
+  "queue_items": [],
   "channels": [
     {
       "name": "PowerfulJRE",
@@ -197,7 +187,7 @@
       ],
       "comments_today": 0,
       "posted_count": 11,
-      "db_only_count": 26,
+      "db_only_count": 27,
       "total_likes": 24,
       "avg_likes": 2.18,
       "checked_comments": 11,
@@ -741,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "xLjTBNoJFeM",
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "title": "Anthony Joshua DOMINATES Tyson Fury; Did Fight Live Up to Hype? What’s Next? Ariel Helwani Reaction",
+      "status": "published_db_only",
+      "updated_at": "2026-12-12T04:30:49.212517+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 20,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 7209,
+      "output_tokens": 1702,
+      "estimated_cost_usd": 0.011789,
+      "note": "Published 20 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "172gvF8F7Yo",
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
@@ -2720,26 +2730,6 @@
       "output_tokens": 1352,
       "estimated_cost_usd": 0.010842,
       "note": "Posted 12 chapters."
-    },
-    {
-      "video_id": "6DH4vQMAX2s",
-      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
-      "channel_name": "SKizzle",
-      "title": "This MoistCr1TiKaL Situation Is Genuinely SAD‼️☠️ - Moistcritcial Charlie Penguinz0 vs Andypants",
-      "status": "posted",
-      "updated_at": "2026-12-07T20:16:03.298216+00:00",
-      "comment_id": "UgzF9yr0nZfRHZgR8nl4AaABAg",
-      "like_count": 0,
-      "reply_count": 0,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 20,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 7423,
-      "output_tokens": 2292,
-      "estimated_cost_usd": 0.014162,
-      "note": "Posted 20 chapters."
     }
   ],
   "rejected_channel_items": [
