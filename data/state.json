@@ -65,7 +65,7 @@
     "2026-12-09": 23,
     "2026-12-10": 24,
     "2026-12-11": 14,
-    "2026-12-12": 7
+    "2026-12-12": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -9303,6 +9303,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:41:43.980303Z",
       "video_id": "cvqaIVwnDPE"
+    },
+    "d1y9ISjZf08": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.025214,
+      "first_seen_at": "2026-12-12T21:12:16.511496Z",
+      "input_tokens": 21854,
+      "model": "gemini-3.8-flash",
+      "note": "Published 31 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2353,
+      "published_at": "2026-12-12T21:00:00Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1185,
+      "title": "SHOE0NHEAD FINALLY NOTICED LEFTISM IS CANCER... HAHAHAHAHAHA.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-12T21:12:16.511496Z",
+      "video_id": "d1y9ISjZf08"
     },
     "d9y30vB88zg": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
