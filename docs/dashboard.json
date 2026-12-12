@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:45:47.969665+00:00",
+  "generated_at": "2026-12-12T10:01:14.667094+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -50,7 +50,7 @@
     },
     "queue_counts": {
       "pending_live": 0,
-      "pending_transcript": 1,
+      "pending_transcript": 2,
       "pending_publish": 0,
       "failed": 0
     },
@@ -153,9 +153,18 @@
       "channel_name": "Asmongold TV",
       "title": "I Played Path of Exile 2 at Launch",
       "status": "pending_transcript",
-      "retry_count": 8,
-      "updated_at": "2026-12-12T09:45:38.334891+00:00",
+      "retry_count": 9,
+      "updated_at": "2026-12-12T10:01:03.685063+00:00",
       "note": "Blocked: Supadata rate-limited for BQlO05A7m54"
+    },
+    {
+      "video_id": "XMQhYratzp0",
+      "channel_name": "BD BREAKDOWN",
+      "title": "Matěj Peňáz o poslední výhře, kritice, Engizekovi/Pukačovi, plánech do budoucna | Breakdown Speciál",
+      "status": "pending_transcript",
+      "retry_count": 1,
+      "updated_at": "2026-12-12T10:01:03.685063+00:00",
+      "note": "Blocked: Supadata rate-limited for XMQhYratzp0"
     }
   ],
   "channels": [
