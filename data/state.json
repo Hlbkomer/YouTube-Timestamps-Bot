@@ -1438,11 +1438,11 @@
       "first_seen_at": "2026-12-12T15:45:40.800355Z",
       "note": "Blocked: Supadata rate-limited for 4qPjyxmcl8A",
       "published_at": "2026-12-12T15:30:16Z",
-      "retry_count": 2,
+      "retry_count": 3,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "Ethan Klein Just Went F**king Nuclear…",
-      "updated_at": "2026-12-12T16:01:03.807455Z",
+      "updated_at": "2026-12-12T16:15:40.336200Z",
       "video_id": "4qPjyxmcl8A"
     },
     "4tMxiCEog-4": {
@@ -3207,13 +3207,13 @@
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
       "first_seen_at": "2026-12-12T08:01:00.448428Z",
-      "note": "Blocked: Supadata blocked/rate-limited for BQlO05A7m54: Limit Exceeded | error: limit-exceeded | details: Request rate limit on current plan was exceeded. | documentationUrl: https://docs.supadata.ai/errors/limit-exceeded",
+      "note": "Blocked: Supadata rate-limited for BQlO05A7m54",
       "published_at": "2026-12-12T07:23:17Z",
-      "retry_count": 33,
+      "retry_count": 34,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "I Played Path of Exile 2 at Launch",
-      "updated_at": "2026-12-12T16:01:03.807455Z",
+      "updated_at": "2026-12-12T16:15:40.336200Z",
       "video_id": "BQlO05A7m54"
     },
     "BSh9_j5MtOA": {
@@ -3516,11 +3516,11 @@
       "first_seen_at": "2026-12-12T15:01:03.790110Z",
       "note": "Blocked: Supadata rate-limited for DLix3nsAXK4",
       "published_at": "2026-12-12T15:00:22Z",
-      "retry_count": 5,
+      "retry_count": 6,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "TPUSA JUST COLLAPSED... HOLY F**KING SH*T.",
-      "updated_at": "2026-12-12T16:01:03.807455Z",
+      "updated_at": "2026-12-12T16:15:40.336200Z",
       "video_id": "DLix3nsAXK4"
     },
     "DYT0fqe6SyE": {
@@ -7860,11 +7860,11 @@
       "first_seen_at": "2026-12-12T10:01:03.685063Z",
       "note": "Blocked: Supadata blocked/rate-limited for XMQhYratzp0: Limit Exceeded | error: limit-exceeded | details: Request rate limit on current plan was exceeded. | documentationUrl: https://docs.supadata.ai/errors/limit-exceeded",
       "published_at": "2026-12-12T10:00:08Z",
-      "retry_count": 25,
+      "retry_count": 26,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "Matěj Peňáz o poslední výhře, kritice, Engizekovi/Pukačovi, plánech do budoucna | Breakdown Speciál",
-      "updated_at": "2026-12-12T16:01:03.807455Z",
+      "updated_at": "2026-12-12T16:15:40.336200Z",
       "video_id": "XMQhYratzp0"
     },
     "Xd_DCJho7OM": {
