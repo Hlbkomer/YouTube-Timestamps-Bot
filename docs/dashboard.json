@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:17:27.522868+00:00",
+  "generated_at": "2026-12-12T19:18:11.812416+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -395,7 +395,7 @@
       "name": "SKizzle",
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "url": "https://www.youtube.com/channel/UCgiZs0J_0KaxmdccCUJuYdg",
-      "enabled": true,
+      "enabled": false,
       "added_by": "el-chapo-boto",
       "is_bot_channel": true,
       "added_at": "2026-11-29",

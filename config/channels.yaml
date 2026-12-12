@@ -128,7 +128,7 @@ channels:
   - en
 - name: SKizzle
   channel_id: UCgiZs0J_0KaxmdccCUJuYdg
-  enabled: true
+  enabled: false
   added_by: el-chapo-boto
   added_at: '2026-11-29'
   comment_mode: comment
