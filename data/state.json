@@ -3804,6 +3804,19 @@
       "updated_at": "2026-12-09T21:26:58.396346Z",
       "video_id": "ErToRynH75s"
     },
+    "ErvN-HhT_Gk": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-12T22:02:39.279955Z",
+      "note": "Channel is configured to skip livestreams and livestream VODs.",
+      "published_at": "2026-12-12T21:44:22Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_livestream",
+      "title": "UFC 335 WATCH PARTY LIVE STREAM: Charles Oliveira vs Diego Lopes, Alex Pereira vs Sergei Pavlovich",
+      "updated_at": "2026-12-12T22:02:39.279955Z",
+      "video_id": "ErvN-HhT_Gk"
+    },
     "EtZreP8QVcY": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
