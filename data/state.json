@@ -3085,6 +3085,19 @@
       "updated_at": "2026-12-01T22:30:48.567876Z",
       "video_id": "BBAT-YQqXVI"
     },
+    "BEQ7U9wMLBI": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-12T14:15:42.884136Z",
+      "note": "Duration 32s is below minimum 900s.",
+      "published_at": "2026-12-12T14:00:22Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "HASAN IS PANICKING RIGHT NOW OVER THE NEW TWITCH CEO 😂😂",
+      "updated_at": "2026-12-12T14:15:42.884136Z",
+      "video_id": "BEQ7U9wMLBI"
+    },
     "BElc7ygyR-4": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -3181,13 +3194,13 @@
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
       "first_seen_at": "2026-12-12T08:01:00.448428Z",
-      "note": "Blocked: Supadata blocked/rate-limited for BQlO05A7m54: Limit Exceeded | error: limit-exceeded | details: Request rate limit on current plan was exceeded. | documentationUrl: https://docs.supadata.ai/errors/limit-exceeded",
+      "note": "Blocked: Supadata rate-limited for BQlO05A7m54",
       "published_at": "2026-12-12T07:23:17Z",
-      "retry_count": 25,
+      "retry_count": 26,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "I Played Path of Exile 2 at Launch",
-      "updated_at": "2026-12-12T14:00:59.187245Z",
+      "updated_at": "2026-12-12T14:15:42.884136Z",
       "video_id": "BQlO05A7m54"
     },
     "BSh9_j5MtOA": {
@@ -7821,11 +7834,11 @@
       "first_seen_at": "2026-12-12T10:01:03.685063Z",
       "note": "Blocked: Supadata rate-limited for XMQhYratzp0",
       "published_at": "2026-12-12T10:00:08Z",
-      "retry_count": 17,
+      "retry_count": 18,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "Matěj Peňáz o poslední výhře, kritice, Engizekovi/Pukačovi, plánech do budoucna | Breakdown Speciál",
-      "updated_at": "2026-12-12T14:00:59.187245Z",
+      "updated_at": "2026-12-12T14:15:42.884136Z",
       "video_id": "XMQhYratzp0"
     },
     "Xd_DCJho7OM": {
