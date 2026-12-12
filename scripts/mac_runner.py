@@ -142,6 +142,170 @@ def _has_dirty_code_files() -> list[str]:
     return dirty
 
 
+_VIDEO_STATUS_RANK: dict[str, int] = {
+    "posted": 100,
+    "published_db_only": 80,
+    "dry_run": 70,
+    "seeded": 60,
+    "skipped_too_old": 50,
+    "skipped_too_short": 50,
+    "skipped_has_chapters": 50,
+    "skipped_comments_disabled": 50,
+    "skipped_no_transcript": 50,
+    "skipped_region_restricted": 50,
+    "skipped_livestream": 50,
+    "pending_publish": 40,
+    "pending_transcript": 30,
+    "pending_live": 20,
+    "failed": 10,
+}
+
+_FLAT_COUNTER_KEYS = (
+    "daily_counts",
+    "daily_chapter_counts",
+    "daily_bot_pool_counts",
+    "daily_bot_pool_chapter_counts",
+    "hourly_comment_counts",
+)
+
+
+def _merge_video_record(upstream: dict, local: dict) -> dict:
+    up_rank = _VIDEO_STATUS_RANK.get(str(upstream.get("status", "")), 0)
+    loc_rank = _VIDEO_STATUS_RANK.get(str(local.get("status", "")), 0)
+    if loc_rank > up_rank:
+        primary, secondary = dict(local), upstream
+    elif up_rank > loc_rank:
+        primary, secondary = dict(upstream), local
+    elif str(local.get("updated_at") or "") > str(upstream.get("updated_at") or ""):
+        primary, secondary = dict(local), upstream
+    else:
+        primary, secondary = dict(upstream), local
+
+    # Preserve non-null metadata (e.g., cost/tokens from Mac, likes/visibility from health checks)
+    for field in (
+        "comment_id",
+        "model",
+        "input_tokens",
+        "output_tokens",
+        "thoughts_tokens",
+        "estimated_cost_usd",
+        "like_count",
+        "reply_count",
+        "metrics_updated_at",
+        "publicly_visible",
+    ):
+        if primary.get(field) is None and secondary.get(field) is not None:
+            primary[field] = secondary[field]
+    if secondary.get("shared_published") and not primary.get("shared_published"):
+        primary["shared_published"] = True
+    return primary
+
+
+def merge_state_dicts(upstream: dict, local: dict) -> dict:
+    """Losslessly merge upstream (origin/main) and local (Mac) BotState dicts.
+
+    Control flags (bot_paused, mac_runner_paused, shadowban_*) always follow upstream so
+    dashboard clicks on GitHub are never overwritten. Video records and counters take the
+    strictly richer/higher union so neither Mac posts nor Cloud Failover runs are lost.
+    """
+    merged = dict(upstream)
+
+    for key in _FLAT_COUNTER_KEYS:
+        up_map = upstream.get(key) or {}
+        loc_map = local.get(key) or {}
+        if isinstance(up_map, dict) and isinstance(loc_map, dict):
+            merged[key] = {
+                k: max(int(up_map.get(k, 0)), int(loc_map.get(k, 0)))
+                for k in sorted(set(up_map) | set(loc_map))
+            }
+
+    up_nested = upstream.get("daily_channel_comment_counts") or {}
+    loc_nested = local.get("daily_channel_comment_counts") or {}
+    if isinstance(up_nested, dict) and isinstance(loc_nested, dict):
+        nested_merged: dict[str, dict[str, int]] = {}
+        for day in sorted(set(up_nested) | set(loc_nested)):
+            u_day = up_nested.get(day) or {}
+            l_day = loc_nested.get(day) or {}
+            nested_merged[day] = {
+                cid: max(int(u_day.get(cid, 0)), int(l_day.get(cid, 0)))
+                for cid in sorted(set(u_day) | set(l_day))
+            }
+        merged["daily_channel_comment_counts"] = nested_merged
+
+    up_videos = upstream.get("videos") or {}
+    loc_videos = local.get("videos") or {}
+    if isinstance(up_videos, dict) and isinstance(loc_videos, dict):
+        merged_videos: dict[str, dict] = {}
+        for vid in sorted(set(up_videos) | set(loc_videos)):
+            if vid in up_videos and vid in loc_videos:
+                merged_videos[vid] = _merge_video_record(up_videos[vid], loc_videos[vid])
+            elif vid in up_videos:
+                merged_videos[vid] = dict(up_videos[vid])
+            else:
+                merged_videos[vid] = dict(loc_videos[vid])
+        merged["videos"] = merged_videos
+
+    return merged
+
+
+def _resolve_state_rebase(run_env: dict[str, str] | None = None) -> bool:
+    """Auto-resolve rebase conflicts when ONLY data/state.json and/or docs/dashboard.json conflict."""
+    env = dict(run_env or _base_env())
+    env["GIT_EDITOR"] = "true"
+    state_set = set(STATE_FILES)
+
+    for _ in range(10):
+        conflicts = [
+            p.strip()
+            for p in _run(["git", "diff", "--name-only", "--diff-filter=U"]).stdout.splitlines()
+            if p.strip()
+        ]
+        if not conflicts or not set(conflicts).issubset(state_set):
+            return False
+
+        if "data/state.json" in conflicts:
+            up_res = _run(["git", "show", ":2:data/state.json"])
+            loc_res = _run(["git", "show", ":3:data/state.json"])
+            if up_res.returncode != 0 or loc_res.returncode != 0:
+                return False
+            try:
+                up_state = json.loads(up_res.stdout)
+                loc_state = json.loads(loc_res.stdout)
+                merged = merge_state_dicts(up_state, loc_state)
+            except (json.JSONDecodeError, TypeError, ValueError) as exc:
+                _log(f"Could not semantically merge data/state.json: {exc}")
+                return False
+            _log("Auto-merging rebase conflict on data/state.json...")
+            tmp_state = STATE_FILE.with_suffix(".json.tmp")
+            tmp_state.write_text(
+                json.dumps(merged, indent=2, sort_keys=True, ensure_ascii=False) + "\n",
+                encoding="utf-8",
+            )
+            os.replace(tmp_state, STATE_FILE)
+            _run(["git", "add", "data/state.json"])
+
+        if "docs/dashboard.json" in conflicts:
+            _log("Auto-resolving rebase conflict on derived docs/dashboard.json...")
+            if "data/state.json" in conflicts and run_env is not None:
+                _run(
+                    [str(REPO_DIR / ".venv" / "bin" / "better-chapters"), "export-dashboard"],
+                    env=env,
+                    timeout=60,
+                )
+            else:
+                # During rebase, --ours is upstream origin/main; take upstream and refresh on run.
+                _run(["git", "checkout", "--ours", "docs/dashboard.json"])
+            _run(["git", "add", "docs/dashboard.json"])
+
+        staged = _run(["git", "diff", "--cached", "--name-only"]).stdout.strip()
+        step_cmd = ["git", "rebase", "--continue"] if staged else ["git", "rebase", "--skip"]
+        step = _run(step_cmd, env=env, timeout=60)
+        if step.returncode == 0:
+            return True
+
+    return False
+
+
 def _sync_pull() -> bool:
     # Discard any stale unstaged derived dashboard JSON before rebasing onto origin/main
     _run(["git", "checkout", "--", "docs/dashboard.json"])
@@ -149,27 +313,8 @@ def _sync_pull() -> bool:
     if res.returncode == 0:
         return True
 
-    # Auto-recover if the ONLY rebase conflict is derived docs/dashboard.json
-    # (e.g., an unpushed heartbeat-only commit colliding with Cloud Failover commits).
-    cont_env = dict(_base_env())
-    cont_env["GIT_EDITOR"] = "true"
-    for _ in range(10):
-        conflicts = [
-            p.strip()
-            for p in _run(["git", "diff", "--name-only", "--diff-filter=U"]).stdout.splitlines()
-            if p.strip()
-        ]
-        if conflicts != ["docs/dashboard.json"]:
-            break
-        _log("Auto-resolving pull rebase conflict on derived docs/dashboard.json...")
-        # During rebase, --ours is upstream origin/main; take upstream and skip if commit is empty.
-        _run(["git", "checkout", "--ours", "docs/dashboard.json"])
-        _run(["git", "add", "docs/dashboard.json"])
-        staged = _run(["git", "diff", "--cached", "--name-only"]).stdout.strip()
-        step_cmd = ["git", "rebase", "--continue"] if staged else ["git", "rebase", "--skip"]
-        step = _run(step_cmd, env=cont_env, timeout=60)
-        if step.returncode == 0:
-            return True
+    if _resolve_state_rebase():
+        return True
 
     _log(f"git pull --rebase failed: {res.stderr.strip()}")
     _run(["git", "rebase", "--abort"])
@@ -242,38 +387,21 @@ def _commit_and_push_state(run_env: dict[str, str]) -> None:
         _log(f"Commit skipped/failed: {commit_res.stderr.strip()}")
         return
 
-    pull_res = _run(["git", "pull", "--rebase", "origin", "main"], timeout=60)
-    if pull_res.returncode != 0:
-        conflicts = [
-            p.strip()
-            for p in _run(["git", "diff", "--name-only", "--diff-filter=U"]).stdout.splitlines()
-            if p.strip()
-        ]
-        if conflicts == ["docs/dashboard.json"]:
-            _log("Rebase conflict on derived docs/dashboard.json; regenerating...")
-            _run(
-                [str(REPO_DIR / ".venv" / "bin" / "better-chapters"), "export-dashboard"],
-                env=run_env,
-                timeout=60,
-            )
-            _run(["git", "add", "docs/dashboard.json"])
-            cont_env = dict(run_env)
-            cont_env["GIT_EDITOR"] = "true"
-            cont = _run(["git", "rebase", "--continue"], env=cont_env, timeout=60)
-            if cont.returncode != 0:
-                _log(f"Could not auto-resolve rebase ({cont.stderr.strip()}); aborting rebase.")
-                _run(["git", "rebase", "--abort"])
-                return
-        else:
-            _log(f"Rebase conflict on {conflicts or 'unknown files'}; aborting rebase.")
+    for attempt in range(2):
+        pull_res = _run(["git", "pull", "--rebase", "origin", "main"], timeout=60)
+        if pull_res.returncode != 0 and not _resolve_state_rebase(run_env):
+            _log(f"Rebase conflict could not be auto-resolved ({pull_res.stderr.strip()}); aborting rebase.")
             _run(["git", "rebase", "--abort"])
             return
 
-    push_res = _run(["git", "push", "origin", "main"], timeout=60)
-    if push_res.returncode == 0:
-        _log("Pushed updated state and dashboard to origin/main.")
-    else:
-        _log(f"git push failed: {push_res.stderr.strip()}")
+        push_res = _run(["git", "push", "origin", "main"], timeout=60)
+        if push_res.returncode == 0:
+            _log("Pushed updated state and dashboard to origin/main.")
+            return
+        if attempt == 0:
+            _log(f"git push raced/failed ({push_res.stderr.strip()}); rebasing and retrying once...")
+        else:
+            _log(f"git push failed: {push_res.stderr.strip()}")
 
 
 def main() -> int:

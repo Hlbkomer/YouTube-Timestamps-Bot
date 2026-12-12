@@ -8,7 +8,7 @@
     "2026-12-08": 7,
     "2026-12-09": 5,
     "2026-12-10": 6,
-    "2026-12-11": 1
+    "2026-12-11": 2
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -45,6 +45,7 @@
       "UCr78AIw8O_HGs2jMUAGEp_g": 1
     },
     "2026-12-11": {
+      "UCQeRaTukNYft1_6AZPACnog": 1,
       "UCjuKQCmKlCtrPL2wl1uIphQ": 1,
       "UCz3SOWhRElo3dh4qAEa5_Og": 1
     }
@@ -71,11 +72,12 @@
     "2026-12-05": 8,
     "2026-12-06": 1,
     "2026-12-07": 7,
-    "2026-12-11": 2
+    "2026-12-11": 3
   },
   "hourly_comment_counts": {
     "2026-12-11T15": 1,
-    "2026-12-11T16": 1
+    "2026-12-11T16": 1,
+    "2026-12-11T17": 1
   },
   "last_discovery_at": "2026-12-07T19:06:50.536654Z",
   "mac_runner_paused": false,
@@ -3840,13 +3842,17 @@
     "F1mSmv7yA9k": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
       "channel_name": "KuchenTV",
+      "estimated_cost_usd": 0.022328,
       "first_seen_at": "2026-12-11T18:01:07.488162Z",
+      "input_tokens": 13376,
       "model": "gemini-3.8-flash",
       "note": "Published 21 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 3279,
       "published_at": "2026-12-11T17:00:24Z",
       "retry_count": 0,
       "shared_published": true,
       "status": "published_db_only",
+      "thoughts_tokens": 2417,
       "title": "ANNE WÜNSCHE ist die SCHRECKLICHSTE MUTTER EVER - Kuchen Talks #1328",
       "transcript_provider": "shared-chapters",
       "updated_at": "2026-12-11T18:01:07.488162Z",
@@ -6160,16 +6166,21 @@
     "OxS5YetSmPQ": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
-      "first_seen_at": "2026-12-11T18:01:07.488162Z",
+      "comment_id": "UgyZPVjAi3fbcnuoOWt4AaABAg",
+      "estimated_cost_usd": 0.015361,
+      "first_seen_at": "2026-12-11T17:12:05.421158Z",
+      "input_tokens": 8561,
       "model": "gemini-3.8-flash",
-      "note": "Published 14 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "note": "Posted 14 chapters.",
+      "output_tokens": 2384,
       "published_at": "2026-12-11T16:00:09Z",
       "retry_count": 0,
       "shared_published": true,
-      "status": "published_db_only",
+      "status": "posted",
+      "thoughts_tokens": 1823,
       "title": "This instantly backfired..",
-      "transcript_provider": "shared-chapters",
-      "updated_at": "2026-12-11T18:01:07.488162Z",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-11T17:12:05.421158Z",
       "video_id": "OxS5YetSmPQ"
     },
     "P735f1xlpL0": {
