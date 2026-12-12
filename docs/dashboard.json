@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:15:52.077632+00:00",
+  "generated_at": "2026-12-12T17:30:56.545719+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -153,8 +153,8 @@
       "channel_name": "MorePegasus",
       "title": "The Ethan Klein Tamara Leaks Are Insane..",
       "status": "pending_transcript",
-      "retry_count": 7,
-      "updated_at": "2026-12-12T17:15:37.999587+00:00",
+      "retry_count": 8,
+      "updated_at": "2026-12-12T17:30:50.029985+00:00",
       "note": "Blocked: Supadata rate-limited for 4qPjyxmcl8A"
     },
     {
@@ -162,8 +162,8 @@
       "channel_name": "Asmongold TV",
       "title": "I Played Path of Exile 2 at Launch",
       "status": "pending_transcript",
-      "retry_count": 38,
-      "updated_at": "2026-12-12T17:15:37.999587+00:00",
+      "retry_count": 39,
+      "updated_at": "2026-12-12T17:30:50.029985+00:00",
       "note": "Blocked: Supadata blocked/rate-limited for BQlO05A7m54: Limit Exceeded | error: limit-exceeded | details: Request rate limit on current plan was exceeded. | documentationUrl: https://docs.supadata.ai/errors/limit-exceeded"
     },
     {
@@ -171,18 +171,18 @@
       "channel_name": "Nux Taku",
       "title": "TPUSA JUST COLLAPSED... HOLY F**KING SH*T.",
       "status": "pending_transcript",
-      "retry_count": 10,
-      "updated_at": "2026-12-12T17:15:37.999587+00:00",
-      "note": "Blocked: Supadata rate-limited for DLix3nsAXK4"
+      "retry_count": 11,
+      "updated_at": "2026-12-12T17:30:50.029985+00:00",
+      "note": "Blocked: Supadata blocked/rate-limited for DLix3nsAXK4: Limit Exceeded | error: limit-exceeded | details: Request rate limit on current plan was exceeded. | documentationUrl: https://docs.supadata.ai/errors/limit-exceeded"
     },
     {
       "video_id": "XMQhYratzp0",
       "channel_name": "BD BREAKDOWN",
       "title": "Matěj Peňáz o poslední výhře, kritice, Engizekovi/Pukačovi, plánech do budoucna | Breakdown Speciál",
       "status": "pending_transcript",
-      "retry_count": 30,
-      "updated_at": "2026-12-12T17:15:37.999587+00:00",
-      "note": "Blocked: Supadata blocked/rate-limited for XMQhYratzp0: Limit Exceeded | error: limit-exceeded | details: Request rate limit on current plan was exceeded. | documentationUrl: https://docs.supadata.ai/errors/limit-exceeded"
+      "retry_count": 31,
+      "updated_at": "2026-12-12T17:30:50.029985+00:00",
+      "note": "Blocked: Supadata rate-limited for XMQhYratzp0"
     }
   ],
   "channels": [
