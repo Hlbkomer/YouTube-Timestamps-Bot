@@ -60,7 +60,7 @@
     "2026-12-09": 23,
     "2026-12-10": 24,
     "2026-12-11": 14,
-    "2026-12-12": 3
+    "2026-12-12": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -7038,6 +7038,25 @@
       "title": "IF ONLY SOMEBODY TOLD US ABOUT THE NVIDIA GPU SMUGGLING",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "SxFJ5QGNxwo"
+    },
+    "TFPcE46dNP4": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "estimated_cost_usd": 0.01247,
+      "first_seen_at": "2026-12-12T05:15:36.954197Z",
+      "input_tokens": 9172,
+      "model": "gemini-3.8-flash",
+      "note": "Published 12 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1491,
+      "published_at": "2026-12-12T05:00:36Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1024,
+      "title": "UFO... RiP Things Just Got Crazier TODAY❗😲 - Aliens, UFO, Why Files, Joe Rogan, Skinwalker, TikToks",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-12T05:15:36.954197Z",
+      "video_id": "TFPcE46dNP4"
     },
     "TK225fTjM_c": {
       "channel_id": "UCayHmrTQfWTSFjjaAKki4fQ",
