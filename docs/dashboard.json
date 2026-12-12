@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T19:15:49.641950+00:00",
+  "generated_at": "2026-12-12T19:16:50.417475+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "cloud-dashboard",
-    "mac_heartbeat_utc": "2026-12-12T18:58:58Z",
+    "mac_heartbeat_utc": "2026-12-12T19:15:41Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 200,
@@ -307,7 +307,7 @@
       "name": "Lucrative James",
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
       "url": "https://www.youtube.com/channel/UCrxm8U7aEu18LW3YRFZSvNg",
-      "enabled": true,
+      "enabled": false,
       "added_by": "el-chapo-boto",
       "is_bot_channel": true,
       "added_at": "2026-11-29",
