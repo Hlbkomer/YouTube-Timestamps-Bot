@@ -13217,6 +13217,19 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "v1X9Fqs5a14"
     },
+    "v2Jy621Ay1Q": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-12T04:45:36.961440Z",
+      "note": "Duration 48s is below minimum 900s.",
+      "published_at": "2026-12-12T04:41:08Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“It is what it is.”",
+      "updated_at": "2026-12-12T04:45:36.961440Z",
+      "video_id": "v2Jy621Ay1Q"
+    },
     "v2oBLSDCZaY": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
