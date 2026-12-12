@@ -65,7 +65,7 @@
     "2026-12-09": 23,
     "2026-12-10": 24,
     "2026-12-11": 14,
-    "2026-12-12": 9
+    "2026-12-12": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -7642,6 +7642,25 @@
       "title": "The 3 Voice Techniques That Make People Listen to You | Roger Love | FO594 Raj Shamani",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "Uz-T7r3uFW8"
+    },
+    "Uz12IkRYKO8": {
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "estimated_cost_usd": 0.008752,
+      "first_seen_at": "2026-12-12T22:36:00.740393Z",
+      "input_tokens": 5084,
+      "model": "gemini-3.8-flash",
+      "note": "Published 8 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1317,
+      "published_at": "2026-12-12T22:30:33Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1009,
+      "title": "White House UAP Advisor Drops UFO BOMBSHELL",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-12T22:36:00.740393Z",
+      "video_id": "Uz12IkRYKO8"
     },
     "V8nIC1x1V1c": {
       "channel_id": "UCm3kyBa06IbgVi7xSPWluwA",
