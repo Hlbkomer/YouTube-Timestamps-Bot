@@ -60,7 +60,7 @@
     "2026-12-09": 23,
     "2026-12-10": 24,
     "2026-12-11": 14,
-    "2026-12-12": 4
+    "2026-12-12": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3183,11 +3183,11 @@
       "first_seen_at": "2026-12-12T08:01:00.448428Z",
       "note": "Supadata transcript not ready for BQlO05A7m54: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable",
       "published_at": "2026-12-12T07:23:17Z",
-      "retry_count": 1,
+      "retry_count": 2,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "I Played Path of Exile 2 at Launch",
-      "updated_at": "2026-12-12T08:01:00.448428Z",
+      "updated_at": "2026-12-12T08:15:43.038327Z",
       "video_id": "BQlO05A7m54"
     },
     "BSh9_j5MtOA": {
@@ -9159,6 +9159,25 @@
       "title": "They let him out after THIS??",
       "updated_at": "2026-11-29T15:29:55.041546Z",
       "video_id": "coyPSN0gVds"
+    },
+    "cqfI4mCLwSs": {
+      "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
+      "channel_name": "Diary of a Pro Gambler",
+      "estimated_cost_usd": 0.013783,
+      "first_seen_at": "2026-12-12T08:15:43.038327Z",
+      "input_tokens": 16703,
+      "model": "gemini-3.8-flash",
+      "note": "Published 16 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1895,
+      "published_at": "2026-12-12T08:09:26Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1300,
+      "title": "💰 10 bets for UFC 335 | UFC 335 Predictions 💰",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-12T08:15:43.038327Z",
+      "video_id": "cqfI4mCLwSs"
     },
     "cvqaIVwnDPE": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
