@@ -6,6 +6,7 @@
 #   - comment_mode: "comment" (Shared DB + YouTube comment) or "db_only" (Shared DB only)
 #   - min_duration_minutes: override global minimum length
 #   - max_comments_per_day: optional per-channel daily comment cap
+#   - skip_livestreams: set to true to skip live, upcoming, and finished livestream VODs
 #   - languages: preferred transcript languages (defaults to ["en"])
 #   - enabled: set to false to pause a channel without removing it
 
