@@ -3287,6 +3287,19 @@
       "updated_at": "2026-12-05T17:54:29.164949Z",
       "video_id": "BYVQfLi6wMA"
     },
+    "BgIZGStJ6CU": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-12T23:26:37.384001Z",
+      "note": "Duration 46s is below minimum 900s.",
+      "published_at": "2026-12-12T23:15:24Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“Something we talk about next year.”",
+      "updated_at": "2026-12-12T23:26:37.384001Z",
+      "video_id": "BgIZGStJ6CU"
+    },
     "BoGxWYnbPKM": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
       "channel_name": "Nuxanor",
