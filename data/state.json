@@ -4329,6 +4329,19 @@
       "updated_at": "2026-12-09T16:04:00.321071Z",
       "video_id": "Hctv7c0tqoc"
     },
+    "HjyTzb1Tc4w": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "first_seen_at": "2026-12-12T03:30:49.953359Z",
+      "note": "Duration 25s is below minimum 900s.",
+      "published_at": "2026-12-12T03:01:04Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "UFO Sighting in Ukraine ‼️😲",
+      "updated_at": "2026-12-12T03:30:49.953359Z",
+      "video_id": "HjyTzb1Tc4w"
+    },
     "HqfuQ7TZhDM": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
       "channel_name": "Benjamin Cowen",
@@ -14192,6 +14205,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-11T15:13:25.595347Z",
       "video_id": "yqpXCvNrWBo"
+    },
+    "yrdJAlsIwUY": {
+      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
+      "channel_name": "SKizzle",
+      "first_seen_at": "2026-12-12T03:30:49.953359Z",
+      "note": "Duration 54s is below minimum 900s.",
+      "published_at": "2026-12-12T02:57:50Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "China now has a 6 FT TALL military Humanoid Robot Soldier ‼️😲",
+      "updated_at": "2026-12-12T03:30:49.953359Z",
+      "video_id": "yrdJAlsIwUY"
     },
     "yukM-KhDN3A": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
