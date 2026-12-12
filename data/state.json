@@ -3183,11 +3183,11 @@
       "first_seen_at": "2026-12-12T08:01:00.448428Z",
       "note": "Supadata transcript not ready for BQlO05A7m54: Transcript Unavailable | error: transcript-unavailable | details: This video has no captions. Use mode=auto or mode=generate to create a transcript with AI. | documentationUrl: https://docs.supadata.ai/errors/transcript-unavailable",
       "published_at": "2026-12-12T07:23:17Z",
-      "retry_count": 3,
+      "retry_count": 4,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "I Played Path of Exile 2 at Launch",
-      "updated_at": "2026-12-12T08:30:51.063392Z",
+      "updated_at": "2026-12-12T08:45:36.975675Z",
       "video_id": "BQlO05A7m54"
     },
     "BSh9_j5MtOA": {
