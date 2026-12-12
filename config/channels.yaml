@@ -89,7 +89,7 @@ channels:
 - name: Lucrative James
   channel_id: UCrxm8U7aEu18LW3YRFZSvNg
   enabled: true
-  added_by: user
+  added_by: el-chapo-boto
   added_at: '2026-11-29'
   comment_mode: comment
   category: mma-sports
