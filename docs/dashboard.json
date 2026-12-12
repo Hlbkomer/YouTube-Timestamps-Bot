@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T22:36:18.313947+00:00",
+  "generated_at": "2026-12-12T22:53:23.442535+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-12T22:35:59Z",
+    "mac_heartbeat_utc": "2026-12-12T22:52:55Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 200,
@@ -14,12 +14,12 @@
       "remaining_credits": 0
     },
     "gemini_usage": {
-      "tracked_videos": 254,
-      "total_input_tokens": 7437634,
-      "total_output_tokens": 728184,
-      "total_thoughts_tokens": 480448,
-      "total_cost_usd": 5.7858,
-      "today_cost_usd": 0.1674,
+      "tracked_videos": 255,
+      "total_input_tokens": 7452354,
+      "total_output_tokens": 730489,
+      "total_thoughts_tokens": 482096,
+      "total_cost_usd": 5.8017,
+      "today_cost_usd": 0.1833,
       "avg_cost_per_video": 0.0228
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 2,
     "max_comments_per_day": 8,
-    "chapters_today": 10,
+    "chapters_today": 11,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 329,
-    "total_shared_library": 401,
-    "archived_transcripts_count": 131,
+    "total_db_only": 330,
+    "total_shared_library": 402,
+    "archived_transcripts_count": 132,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 231,
+      "direct": 232,
       "supadata": 162,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-12",
       "comments": 2,
-      "db_only": 8,
-      "total": 10
+      "db_only": 9,
+      "total": 11
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 13,
-      "db_only_count": 26,
+      "db_only_count": 27,
       "total_likes": 81,
       "avg_likes": 6.75,
       "checked_comments": 12,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "PdVA-eBvyOw",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "I don’t know how to respond to this..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-12T22:52:56.477830+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 17,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 14720,
+      "output_tokens": 2305,
+      "estimated_cost_usd": 0.015876,
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "Uz12IkRYKO8",
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
@@ -2710,26 +2730,6 @@
       "output_tokens": 1976,
       "estimated_cost_usd": 0.021615,
       "note": "Published 25 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "0U9gg0nbDqU",
-      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "Eddie Hearn RELISHES Chance to Debate Dana, Previews AJ vs Fury, Shakur Negotiations, Defends Saudi",
-      "status": "published_db_only",
-      "updated_at": "2026-12-07T23:57:55.973746+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 19,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 18740,
-      "output_tokens": 2143,
-      "estimated_cost_usd": 0.022091,
-      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [

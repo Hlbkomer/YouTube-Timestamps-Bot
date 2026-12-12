@@ -65,7 +65,7 @@
     "2026-12-09": 23,
     "2026-12-10": 24,
     "2026-12-11": 14,
-    "2026-12-12": 10
+    "2026-12-12": 11
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6319,6 +6319,25 @@
       "title": "SHURJOKAs KRANKESTER MELTDOWN auf KOSTEN von MOWKY - Kuchen Talks #1317",
       "updated_at": "2026-12-06T18:37:41.139412Z",
       "video_id": "PTzREF97ptA"
+    },
+    "PdVA-eBvyOw": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.015876,
+      "first_seen_at": "2026-12-12T22:52:56.477830Z",
+      "input_tokens": 14720,
+      "model": "gemini-3.8-flash",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2305,
+      "published_at": "2026-12-12T22:30:12Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1648,
+      "title": "I don’t know how to respond to this..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-12T22:52:56.477830Z",
+      "video_id": "PdVA-eBvyOw"
     },
     "Pe6LMX1FMXM": {
       "channel_id": "UC4aJMVRrycBeOVEuidU4XVQ",
