@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T12:46:28.604154+00:00",
+  "generated_at": "2026-12-13T13:20:02.632959+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-13T12:46:25Z",
+    "mac_heartbeat_utc": "2026-12-13T13:19:42Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 200,
@@ -14,20 +14,20 @@
       "remaining_credits": 0
     },
     "gemini_usage": {
-      "tracked_videos": 258,
-      "total_input_tokens": 7522000,
-      "total_output_tokens": 739095,
-      "total_thoughts_tokens": 487786,
-      "total_cost_usd": 5.8454,
-      "today_cost_usd": 0.0437,
-      "avg_cost_per_video": 0.0227
+      "tracked_videos": 259,
+      "total_input_tokens": 7528627,
+      "total_output_tokens": 740458,
+      "total_thoughts_tokens": 488700,
+      "total_cost_usd": 5.8555,
+      "today_cost_usd": 0.0538,
+      "avg_cost_per_video": 0.0226
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 3,
+    "chapters_today": 4,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 333,
-    "total_shared_library": 405,
-    "archived_transcripts_count": 135,
+    "total_db_only": 334,
+    "total_shared_library": 406,
+    "archived_transcripts_count": 136,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 234,
+      "direct": 235,
       "supadata": 162,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-13",
       "comments": 0,
-      "db_only": 3,
-      "total": 3
+      "db_only": 4,
+      "total": 4
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 13,
-      "db_only_count": 27,
+      "db_only_count": 28,
       "total_likes": 81,
       "avg_likes": 6.75,
       "checked_comments": 12,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "_UcfqwuTZYI",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "Blizzard is turning WoW Forever into Retail..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-13T13:19:43.383059+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 12,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 6627,
+      "output_tokens": 1363,
+      "estimated_cost_usd": 0.010082,
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "He392TC_6u4",
       "channel_id": "UCNj26XaqHpRiPB3HzRy8VSQ",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2297,
       "estimated_cost_usd": 0.011969,
       "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "j2S98t_uyDM",
-      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
-      "channel_name": "Asmongold TV",
-      "title": "Why gaming is about to change forever..",
-      "status": "published_db_only",
-      "updated_at": "2026-12-08T01:23:34.304514+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 17,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 5799,
-      "output_tokens": 1426,
-      "estimated_cost_usd": 0.009697,
-      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [

@@ -66,7 +66,7 @@
     "2026-12-10": 24,
     "2026-12-11": 14,
     "2026-12-12": 11,
-    "2026-12-13": 3
+    "2026-12-13": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8799,6 +8799,25 @@
       "title": "MUHAMMAD LORE IS INSANE 😂😂😂",
       "updated_at": "2026-11-30T23:15:40.076575Z",
       "video_id": "_TYUCJJpKBE"
+    },
+    "_UcfqwuTZYI": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.010082,
+      "first_seen_at": "2026-12-13T13:19:43.383059Z",
+      "input_tokens": 6627,
+      "model": "gemini-3.8-flash",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1363,
+      "published_at": "2026-12-13T13:00:38Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 914,
+      "title": "Blizzard is turning WoW Forever into Retail..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-13T13:19:43.383059Z",
+      "video_id": "_UcfqwuTZYI"
     },
     "_UduwgMDR-0": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
