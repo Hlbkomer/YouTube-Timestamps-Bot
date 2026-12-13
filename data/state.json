@@ -66,7 +66,7 @@
     "2026-12-10": 24,
     "2026-12-11": 14,
     "2026-12-12": 11,
-    "2026-12-13": 4
+    "2026-12-13": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -14344,6 +14344,25 @@
       "title": "Scaling Linear's GTM to $100M+ ARR — Cristina Cordova, COO",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "x0VSm6IjcDQ"
+    },
+    "x4941gwahFA": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.014238,
+      "first_seen_at": "2026-12-13T15:16:33.544681Z",
+      "input_tokens": 11334,
+      "model": "gemini-3.8-flash",
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1530,
+      "published_at": "2026-12-13T15:00:14Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 910,
+      "title": "RUBIO JUST WENT SCORCHED EARTH ON JD VANCE... HOLY SH*T.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-13T15:16:33.544681Z",
+      "video_id": "x4941gwahFA"
     },
     "x4PDXmG8j1k": {
       "channel_id": "UCm3kyBa06IbgVi7xSPWluwA",
