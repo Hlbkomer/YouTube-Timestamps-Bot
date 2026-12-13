@@ -66,7 +66,7 @@
     "2026-12-10": 24,
     "2026-12-11": 14,
     "2026-12-12": 11,
-    "2026-12-13": 1
+    "2026-12-13": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -14455,6 +14455,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-07T19:31:46.252508Z",
       "video_id": "y2SD_z61FRo"
+    },
+    "y7P26q5_BOA": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.023171,
+      "first_seen_at": "2026-12-13T08:19:38.863501Z",
+      "input_tokens": 14064,
+      "model": "gemini-3.8-flash",
+      "note": "Published 18 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3366,
+      "published_at": "2026-12-13T08:09:09Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2569,
+      "title": "Box zklamání Fury vs Joshua/Sivák vs Mikulášek, epický návrat Pereiry, BMF Lopes | Breakdown Reakce",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-13T08:19:38.863501Z",
+      "video_id": "y7P26q5_BOA"
     },
     "y9KNLlRE2HQ": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
