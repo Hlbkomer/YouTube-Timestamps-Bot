@@ -66,7 +66,7 @@
     "2026-12-10": 24,
     "2026-12-11": 14,
     "2026-12-12": 11,
-    "2026-12-13": 2
+    "2026-12-13": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4487,6 +4487,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-09T16:04:00.321071Z",
       "video_id": "Hctv7c0tqoc"
+    },
+    "He392TC_6u4": {
+      "channel_id": "UCNj26XaqHpRiPB3HzRy8VSQ",
+      "channel_name": "Tim Welch",
+      "estimated_cost_usd": 0.002912,
+      "first_seen_at": "2026-12-13T09:06:11.727948Z",
+      "input_tokens": 45577,
+      "model": "gpt-6-luna",
+      "note": "Published 41 chapters via GPT-6 Luna OpenAI Batch API (50% off, UFC 335 ref).",
+      "output_tokens": 2532,
+      "published_at": "2026-12-13T05:12:32Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1536,
+      "title": "UFC 335 FIGHT COMPANION! TIM WELCH, TOMMY MCMILLEN, JOE RIGGS, & MORE!",
+      "transcript_provider": "whisper-local",
+      "updated_at": "2026-12-13T09:06:11.727948Z",
+      "video_id": "He392TC_6u4"
     },
     "HjyTzb1Tc4w": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
