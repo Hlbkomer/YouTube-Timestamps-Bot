@@ -976,6 +976,19 @@
       "updated_at": "2026-12-06T22:30:46.134949Z",
       "video_id": "2xAyX890Thw"
     },
+    "2yeo29e3AMI": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-13T04:59:28.737480Z",
+      "note": "Duration 428s is below minimum 900s.",
+      "published_at": "2026-12-13T04:35:30Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Sean Strickland to Defend Title at UFC 337, Jorge Masvidal vs. Mike Perry Official; Return to Japan",
+      "updated_at": "2026-12-13T04:59:28.737480Z",
+      "video_id": "2yeo29e3AMI"
+    },
     "33Fc_mLqY90": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
