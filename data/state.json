@@ -66,7 +66,7 @@
     "2026-12-10": 24,
     "2026-12-11": 14,
     "2026-12-12": 11,
-    "2026-12-13": 5
+    "2026-12-13": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2938,6 +2938,25 @@
       "updated_at": "2026-11-30T02:59:46.366350Z",
       "video_id": "AUh4_19Qdh8"
     },
+    "AWvlNEwj2Tw": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.032747,
+      "first_seen_at": "2026-12-13T15:50:11.553857Z",
+      "input_tokens": 23323,
+      "model": "gemini-3.8-flash",
+      "note": "Published 43 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 4068,
+      "published_at": "2026-12-13T15:30:37Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2521,
+      "title": "AI games are getting scary good..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-13T15:50:11.553857Z",
+      "video_id": "AWvlNEwj2Tw"
+    },
     "AY1SxYmLq20": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -3556,6 +3575,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T07:13:53.772439Z",
       "video_id": "DF0c8NsvKVk"
+    },
+    "DKuEy2hXOoM": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.014461,
+      "first_seen_at": "2026-12-13T15:50:11.553857Z",
+      "input_tokens": 10551,
+      "model": "gemini-3.8-flash",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1746,
+      "published_at": "2026-12-13T15:30:30Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1228,
+      "title": "Ludwig Just Got F**king Destroyed…",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-13T15:50:11.553857Z",
+      "video_id": "DKuEy2hXOoM"
     },
     "DLix3nsAXK4": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
