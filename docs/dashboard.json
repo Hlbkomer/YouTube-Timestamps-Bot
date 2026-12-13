@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T20:18:24.918111+00:00",
+  "generated_at": "2026-12-13T20:35:06.446492+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-13T20:18:20Z",
+    "mac_heartbeat_utc": "2026-12-13T20:35:01Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 200,
@@ -153,8 +153,8 @@
       "channel_name": "Post Disclosure World",
       "title": "David Grusch UFO Story Takes a DARK Turn",
       "status": "pending_live",
-      "retry_count": 3,
-      "updated_at": "2026-12-13T20:18:21.619108+00:00",
+      "retry_count": 4,
+      "updated_at": "2026-12-13T20:35:02.911512+00:00",
       "note": "Video is currently 'upcoming'; will re-check later."
     }
   ],
