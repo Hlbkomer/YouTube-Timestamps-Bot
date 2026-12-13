@@ -6594,6 +6594,19 @@
       "updated_at": "2026-12-06T18:37:41.139412Z",
       "video_id": "QOBTAwLpbJ8"
     },
+    "QXBqG6WqSJ0": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-13T14:09:58.265687Z",
+      "note": "Duration 39s is below minimum 900s.",
+      "published_at": "2026-12-13T14:00:17Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Ana Kasparian JUST GOT GENOCIDED 😂😂",
+      "updated_at": "2026-12-13T14:09:58.265687Z",
+      "video_id": "QXBqG6WqSJ0"
+    },
     "QXF3tbYcRao": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
       "channel_name": "Lucrative James",
