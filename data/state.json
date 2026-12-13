@@ -66,7 +66,7 @@
     "2026-12-10": 24,
     "2026-12-11": 14,
     "2026-12-12": 11,
-    "2026-12-13": 8
+    "2026-12-13": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6006,6 +6006,19 @@
       "updated_at": "2026-12-11T05:10:13.450159Z",
       "video_id": "NQugRxfNVEo"
     },
+    "NW-9BczxY40": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-13T18:21:18.641911Z",
+      "note": "Duration 24s is below minimum 900s.",
+      "published_at": "2026-12-13T18:06:46Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Eddie Hearn RIPS Dana White For Leaving AJ vs Fury Early 😡",
+      "updated_at": "2026-12-13T18:21:18.641911Z",
+      "video_id": "NW-9BczxY40"
+    },
     "NYFGCESmikA": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
@@ -11589,6 +11602,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-07T19:31:46.252508Z",
       "video_id": "lin3c35IyB0"
+    },
+    "lmHrwDcrlXs": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.017202,
+      "first_seen_at": "2026-12-13T18:21:18.641911Z",
+      "input_tokens": 11721,
+      "model": "gemini-3.8-flash",
+      "note": "Published 26 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2243,
+      "published_at": "2026-12-13T18:00:08Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1328,
+      "title": "The internet is actually cooked..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-13T18:21:18.641911Z",
+      "video_id": "lmHrwDcrlXs"
     },
     "lsumueG15V4": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
