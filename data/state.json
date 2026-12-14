@@ -67,7 +67,7 @@
     "2026-12-11": 14,
     "2026-12-12": 11,
     "2026-12-13": 9,
-    "2026-12-14": 9
+    "2026-12-14": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -10503,6 +10503,25 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "gUn53Xk7xig"
     },
+    "gY4iO-xaTEk": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.01043,
+      "first_seen_at": "2026-12-14T16:55:38.373494Z",
+      "input_tokens": 5197,
+      "model": "gemini-3.8-flash",
+      "note": "Published 10 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1742,
+      "published_at": "2026-12-14T16:30:00Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1366,
+      "title": "How did it escalate THAT fast..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-14T16:55:38.373494Z",
+      "video_id": "gY4iO-xaTEk"
+    },
     "gadsRbkLleY": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
@@ -14701,11 +14720,11 @@
       "first_seen_at": "2026-12-14T16:38:56.816524Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-14T16:30:10Z",
-      "retry_count": 1,
+      "retry_count": 2,
       "shared_published": false,
       "status": "pending_live",
       "title": "BISPING'S BELIEVE YOU ME Podcast: 713: Pereira Pummels Pavlovich",
-      "updated_at": "2026-12-14T16:38:56.816524Z",
+      "updated_at": "2026-12-14T16:55:38.373494Z",
       "video_id": "xGZwSqWOeMI"
     },
     "xLjTBNoJFeM": {
