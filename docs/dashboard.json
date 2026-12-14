@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T23:55:21.716310+00:00",
+  "generated_at": "2026-12-14T00:12:02.983195+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-13T23:55:17Z",
+    "mac_heartbeat_utc": "2026-12-14T00:11:58Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 200,
@@ -19,7 +19,7 @@
       "total_output_tokens": 752513,
       "total_thoughts_tokens": 496200,
       "total_cost_usd": 5.9515,
-      "today_cost_usd": 0.1498,
+      "today_cost_usd": 0,
       "avg_cost_per_video": 0.0225
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 9,
+    "chapters_today": 0,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -62,12 +62,6 @@
     "last_discovery_at": "2026-12-07T19:06:50.536654+00:00"
   },
   "daily_history": [
-    {
-      "date": "2026-11-30",
-      "comments": 8,
-      "db_only": 0,
-      "total": 8
-    },
     {
       "date": "2026-12-01",
       "comments": 15,
@@ -145,6 +139,12 @@
       "comments": 0,
       "db_only": 9,
       "total": 9
+    },
+    {
+      "date": "2026-12-14",
+      "comments": 0,
+      "db_only": 0,
+      "total": 0
     }
   ],
   "queue_items": [
@@ -153,8 +153,8 @@
       "channel_name": "Post Disclosure World",
       "title": "David Grusch UFO Story Takes a DARK Turn",
       "status": "pending_transcript",
-      "retry_count": 16,
-      "updated_at": "2026-12-13T23:55:17.971760+00:00",
+      "retry_count": 17,
+      "updated_at": "2026-12-14T00:11:59.251058+00:00",
       "note": "youtube-transcript-api-direct found no transcript yet for 2TBKCDPAntg: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=2TBKCDPAntg! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
     }
   ],
