@@ -5442,6 +5442,19 @@
       "updated_at": "2026-12-05T02:19:21.334289Z",
       "video_id": "Kx7sy1Evczk"
     },
+    "KyUBozGNBzc": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-14T15:31:36.288253Z",
+      "note": "Channel is configured to skip livestreams and livestream VODs.",
+      "published_at": "2026-12-14T15:11:53Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_livestream",
+      "title": "Chael Sonnen, Moses Itauma, Ethyn Ewing, Ade Oladipo, UFC 335 & Fury-Joshua Recap | TAHS | 12/14/26",
+      "updated_at": "2026-12-14T15:31:36.288253Z",
+      "video_id": "KyUBozGNBzc"
+    },
     "L3HA-SeP1wo": {
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
       "channel_name": "a16z",
@@ -8553,6 +8566,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-06T05:30:48.078350Z",
       "video_id": "Ylu0o0_Nwcc"
+    },
+    "Ynh26rnrkGQ": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-14T15:31:36.288253Z",
+      "note": "Duration 44s is below minimum 900s.",
+      "published_at": "2026-12-14T15:03:55Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“This is your risk.”",
+      "updated_at": "2026-12-14T15:31:36.288253Z",
+      "video_id": "Ynh26rnrkGQ"
     },
     "Z6nonhvicNE": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
