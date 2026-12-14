@@ -4690,6 +4690,19 @@
       "updated_at": "2026-12-08T17:15:35.629977Z",
       "video_id": "HqgS4PBNJdY"
     },
+    "HwZWfbLZ9H8": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-14T23:57:30.143954Z",
+      "note": "Duration 603s is below minimum 900s.",
+      "published_at": "2026-12-14T23:45:05Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Has Diego Lopes Brought LEGITIMACY Back to the BMF Title? Ariel Helwani Reacts",
+      "updated_at": "2026-12-14T23:57:30.143954Z",
+      "video_id": "HwZWfbLZ9H8"
+    },
     "HyDsf1DFEKI": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
       "channel_name": "MorePegasus",
