@@ -14917,6 +14917,19 @@
       "updated_at": "2026-12-11T18:15:44.286708Z",
       "video_id": "zBhEoGRhM0s"
     },
+    "zDHVOna-ER0": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-14T02:42:58.818779Z",
+      "note": "Duration 34s is below minimum 900s.",
+      "published_at": "2026-12-14T02:27:24Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“Building a better internet for everyone.”",
+      "updated_at": "2026-12-14T02:42:58.818779Z",
+      "video_id": "zDHVOna-ER0"
+    },
     "zIVMw9gG_es": {
       "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
       "channel_name": "Diary of a Pro Gambler",
