@@ -67,7 +67,7 @@
     "2026-12-11": 14,
     "2026-12-12": 11,
     "2026-12-13": 9,
-    "2026-12-14": 13
+    "2026-12-14": 14
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -12918,6 +12918,25 @@
       "title": "Ship before it feels ready",
       "updated_at": "2026-12-10T17:21:56.559928Z",
       "video_id": "qrvfXwGx5n4"
+    },
+    "r1f74qZpqYc": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.016087,
+      "first_seen_at": "2026-12-14T23:23:02.726470Z",
+      "input_tokens": 10929,
+      "model": "gemini-3.8-flash",
+      "note": "Published 22 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2104,
+      "published_at": "2026-12-14T23:13:05Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1299,
+      "title": "Jason Pizzino: Three Generational Trades - ITC Conference 2026",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-14T23:23:02.726470Z",
+      "video_id": "r1f74qZpqYc"
     },
     "rFWsrp1tm1k": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
