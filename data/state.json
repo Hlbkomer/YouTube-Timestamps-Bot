@@ -67,7 +67,7 @@
     "2026-12-11": 14,
     "2026-12-12": 11,
     "2026-12-13": 9,
-    "2026-12-14": 5
+    "2026-12-14": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1150,6 +1150,25 @@
       "title": "UFC 335 Oliveira vs Lopes | Full Card Betting Breakdown",
       "updated_at": "2026-12-06T08:00:56.502644Z",
       "video_id": "3NBPsBp_2D0"
+    },
+    "3OQo6ARwLJU": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.015637,
+      "first_seen_at": "2026-12-14T14:23:55.988082Z",
+      "input_tokens": 9880,
+      "model": "gemini-3.8-flash",
+      "note": "Published 24 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2194,
+      "published_at": "2026-12-14T14:00:13Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1529,
+      "title": "What the hell is happening in Canada..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-14T14:23:55.988082Z",
+      "video_id": "3OQo6ARwLJU"
     },
     "3SgEFvDzIxs": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
