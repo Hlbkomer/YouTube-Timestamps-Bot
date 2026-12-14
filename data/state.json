@@ -67,7 +67,7 @@
     "2026-12-11": 14,
     "2026-12-12": 11,
     "2026-12-13": 9,
-    "2026-12-14": 4
+    "2026-12-14": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -11375,6 +11375,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-11-29T18:43:49.183968Z",
       "video_id": "kppOakwIWNg"
+    },
+    "kq2iR-wKU7k": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.017479,
+      "first_seen_at": "2026-12-14T14:06:42.813876Z",
+      "input_tokens": 9381,
+      "model": "gemini-3.8-flash",
+      "note": "Published 27 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2785,
+      "published_at": "2026-12-14T13:46:50Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1767,
+      "title": "Mike McGlone: The Great Reversion: A Macro Outlook - ITC Conference 2026",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-14T14:06:42.813876Z",
+      "video_id": "kq2iR-wKU7k"
     },
     "kqZ8JSyvFnM": {
       "channel_id": "UCm3kyBa06IbgVi7xSPWluwA",
