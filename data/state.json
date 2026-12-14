@@ -82,7 +82,6 @@
     "2026-12-12": 2
   },
   "hourly_comment_counts": {
-    "2026-12-11T16": 1,
     "2026-12-11T17": 1,
     "2026-12-12T17": 1,
     "2026-12-12T18": 1
@@ -14720,11 +14719,11 @@
       "first_seen_at": "2026-12-14T16:38:56.816524Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-14T16:30:10Z",
-      "retry_count": 2,
+      "retry_count": 3,
       "shared_published": false,
       "status": "pending_live",
       "title": "BISPING'S BELIEVE YOU ME Podcast: 713: Pereira Pummels Pavlovich",
-      "updated_at": "2026-12-14T16:55:38.373494Z",
+      "updated_at": "2026-12-14T17:12:38.897044Z",
       "video_id": "xGZwSqWOeMI"
     },
     "xLjTBNoJFeM": {
