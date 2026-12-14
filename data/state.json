@@ -699,6 +699,19 @@
       "updated_at": "2026-12-14T15:48:18.069723Z",
       "video_id": "1IrBAdvuzo4"
     },
+    "1KAJ1kL1HsA": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-14T20:55:31.946812Z",
+      "note": "Duration 23s is below minimum 900s.",
+      "published_at": "2026-12-14T20:30:37Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "THEY'RE CELEBRATING MY \"DEATH\" 😂😂",
+      "updated_at": "2026-12-14T20:55:31.946812Z",
+      "video_id": "1KAJ1kL1HsA"
+    },
     "1M3Vdl6DRkU": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
