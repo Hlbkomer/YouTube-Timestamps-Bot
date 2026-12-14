@@ -67,7 +67,7 @@
     "2026-12-11": 14,
     "2026-12-12": 11,
     "2026-12-13": 9,
-    "2026-12-14": 8
+    "2026-12-14": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -682,6 +682,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T16:01:39.503703Z",
       "video_id": "1F0hz8mEHIY"
+    },
+    "1IrBAdvuzo4": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.022321,
+      "first_seen_at": "2026-12-14T15:48:18.069723Z",
+      "input_tokens": 10451,
+      "model": "gemini-3.8-flash",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3862,
+      "published_at": "2026-12-14T15:30:17Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 3300,
+      "title": "Comedian Just F**king Destroyed Hasan..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-14T15:48:18.069723Z",
+      "video_id": "1IrBAdvuzo4"
     },
     "1M3Vdl6DRkU": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
