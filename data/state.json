@@ -67,7 +67,7 @@
     "2026-12-11": 14,
     "2026-12-12": 11,
     "2026-12-13": 9,
-    "2026-12-14": 1
+    "2026-12-14": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -12717,6 +12717,25 @@
       "title": "Cops tried EVERYTHING on this guy..",
       "updated_at": "2026-12-08T18:15:39.818022Z",
       "video_id": "rJhersrqO_I"
+    },
+    "rL70pnGc0uA": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.012304,
+      "first_seen_at": "2026-12-14T01:19:08.110050Z",
+      "input_tokens": 7096,
+      "model": "gemini-3.8-flash",
+      "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1862,
+      "published_at": "2026-12-14T01:07:43Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1367,
+      "title": "Guy Turner: Machine-to-Machine Economy - ITC Conference 2026",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-14T01:19:08.110050Z",
+      "video_id": "rL70pnGc0uA"
     },
     "rOPAk0hD82o": {
       "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
