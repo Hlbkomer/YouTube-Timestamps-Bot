@@ -866,11 +866,11 @@
       "first_seen_at": "2026-12-13T19:44:57.048377Z",
       "note": "youtube-transcript-api-direct found no transcript yet for 2TBKCDPAntg: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=2TBKCDPAntg! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "published_at": "2026-12-13T23:38:41Z",
-      "retry_count": 17,
+      "retry_count": 18,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "David Grusch UFO Story Takes a DARK Turn",
-      "updated_at": "2026-12-14T00:11:59.251058Z",
+      "updated_at": "2026-12-14T00:28:40.839025Z",
       "video_id": "2TBKCDPAntg"
     },
     "2W-3ThLklEQ": {
