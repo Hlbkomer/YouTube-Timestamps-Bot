@@ -66,7 +66,8 @@
     "2026-12-10": 24,
     "2026-12-11": 14,
     "2026-12-12": 11,
-    "2026-12-13": 9
+    "2026-12-13": 9,
+    "2026-12-14": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -863,14 +864,20 @@
     "2TBKCDPAntg": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
+      "estimated_cost_usd": 0.017741,
       "first_seen_at": "2026-12-13T19:44:57.048377Z",
-      "note": "youtube-transcript-api-direct found no transcript yet for 2TBKCDPAntg: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=2TBKCDPAntg! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "input_tokens": 17609,
+      "model": "gemini-3.8-flash",
+      "note": "Published 24 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2543,
       "published_at": "2026-12-13T23:38:41Z",
       "retry_count": 19,
-      "shared_published": false,
-      "status": "pending_transcript",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1673,
       "title": "David Grusch UFO Story Takes a DARK Turn",
-      "updated_at": "2026-12-14T00:45:23.207749Z",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-14T01:02:04.163432Z",
       "video_id": "2TBKCDPAntg"
     },
     "2W-3ThLklEQ": {
