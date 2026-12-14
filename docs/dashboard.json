@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T17:29:30.337243+00:00",
+  "generated_at": "2026-12-14T17:46:12.229194+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-14T17:29:24Z",
+    "mac_heartbeat_utc": "2026-12-14T17:46:08Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 201,
@@ -153,8 +153,8 @@
       "channel_name": "Michael Bisping Podcast",
       "title": "BISPING'S BELIEVE YOU ME Podcast: 713: Pereira Pummels Pavlovich",
       "status": "pending_live",
-      "retry_count": 4,
-      "updated_at": "2026-12-14T17:29:26.879162+00:00",
+      "retry_count": 5,
+      "updated_at": "2026-12-14T17:46:09.313076+00:00",
       "note": "Video is currently 'live'; will re-check later."
     }
   ],
