@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T21:25:57.169876+00:00",
+  "generated_at": "2026-12-14T21:59:45.383961+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-14T21:25:52Z",
+    "mac_heartbeat_utc": "2026-12-14T21:59:16Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 201,
@@ -14,12 +14,12 @@
       "remaining_credits": 599
     },
     "gemini_usage": {
-      "tracked_videos": 276,
-      "total_input_tokens": 7757452,
-      "total_output_tokens": 784294,
-      "total_thoughts_tokens": 518562,
-      "total_cost_usd": 6.1773,
-      "today_cost_usd": 0.2258,
+      "tracked_videos": 277,
+      "total_input_tokens": 7766230,
+      "total_output_tokens": 786919,
+      "total_thoughts_tokens": 520738,
+      "total_cost_usd": 6.1913,
+      "today_cost_usd": 0.2398,
       "avg_cost_per_video": 0.0224
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 12,
+    "chapters_today": 13,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 351,
-    "total_shared_library": 423,
-    "archived_transcripts_count": 153,
+    "total_db_only": 352,
+    "total_shared_library": 424,
+    "archived_transcripts_count": 154,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 251,
+      "direct": 252,
       "supadata": 163,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-14",
       "comments": 0,
-      "db_only": 12,
-      "total": 12
+      "db_only": 13,
+      "total": 13
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 13,
-      "db_only_count": 34,
+      "db_only_count": 35,
       "total_likes": 81,
       "avg_likes": 6.75,
       "checked_comments": 12,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "HchyMFXqvus",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "ChatGPT just dropped a nuke..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-14T21:59:17.554905+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 16,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 8778,
+      "output_tokens": 2625,
+      "estimated_cost_usd": 0.014,
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "Zwmw0mgGGs8",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2710,26 +2730,6 @@
       "output_tokens": 4094,
       "estimated_cost_usd": 0.032456,
       "note": "Published 38 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
-    },
-    {
-      "video_id": "fV6--8fvSlo",
-      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "Viddal Riley IN STUDIO, Da’Mazion Vanhouter, Mairon Santos, More | The Ariel Helwani Show | 12/8/26",
-      "status": "published_db_only",
-      "updated_at": "2026-12-08T21:45:39.870479+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 53,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 75402,
-      "output_tokens": 3576,
-      "estimated_cost_usd": 0.069961,
-      "note": "Published 53 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
     }
   ],
   "rejected_channel_items": [
