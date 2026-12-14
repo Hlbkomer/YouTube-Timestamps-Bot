@@ -67,7 +67,7 @@
     "2026-12-11": 14,
     "2026-12-12": 11,
     "2026-12-13": 9,
-    "2026-12-14": 11
+    "2026-12-14": 12
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8861,6 +8861,25 @@
       "title": "THEY DO NOT UNDERSTAND MORALITY 😂😂😂",
       "updated_at": "2026-12-03T23:15:35.779298Z",
       "video_id": "ZqysU26sEng"
+    },
+    "Zwmw0mgGGs8": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.012015,
+      "first_seen_at": "2026-12-14T19:26:42.769778Z",
+      "input_tokens": 7160,
+      "model": "gemini-3.8-flash",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1772,
+      "published_at": "2026-12-14T19:00:11Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1187,
+      "title": "How did we get here..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-14T19:26:42.769778Z",
+      "video_id": "Zwmw0mgGGs8"
     },
     "ZyG8FSeTFKA": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
