@@ -153,9 +153,18 @@
   }
   .modal-bg.open { display: flex; }
   .modal { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px; max-width: 480px; width: 100%; }
+  .modal.modal-wide { max-width: 640px; max-height: 86vh; display: flex; flex-direction: column; }
   .modal h2 { margin: 0 0 8px; font-size: 18px; }
   .modal p { margin: 0 0 12px; color: var(--muted); font-size: 13px; }
   .modal code { background: var(--surface2); padding: 2px 5px; border-radius: 4px; font-size: 12px; color: #fcd34d; }
+  .chapters-meta { font-size: 12px; color: var(--muted); margin-bottom: 12px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .chapters-list { overflow-y: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); padding: 6px 0; margin-bottom: 14px; flex: 1 1 auto; min-height: 120px; }
+  .chapter-row { display: grid; grid-template-columns: 74px 1fr; gap: 10px; align-items: baseline; padding: 7px 12px; border-bottom: 1px solid rgba(37,48,70,.5); font-size: 13px; }
+  .chapter-row:last-child { border-bottom: none; }
+  .chapter-row:hover { background: rgba(148,160,184,.06); }
+  .chapter-ts { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; font-weight: 600; color: #fcd34d; text-align: right; white-space: nowrap; }
+  .chapter-title { color: var(--text); word-break: break-word; }
+  .chapters-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 
   .toast {
     position: fixed; bottom: 20px; right: 20px; background: var(--surface2);
@@ -348,6 +357,26 @@
         <button onclick="closeTokenModal()">Cancel</button>
         <button class="primary" onclick="saveToken()">Save Token</button>
       </div>
+    </div>
+  </div>
+</div>
+
+<!-- Human-Readable Chapters Viewer Modal -->
+<div class="modal-bg" id="chaptersModal" role="dialog" aria-modal="true" aria-labelledby="chaptersModalTitle">
+  <div class="modal modal-wide">
+    <h2 id="chaptersModalTitle" style="font-size:16px;line-height:1.35;">Chapters</h2>
+    <div class="chapters-meta" id="chaptersModalMeta"></div>
+    <div class="chapters-list" id="chaptersModalBody"></div>
+    <div class="chapters-footer">
+      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;">
+        <button class="primary sm" id="copyChaptersBtn" disabled>Copy Timestamps</button>
+        <a id="chaptersWatchLink" href="#" target="_blank" rel="noopener">Watch</a>
+        <span style="color:var(--muted);">·</span>
+        <a id="chaptersJsonLink" href="#" target="_blank" rel="noopener">JSON</a>
+        <span style="color:var(--muted);">·</span>
+        <a id="chaptersEditLink" href="#" target="_blank" rel="noopener">Edit</a>
+      </div>
+      <button class="sm" id="closeChaptersBtn">Close</button>
     </div>
   </div>
 </div>
@@ -918,7 +947,7 @@ function renderVideos() {
         <td><strong>${v.like_count !== null && v.like_count !== undefined ? v.like_count : "—"}</strong></td>
         <td style="white-space:nowrap;">
           ${cUrl ? `<a href="${cUrl}" target="_blank" rel="noopener">Comment</a> · ` : ""}
-          ${v.shared_published ? `<a href="${sUrl}" target="_blank" rel="noopener">JSON</a> · <a href="${eUrl}" target="_blank" rel="noopener">Edit</a>` : ""}
+          ${v.shared_published ? `<a href="#chapters" data-view-chapters="${escapeHtml(v.video_id)}">Chapters</a> · <a href="${sUrl}" target="_blank" rel="noopener">JSON</a> · <a href="${eUrl}" target="_blank" rel="noopener">Edit</a>` : ""}
         </td>
       </tr>
     `;
@@ -1110,6 +1139,111 @@ document.getElementById("rejectedList").addEventListener("click", (e) => {
 document.getElementById("videosHead").addEventListener("click", (e) => {
   const th = e.target.closest("th[data-vsort]");
   if (th) setVideoSort(th.dataset.vsort);
+});
+
+let ACTIVE_CHAPTERS_REQ = 0;
+let CURRENT_CHAPTERS_TEXT = "";
+
+function formatChapterTimestamp(sec) {
+  const total = Math.max(0, Math.floor(Number(sec) || 0));
+  const h = Math.floor(total / 3600);
+  const m = Math.floor((total % 3600) / 60);
+  const s = total % 60;
+  const pad = n => String(n).padStart(2, "0");
+  return h > 0 ? `${h}:${pad(m)}:${pad(s)}` : `${pad(m)}:${pad(s)}`;
+}
+
+function closeChaptersModal() {
+  document.getElementById("chaptersModal").classList.remove("open");
+}
+
+async function openChaptersModal(videoId) {
+  const reqId = ++ACTIVE_CHAPTERS_REQ;
+  CURRENT_CHAPTERS_TEXT = "";
+  const vidEnc = encodeURIComponent(videoId || "");
+  const vMeta = (DATA && DATA.recent_videos || []).find(x => x.video_id === videoId);
+  const titleEl = document.getElementById("chaptersModalTitle");
+  const metaEl = document.getElementById("chaptersModalMeta");
+  const bodyEl = document.getElementById("chaptersModalBody");
+  const copyBtn = document.getElementById("copyChaptersBtn");
+
+  const watchUrl = `https://www.youtube.com/watch?v=${vidEnc}`;
+  const pagesUrl = `https://hlbkomer.github.io/YouTube-Shared-Chapters/chapters/${vidEnc}.json`;
+  const rawUrl = `https://raw.githubusercontent.com/Hlbkomer/YouTube-Shared-Chapters/main/chapters/${vidEnc}.json`;
+  const editUrl = `https://github.com/Hlbkomer/YouTube-Shared-Chapters/edit/main/chapters/${vidEnc}.json`;
+
+  titleEl.textContent = vMeta ? vMeta.title : videoId;
+  metaEl.innerHTML = `${vMeta ? `<span>${escapeHtml(vMeta.channel_name)}</span>` : ""}<span>Loading chapters…</span>`;
+  bodyEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--muted);font-size:13px;">Fetching chapters for <code>${escapeHtml(videoId)}</code>…</div>`;
+  copyBtn.disabled = true;
+  document.getElementById("chaptersWatchLink").href = watchUrl;
+  document.getElementById("chaptersJsonLink").href = pagesUrl;
+  document.getElementById("chaptersEditLink").href = editUrl;
+  document.getElementById("chaptersModal").classList.add("open");
+
+  try {
+    let res = await fetch(pagesUrl, { cache: "no-store" });
+    if (!res.ok) res = await fetch(rawUrl, { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    if (reqId !== ACTIVE_CHAPTERS_REQ) return;
+
+    const chapters = Array.isArray(data.chapters) ? data.chapters : [];
+    if (!chapters.length) {
+      bodyEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--muted);font-size:13px;">No chapters found in JSON.</div>`;
+      return;
+    }
+
+    const lines = chapters.map(ch => `${formatChapterTimestamp(ch.startSeconds)} ${ch.title}`);
+    CURRENT_CHAPTERS_TEXT = lines.join("\n");
+    copyBtn.disabled = false;
+
+    const metaParts = [];
+    if (vMeta && vMeta.channel_name) metaParts.push(`<strong>${escapeHtml(vMeta.channel_name)}</strong>`);
+    metaParts.push(`${chapters.length} chapters`);
+    if (data.model) metaParts.push(modelBadge(data.model));
+    if (data.generatedAt) metaParts.push(`<span>${escapeHtml(formatLocal(data.generatedAt))}</span>`);
+    metaEl.innerHTML = metaParts.join(' <span style="color:var(--border);">·</span> ');
+
+    bodyEl.innerHTML = chapters.map(ch => {
+      const sec = Math.max(0, Math.floor(Number(ch.startSeconds) || 0));
+      const ts = formatChapterTimestamp(sec);
+      const jumpUrl = `${watchUrl}&t=${sec}s`;
+      return `
+        <div class="chapter-row">
+          <a class="chapter-ts" href="${jumpUrl}" target="_blank" rel="noopener" title="Jump to ${ts} on YouTube">${ts}</a>
+          <div class="chapter-title">${escapeHtml(ch.title)}</div>
+        </div>`;
+    }).join("");
+  } catch (err) {
+    if (reqId !== ACTIVE_CHAPTERS_REQ) return;
+    metaEl.innerHTML = `${vMeta ? `<strong>${escapeHtml(vMeta.channel_name)}</strong>` : ""}`;
+    bodyEl.innerHTML = `<div style="padding:20px;text-align:center;color:#fca5a5;font-size:13px;">Could not load chapters (${escapeHtml(err.message)}). Try opening <a href="${pagesUrl}" target="_blank" rel="noopener">raw JSON</a>.</div>`;
+  }
+}
+
+document.getElementById("videosBody").addEventListener("click", (e) => {
+  const link = e.target.closest("a[data-view-chapters]");
+  if (!link) return;
+  e.preventDefault();
+  openChaptersModal(link.dataset.viewChapters);
+});
+
+document.getElementById("closeChaptersBtn").addEventListener("click", closeChaptersModal);
+document.getElementById("chaptersModal").addEventListener("click", (e) => {
+  if (e.target === e.currentTarget) closeChaptersModal();
+});
+document.getElementById("copyChaptersBtn").addEventListener("click", async () => {
+  if (!CURRENT_CHAPTERS_TEXT) return;
+  try {
+    await navigator.clipboard.writeText(CURRENT_CHAPTERS_TEXT);
+    showToast("Timestamps copied to clipboard!");
+  } catch (_) {
+    showToast("Could not copy automatically — select & copy from the list.");
+  }
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") closeChaptersModal();
 });
 
 updateConnectBtn();
