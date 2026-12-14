@@ -67,7 +67,7 @@
     "2026-12-11": 14,
     "2026-12-12": 11,
     "2026-12-13": 9,
-    "2026-12-14": 6
+    "2026-12-14": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -13792,6 +13792,25 @@
       "title": "HE COOKED I FEAR…",
       "updated_at": "2026-12-01T23:15:35.506630Z",
       "video_id": "uxBrIcO9N0A"
+    },
+    "v0ps6V1iSBU": {
+      "channel_id": "UCi8sq9Kh4nIC3y_UtMXnd2A",
+      "channel_name": "MMArcade Podcast",
+      "estimated_cost_usd": 0.026579,
+      "first_seen_at": "2026-12-14T14:40:52.927780Z",
+      "input_tokens": 14223,
+      "model": "gemini-3.8-flash",
+      "note": "Published 25 chapters to shared library.",
+      "output_tokens": 4243,
+      "published_at": "2026-12-14T13:30:12Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 3231,
+      "title": "Rob Whittaker To Diego Lopes COLDING Charles Oliveira at UFC 335! | MMArcade Podcast (Episode 90)",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-14T14:40:52.927780Z",
+      "video_id": "v0ps6V1iSBU"
     },
     "v1X9Fqs5a14": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
