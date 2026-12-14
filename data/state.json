@@ -67,7 +67,7 @@
     "2026-12-11": 14,
     "2026-12-12": 11,
     "2026-12-13": 9,
-    "2026-12-14": 2
+    "2026-12-14": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -189,6 +189,25 @@
       "title": "Modestino Rodrigues vs Mateus Duclos",
       "updated_at": "2026-12-03T21:30:46.727671Z",
       "video_id": "-PKs_3D5kRU"
+    },
+    "-TcjIHj4A3U": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.011556,
+      "first_seen_at": "2026-12-14T02:25:59.217518Z",
+      "input_tokens": 6968,
+      "model": "gemini-3.8-flash",
+      "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1688,
+      "published_at": "2026-12-14T02:00:04Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1227,
+      "title": "It might actually be over..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-14T02:25:59.217518Z",
+      "video_id": "-TcjIHj4A3U"
     },
     "-V8jDI2-qgw": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
