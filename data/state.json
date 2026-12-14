@@ -67,7 +67,7 @@
     "2026-12-11": 14,
     "2026-12-12": 11,
     "2026-12-13": 9,
-    "2026-12-14": 14
+    "2026-12-14": 15
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8532,6 +8532,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-03T00:45:36.459838Z",
       "video_id": "YE31Cq91e_w"
+    },
+    "YJ5luzjsZdQ": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.029385,
+      "first_seen_at": "2026-12-14T23:40:04.709892Z",
+      "input_tokens": 19269,
+      "model": "gemini-3.8-flash",
+      "note": "Published 27 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 5836,
+      "published_at": "2026-12-14T23:15:20Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 4723,
+      "title": "Chael Sonnen & Ariel Helwani FIERY DEBATE Over the Dana White vs. Eddie Hearn Battle; UFC 335 Recap",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-14T23:40:04.709892Z",
+      "video_id": "YJ5luzjsZdQ"
     },
     "YQ0-EMgGMQI": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
