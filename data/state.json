@@ -67,7 +67,7 @@
     "2026-12-11": 14,
     "2026-12-12": 11,
     "2026-12-13": 9,
-    "2026-12-14": 10
+    "2026-12-14": 11
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -14715,14 +14715,20 @@
     "xGZwSqWOeMI": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
       "channel_name": "Michael Bisping Podcast",
+      "estimated_cost_usd": 0.037861,
       "first_seen_at": "2026-12-14T16:38:56.816524Z",
-      "note": "Video is currently 'live'; will re-check later.",
+      "input_tokens": 34417,
+      "model": "gemini-3.8-flash",
+      "note": "Published 30 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3213,
       "published_at": "2026-12-14T16:30:10Z",
       "retry_count": 6,
-      "shared_published": false,
-      "status": "pending_live",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2040,
       "title": "BISPING'S BELIEVE YOU ME Podcast: 713: Pereira Pummels Pavlovich",
-      "updated_at": "2026-12-14T18:02:51.713940Z",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-14T18:19:34.568819Z",
       "video_id": "xGZwSqWOeMI"
     },
     "xLjTBNoJFeM": {
