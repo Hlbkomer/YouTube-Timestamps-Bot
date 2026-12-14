@@ -67,7 +67,7 @@
     "2026-12-11": 14,
     "2026-12-12": 11,
     "2026-12-13": 9,
-    "2026-12-14": 3
+    "2026-12-14": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6883,6 +6883,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-11T15:47:24.769464Z",
       "video_id": "RN0RgOeBXNE"
+    },
+    "RQBAdAShuNs": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.030132,
+      "first_seen_at": "2026-12-14T12:26:02.203873Z",
+      "input_tokens": 30428,
+      "model": "gemini-3.8-flash",
+      "note": "Published 35 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 4391,
+      "published_at": "2026-12-14T12:23:47Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2673,
+      "title": "BREAKDOWN 285: Heroes Gate, RFA, Fury vs Joshua, FNC, UFC, IAF a komentáře",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-14T12:26:02.203873Z",
+      "video_id": "RQBAdAShuNs"
     },
     "RSZ2Apn4kL0": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",

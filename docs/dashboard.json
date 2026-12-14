@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T12:09:22.816631+00:00",
+  "generated_at": "2026-12-14T12:26:40.082498+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-14T12:09:19Z",
+    "mac_heartbeat_utc": "2026-12-14T12:26:01Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 200,
@@ -14,20 +14,20 @@
       "remaining_credits": 600
     },
     "gemini_usage": {
-      "tracked_videos": 267,
-      "total_input_tokens": 7628026,
-      "total_output_tokens": 758606,
-      "total_thoughts_tokens": 500467,
-      "total_cost_usd": 5.9931,
-      "today_cost_usd": 0.0416,
-      "avg_cost_per_video": 0.0224
+      "tracked_videos": 268,
+      "total_input_tokens": 7658454,
+      "total_output_tokens": 762997,
+      "total_thoughts_tokens": 503140,
+      "total_cost_usd": 6.0232,
+      "today_cost_usd": 0.0717,
+      "avg_cost_per_video": 0.0225
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 3,
+    "chapters_today": 4,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 342,
-    "total_shared_library": 414,
-    "archived_transcripts_count": 144,
+    "total_db_only": 343,
+    "total_shared_library": 415,
+    "archived_transcripts_count": 145,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 243,
+      "direct": 244,
       "supadata": 162,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-14",
       "comments": 0,
-      "db_only": 3,
-      "total": 3
+      "db_only": 4,
+      "total": 4
     }
   ],
   "queue_items": [],
@@ -431,7 +431,7 @@
       ],
       "comments_today": 0,
       "posted_count": 3,
-      "db_only_count": 10,
+      "db_only_count": 11,
       "total_likes": 8,
       "avg_likes": 2.67,
       "checked_comments": 3,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "RQBAdAShuNs",
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "title": "BREAKDOWN 285: Heroes Gate, RFA, Fury vs Joshua, FNC, UFC, IAF a komentáře",
+      "status": "published_db_only",
+      "updated_at": "2026-12-14T12:26:02.203873+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 35,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 30428,
+      "output_tokens": 4391,
+      "estimated_cost_usd": 0.030132,
+      "note": "Published 35 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "-TcjIHj4A3U",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2167,
       "estimated_cost_usd": 0.010977,
       "note": "Published 10 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
-    },
-    {
-      "video_id": "J37tk0fUb4E",
-      "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
-      "channel_name": "STANDASHOW",
-      "title": "RINGO ČECH OBTĚŽOVAL NOVINÁŘKU. Nabídl jí orál za obraz v hodnotě 100 000 Kč",
-      "status": "published_db_only",
-      "updated_at": "2026-12-08T16:30:47.540146+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 9,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 6247,
-      "output_tokens": 1283,
-      "estimated_cost_usd": 0.009496,
-      "note": "Published 9 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
     }
   ],
   "rejected_channel_items": [
