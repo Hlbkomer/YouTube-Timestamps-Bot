@@ -68,7 +68,7 @@
     "2026-12-12": 11,
     "2026-12-13": 9,
     "2026-12-14": 15,
-    "2026-12-15": 18
+    "2026-12-15": 20
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8350,6 +8350,25 @@
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "WJ4csY8Ua10"
     },
+    "W_nK7GRM2Xs": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.010637,
+      "first_seen_at": "2026-12-15T23:43:12.957474Z",
+      "input_tokens": 5892,
+      "model": "gemini-3.8-flash",
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1658,
+      "published_at": "2026-12-15T23:30:35Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1077,
+      "title": "AI can just do THIS now??",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-15T23:43:12.957474Z",
+      "video_id": "W_nK7GRM2Xs"
+    },
     "WdWVlQgkVe4": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -15889,6 +15908,25 @@
       "title": "@eymikesh bei GMF mit ordentlichen @vollmarcant Take🔥",
       "updated_at": "2026-12-06T18:38:49.143350Z",
       "video_id": "zqTjnysfpKI"
+    },
+    "zzgYyfk-3xM": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.01636,
+      "first_seen_at": "2026-12-15T23:43:12.957474Z",
+      "input_tokens": 9878,
+      "model": "gemini-3.8-flash",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2387,
+      "published_at": "2026-12-15T23:30:18Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1750,
+      "title": "Sean O’Malley Makes Zuffa Boxing Pitch, Confirms Petr Yan Next, Advice for Tommy McMillen, RAF Debut",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-15T23:43:12.957474Z",
+      "video_id": "zzgYyfk-3xM"
     }
   }
 }
