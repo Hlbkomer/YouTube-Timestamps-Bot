@@ -12144,6 +12144,19 @@
       "updated_at": "2026-12-05T02:19:21.334289Z",
       "video_id": "mPDwkBYWJo8"
     },
+    "mUxJMwK-OVM": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-15T14:09:46.913806Z",
+      "note": "Duration 154s is below minimum 900s.",
+      "published_at": "2026-12-15T14:00:28Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "I ASKED A SPECIAL AGENT ABOUT CANDACE OWENS 😂😂",
+      "updated_at": "2026-12-15T14:09:46.913806Z",
+      "video_id": "mUxJMwK-OVM"
+    },
     "mYh1JGnMRH4": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
