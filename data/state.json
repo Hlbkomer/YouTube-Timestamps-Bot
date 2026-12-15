@@ -68,7 +68,7 @@
     "2026-12-12": 11,
     "2026-12-13": 9,
     "2026-12-14": 15,
-    "2026-12-15": 7
+    "2026-12-15": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -11621,6 +11621,25 @@
       "title": "Asmongold Situation Just Went Nuclear.. #527",
       "updated_at": "2026-11-29T15:54:53.373166Z",
       "video_id": "kIMI_eGKFIE"
+    },
+    "kPUa6jnTyts": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.009053,
+      "first_seen_at": "2026-12-15T11:55:41.307227Z",
+      "input_tokens": 5281,
+      "model": "gemini-3.8-flash",
+      "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1358,
+      "published_at": "2026-12-15T11:30:09Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 846,
+      "title": "Bitcoin: Dubious Speculation",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-15T11:55:41.307227Z",
+      "video_id": "kPUa6jnTyts"
     },
     "kSEUoL-VPI4": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
