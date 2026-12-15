@@ -67,7 +67,8 @@
     "2026-12-11": 14,
     "2026-12-12": 11,
     "2026-12-13": 9,
-    "2026-12-14": 15
+    "2026-12-14": 15,
+    "2026-12-15": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8530,6 +8531,25 @@
       "title": "Dan Hooker, Caio Borralho, Chris Leben, WWE Survivor Series Preview, On The Nose | TAHS | 11/25/26",
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "Y9pO4mCZcyE"
+    },
+    "YCDUIFQue7U": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.014195,
+      "first_seen_at": "2026-12-15T00:30:56.829807Z",
+      "input_tokens": 9011,
+      "model": "gemini-3.8-flash",
+      "note": "Published 21 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2970,
+      "published_at": "2026-12-15T00:15:15Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2180,
+      "title": "Moses Itauma REFLECTS on Shocking Loss to Filip Hrgovic, Lessons Learned, Thoughts on Fury vs Joshua",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-15T00:30:56.829807Z",
+      "video_id": "YCDUIFQue7U"
     },
     "YDTCAjRk2hk": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
