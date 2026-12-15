@@ -68,7 +68,7 @@
     "2026-12-12": 11,
     "2026-12-13": 9,
     "2026-12-14": 15,
-    "2026-12-15": 12
+    "2026-12-15": 13
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -83,7 +83,6 @@
     "2026-12-12": 2
   },
   "hourly_comment_counts": {
-    "2026-12-12T17": 1,
     "2026-12-12T18": 1
   },
   "last_discovery_at": "2026-12-07T19:06:50.536654Z",
@@ -12887,6 +12886,25 @@
       "title": "THE JOOS GOYBEAMED HIS WIFE DAMMIT 😂😂",
       "updated_at": "2026-12-15T02:12:32.443366Z",
       "video_id": "pg-wPbLCfgM"
+    },
+    "pnnw0oOLBJU": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.0682,
+      "first_seen_at": "2026-12-15T18:06:28.527279Z",
+      "input_tokens": 56909,
+      "model": "gemini-3.8-flash",
+      "note": "Published 65 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 6805,
+      "published_at": "2026-12-15T18:00:08Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 4294,
+      "title": "Joe Rogan Experience #2596 - William Shatner",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-15T18:06:28.527279Z",
+      "video_id": "pnnw0oOLBJU"
     },
     "pnthEQywdNY": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
