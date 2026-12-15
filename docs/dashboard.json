@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T22:52:09.165259+00:00",
+  "generated_at": "2026-12-15T23:09:19.764236+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-15T22:52:03Z",
+    "mac_heartbeat_utc": "2026-12-15T23:08:46Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 201,
@@ -14,20 +14,20 @@
       "remaining_credits": 599
     },
     "gemini_usage": {
-      "tracked_videos": 295,
-      "total_input_tokens": 8011909,
-      "total_output_tokens": 832399,
-      "total_thoughts_tokens": 551356,
-      "total_cost_usd": 6.5334,
-      "today_cost_usd": 0.2966,
-      "avg_cost_per_video": 0.0221
+      "tracked_videos": 296,
+      "total_input_tokens": 8030379,
+      "total_output_tokens": 835905,
+      "total_thoughts_tokens": 553716,
+      "total_cost_usd": 6.5604,
+      "today_cost_usd": 0.3236,
+      "avg_cost_per_video": 0.0222
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 16,
+    "chapters_today": 17,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 370,
-    "total_shared_library": 442,
-    "archived_transcripts_count": 172,
+    "total_db_only": 371,
+    "total_shared_library": 443,
+    "archived_transcripts_count": 173,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 270,
+      "direct": 271,
       "supadata": 163,
       "shared": 8,
       "cached": 0
@@ -143,19 +143,19 @@
     {
       "date": "2026-12-15",
       "comments": 0,
-      "db_only": 16,
-      "total": 16
+      "db_only": 17,
+      "total": 17
     }
   ],
   "queue_items": [
     {
-      "video_id": "o8l7Oj_pPSo",
+      "video_id": "wTqHRJPM4Ck",
       "channel_name": "The Ariel Helwani Show",
-      "title": "Tony Khan Reveals All on Countering WrestleMania with Revolution, WWE Response, AEW 2026 MVP & More",
+      "title": "Ryan Garcia DONE With Oscar De La Hoya ‘Toxic Relationship,’ Floyd in 2027, Blasts Crawford & Haney",
       "status": "pending_transcript",
-      "retry_count": 2,
-      "updated_at": "2026-12-15T22:52:04.514542+00:00",
-      "note": "youtube-transcript-api-direct found no transcript yet for o8l7Oj_pPSo: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=o8l7Oj_pPSo! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
+      "retry_count": 1,
+      "updated_at": "2026-12-15T23:08:47.706237+00:00",
+      "note": "youtube-transcript-api-direct found no transcript yet for wTqHRJPM4Ck: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=wTqHRJPM4Ck! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
     }
   ],
   "channels": [
@@ -197,7 +197,7 @@
       ],
       "comments_today": 0,
       "posted_count": 11,
-      "db_only_count": 33,
+      "db_only_count": 34,
       "total_likes": 24,
       "avg_likes": 2.18,
       "checked_comments": 11,
@@ -741,6 +741,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "o8l7Oj_pPSo",
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "title": "Tony Khan Reveals All on Countering WrestleMania with Revolution, WWE Response, AEW 2026 MVP & More",
+      "status": "published_db_only",
+      "updated_at": "2026-12-15T23:08:47.706237+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 29,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 18470,
+      "output_tokens": 3506,
+      "estimated_cost_usd": 0.027,
+      "note": "Published 29 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "0G3Gzae3g7M",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2720,26 +2740,6 @@
       "output_tokens": 2019,
       "estimated_cost_usd": 0.013,
       "note": "Published 18 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "l_bK8d5cq-Y",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2594 - Luke Reagan",
-      "status": "published_db_only",
-      "updated_at": "2026-12-09T18:20:12.753831+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 49,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 52306,
-      "output_tokens": 6246,
-      "estimated_cost_usd": 0.062652,
-      "note": "Published 49 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
