@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T21:11:42.483973+00:00",
+  "generated_at": "2026-12-15T21:28:48.069142+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-15T21:11:15Z",
+    "mac_heartbeat_utc": "2026-12-15T21:28:21Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 201,
@@ -14,20 +14,20 @@
       "remaining_credits": 599
     },
     "gemini_usage": {
-      "tracked_videos": 294,
-      "total_input_tokens": 8005947,
-      "total_output_tokens": 830940,
-      "total_thoughts_tokens": 550333,
-      "total_cost_usd": 6.5235,
-      "today_cost_usd": 0.2866,
-      "avg_cost_per_video": 0.0222
+      "tracked_videos": 295,
+      "total_input_tokens": 8011909,
+      "total_output_tokens": 832399,
+      "total_thoughts_tokens": 551356,
+      "total_cost_usd": 6.5334,
+      "today_cost_usd": 0.2966,
+      "avg_cost_per_video": 0.0221
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 15,
+    "chapters_today": 16,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 369,
-    "total_shared_library": 441,
-    "archived_transcripts_count": 171,
+    "total_db_only": 370,
+    "total_shared_library": 442,
+    "archived_transcripts_count": 172,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 269,
+      "direct": 270,
       "supadata": 163,
       "shared": 8,
       "cached": 0
@@ -56,7 +56,7 @@
     },
     "shadowban_detected": true,
     "shadowban_note": "Paused (anonymous-api-key): 3/3 recent comments visible. Click Resume on dashboard when ready.",
-    "shadowban_checked_at": "2026-12-15T01:27:02.272903+00:00",
+    "shadowban_checked_at": "2026-12-15T21:28:22.193808+00:00",
     "mac_runner_paused": false,
     "bot_paused": false,
     "last_discovery_at": "2026-12-07T19:06:50.536654+00:00"
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-15",
       "comments": 0,
-      "db_only": 15,
-      "total": 15
+      "db_only": 16,
+      "total": 16
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 13,
-      "db_only_count": 38,
+      "db_only_count": 39,
       "total_likes": 81,
       "avg_likes": 6.75,
       "checked_comments": 12,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "0G3Gzae3g7M",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "This is why people love Larian..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-15T21:28:23.397364+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 16,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 5962,
+      "output_tokens": 1459,
+      "estimated_cost_usd": 0.009943,
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "Fky5pOl-lsc",
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
@@ -2710,26 +2730,6 @@
       "output_tokens": 6246,
       "estimated_cost_usd": 0.062652,
       "note": "Published 49 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "HBkyVr5Yeb4",
-      "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
-      "channel_name": "KuchenTV",
-      "title": "REVED wurde von JAY RIDDLE vor GERICHT ZERSTÖRT - Kuchen Talks #1327",
-      "status": "published_db_only",
-      "updated_at": "2026-12-09T17:11:49.588395+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 20,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 11175,
-      "output_tokens": 3975,
-      "estimated_cost_usd": 0.020744,
-      "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
