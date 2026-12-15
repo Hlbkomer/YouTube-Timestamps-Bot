@@ -68,7 +68,7 @@
     "2026-12-12": 11,
     "2026-12-13": 9,
     "2026-12-14": 15,
-    "2026-12-15": 11
+    "2026-12-15": 12
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3936,6 +3936,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-01T18:30:45.972365Z",
       "video_id": "E9SJdZ-Ke_M"
+    },
+    "EE1TzFApLnY": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.011184,
+      "first_seen_at": "2026-12-15T16:25:53.009911Z",
+      "input_tokens": 6822,
+      "model": "gemini-3.8-flash",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1618,
+      "published_at": "2026-12-15T16:00:21Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1056,
+      "title": "This is why people quit WoW Forever..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-15T16:25:53.009911Z",
+      "video_id": "EE1TzFApLnY"
     },
     "EFBcnTyS370": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
