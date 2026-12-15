@@ -5544,6 +5544,19 @@
       "updated_at": "2026-12-03T13:15:37.778798Z",
       "video_id": "L4zDcvwV7Fk"
     },
+    "L9k8o2hECjw": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-15T00:14:16.011484Z",
+      "note": "Duration 51s is below minimum 900s.",
+      "published_at": "2026-12-14T23:55:14Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“The three generational trades.”",
+      "updated_at": "2026-12-15T00:14:16.011484Z",
+      "video_id": "L9k8o2hECjw"
+    },
     "LD8Anyb4jZU": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
