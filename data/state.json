@@ -68,7 +68,7 @@
     "2026-12-12": 11,
     "2026-12-13": 9,
     "2026-12-14": 15,
-    "2026-12-15": 10
+    "2026-12-15": 11
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3011,6 +3011,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-15T15:16:35.915235Z",
       "video_id": "AB6NqI4ltYc"
+    },
+    "AEz-3UzDKeA": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-15T15:34:33.878141Z",
+      "note": "Channel is configured to skip livestreams and livestream VODs.",
+      "published_at": "2026-12-15T15:18:33Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_livestream",
+      "title": "Ryan Garcia, Sean O’Malley, Jake Paul & Cedric Doumbe, Tony Khan, Demetrious Johnson | 12/15/26",
+      "updated_at": "2026-12-15T15:34:33.878141Z",
+      "video_id": "AEz-3UzDKeA"
     },
     "AJpAxQVHUHQ": {
       "channel_id": "UCm3kyBa06IbgVi7xSPWluwA",
@@ -15212,6 +15225,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-13T08:19:38.863501Z",
       "video_id": "y7P26q5_BOA"
+    },
+    "y7jkA-oyLFE": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.013691,
+      "first_seen_at": "2026-12-15T15:34:33.878141Z",
+      "input_tokens": 10230,
+      "model": "gemini-3.8-flash",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1605,
+      "published_at": "2026-12-15T15:30:31Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1035,
+      "title": "Hasan’s Entire Fanbase Just Turned On Him…",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-15T15:34:33.878141Z",
+      "video_id": "y7jkA-oyLFE"
     },
     "y7vXMCSaDYU": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
