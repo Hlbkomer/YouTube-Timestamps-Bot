@@ -13391,6 +13391,19 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "rhQc2SPV3tQ"
     },
+    "riSsF8xZDOQ": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "first_seen_at": "2026-12-15T18:57:18.075141Z",
+      "note": "Duration 749s is below minimum 900s.",
+      "published_at": "2026-12-15T18:30:23Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "AI just built the Death Star..",
+      "updated_at": "2026-12-15T18:57:18.075141Z",
+      "video_id": "riSsF8xZDOQ"
+    },
     "rn6iW7XDEHc": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
