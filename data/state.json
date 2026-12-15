@@ -6893,6 +6893,19 @@
       "updated_at": "2026-12-06T18:37:41.139412Z",
       "video_id": "QOBTAwLpbJ8"
     },
+    "QV67wHPTy2s": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-15T15:52:29.839483Z",
+      "note": "Duration 55s is below minimum 900s.",
+      "published_at": "2026-12-15T15:26:30Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“A risk-off environment.”",
+      "updated_at": "2026-12-15T15:52:29.839483Z",
+      "video_id": "QV67wHPTy2s"
+    },
     "QXBqG6WqSJ0": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
