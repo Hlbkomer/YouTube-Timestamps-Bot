@@ -68,7 +68,7 @@
     "2026-12-12": 11,
     "2026-12-13": 9,
     "2026-12-14": 15,
-    "2026-12-15": 6
+    "2026-12-15": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -836,6 +836,25 @@
       "title": "BEST MUSIC VIDEO EVER MADE 😂😂",
       "updated_at": "2026-11-30T15:54:33.880629Z",
       "video_id": "20hDdwJpTzM"
+    },
+    "20yownEIOzs": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.023073,
+      "first_seen_at": "2026-12-15T08:02:49.139788Z",
+      "input_tokens": 16839,
+      "model": "gemini-3.8-flash",
+      "note": "Published 27 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2785,
+      "published_at": "2026-12-15T07:49:24Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1561,
+      "title": "Bizar, dno i sportovní kvalita + Le Syho bitka s Bejrem a Bendovo napadení | Breakdown Reakce",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-15T08:02:49.139788Z",
+      "video_id": "20yownEIOzs"
     },
     "2ATpLsuh39c": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
