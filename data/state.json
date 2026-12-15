@@ -68,7 +68,7 @@
     "2026-12-12": 11,
     "2026-12-13": 9,
     "2026-12-14": 15,
-    "2026-12-15": 2
+    "2026-12-15": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1995,6 +1995,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-07T20:16:03.298216Z",
       "video_id": "6DH4vQMAX2s"
+    },
+    "6ElOTuv_GNc": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.014882,
+      "first_seen_at": "2026-12-15T01:21:48.102045Z",
+      "input_tokens": 11463,
+      "model": "gemini-3.8-flash",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1676,
+      "published_at": "2026-12-15T01:15:33Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1016,
+      "title": "Tyson Fury vs. Anthony Joshua Was ‘Woeful,’ What’s Next For Both Men? Ariel Helwani & Ade Breakdown",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-15T01:21:48.102045Z",
+      "video_id": "6ElOTuv_GNc"
     },
     "6JYM3TFoqyk": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
