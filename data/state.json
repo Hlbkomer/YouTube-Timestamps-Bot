@@ -12564,11 +12564,11 @@
       "first_seen_at": "2026-12-15T22:35:22.056349Z",
       "note": "youtube-transcript-api-direct found no transcript yet for o8l7Oj_pPSo: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=o8l7Oj_pPSo! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "published_at": "2026-12-15T22:29:40Z",
-      "retry_count": 1,
+      "retry_count": 2,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "Tony Khan Reveals All on Countering WrestleMania with Revolution, WWE Response, AEW 2026 MVP & More",
-      "updated_at": "2026-12-15T22:35:22.056349Z",
+      "updated_at": "2026-12-15T22:52:04.514542Z",
       "video_id": "o8l7Oj_pPSo"
     },
     "oBAYs-pM4qg": {

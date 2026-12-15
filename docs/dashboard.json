@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T22:35:27.024606+00:00",
+  "generated_at": "2026-12-15T22:52:09.165259+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-15T22:35:21Z",
+    "mac_heartbeat_utc": "2026-12-15T22:52:03Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 201,
@@ -153,8 +153,8 @@
       "channel_name": "The Ariel Helwani Show",
       "title": "Tony Khan Reveals All on Countering WrestleMania with Revolution, WWE Response, AEW 2026 MVP & More",
       "status": "pending_transcript",
-      "retry_count": 1,
-      "updated_at": "2026-12-15T22:35:22.056349+00:00",
+      "retry_count": 2,
+      "updated_at": "2026-12-15T22:52:04.514542+00:00",
       "note": "youtube-transcript-api-direct found no transcript yet for o8l7Oj_pPSo: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=o8l7Oj_pPSo! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
     }
   ],
