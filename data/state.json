@@ -68,7 +68,7 @@
     "2026-12-12": 11,
     "2026-12-13": 9,
     "2026-12-14": 15,
-    "2026-12-15": 1
+    "2026-12-15": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -15040,6 +15040,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-13T08:19:38.863501Z",
       "video_id": "y7P26q5_BOA"
+    },
+    "y7vXMCSaDYU": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.013238,
+      "first_seen_at": "2026-12-15T01:04:50.191531Z",
+      "input_tokens": 10601,
+      "model": "gemini-3.8-flash",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1410,
+      "published_at": "2026-12-15T00:45:11Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 952,
+      "title": "UFC 335 OUTSHINES AJ vs Fury, Dana White Real Winner of Weekend; Ariel Helwani Surprising Revelation",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-15T01:04:50.191531Z",
+      "video_id": "y7vXMCSaDYU"
     },
     "y9KNLlRE2HQ": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
