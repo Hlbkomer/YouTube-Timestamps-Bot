@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T13:02:44.706275+00:00",
+  "generated_at": "2026-12-15T13:19:47.782639+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-15T13:02:37Z",
+    "mac_heartbeat_utc": "2026-12-15T13:19:21Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 201,
@@ -14,12 +14,12 @@
       "remaining_credits": 599
     },
     "gemini_usage": {
-      "tracked_videos": 287,
-      "total_input_tokens": 7868108,
-      "total_output_tokens": 810834,
-      "total_thoughts_tokens": 537358,
-      "total_cost_usd": 6.3447,
-      "today_cost_usd": 0.1079,
+      "tracked_videos": 288,
+      "total_input_tokens": 7883140,
+      "total_output_tokens": 813715,
+      "total_thoughts_tokens": 539455,
+      "total_cost_usd": 6.3668,
+      "today_cost_usd": 0.1299,
       "avg_cost_per_video": 0.0221
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 8,
+    "chapters_today": 9,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 362,
-    "total_shared_library": 434,
-    "archived_transcripts_count": 164,
+    "total_db_only": 363,
+    "total_shared_library": 435,
+    "archived_transcripts_count": 165,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 262,
+      "direct": 263,
       "supadata": 163,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-15",
       "comments": 0,
-      "db_only": 8,
-      "total": 8
+      "db_only": 9,
+      "total": 9
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 13,
-      "db_only_count": 36,
+      "db_only_count": 37,
       "total_likes": 81,
       "avg_likes": 6.75,
       "checked_comments": 12,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "zWbahUuzMvU",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "I MADE A GAME WITH CHATGPT..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-15T13:19:22.451306+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 23,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 15032,
+      "output_tokens": 2881,
+      "estimated_cost_usd": 0.022078,
+      "note": "Published 23 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "kPUa6jnTyts",
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2329,
       "estimated_cost_usd": 0.017177,
       "note": "Published 22 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "-jXARmzCvk0",
-      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
-      "channel_name": "BD BREAKDOWN",
-      "title": "O100, vyhořelý Izzy, polská tragédie, Robova reakce na výzvy a setkání s Kinclem | Breakdown NEWS",
-      "status": "published_db_only",
-      "updated_at": "2026-12-09T14:04:14.764791+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 15,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 18681,
-      "output_tokens": 2188,
-      "estimated_cost_usd": 0.022216,
-      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [

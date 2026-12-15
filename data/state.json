@@ -68,7 +68,7 @@
     "2026-12-12": 11,
     "2026-12-13": 9,
     "2026-12-14": 15,
-    "2026-12-15": 8
+    "2026-12-15": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -15521,6 +15521,25 @@
       "title": "💰 I'm betting Petrino and Dorsainvil! | UFC Fight Night Predictions 💰",
       "updated_at": "2026-12-05T00:38:29.808465Z",
       "video_id": "zULJKg3aFV8"
+    },
+    "zWbahUuzMvU": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.022078,
+      "first_seen_at": "2026-12-15T13:19:22.451306Z",
+      "input_tokens": 15032,
+      "model": "gemini-3.8-flash",
+      "note": "Published 23 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2881,
+      "published_at": "2026-12-15T13:00:39Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2097,
+      "title": "I MADE A GAME WITH CHATGPT..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-15T13:19:22.451306Z",
+      "video_id": "zWbahUuzMvU"
     },
     "zawJJ1lHFvs": {
       "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
