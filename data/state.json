@@ -68,7 +68,7 @@
     "2026-12-12": 11,
     "2026-12-13": 9,
     "2026-12-14": 15,
-    "2026-12-15": 9
+    "2026-12-15": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2992,6 +2992,25 @@
       "title": "🚨 WE'RE F**KING BACK... TODAY THEY LOST EVERY ADVANTAGE 🚨",
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "AAORpxApXXs"
+    },
+    "AB6NqI4ltYc": {
+      "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
+      "channel_name": "Nuxanor",
+      "estimated_cost_usd": 0.041247,
+      "first_seen_at": "2026-12-15T15:16:35.915235Z",
+      "input_tokens": 35471,
+      "model": "gemini-3.8-flash",
+      "note": "Published 42 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3905,
+      "published_at": "2026-12-15T15:00:37Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2272,
+      "title": "🚨 HOLY F**K... THE NEW SCORCHED EARTH POLICY IS MASSIVE 🚨",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-15T15:16:35.915235Z",
+      "video_id": "AB6NqI4ltYc"
     },
     "AJpAxQVHUHQ": {
       "channel_id": "UCm3kyBa06IbgVi7xSPWluwA",
