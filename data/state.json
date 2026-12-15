@@ -68,7 +68,7 @@
     "2026-12-12": 11,
     "2026-12-13": 9,
     "2026-12-14": 15,
-    "2026-12-15": 14
+    "2026-12-15": 15
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4306,6 +4306,25 @@
       "title": "UFO... RiP Things Just Got Crazier TODAY❗😲 - Aliens, UFO, Why Files, Joe Rogan, Skinwalker, TikToks",
       "updated_at": "2026-11-29T22:01:47.279461Z",
       "video_id": "Fk2nN-BaPLc"
+    },
+    "Fky5pOl-lsc": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.011685,
+      "first_seen_at": "2026-12-15T21:11:16.410634Z",
+      "input_tokens": 6220,
+      "model": "gemini-3.8-flash",
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1872,
+      "published_at": "2026-12-15T20:40:04Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1269,
+      "title": "Rob Wolff: It’s Not How Much You Make, It’s How Much You Keep - ITC Conference 2026",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-15T21:11:16.410634Z",
+      "video_id": "Fky5pOl-lsc"
     },
     "Frowr0WSqI8": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
