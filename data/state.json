@@ -68,7 +68,7 @@
     "2026-12-12": 11,
     "2026-12-13": 9,
     "2026-12-14": 15,
-    "2026-12-15": 13
+    "2026-12-15": 14
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -82,9 +82,7 @@
     "2026-12-11": 3,
     "2026-12-12": 2
   },
-  "hourly_comment_counts": {
-    "2026-12-12T18": 1
-  },
+  "hourly_comment_counts": {},
   "last_discovery_at": "2026-12-07T19:06:50.536654Z",
   "mac_runner_paused": false,
   "shadowban_checked_at": "2026-12-15T01:27:02.272903Z",
@@ -1816,6 +1814,25 @@
       "title": "GTA 6 LIVE STREAM - (GAMEPLAY)",
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "5iM0qNBE27o"
+    },
+    "5iis768_BUo": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.010691,
+      "first_seen_at": "2026-12-15T19:14:03.673259Z",
+      "input_tokens": 7155,
+      "model": "gemini-3.8-flash",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1420,
+      "published_at": "2026-12-15T19:00:21Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 952,
+      "title": "IT’S ACTUALLY OVER… HOLY SH*T.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-15T19:14:03.673259Z",
+      "video_id": "5iis768_BUo"
     },
     "5m6AweChnys": {
       "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
