@@ -68,7 +68,7 @@
     "2026-12-12": 11,
     "2026-12-13": 9,
     "2026-12-14": 15,
-    "2026-12-15": 17
+    "2026-12-15": 18
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -14820,14 +14820,20 @@
     "wTqHRJPM4Ck": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.018997,
       "first_seen_at": "2026-12-15T23:08:47.706237Z",
-      "note": "youtube-transcript-api-direct found no transcript yet for wTqHRJPM4Ck: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=wTqHRJPM4Ck! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "input_tokens": 11424,
+      "model": "gemini-3.8-flash",
+      "note": "Published 21 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2781,
       "published_at": "2026-12-15T23:00:08Z",
       "retry_count": 1,
-      "shared_published": false,
-      "status": "pending_transcript",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2099,
       "title": "Ryan Garcia DONE With Oscar De La Hoya ‘Toxic Relationship,’ Floyd in 2027, Blasts Crawford & Haney",
-      "updated_at": "2026-12-15T23:08:47.706237Z",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-15T23:25:58.222211Z",
       "video_id": "wTqHRJPM4Ck"
     },
     "wX8nDtGIfYA": {

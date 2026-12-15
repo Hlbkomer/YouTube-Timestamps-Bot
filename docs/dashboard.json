@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T23:09:19.764236+00:00",
+  "generated_at": "2026-12-15T23:26:25.543910+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-15T23:08:46Z",
+    "mac_heartbeat_utc": "2026-12-15T23:25:57Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 201,
@@ -14,12 +14,12 @@
       "remaining_credits": 599
     },
     "gemini_usage": {
-      "tracked_videos": 296,
-      "total_input_tokens": 8030379,
-      "total_output_tokens": 835905,
-      "total_thoughts_tokens": 553716,
-      "total_cost_usd": 6.5604,
-      "today_cost_usd": 0.3236,
+      "tracked_videos": 297,
+      "total_input_tokens": 8041803,
+      "total_output_tokens": 838686,
+      "total_thoughts_tokens": 555815,
+      "total_cost_usd": 6.5794,
+      "today_cost_usd": 0.3426,
       "avg_cost_per_video": 0.0222
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 17,
+    "chapters_today": 18,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,21 +36,21 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 371,
-    "total_shared_library": 443,
-    "archived_transcripts_count": 173,
+    "total_db_only": 372,
+    "total_shared_library": 444,
+    "archived_transcripts_count": 174,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 271,
+      "direct": 272,
       "supadata": 163,
       "shared": 8,
       "cached": 0
     },
     "queue_counts": {
       "pending_live": 0,
-      "pending_transcript": 1,
+      "pending_transcript": 0,
       "pending_publish": 0,
       "failed": 0
     },
@@ -143,21 +143,11 @@
     {
       "date": "2026-12-15",
       "comments": 0,
-      "db_only": 17,
-      "total": 17
+      "db_only": 18,
+      "total": 18
     }
   ],
-  "queue_items": [
-    {
-      "video_id": "wTqHRJPM4Ck",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "Ryan Garcia DONE With Oscar De La Hoya ‘Toxic Relationship,’ Floyd in 2027, Blasts Crawford & Haney",
-      "status": "pending_transcript",
-      "retry_count": 1,
-      "updated_at": "2026-12-15T23:08:47.706237+00:00",
-      "note": "youtube-transcript-api-direct found no transcript yet for wTqHRJPM4Ck: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=wTqHRJPM4Ck! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
-    }
-  ],
+  "queue_items": [],
   "channels": [
     {
       "name": "PowerfulJRE",
@@ -197,7 +187,7 @@
       ],
       "comments_today": 0,
       "posted_count": 11,
-      "db_only_count": 34,
+      "db_only_count": 35,
       "total_likes": 24,
       "avg_likes": 2.18,
       "checked_comments": 11,
@@ -741,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "wTqHRJPM4Ck",
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "title": "Ryan Garcia DONE With Oscar De La Hoya ‘Toxic Relationship,’ Floyd in 2027, Blasts Crawford & Haney",
+      "status": "published_db_only",
+      "updated_at": "2026-12-15T23:25:58.222211+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 21,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 11424,
+      "output_tokens": 2781,
+      "estimated_cost_usd": 0.018997,
+      "note": "Published 21 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "o8l7Oj_pPSo",
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -2720,26 +2730,6 @@
       "output_tokens": 1876,
       "estimated_cost_usd": 0.015297,
       "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "1w9YGvf8S4Q",
-      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
-      "channel_name": "Nux Taku",
-      "title": "WAVE OF BANS UNDER NEW MAGA TWITCH CEO... HAHAHAHA.",
-      "status": "published_db_only",
-      "updated_at": "2026-12-09T18:20:12.753831+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 18,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 7239,
-      "output_tokens": 2019,
-      "estimated_cost_usd": 0.013,
-      "note": "Published 18 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
