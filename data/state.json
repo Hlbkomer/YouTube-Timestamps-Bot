@@ -69,7 +69,7 @@
     "2026-12-13": 9,
     "2026-12-14": 15,
     "2026-12-15": 20,
-    "2026-12-16": 8
+    "2026-12-16": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4304,6 +4304,25 @@
       "title": "@mariaziffy haut gut raus bei GMF",
       "updated_at": "2026-12-06T18:38:49.143350Z",
       "video_id": "FJ1tVs86U7o"
+    },
+    "FPXHZ6dsib8": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.011789,
+      "first_seen_at": "2026-12-16T14:30:02.667658Z",
+      "input_tokens": 5589,
+      "model": "gemini-3.8-flash",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2026,
+      "published_at": "2026-12-16T14:00:30Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1494,
+      "title": "Hasan just found out..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-16T14:30:02.667658Z",
+      "video_id": "FPXHZ6dsib8"
     },
     "FaGp61HQnBw": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
