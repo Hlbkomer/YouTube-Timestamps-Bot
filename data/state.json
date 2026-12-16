@@ -69,7 +69,7 @@
     "2026-12-13": 9,
     "2026-12-14": 15,
     "2026-12-15": 20,
-    "2026-12-16": 2
+    "2026-12-16": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -14279,6 +14279,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-02T09:45:34.993283Z",
       "video_id": "uef2wLMFuY4"
+    },
+    "uiphrb5MEpo": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.012396,
+      "first_seen_at": "2026-12-16T01:24:42.947538Z",
+      "input_tokens": 6278,
+      "model": "gemini-3.8-flash",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2050,
+      "published_at": "2026-12-16T01:00:27Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1660,
+      "title": "Tyson Fury vs. Anthony Joshua Netflix Viewership Numbers ARE IN, How Did it Perform? Helwani Reacts",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-16T01:24:42.947538Z",
+      "video_id": "uiphrb5MEpo"
     },
     "uk2h9oBZctc": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
