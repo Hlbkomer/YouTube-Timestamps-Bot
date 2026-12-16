@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T02:14:42.980131+00:00",
+  "generated_at": "2026-12-16T02:15:26.195141+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "cloud-maintenance",
-    "mac_heartbeat_utc": "2026-12-16T01:58:23Z",
+    "runner_label": "mac-local",
+    "mac_heartbeat_utc": "2026-12-16T02:15:00Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 201,
@@ -14,12 +14,12 @@
       "remaining_credits": 599
     },
     "gemini_usage": {
-      "tracked_videos": 302,
-      "total_input_tokens": 8089500,
-      "total_output_tokens": 849022,
-      "total_thoughts_tokens": 563133,
-      "total_cost_usd": 6.6539,
-      "today_cost_usd": 0.0475,
+      "tracked_videos": 303,
+      "total_input_tokens": 8096460,
+      "total_output_tokens": 851051,
+      "total_thoughts_tokens": 564587,
+      "total_cost_usd": 6.6668,
+      "today_cost_usd": 0.0604,
       "avg_cost_per_video": 0.022
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 3,
+    "chapters_today": 4,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 377,
-    "total_shared_library": 449,
-    "archived_transcripts_count": 179,
+    "total_db_only": 378,
+    "total_shared_library": 450,
+    "archived_transcripts_count": 180,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 277,
+      "direct": 278,
       "supadata": 163,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-16",
       "comments": 0,
-      "db_only": 3,
-      "total": 3
+      "db_only": 4,
+      "total": 4
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 13,
-      "db_only_count": 40,
+      "db_only_count": 41,
       "total_likes": 81,
       "avg_likes": 6.75,
       "checked_comments": 12,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "q_53uA4ynno",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "Nobody wants to talk about this..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-16T02:15:01.390039+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 17,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 6960,
+      "output_tokens": 2029,
+      "estimated_cost_usd": 0.012829,
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "uiphrb5MEpo",
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -2710,26 +2730,6 @@
       "output_tokens": 1609,
       "estimated_cost_usd": 0.014944,
       "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "jS6RHoVa2vg",
-      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "Devin Haney on Why Shakur Fight Fell Through, FIRES BACK at Liam Paro, Why He Signed With DAZN",
-      "status": "published_db_only",
-      "updated_at": "2026-12-09T23:24:52.646685+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 15,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 7130,
-      "output_tokens": 1936,
-      "estimated_cost_usd": 0.012608,
-      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
