@@ -69,7 +69,7 @@
     "2026-12-13": 9,
     "2026-12-14": 15,
     "2026-12-15": 20,
-    "2026-12-16": 6
+    "2026-12-16": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6910,6 +6910,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-02T18:15:40.957802Z",
       "video_id": "QE8RUq-qiZI"
+    },
+    "QI2aWILuORk": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.019153,
+      "first_seen_at": "2026-12-16T08:05:38.554119Z",
+      "input_tokens": 11846,
+      "model": "gemini-3.8-flash",
+      "note": "Published 24 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3913,
+      "published_at": "2026-12-16T08:00:24Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2872,
+      "title": "Zambaga o konci kariéry, změně života, jednání s Clash a bitvě se Sivákem | Breakdown Speciál",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-16T08:05:38.554119Z",
+      "video_id": "QI2aWILuORk"
     },
     "QJqi3K_V_Os": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
