@@ -69,7 +69,7 @@
     "2026-12-13": 9,
     "2026-12-14": 15,
     "2026-12-15": 20,
-    "2026-12-16": 10
+    "2026-12-16": 11
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4904,6 +4904,25 @@
       "title": "Mark Hyman rarely snacks.",
       "updated_at": "2026-12-08T17:15:35.629977Z",
       "video_id": "HqgS4PBNJdY"
+    },
+    "HumyOjBibW0": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.010875,
+      "first_seen_at": "2026-12-16T17:01:00.002177Z",
+      "input_tokens": 5180,
+      "model": "gemini-3.8-flash",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1864,
+      "published_at": "2026-12-16T16:30:20Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1346,
+      "title": "WoW streamers laughed when I said this..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-16T17:01:00.002177Z",
+      "video_id": "HumyOjBibW0"
     },
     "HwZWfbLZ9H8": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
