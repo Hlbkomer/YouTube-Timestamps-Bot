@@ -69,7 +69,7 @@
     "2026-12-13": 9,
     "2026-12-14": 15,
     "2026-12-15": 20,
-    "2026-12-16": 5
+    "2026-12-16": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -12345,6 +12345,25 @@
       "title": "I ASKED A SPECIAL AGENT ABOUT CANDACE OWENS 😂😂",
       "updated_at": "2026-12-15T14:09:46.913806Z",
       "video_id": "mUxJMwK-OVM"
+    },
+    "mWASvWLIaJ0": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.01351,
+      "first_seen_at": "2026-12-16T04:28:54.562362Z",
+      "input_tokens": 9184,
+      "model": "gemini-3.8-flash",
+      "note": "Published 21 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1766,
+      "published_at": "2026-12-16T04:07:10Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1013,
+      "title": "Ethan Klein’s Mistress Just Dropped a Nuke..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-16T04:28:54.562362Z",
+      "video_id": "mWASvWLIaJ0"
     },
     "mYh1JGnMRH4": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T04:12:16.287864+00:00",
+  "generated_at": "2026-12-16T04:29:15.353326+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-16T04:12:13Z",
+    "mac_heartbeat_utc": "2026-12-16T04:28:53Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 201,
@@ -14,20 +14,20 @@
       "remaining_credits": 599
     },
     "gemini_usage": {
-      "tracked_videos": 304,
-      "total_input_tokens": 8100953,
-      "total_output_tokens": 852742,
-      "total_thoughts_tokens": 565851,
-      "total_cost_usd": 6.6765,
-      "today_cost_usd": 0.0701,
-      "avg_cost_per_video": 0.022
+      "tracked_videos": 305,
+      "total_input_tokens": 8110137,
+      "total_output_tokens": 854508,
+      "total_thoughts_tokens": 566864,
+      "total_cost_usd": 6.69,
+      "today_cost_usd": 0.0836,
+      "avg_cost_per_video": 0.0219
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 5,
+    "chapters_today": 6,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 379,
-    "total_shared_library": 451,
-    "archived_transcripts_count": 181,
+    "total_db_only": 380,
+    "total_shared_library": 452,
+    "archived_transcripts_count": 182,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 279,
+      "direct": 280,
       "supadata": 163,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-16",
       "comments": 0,
-      "db_only": 5,
-      "total": 5
+      "db_only": 6,
+      "total": 6
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 13,
-      "db_only_count": 41,
+      "db_only_count": 42,
       "total_likes": 81,
       "avg_likes": 6.75,
       "checked_comments": 12,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "mWASvWLIaJ0",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "Ethan Klein’s Mistress Just Dropped a Nuke..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-16T04:28:54.562362+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 21,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 9184,
+      "output_tokens": 1766,
+      "estimated_cost_usd": 0.01351,
+      "note": "Published 21 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "g9h8rbfWutY",
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2122,
       "estimated_cost_usd": 0.014397,
       "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "HYbvwgwt_uU",
-      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
-      "channel_name": "Post Disclosure World",
-      "title": "Jeremy Corbell Drops a Truly BIZARRE Revelation",
-      "status": "published_db_only",
-      "updated_at": "2026-12-10T00:15:45.811227+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 14,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 5650,
-      "output_tokens": 1413,
-      "estimated_cost_usd": 0.009536,
-      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
