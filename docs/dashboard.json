@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T13:39:33.724174+00:00",
+  "generated_at": "2026-12-16T13:56:47.518013+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-16T13:39:29Z",
+    "mac_heartbeat_utc": "2026-12-16T13:56:10Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 201,
@@ -14,12 +14,12 @@
       "remaining_credits": 599
     },
     "gemini_usage": {
-      "tracked_videos": 306,
-      "total_input_tokens": 8121983,
-      "total_output_tokens": 858421,
-      "total_thoughts_tokens": 569736,
-      "total_cost_usd": 6.7091,
-      "today_cost_usd": 0.1027,
+      "tracked_videos": 307,
+      "total_input_tokens": 8138443,
+      "total_output_tokens": 862022,
+      "total_thoughts_tokens": 572182,
+      "total_cost_usd": 6.735,
+      "today_cost_usd": 0.1286,
       "avg_cost_per_video": 0.0219
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 7,
+    "chapters_today": 8,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 381,
-    "total_shared_library": 453,
-    "archived_transcripts_count": 183,
+    "total_db_only": 382,
+    "total_shared_library": 454,
+    "archived_transcripts_count": 184,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 281,
+      "direct": 282,
       "supadata": 163,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-16",
       "comments": 0,
-      "db_only": 7,
-      "total": 7
+      "db_only": 8,
+      "total": 8
     }
   ],
   "queue_items": [],
@@ -565,7 +565,7 @@
       ],
       "comments_today": 0,
       "posted_count": 1,
-      "db_only_count": 15,
+      "db_only_count": 16,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 1,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "3dueKjG3bXo",
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "title": "Preparing for the Next Major Collapse - ITC Conference 2026",
+      "status": "published_db_only",
+      "updated_at": "2026-12-16T13:56:11.121149+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 29,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 16460,
+      "output_tokens": 3601,
+      "estimated_cost_usd": 0.025849,
+      "note": "Published 29 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "QI2aWILuORk",
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2265,
       "estimated_cost_usd": 0.014018,
       "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "Qg4rJwFhloo",
-      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "Ariel Helwani GOES NUCLEAR on ‘Mouthpiece’ Mike Coppinger For LYING About UFC 199 Incident",
-      "status": "published_db_only",
-      "updated_at": "2026-12-10T00:49:52.005883+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 10,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 7779,
-      "output_tokens": 1905,
-      "estimated_cost_usd": 0.010543,
-      "note": "Published 10 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [

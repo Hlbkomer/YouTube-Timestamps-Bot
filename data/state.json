@@ -69,7 +69,7 @@
     "2026-12-13": 9,
     "2026-12-14": 15,
     "2026-12-15": 20,
-    "2026-12-16": 7
+    "2026-12-16": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1286,6 +1286,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-10T19:05:33.040276Z",
       "video_id": "3Vw1AJnyHzA"
+    },
+    "3dueKjG3bXo": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.025849,
+      "first_seen_at": "2026-12-16T13:56:11.121149Z",
+      "input_tokens": 16460,
+      "model": "gemini-3.8-flash",
+      "note": "Published 29 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3601,
+      "published_at": "2026-12-16T13:36:26Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2446,
+      "title": "Preparing for the Next Major Collapse - ITC Conference 2026",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-16T13:56:11.121149Z",
+      "video_id": "3dueKjG3bXo"
     },
     "3eJ2KhzWZVM": {
       "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
