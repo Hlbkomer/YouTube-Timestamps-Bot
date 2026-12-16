@@ -68,7 +68,8 @@
     "2026-12-12": 11,
     "2026-12-13": 9,
     "2026-12-14": 15,
-    "2026-12-15": 20
+    "2026-12-15": 20,
+    "2026-12-16": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -7932,6 +7933,25 @@
       "title": "💰 4 bets for UFC Noche! | UFC Noche Predictions 💰",
       "updated_at": "2026-12-05T00:38:29.808465Z",
       "video_id": "UDatHszqYAo"
+    },
+    "UEJijxLzubU": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.014228,
+      "first_seen_at": "2026-12-16T00:17:23.211572Z",
+      "input_tokens": 9880,
+      "model": "gemini-3.8-flash",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1818,
+      "published_at": "2026-12-16T00:00:16Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1181,
+      "title": "Jake Paul Says He Will RETIRE if He Loses To Cédric Doumbé; Face-Off Hosted by Ariel Helwani",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-16T00:17:23.211572Z",
+      "video_id": "UEJijxLzubU"
     },
     "UGFE1tUbJx4": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
