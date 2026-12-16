@@ -7579,6 +7579,19 @@
       "updated_at": "2026-12-07T19:31:46.252508Z",
       "video_id": "Sbh7ymCkjuM"
     },
+    "Sbq7PVKxKzQ": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-16T01:41:43.659529Z",
+      "note": "Duration 111s is below minimum 900s.",
+      "published_at": "2026-12-16T01:30:33Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Ryan Garcia on ENDING Golden Boy Relationship 😳",
+      "updated_at": "2026-12-16T01:41:43.659529Z",
+      "video_id": "Sbq7PVKxKzQ"
+    },
     "Sk5KeNI99LI": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
       "channel_name": "Lucrative James",
