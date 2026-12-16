@@ -13075,6 +13075,19 @@
       "updated_at": "2026-12-06T14:06:34.834749Z",
       "video_id": "pDfm9RaIIv4"
     },
+    "pHxhJnI0CvA": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-16T17:18:03.102081Z",
+      "note": "Duration 170s is below minimum 900s.",
+      "published_at": "2026-12-16T17:00:34Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "TUCKER CARLSON'S PARTY IS AMAZING 😂😂",
+      "updated_at": "2026-12-16T17:18:03.102081Z",
+      "video_id": "pHxhJnI0CvA"
+    },
     "pQKqoMBLeUQ": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
