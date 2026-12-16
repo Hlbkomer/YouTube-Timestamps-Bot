@@ -69,7 +69,7 @@
     "2026-12-13": 9,
     "2026-12-14": 15,
     "2026-12-15": 20,
-    "2026-12-16": 12
+    "2026-12-16": 13
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -14270,6 +14270,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-07T23:04:56.333359Z",
       "video_id": "tt93f15ofTE"
+    },
+    "ttK-EJyBPoo": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.04377,
+      "first_seen_at": "2026-12-16T19:15:15.635260Z",
+      "input_tokens": 42305,
+      "model": "gemini-3.8-flash",
+      "note": "Published 43 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3211,
+      "published_at": "2026-12-16T19:00:03Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1687,
+      "title": "I’M MAKING DARK SOULS BUT YOU’RE A ROACH..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-16T19:15:15.635260Z",
+      "video_id": "ttK-EJyBPoo"
     },
     "txKPn-lkMZU": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
