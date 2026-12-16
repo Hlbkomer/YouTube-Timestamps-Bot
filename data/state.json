@@ -69,7 +69,7 @@
     "2026-12-13": 9,
     "2026-12-14": 15,
     "2026-12-15": 20,
-    "2026-12-16": 11
+    "2026-12-16": 12
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6279,6 +6279,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-08T05:01:37.237599Z",
       "video_id": "N3adM3X1iLU"
+    },
+    "N89O4mRcFa0": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.050699,
+      "first_seen_at": "2026-12-16T18:24:41.944424Z",
+      "input_tokens": 48023,
+      "model": "gemini-3.8-flash",
+      "note": "Published 45 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3915,
+      "published_at": "2026-12-16T18:00:26Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2184,
+      "title": "Joe Rogan Experience #2597 - Timothy Alberino",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-16T18:24:41.944424Z",
+      "video_id": "N89O4mRcFa0"
     },
     "N8zNdtCLJmA": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
