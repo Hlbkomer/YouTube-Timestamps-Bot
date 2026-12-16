@@ -14879,6 +14879,19 @@
       "updated_at": "2026-12-05T02:09:48.038455Z",
       "video_id": "v4H2muKQduo"
     },
+    "v4TZikIy7Dw": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-16T23:42:45.337922Z",
+      "note": "Duration 379s is below minimum 900s.",
+      "published_at": "2026-12-16T23:30:18Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Diego Lopes Receives HERO’S WELCOME Back Home in Brazil, Makes BMF Title Important; Helwani Reacts",
+      "updated_at": "2026-12-16T23:42:45.337922Z",
+      "video_id": "v4TZikIy7Dw"
+    },
     "v5IJwVnTxzg": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "channel_name": "Latent Space",
