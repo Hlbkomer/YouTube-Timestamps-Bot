@@ -69,7 +69,7 @@
     "2026-12-13": 9,
     "2026-12-14": 15,
     "2026-12-15": 20,
-    "2026-12-16": 9
+    "2026-12-16": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -9204,6 +9204,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-01T00:45:34.401304Z",
       "video_id": "Z_SK9pdYHS0"
+    },
+    "ZaUNrMr8VO0": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.019298,
+      "first_seen_at": "2026-12-16T15:53:55.705931Z",
+      "input_tokens": 10421,
+      "model": "gemini-3.8-flash",
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3062,
+      "published_at": "2026-12-16T15:30:23Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2328,
+      "title": "XQC Just Ended Hasan’s Career..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-16T15:53:55.705931Z",
+      "video_id": "ZaUNrMr8VO0"
     },
     "ZbL_aLAHQiw": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
