@@ -69,7 +69,7 @@
     "2026-12-13": 9,
     "2026-12-14": 15,
     "2026-12-15": 20,
-    "2026-12-16": 18
+    "2026-12-16": 19
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2088,6 +2088,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-15T01:21:48.102045Z",
       "video_id": "6ElOTuv_GNc"
+    },
+    "6Hs9vYTJVv8": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.017012,
+      "first_seen_at": "2026-12-16T23:25:35.489624Z",
+      "input_tokens": 12638,
+      "model": "gemini-3.8-flash",
+      "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2863,
+      "published_at": "2026-12-16T23:00:08Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2070,
+      "title": "RAF Co-Founder Chad Bronstein Responds to Dana White’s Criticism, Hokit Negotiations, Future Plans",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-16T23:25:35.489624Z",
+      "video_id": "6Hs9vYTJVv8"
     },
     "6JYM3TFoqyk": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
