@@ -69,7 +69,7 @@
     "2026-12-13": 9,
     "2026-12-14": 15,
     "2026-12-15": 20,
-    "2026-12-16": 15
+    "2026-12-16": 16
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6885,6 +6885,19 @@
       "updated_at": "2026-12-06T18:37:41.139412Z",
       "video_id": "PTzREF97ptA"
     },
+    "PVfAC3ST468": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-16T22:17:37.988470Z",
+      "note": "youtube-transcript-api-direct found no transcript yet for PVfAC3ST468: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=PVfAC3ST468! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "published_at": "2026-12-16T21:58:49Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_transcript",
+      "title": "Bo Nickal Is Ready for Khamzat Chimaev & Title Shot in 2027, Wrestling Gable Steveson, Hokit Respect",
+      "updated_at": "2026-12-16T22:17:37.988470Z",
+      "video_id": "PVfAC3ST468"
+    },
     "PdVA-eBvyOw": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -10034,6 +10047,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-06T14:11:28.007325Z",
       "video_id": "c-313sIpL_0"
+    },
+    "c7-7It-_NKc": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.010135,
+      "first_seen_at": "2026-12-16T22:17:37.988470Z",
+      "input_tokens": 5078,
+      "model": "gemini-3.8-flash",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1938,
+      "published_at": "2026-12-16T21:57:19Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1489,
+      "title": "He warned us..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-16T22:17:37.988470Z",
+      "video_id": "c7-7It-_NKc"
     },
     "cGtdYooGgbU": {
       "channel_id": "UC4aJMVRrycBeOVEuidU4XVQ",
