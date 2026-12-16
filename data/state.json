@@ -69,7 +69,7 @@
     "2026-12-13": 9,
     "2026-12-14": 15,
     "2026-12-15": 20,
-    "2026-12-16": 13
+    "2026-12-16": 14
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2503,6 +2503,25 @@
       "title": "Footbahlin livestream | Steelers vs Buccaneers",
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "7T05U37kI7I"
+    },
+    "7T32LYRMsmo": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.013888,
+      "first_seen_at": "2026-12-16T21:09:58.060820Z",
+      "input_tokens": 9249,
+      "model": "gemini-3.8-flash",
+      "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2609,
+      "published_at": "2026-12-16T21:00:27Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2125,
+      "title": "I WAS WRONG… IT’S WORSE THAN YOU COULD IMAGINE.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-16T21:09:58.060820Z",
+      "video_id": "7T32LYRMsmo"
     },
     "7TNSLVv9RkI": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
@@ -16208,6 +16227,19 @@
       "title": "@eymikesh bei GMF mit ordentlichen @vollmarcant Take🔥",
       "updated_at": "2026-12-06T18:38:49.143350Z",
       "video_id": "zqTjnysfpKI"
+    },
+    "zyrSBAhaFxI": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-16T21:09:58.060820Z",
+      "note": "Duration 36s is below minimum 900s.",
+      "published_at": "2026-12-16T21:00:00Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "THEY KEEP ASKING GROK IF I'M DEAD 😂😂😂",
+      "updated_at": "2026-12-16T21:09:58.060820Z",
+      "video_id": "zyrSBAhaFxI"
     },
     "zzgYyfk-3xM": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
