@@ -1195,7 +1195,12 @@ async function openChaptersModal(videoId) {
     }
 
     const lines = chapters.map(ch => `${formatChapterTimestamp(ch.startSeconds)} ${ch.title}`);
-    CURRENT_CHAPTERS_TEXT = lines.join("\n");
+    CURRENT_CHAPTERS_TEXT = [
+      "Timestamps:",
+      ...lines,
+      "",
+      "Timestamps created with Timestamps & Summaries for YT, a free Safari extension.",
+    ].join("\n");
     copyBtn.disabled = false;
 
     const metaParts = [];
