@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T17:44:17.832182+00:00",
+  "generated_at": "2026-12-17T18:01:21.598411+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-17T17:44:14Z",
+    "mac_heartbeat_utc": "2026-12-17T18:00:55Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 203,
@@ -14,12 +14,12 @@
       "remaining_credits": 597
     },
     "gemini_usage": {
-      "tracked_videos": 324,
-      "total_input_tokens": 8412640,
-      "total_output_tokens": 907714,
-      "total_thoughts_tokens": 604067,
-      "total_cost_usd": 7.0934,
-      "today_cost_usd": 0.1326,
+      "tracked_videos": 325,
+      "total_input_tokens": 8421803,
+      "total_output_tokens": 909878,
+      "total_thoughts_tokens": 605524,
+      "total_cost_usd": 7.1084,
+      "today_cost_usd": 0.1475,
       "avg_cost_per_video": 0.0219
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 6,
+    "chapters_today": 7,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 399,
-    "total_shared_library": 471,
-    "archived_transcripts_count": 201,
+    "total_db_only": 400,
+    "total_shared_library": 472,
+    "archived_transcripts_count": 202,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 297,
+      "direct": 298,
       "supadata": 165,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-17",
       "comments": 0,
-      "db_only": 6,
-      "total": 6
+      "db_only": 7,
+      "total": 7
     }
   ],
   "queue_items": [],
@@ -231,7 +231,7 @@
       ],
       "comments_today": 0,
       "posted_count": 8,
-      "db_only_count": 20,
+      "db_only_count": 21,
       "total_likes": 7,
       "avg_likes": 0.88,
       "checked_comments": 8,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "KQcucUoPZWU",
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "title": "EVERYTHING JUST LEAKED… HAHAHAHAHA. ",
+      "status": "published_db_only",
+      "updated_at": "2026-12-17T18:00:56.830980+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 20,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 9163,
+      "output_tokens": 2164,
+      "estimated_cost_usd": 0.014987,
+      "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "ztH9dYneQUc",
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
@@ -2710,26 +2730,6 @@
       "output_tokens": 1317,
       "estimated_cost_usd": 0.009476,
       "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "pnthEQywdNY",
-      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "FEDERAL CHARGES Brought Against James Krause, Minner, Molina, and Dulgarian; Betting Expert Explains",
-      "status": "published_db_only",
-      "updated_at": "2026-12-10T20:47:00.246023+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 12,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 8516,
-      "output_tokens": 2104,
-      "estimated_cost_usd": 0.012492,
-      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [

@@ -70,7 +70,7 @@
     "2026-12-14": 15,
     "2026-12-15": 20,
     "2026-12-16": 19,
-    "2026-12-17": 6
+    "2026-12-17": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5753,6 +5753,25 @@
       "title": "06.12.2026: Neues Video in meiner neuen Kanalheimat",
       "updated_at": "2026-12-06T18:38:19.491812Z",
       "video_id": "KODRUCAiHYg"
+    },
+    "KQcucUoPZWU": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.014987,
+      "first_seen_at": "2026-12-17T18:00:56.830980Z",
+      "input_tokens": 9163,
+      "model": "gemini-3.8-flash",
+      "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2164,
+      "published_at": "2026-12-17T18:00:04Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1457,
+      "title": "EVERYTHING JUST LEAKED… HAHAHAHAHA. ",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-17T18:00:56.830980Z",
+      "video_id": "KQcucUoPZWU"
     },
     "KbWm2MHL2i0": {
       "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
