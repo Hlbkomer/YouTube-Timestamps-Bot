@@ -70,7 +70,7 @@
     "2026-12-14": 15,
     "2026-12-15": 20,
     "2026-12-16": 19,
-    "2026-12-17": 2
+    "2026-12-17": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -9931,6 +9931,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:41:07.834076Z",
       "video_id": "aUIfO-vZ_W8"
+    },
+    "aUk_y-41bqs": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.023919,
+      "first_seen_at": "2026-12-17T12:01:01.249011Z",
+      "input_tokens": 17432,
+      "model": "gemini-3.8-flash",
+      "note": "Published 25 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 2892,
+      "published_at": "2026-12-17T11:50:36Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1791,
+      "title": "Le Sy o ne/nahrané bitce s Bejrem, ztichlém G MMA/Jírovi, Clash 18 a výplatách | Breakdown Speciál",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-17T12:01:01.249011Z",
+      "video_id": "aUk_y-41bqs"
     },
     "aYt_2KoP4v4": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
