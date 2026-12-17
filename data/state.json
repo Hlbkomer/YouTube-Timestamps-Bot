@@ -14565,6 +14565,19 @@
       "updated_at": "2026-12-08T23:15:36.527392Z",
       "video_id": "tDHjiN2yw80"
     },
+    "tKg6ab54hhI": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "first_seen_at": "2026-12-17T18:52:08.335410Z",
+      "note": "Duration 781s is below minimum 900s.",
+      "published_at": "2026-12-17T18:30:02Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "An AI game just blew up on Steam..",
+      "updated_at": "2026-12-17T18:52:08.335410Z",
+      "video_id": "tKg6ab54hhI"
+    },
     "tWLGN2nj3ec": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
