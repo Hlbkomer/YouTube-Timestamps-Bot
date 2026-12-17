@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T20:48:51.050304+00:00",
+  "generated_at": "2026-12-17T21:22:38.875643+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-17T20:48:46Z",
+    "mac_heartbeat_utc": "2026-12-17T21:22:07Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 203,
@@ -14,12 +14,12 @@
       "remaining_credits": 597
     },
     "gemini_usage": {
-      "tracked_videos": 326,
-      "total_input_tokens": 8471273,
-      "total_output_tokens": 915553,
-      "total_thoughts_tokens": 608813,
-      "total_cost_usd": 7.1668,
-      "today_cost_usd": 0.2059,
+      "tracked_videos": 327,
+      "total_input_tokens": 8479822,
+      "total_output_tokens": 918850,
+      "total_thoughts_tokens": 611246,
+      "total_cost_usd": 7.1856,
+      "today_cost_usd": 0.2247,
       "avg_cost_per_video": 0.022
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 8,
+    "chapters_today": 9,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 401,
-    "total_shared_library": 473,
-    "archived_transcripts_count": 203,
+    "total_db_only": 402,
+    "total_shared_library": 474,
+    "archived_transcripts_count": 204,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 299,
+      "direct": 300,
       "supadata": 165,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-17",
       "comments": 0,
-      "db_only": 8,
-      "total": 8
+      "db_only": 9,
+      "total": 9
     }
   ],
   "queue_items": [],
@@ -231,7 +231,7 @@
       ],
       "comments_today": 0,
       "posted_count": 8,
-      "db_only_count": 21,
+      "db_only_count": 22,
       "total_likes": 7,
       "avg_likes": 0.88,
       "checked_comments": 8,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "K9JRmsK8PvA",
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "title": "THIS AI CONTROVERSY IS HILARIOUS.... HAHAHAHAHAH.",
+      "status": "published_db_only",
+      "updated_at": "2026-12-17T21:22:08.271001+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 22,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 8549,
+      "output_tokens": 3297,
+      "estimated_cost_usd": 0.018776,
+      "note": "Published 22 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "0TmGbz-qYeo",
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2826,
       "estimated_cost_usd": 0.019418,
       "note": "Published 24 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "_ceE_4LS4cQ",
-      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
-      "channel_name": "Benjamin Cowen",
-      "title": "Cem Karsan: Fireside Chat with David Lin - ITC Conference 2026",
-      "status": "published_db_only",
-      "updated_at": "2026-12-10T22:11:24.716950+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 26,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 12739,
-      "output_tokens": 1846,
-      "estimated_cost_usd": 0.016477,
-      "note": "Published 26 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
