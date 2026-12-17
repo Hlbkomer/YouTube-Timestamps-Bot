@@ -70,7 +70,7 @@
     "2026-12-14": 15,
     "2026-12-15": 20,
     "2026-12-16": 19,
-    "2026-12-17": 4
+    "2026-12-17": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1540,6 +1540,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T18:17:41.265603Z",
       "video_id": "4Uk0_1yqdJo"
+    },
+    "4X7MBr7c_OI": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-17T16:19:50.464044Z",
+      "note": "Channel is configured to skip livestreams and livestream VODs.",
+      "published_at": "2026-12-17T15:32:33Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_livestream",
+      "title": "The Boys in the Back Exchange Gifts, MMA Holiday Gift Guide, Voicemails, More | BITB| 12/17/26",
+      "updated_at": "2026-12-17T16:19:50.464044Z",
+      "video_id": "4X7MBr7c_OI"
     },
     "4XRL86jhWz0": {
       "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
@@ -11793,6 +11806,25 @@
       "title": "Emporio Almani bei GMF🔥",
       "updated_at": "2026-12-06T18:38:49.143350Z",
       "video_id": "iiZX5wgM-NM"
+    },
+    "ilTaMqipXuA": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.021004,
+      "first_seen_at": "2026-12-17T16:19:50.464044Z",
+      "input_tokens": 11295,
+      "model": "gemini-3.8-flash",
+      "note": "Published 25 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 4044,
+      "published_at": "2026-12-17T15:30:34Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 3093,
+      "title": "The Ethan Klein Tamara Files Just Got Worse..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-17T16:19:50.464044Z",
+      "video_id": "ilTaMqipXuA"
     },
     "im0OmGL3AEs": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
