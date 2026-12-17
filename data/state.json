@@ -7841,6 +7841,19 @@
       "updated_at": "2026-12-16T01:41:43.659529Z",
       "video_id": "Sbq7PVKxKzQ"
     },
+    "Sd6pFoy4UQc": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-17T02:13:32.761571Z",
+      "note": "Duration 60s is below minimum 900s.",
+      "published_at": "2026-12-17T01:44:42Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“What’s happening is normal.”",
+      "updated_at": "2026-12-17T02:13:32.761571Z",
+      "video_id": "Sd6pFoy4UQc"
+    },
     "Sk5KeNI99LI": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
       "channel_name": "Lucrative James",
