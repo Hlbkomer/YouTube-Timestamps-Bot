@@ -7071,6 +7071,19 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "Pe6LMX1FMXM"
     },
+    "PfpDm5Su_Xk": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-17T20:15:27.245514Z",
+      "note": "Duration 111s is below minimum 900s.",
+      "published_at": "2026-12-17T20:00:02Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "TRUMP THE NEUTRON STAR CREATURE IS DIABOLICAL 😂😂",
+      "updated_at": "2026-12-17T20:15:27.245514Z",
+      "video_id": "PfpDm5Su_Xk"
+    },
     "PntqfoNk6kg": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -9682,6 +9695,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-02T21:45:39.356525Z",
       "video_id": "_BF0dqcOWzw"
+    },
+    "_BOBfHimsw4": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-17T20:15:27.245514Z",
+      "note": "Duration 84s is below minimum 900s.",
+      "published_at": "2026-12-17T20:00:27Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "THE AI CHRISTMAS ANIME IS INSANE 😂😂😂",
+      "updated_at": "2026-12-17T20:15:27.245514Z",
+      "video_id": "_BOBfHimsw4"
     },
     "_DPv3yptKAs": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
