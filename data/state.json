@@ -70,7 +70,7 @@
     "2026-12-14": 15,
     "2026-12-15": 20,
     "2026-12-16": 19,
-    "2026-12-17": 1
+    "2026-12-17": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1557,6 +1557,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:38:31.995480Z",
       "video_id": "4XjqOxsqjLk"
+    },
+    "4Xre3yCyabY": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.015324,
+      "first_seen_at": "2026-12-17T00:49:43.337364Z",
+      "input_tokens": 12884,
+      "model": "gemini-3.8-flash",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2252,
+      "published_at": "2026-12-17T00:30:31Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1581,
+      "title": "Luke Barnatt Defends Tate Brothers, Why Oktagon is More Popular than UFC in Europe, Comeback Fight",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-17T00:49:43.337364Z",
+      "video_id": "4Xre3yCyabY"
     },
     "4aJTP5f0k98": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
