@@ -4114,6 +4114,19 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "EFBcnTyS370"
     },
+    "EGl7o0PwdhU": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-17T01:06:51.545034Z",
+      "note": "Duration 65s is below minimum 900s.",
+      "published_at": "2026-12-17T01:00:30Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Demetrious Johnson's ADVICE for Josh Hokit 🤝",
+      "updated_at": "2026-12-17T01:06:51.545034Z",
+      "video_id": "EGl7o0PwdhU"
+    },
     "ENyolKjrIG4": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
       "channel_name": "Lucrative James",
