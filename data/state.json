@@ -70,7 +70,7 @@
     "2026-12-14": 15,
     "2026-12-15": 20,
     "2026-12-16": 19,
-    "2026-12-17": 7
+    "2026-12-17": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -530,6 +530,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T16:03:08.693704Z",
       "video_id": "0MXllsmXWus"
+    },
+    "0TmGbz-qYeo": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.058384,
+      "first_seen_at": "2026-12-17T18:18:00.820810Z",
+      "input_tokens": 49470,
+      "model": "gemini-3.8-flash",
+      "note": "Published 62 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 5675,
+      "published_at": "2026-12-17T18:00:08Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 3289,
+      "title": "Joe Rogan Experience #2598 - Dave Smith",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-17T18:18:00.820810Z",
+      "video_id": "0TmGbz-qYeo"
     },
     "0U9gg0nbDqU": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -7995,6 +8014,19 @@
       "title": "Stock Weakness Through End of Year",
       "updated_at": "2026-12-12T22:19:19.858845Z",
       "video_id": "T5fPX-aqkjc"
+    },
+    "T6JJwViD-Hk": {
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "first_seen_at": "2026-12-17T18:18:00.820810Z",
+      "note": "Duration 569s is below minimum 900s.",
+      "published_at": "2026-12-17T18:08:02Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Eric Burlison Drops UFO BOMBSHELLS Tomorrow",
+      "updated_at": "2026-12-17T18:18:00.820810Z",
+      "video_id": "T6JJwViD-Hk"
     },
     "TFPcE46dNP4": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",

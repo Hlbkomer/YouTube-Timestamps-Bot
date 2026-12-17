@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T18:01:21.598411+00:00",
+  "generated_at": "2026-12-17T18:18:52.133902+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-17T18:00:55Z",
+    "mac_heartbeat_utc": "2026-12-17T18:17:59Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 203,
@@ -14,20 +14,20 @@
       "remaining_credits": 597
     },
     "gemini_usage": {
-      "tracked_videos": 325,
-      "total_input_tokens": 8421803,
-      "total_output_tokens": 909878,
-      "total_thoughts_tokens": 605524,
-      "total_cost_usd": 7.1084,
-      "today_cost_usd": 0.1475,
-      "avg_cost_per_video": 0.0219
+      "tracked_videos": 326,
+      "total_input_tokens": 8471273,
+      "total_output_tokens": 915553,
+      "total_thoughts_tokens": 608813,
+      "total_cost_usd": 7.1668,
+      "today_cost_usd": 0.2059,
+      "avg_cost_per_video": 0.022
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 7,
+    "chapters_today": 8,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 400,
-    "total_shared_library": 472,
-    "archived_transcripts_count": 202,
+    "total_db_only": 401,
+    "total_shared_library": 473,
+    "archived_transcripts_count": 203,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 298,
+      "direct": 299,
       "supadata": 165,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-17",
       "comments": 0,
-      "db_only": 7,
-      "total": 7
+      "db_only": 8,
+      "total": 8
     }
   ],
   "queue_items": [],
@@ -165,7 +165,7 @@
       ],
       "comments_today": 0,
       "posted_count": 2,
-      "db_only_count": 166,
+      "db_only_count": 167,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 1,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "0TmGbz-qYeo",
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "title": "Joe Rogan Experience #2598 - Dave Smith",
+      "status": "published_db_only",
+      "updated_at": "2026-12-17T18:18:00.820810+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 62,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 49470,
+      "output_tokens": 5675,
+      "estimated_cost_usd": 0.058384,
+      "note": "Published 62 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "KQcucUoPZWU",
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -2710,26 +2730,6 @@
       "output_tokens": 1846,
       "estimated_cost_usd": 0.016477,
       "note": "Published 26 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "sRgEj89uRj8",
-      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
-      "channel_name": "Nux Taku",
-      "title": "HASAN IS DEAD... HOLY SH*T.",
-      "status": "published_db_only",
-      "updated_at": "2026-12-10T21:20:55.027063+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 14,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 6050,
-      "output_tokens": 1317,
-      "estimated_cost_usd": 0.009476,
-      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
