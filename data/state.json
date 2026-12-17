@@ -69,7 +69,8 @@
     "2026-12-13": 9,
     "2026-12-14": 15,
     "2026-12-15": 20,
-    "2026-12-16": 19
+    "2026-12-16": 19,
+    "2026-12-17": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -729,6 +730,25 @@
       "title": "THEY'RE CELEBRATING MY \"DEATH\" 😂😂",
       "updated_at": "2026-12-14T20:55:31.946812Z",
       "video_id": "1KAJ1kL1HsA"
+    },
+    "1KdJlpXC-7I": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "estimated_cost_usd": 0.01828,
+      "first_seen_at": "2026-12-17T00:16:03.990180Z",
+      "input_tokens": 12473,
+      "model": "gemini-3.8-flash",
+      "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2380,
+      "published_at": "2026-12-17T00:00:11Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1615,
+      "title": "Michelle Montague Responds to HATRED of Her Celebration at UFC 335, Explains Why She’s ‘Wild One’",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-17T00:16:03.990180Z",
+      "video_id": "1KdJlpXC-7I"
     },
     "1M3Vdl6DRkU": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
@@ -8659,6 +8679,19 @@
       "updated_at": "2026-12-09T17:11:49.588395Z",
       "video_id": "WwzHvFEo4Kg"
     },
+    "WxQY2Jb5CqM": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-17T00:16:03.990180Z",
+      "note": "Duration 114s is below minimum 900s.",
+      "published_at": "2026-12-17T00:00:01Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "ASMONGOLD FINALLY ADMITTED IT 😂😂😂",
+      "updated_at": "2026-12-17T00:16:03.990180Z",
+      "video_id": "WxQY2Jb5CqM"
+    },
     "X06bUsabmVI": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -12780,6 +12813,19 @@
       "title": "FFmpeg: The Incredible Technology Behind Video on the Internet | Lex Fridman Podcast #496",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "nepKKz-MzFM"
+    },
+    "ngCeh5S0aeQ": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "first_seen_at": "2026-12-17T00:16:03.990180Z",
+      "note": "Duration 684s is below minimum 900s.",
+      "published_at": "2026-12-17T00:00:40Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "AI tried to make ONE PUNCH MAN..",
+      "updated_at": "2026-12-17T00:16:03.990180Z",
+      "video_id": "ngCeh5S0aeQ"
     },
     "nhvnqVCVyh8": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
