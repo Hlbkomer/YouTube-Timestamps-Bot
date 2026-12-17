@@ -70,7 +70,7 @@
     "2026-12-14": 15,
     "2026-12-15": 20,
     "2026-12-16": 19,
-    "2026-12-17": 3
+    "2026-12-17": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -13251,6 +13251,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-08T21:15:32.856910Z",
       "video_id": "ok3DxAVJ8D0"
+    },
+    "ooUm3KGCluM": {
+      "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
+      "channel_name": "Nuxanor",
+      "estimated_cost_usd": 0.040804,
+      "first_seen_at": "2026-12-17T15:15:39.875663Z",
+      "input_tokens": 41585,
+      "model": "gemini-3.8-flash",
+      "note": "Published 27 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 2564,
+      "published_at": "2026-12-17T15:00:22Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1537,
+      "title": "🚨 IT'S OVER... WE F**KING WON THE WAR 🚨",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-17T15:15:39.875663Z",
+      "video_id": "ooUm3KGCluM"
     },
     "ou2hxM9-zIE": {
       "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
