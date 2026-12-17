@@ -70,7 +70,7 @@
     "2026-12-14": 15,
     "2026-12-15": 20,
     "2026-12-16": 19,
-    "2026-12-17": 5
+    "2026-12-17": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -16535,6 +16535,25 @@
       "title": "@eymikesh bei GMF mit ordentlichen @vollmarcant Take🔥",
       "updated_at": "2026-12-06T18:38:49.143350Z",
       "video_id": "zqTjnysfpKI"
+    },
+    "ztH9dYneQUc": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.01323,
+      "first_seen_at": "2026-12-17T16:53:47.458645Z",
+      "input_tokens": 7000,
+      "model": "gemini-3.8-flash",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2128,
+      "published_at": "2026-12-17T16:40:51Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1660,
+      "title": "Randi Hipper: Money For A New Generation - ITC Conference 2026",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-17T16:53:47.458645Z",
+      "video_id": "ztH9dYneQUc"
     },
     "zyrSBAhaFxI": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
