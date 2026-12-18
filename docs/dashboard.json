@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-18T20:59:27.808086+00:00",
+  "generated_at": "2026-12-18T21:03:07.722396+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-18T20:32:17Z",
+    "runner_label": "cloud-dashboard",
+    "mac_heartbeat_utc": "2026-12-18T20:49:09Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 206,
+      "used_credits": 208,
       "max_credits": 800,
-      "remaining_credits": 594
+      "remaining_credits": 592
     },
     "gemini_usage": {
-      "tracked_videos": 340,
-      "total_input_tokens": 8724806,
-      "total_output_tokens": 950262,
+      "tracked_videos": 341,
+      "total_input_tokens": 8762843,
+      "total_output_tokens": 951564,
       "total_thoughts_tokens": 632565,
-      "total_cost_usd": 7.4531,
-      "today_cost_usd": 0.2676,
-      "avg_cost_per_video": 0.0219
+      "total_cost_usd": 7.4865,
+      "today_cost_usd": 0.301,
+      "avg_cost_per_video": 0.022
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 13,
+    "chapters_today": 14,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 415,
-    "total_shared_library": 487,
-    "archived_transcripts_count": 216,
+    "total_db_only": 416,
+    "total_shared_library": 488,
+    "archived_transcripts_count": 218,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 310,
-      "supadata": 168,
+      "supadata": 169,
       "shared": 8,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-18",
       "comments": 0,
-      "db_only": 13,
-      "total": 13
+      "db_only": 14,
+      "total": 14
     }
   ],
   "queue_items": [],
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "3xJv-fmO2qc",
+      "channel_id": "UC71vsoCXoJm1AvWhWJV_1lw",
+      "channel_name": "THIRD EYE DROPS with Michael Phillip",
+      "title": "Professor: UFOs Aren’t Aliens—They’re What's Outside Plato’s Cave | Jeff Kripal",
+      "status": "published_db_only",
+      "updated_at": "2026-12-18T21:03:06.102156+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 34,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 38037,
+      "output_tokens": 1302,
+      "estimated_cost_usd": 0.03341,
+      "note": "Published 34 chapters to shared library."
+    },
     {
       "video_id": "wk7oDig41LY",
       "channel_id": "UCdl_gZZR6BtKi45eHFGAduw",
@@ -2710,26 +2730,6 @@
       "output_tokens": 3293,
       "estimated_cost_usd": 0.020756,
       "note": "Published 25 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
-    },
-    {
-      "video_id": "zBhEoGRhM0s",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "JRE MMA Show #190 with Arman Tsarukyan",
-      "status": "published_db_only",
-      "updated_at": "2026-12-11T18:15:44.286708+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 45,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 39163,
-      "output_tokens": 5857,
-      "estimated_cost_usd": 0.051336,
-      "note": "Published 45 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
     }
   ],
   "rejected_channel_items": [
