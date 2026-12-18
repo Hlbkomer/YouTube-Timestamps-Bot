@@ -71,7 +71,7 @@
     "2026-12-15": 20,
     "2026-12-16": 19,
     "2026-12-17": 9,
-    "2026-12-18": 15
+    "2026-12-18": 16
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -10490,6 +10490,25 @@
       "title": "Designing for Agents — Zeno Rocha, Resend",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "bdIoODXsu8k"
+    },
+    "beqz9Lor8sU": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.009583,
+      "first_seen_at": "2026-12-18T21:22:26.365309Z",
+      "input_tokens": 10137,
+      "model": "gemini-helium",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 528,
+      "published_at": "2026-12-18T21:00:30Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "HASAN JUST GOT R*PED ON THE TIMELINE... HOLY SH*T.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-18T21:22:26.365309Z",
+      "video_id": "beqz9Lor8sU"
     },
     "bigOW6Li1Ek": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
