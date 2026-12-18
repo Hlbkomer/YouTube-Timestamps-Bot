@@ -71,7 +71,7 @@
     "2026-12-15": 20,
     "2026-12-16": 19,
     "2026-12-17": 9,
-    "2026-12-18": 7
+    "2026-12-18": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -9066,6 +9066,25 @@
       "title": "Jake Barber's UFO BOMBSHELL Has a HUGE Problem",
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "Xd_DCJho7OM"
+    },
+    "Xg4RA2mm_3M": {
+      "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
+      "channel_name": "Nuxanor",
+      "estimated_cost_usd": 0.0417,
+      "first_seen_at": "2026-12-18T15:10:42.272265Z",
+      "input_tokens": 41170,
+      "model": "gemini-3.8-flash",
+      "note": "Published 22 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2886,
+      "published_at": "2026-12-18T15:00:35Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2243,
+      "title": "🚨 WTF... EPSTEIN DOOMSDAY 🚨",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-18T15:10:42.272265Z",
+      "video_id": "Xg4RA2mm_3M"
     },
     "XgYu_H4hfvQ": {
       "channel_id": "UC3mjUtupk7GC0POim3vIBNw",

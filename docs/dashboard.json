@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T14:54:04.893777+00:00",
+  "generated_at": "2026-12-18T15:11:15.833825+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-18T14:54:00Z",
+    "mac_heartbeat_utc": "2026-12-18T15:10:41Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 205,
@@ -14,20 +14,20 @@
       "remaining_credits": 595
     },
     "gemini_usage": {
-      "tracked_videos": 334,
-      "total_input_tokens": 8574101,
-      "total_output_tokens": 938460,
-      "total_thoughts_tokens": 625002,
-      "total_cost_usd": 7.32,
-      "today_cost_usd": 0.1344,
-      "avg_cost_per_video": 0.0219
+      "tracked_videos": 335,
+      "total_input_tokens": 8615271,
+      "total_output_tokens": 941346,
+      "total_thoughts_tokens": 627245,
+      "total_cost_usd": 7.3617,
+      "today_cost_usd": 0.1761,
+      "avg_cost_per_video": 0.022
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 7,
+    "chapters_today": 8,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 409,
-    "total_shared_library": 481,
-    "archived_transcripts_count": 211,
+    "total_db_only": 410,
+    "total_shared_library": 482,
+    "archived_transcripts_count": 212,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 305,
+      "direct": 306,
       "supadata": 167,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-18",
       "comments": 0,
-      "db_only": 7,
-      "total": 7
+      "db_only": 8,
+      "total": 8
     }
   ],
   "queue_items": [],
@@ -253,7 +253,7 @@
       ],
       "comments_today": 0,
       "posted_count": 3,
-      "db_only_count": 5,
+      "db_only_count": 6,
       "total_likes": 2,
       "avg_likes": 0.67,
       "checked_comments": 3,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "Xg4RA2mm_3M",
+      "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
+      "channel_name": "Nuxanor",
+      "title": "🚨 WTF... EPSTEIN DOOMSDAY 🚨",
+      "status": "published_db_only",
+      "updated_at": "2026-12-18T15:10:42.272265+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 22,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 41170,
+      "output_tokens": 2886,
+      "estimated_cost_usd": 0.0417,
+      "note": "Published 22 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "X8SByEC57OA",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2710,26 +2730,6 @@
       "output_tokens": 1394,
       "estimated_cost_usd": 0.012996,
       "note": "Posted 15 chapters."
-    },
-    {
-      "video_id": "RN0RgOeBXNE",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "title": "AI Is Fast to Try and Slow to Adopt. Here’s Why.",
-      "status": "published_db_only",
-      "updated_at": "2026-12-11T15:47:24.769464+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 23,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 16464,
-      "output_tokens": 2542,
-      "estimated_cost_usd": 0.021881,
-      "note": "Published 23 chapters to shared DB only (Per-run comment cap reached (1).)."
     }
   ],
   "rejected_channel_items": [
