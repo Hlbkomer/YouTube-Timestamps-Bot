@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:32:31.731618+00:00",
+  "generated_at": "2026-12-18T20:59:27.808086+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -14,20 +14,20 @@
       "remaining_credits": 594
     },
     "gemini_usage": {
-      "tracked_videos": 339,
-      "total_input_tokens": 8716323,
-      "total_output_tokens": 949726,
+      "tracked_videos": 340,
+      "total_input_tokens": 8724806,
+      "total_output_tokens": 950262,
       "total_thoughts_tokens": 632565,
-      "total_cost_usd": 7.4448,
-      "today_cost_usd": 0.2592,
-      "avg_cost_per_video": 0.022
+      "total_cost_usd": 7.4531,
+      "today_cost_usd": 0.2676,
+      "avg_cost_per_video": 0.0219
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 12,
+    "chapters_today": 13,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 414,
-    "total_shared_library": 486,
+    "total_db_only": 415,
+    "total_shared_library": 487,
     "archived_transcripts_count": 216,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 309,
+      "direct": 310,
       "supadata": 168,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-18",
       "comments": 0,
-      "db_only": 12,
-      "total": 12
+      "db_only": 13,
+      "total": 13
     }
   ],
   "queue_items": [],
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "wk7oDig41LY",
+      "channel_id": "UCdl_gZZR6BtKi45eHFGAduw",
+      "channel_name": "iFL TV",
+      "title": "'ABSOLUTELY F****** CLUELESS...' - EDDIE HEARN EXPLODES! / AJ v FURY REMATCH, DANA WHITE, TKO OFFER",
+      "status": "published_db_only",
+      "updated_at": "2026-12-18T20:59:16.763244+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 12,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 8483,
+      "output_tokens": 536,
+      "estimated_cost_usd": 0.008372,
+      "note": "Published 12 chapters to shared library."
+    },
     {
       "video_id": "OG0eYkKI7hY",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2710,26 +2730,6 @@
       "output_tokens": 5857,
       "estimated_cost_usd": 0.051336,
       "note": "Published 45 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
-    },
-    {
-      "video_id": "F1mSmv7yA9k",
-      "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
-      "channel_name": "KuchenTV",
-      "title": "ANNE WÜNSCHE ist die SCHRECKLICHSTE MUTTER EVER - Kuchen Talks #1328",
-      "status": "published_db_only",
-      "updated_at": "2026-12-11T18:01:07.488162+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "shared-chapters",
-      "chapters_count": 21,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 13376,
-      "output_tokens": 3279,
-      "estimated_cost_usd": 0.022328,
-      "note": "Published 21 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
     }
   ],
   "rejected_channel_items": [

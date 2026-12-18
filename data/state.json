@@ -71,7 +71,7 @@
     "2026-12-15": 20,
     "2026-12-16": 19,
     "2026-12-17": 9,
-    "2026-12-18": 12
+    "2026-12-18": 13
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -15956,6 +15956,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-06T14:42:39.974222Z",
       "video_id": "wk7DQom821s"
+    },
+    "wk7oDig41LY": {
+      "channel_id": "UCdl_gZZR6BtKi45eHFGAduw",
+      "channel_name": "iFL TV",
+      "estimated_cost_usd": 0.008372,
+      "first_seen_at": "2026-12-18T20:59:16.763244Z",
+      "input_tokens": 8483,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared library.",
+      "output_tokens": 536,
+      "published_at": "2026-12-18T19:43:47Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "'ABSOLUTELY F****** CLUELESS...' - EDDIE HEARN EXPLODES! / AJ v FURY REMATCH, DANA WHITE, TKO OFFER",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-18T20:59:16.763244Z",
+      "video_id": "wk7oDig41LY"
     },
     "wmesWoxDwyM": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
