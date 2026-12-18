@@ -71,7 +71,7 @@
     "2026-12-15": 20,
     "2026-12-16": 19,
     "2026-12-17": 9,
-    "2026-12-18": 11
+    "2026-12-18": 12
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6881,6 +6881,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-10T01:40:31.549748Z",
       "video_id": "ODll5_Hramw"
+    },
+    "OG0eYkKI7hY": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.023359,
+      "first_seen_at": "2026-12-18T20:32:18.809239Z",
+      "input_tokens": 25076,
+      "model": "gemini-helium",
+      "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1214,
+      "published_at": "2026-12-18T20:00:25Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 710,
+      "title": "MY AI GAME IS ACTUALLY GETTING GOOD..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-18T20:32:18.809239Z",
+      "video_id": "OG0eYkKI7hY"
     },
     "OMxdrALf8D4": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",

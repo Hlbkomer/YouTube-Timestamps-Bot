@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T20:15:39.133936+00:00",
+  "generated_at": "2026-12-18T20:32:31.731618+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-18T20:15:34Z",
+    "mac_heartbeat_utc": "2026-12-18T20:32:17Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 206,
@@ -14,12 +14,12 @@
       "remaining_credits": 594
     },
     "gemini_usage": {
-      "tracked_videos": 338,
-      "total_input_tokens": 8691247,
-      "total_output_tokens": 948512,
-      "total_thoughts_tokens": 631855,
-      "total_cost_usd": 7.4214,
-      "today_cost_usd": 0.2358,
+      "tracked_videos": 339,
+      "total_input_tokens": 8716323,
+      "total_output_tokens": 949726,
+      "total_thoughts_tokens": 632565,
+      "total_cost_usd": 7.4448,
+      "today_cost_usd": 0.2592,
       "avg_cost_per_video": 0.022
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 11,
+    "chapters_today": 12,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 413,
-    "total_shared_library": 485,
-    "archived_transcripts_count": 215,
+    "total_db_only": 414,
+    "total_shared_library": 486,
+    "archived_transcripts_count": 216,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 308,
+      "direct": 309,
       "supadata": 168,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-18",
       "comments": 0,
-      "db_only": 11,
-      "total": 11
+      "db_only": 12,
+      "total": 12
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 13,
-      "db_only_count": 49,
+      "db_only_count": 50,
       "total_likes": 81,
       "avg_likes": 6.75,
       "checked_comments": 12,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "OG0eYkKI7hY",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "MY AI GAME IS ACTUALLY GETTING GOOD..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-18T20:32:18.809239+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 20,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 25076,
+      "output_tokens": 1214,
+      "estimated_cost_usd": 0.023359,
+      "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "BEKh_IK_lMA",
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -2710,26 +2730,6 @@
       "output_tokens": 3279,
       "estimated_cost_usd": 0.022328,
       "note": "Published 21 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
-    },
-    {
-      "video_id": "QfeVVXfujXE",
-      "channel_id": "UC-RMsF5CDKeaREuHUmAlR5Q",
-      "channel_name": "Platinum Mike Perry",
-      "title": "Mike Perry Predicts UFC 335 | Oliveira vs. Lopes, Pereira vs. Pavlovich & More",
-      "status": "published_db_only",
-      "updated_at": "2026-12-11T17:12:59.324132+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 7,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 4514,
-      "output_tokens": 894,
-      "estimated_cost_usd": 0.006738,
-      "note": "Published 7 chapters to shared library."
     }
   ],
   "rejected_channel_items": [
