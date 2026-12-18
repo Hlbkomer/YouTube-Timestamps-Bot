@@ -128,3 +128,80 @@ def test_estimate_gemini_cost_usd_intro_vs_standard() -> None:
     )
     assert helium_flex == round(helium_std * 0.5, 6)
 
+
+def test_gemini_generator_flex_falls_back_to_standard_on_503(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    from datetime import UTC, datetime
+    from types import SimpleNamespace
+
+    from google import genai
+    from google.genai import types
+
+    from better_chapters.chapters import GeminiChapterGenerator, estimate_gemini_cost_usd
+    from better_chapters.models import ChapterListResponse, VideoMetadata
+
+    seen_tiers: list[object] = []
+
+    class _FakeModels:
+        def generate_content(self, *, model: str, contents: str, config: types.GenerateContentConfig):
+            seen_tiers.append(config.service_tier)
+            if config.service_tier == types.ServiceTier.FLEX:
+                raise RuntimeError("503 UNAVAILABLE: high demand")
+            return SimpleNamespace(
+                candidates=[],
+                parsed=ChapterListResponse(
+                    chapters=[
+                        Chapter(timestamp_seconds=0, title="Intro"),
+                        Chapter(timestamp_seconds=120, title="Main Topic"),
+                        Chapter(timestamp_seconds=300, title="Closing"),
+                    ]
+                ),
+                usage_metadata=SimpleNamespace(
+                    prompt_token_count=20_000,
+                    cached_content_token_count=0,
+                    candidates_token_count=500,
+                    thoughts_token_count=0,
+                ),
+            )
+
+    class _FakeClient:
+        def __init__(self, **kwargs):
+            self.models = _FakeModels()
+
+    monkeypatch.setattr(genai, "Client", _FakeClient)
+
+    gen = GeminiChapterGenerator(
+        api_key="test-key",
+        model="gemini-helium",
+        enable_search=False,
+        thinking_level="low",
+        service_tier="flex",
+    )
+    video = VideoMetadata(
+        video_id="vid12345678",
+        channel_id="UC123",
+        channel_title="TestChannel",
+        title="Test Video",
+        description="",
+        published_at=datetime(2026, 12, 18, tzinfo=UTC),
+        duration_seconds=600,
+    )
+    segs = [
+        TranscriptSegment(start=0.0, duration=10.0, text="Intro text"),
+        TranscriptSegment(start=120.0, duration=10.0, text="Middle text"),
+        TranscriptSegment(start=300.0, duration=10.0, text="Closing text"),
+    ]
+    chapters = gen.generate(video, segs)
+
+    assert len(chapters) == 3
+    assert seen_tiers == [types.ServiceTier.FLEX, types.ServiceTier.STANDARD]
+    assert gen.last_usage is not None
+    assert gen.last_usage.service_tier == "standard"
+    assert gen.last_usage.estimated_cost_usd == estimate_gemini_cost_usd(
+        input_tokens=20_000,
+        output_tokens=500,
+        model="gemini-helium",
+        service_tier="standard",
+    )
+

@@ -567,6 +567,7 @@ function providerBadge(prov) {
   if (prov === "supadata") return `<span class="badge b-bot" title="Supadata transcript fallback (1 credit)">Supadata</span>`;
   if (prov === "shared-chapters") return `<span class="badge b-cyan" title="Reused existing Shared DB chapters">Shared</span>`;
   if (prov === "transcript-cache") return `<span class="badge b-cyan" title="Loaded from private LZMA transcript cache (0 Supadata credits)">Cached</span>`;
+  if (prov === "whisper-local") return `<span class="badge b-green" title="Local Whisper transcript (0 Supadata credits)">Whisper</span>`;
   return `<span class="badge b-muted">—</span>`;
 }
 

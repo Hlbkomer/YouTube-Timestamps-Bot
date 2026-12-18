@@ -129,6 +129,15 @@ jobs:
 
       - name: Persist updated channels and analytics
         if: steps.check_pause.outputs.run_allowed == 'true'
+        env:
+          RUNNER_LABEL: cloud-maintenance
+          MAC_HEARTBEAT_UTC: ${{ vars.MAC_HEARTBEAT_UTC }}
+          MAX_COMMENTS_PER_DAY: ${{ vars.MAX_COMMENTS_PER_DAY || '60' }}
+          MAX_CHAPTERS_PER_DAY: ${{ vars.MAX_CHAPTERS_PER_DAY || '60' }}
+          MAX_BOT_POOL_CHANNELS: ${{ vars.MAX_BOT_POOL_CHANNELS || '30' }}
+          MAX_BOT_POOL_CHAPTERS_PER_DAY: ${{ vars.MAX_BOT_POOL_CHAPTERS_PER_DAY || '20' }}
+          MAX_BOT_POOL_COMMENTS_PER_DAY: ${{ vars.MAX_BOT_POOL_COMMENTS_PER_DAY || '20' }}
+          MAX_COMMENTS_PER_HOUR: ${{ vars.MAX_COMMENTS_PER_HOUR || '6' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

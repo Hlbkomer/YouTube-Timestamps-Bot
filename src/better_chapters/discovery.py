@@ -230,7 +230,7 @@ def _suggest_handles_with_gemini(
     existing_names: list[str],
     count: int = 8,
 ) -> list[str]:
-    """Use Gemini 3.8 Flash + Google Search grounding to suggest active long-form YouTube @handles."""
+    """Use Gemini + Google Search grounding to suggest active long-form YouTube @handles."""
     if not settings.has_gemini_api_key:
         return []
 
@@ -487,7 +487,7 @@ class ChannelDiscoverer:
                     if cid not in blocked_ids and cid not in candidates:
                         candidates[cid] = (niche, "youtube-search")
 
-            # Source 2: Gemini 3.8 Flash + Google Search grounding
+            # Source 2: Gemini + Google Search grounding
             if use_gemini and self.settings.has_gemini_api_key:
                 handles = _suggest_handles_with_gemini(
                     self.settings, niche, existing_names, count=8
