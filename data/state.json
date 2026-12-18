@@ -7422,6 +7422,19 @@
       "updated_at": "2026-12-15T15:52:29.839483Z",
       "video_id": "QV67wHPTy2s"
     },
+    "QW5630UYTDk": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-18T20:15:36.037143Z",
+      "note": "Duration 81s is below minimum 900s.",
+      "published_at": "2026-12-18T20:00:13Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "I MADE A VIDEO GAME ... THEY'RE MAD 😂😂",
+      "updated_at": "2026-12-18T20:15:36.037143Z",
+      "video_id": "QW5630UYTDk"
+    },
     "QXBqG6WqSJ0": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
