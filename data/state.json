@@ -71,7 +71,7 @@
     "2026-12-15": 20,
     "2026-12-16": 19,
     "2026-12-17": 9,
-    "2026-12-18": 9
+    "2026-12-18": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -16489,6 +16489,25 @@
       "title": "GTA 6 - Jason Throws Lucia from the Mountain ‼️😭",
       "updated_at": "2026-12-01T04:30:51.066106Z",
       "video_id": "yihaO0T-myI"
+    },
+    "ymb53RabjgM": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.008389,
+      "first_seen_at": "2026-12-18T18:18:31.585612Z",
+      "input_tokens": 8081,
+      "model": "gemini-helium",
+      "note": "Published 18 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 621,
+      "published_at": "2026-12-18T18:00:15Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "SPACE KING JUST BLEW EVERYONE'S MINDS... HAHAHAHA.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-18T18:18:31.585612Z",
+      "video_id": "ymb53RabjgM"
     },
     "ypW-tllkq5g": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",

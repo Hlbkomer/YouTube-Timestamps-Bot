@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T17:45:14.967335+00:00",
+  "generated_at": "2026-12-18T18:18:43.076620+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-18T17:45:11Z",
+    "mac_heartbeat_utc": "2026-12-18T18:18:30Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 205,
@@ -14,20 +14,20 @@
       "remaining_credits": 595
     },
     "gemini_usage": {
-      "tracked_videos": 336,
-      "total_input_tokens": 8626532,
-      "total_output_tokens": 945238,
+      "tracked_videos": 337,
+      "total_input_tokens": 8634613,
+      "total_output_tokens": 945859,
       "total_thoughts_tokens": 630381,
-      "total_cost_usd": 7.3818,
-      "today_cost_usd": 0.1962,
-      "avg_cost_per_video": 0.022
+      "total_cost_usd": 7.3902,
+      "today_cost_usd": 0.2046,
+      "avg_cost_per_video": 0.0219
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 9,
+    "chapters_today": 10,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 411,
-    "total_shared_library": 483,
-    "archived_transcripts_count": 213,
+    "total_db_only": 412,
+    "total_shared_library": 484,
+    "archived_transcripts_count": 214,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 307,
+      "direct": 308,
       "supadata": 167,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-18",
       "comments": 0,
-      "db_only": 9,
-      "total": 9
+      "db_only": 10,
+      "total": 10
     }
   ],
   "queue_items": [],
@@ -231,7 +231,7 @@
       ],
       "comments_today": 0,
       "posted_count": 8,
-      "db_only_count": 22,
+      "db_only_count": 23,
       "total_likes": 7,
       "avg_likes": 0.88,
       "checked_comments": 8,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "ymb53RabjgM",
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "title": "SPACE KING JUST BLEW EVERYONE'S MINDS... HAHAHAHA.",
+      "status": "published_db_only",
+      "updated_at": "2026-12-18T18:18:31.585612+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 18,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 8081,
+      "output_tokens": 621,
+      "estimated_cost_usd": 0.008389,
+      "note": "Published 18 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "gXa_1NwHXTE",
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2384,
       "estimated_cost_usd": 0.015361,
       "note": "Posted 14 chapters."
-    },
-    {
-      "video_id": "8zjPDdLGsG4",
-      "channel_id": "UC74aMxjWUPWpRRZX0zYxSZw",
-      "channel_name": "Spinnin Backfist MMA Show",
-      "title": "UFC 335 PREVIEW: Dana White/Eddie Hearn Crash Out + Fury/Joshua  Presser Debacle And UFC Cleveland",
-      "status": "published_db_only",
-      "updated_at": "2026-12-11T17:01:05.501693+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 16,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 16645,
-      "output_tokens": 2186,
-      "estimated_cost_usd": 0.020681,
-      "note": "Published 16 chapters to shared library."
     }
   ],
   "rejected_channel_items": [
