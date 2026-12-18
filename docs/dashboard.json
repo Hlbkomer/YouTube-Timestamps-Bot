@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T00:32:15.179243+00:00",
+  "generated_at": "2026-12-18T00:59:54.550059+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "cloud-dashboard",
-    "mac_heartbeat_utc": "2026-12-18T00:25:49Z",
+    "runner_label": "mac-local",
+    "mac_heartbeat_utc": "2026-12-18T00:59:27Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 204,
@@ -14,12 +14,12 @@
       "remaining_credits": 596
     },
     "gemini_usage": {
-      "tracked_videos": 329,
-      "total_input_tokens": 8514030,
-      "total_output_tokens": 924552,
-      "total_thoughts_tokens": 615304,
-      "total_cost_usd": 7.2326,
-      "today_cost_usd": 0.047,
+      "tracked_videos": 330,
+      "total_input_tokens": 8523985,
+      "total_output_tokens": 927112,
+      "total_thoughts_tokens": 616950,
+      "total_cost_usd": 7.2497,
+      "today_cost_usd": 0.0641,
       "avg_cost_per_video": 0.022
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 2,
+    "chapters_today": 3,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 404,
-    "total_shared_library": 476,
-    "archived_transcripts_count": 206,
+    "total_db_only": 405,
+    "total_shared_library": 477,
+    "archived_transcripts_count": 207,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 301,
+      "direct": 302,
       "supadata": 166,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-18",
       "comments": 0,
-      "db_only": 2,
-      "total": 2
+      "db_only": 3,
+      "total": 3
     }
   ],
   "queue_items": [],
@@ -565,7 +565,7 @@
       ],
       "comments_today": 0,
       "posted_count": 1,
-      "db_only_count": 17,
+      "db_only_count": 18,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 1,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "z2m14KL9KEk",
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "title": "James Check: Rethinking Bear Markets - ITC Conference 2026",
+      "status": "published_db_only",
+      "updated_at": "2026-12-18T00:59:28.998861+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 23,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 9955,
+      "output_tokens": 2560,
+      "estimated_cost_usd": 0.017066,
+      "note": "Published 23 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "wMjK55SO-Yg",
       "channel_id": "UCfBLE5ZGq2IxwjEryl5qi9g",
@@ -2710,26 +2730,6 @@
       "output_tokens": 6373,
       "estimated_cost_usd": 0.053079,
       "note": "Published 67 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "NQugRxfNVEo",
-      "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
-      "channel_name": "SKizzle",
-      "title": "Everyone is Starting To See What's Happening in America & Canada... And It's Making People Angry",
-      "status": "published_db_only",
-      "updated_at": "2026-12-11T05:10:13.450159+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 17,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 9817,
-      "output_tokens": 2158,
-      "estimated_cost_usd": 0.015455,
-      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [

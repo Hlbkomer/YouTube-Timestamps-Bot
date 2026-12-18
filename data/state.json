@@ -71,7 +71,7 @@
     "2026-12-15": 20,
     "2026-12-16": 19,
     "2026-12-17": 9,
-    "2026-12-18": 2
+    "2026-12-18": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5292,6 +5292,19 @@
       "title": "KAISER ZMÁTL VŠECHNY. Recitoval Lenina na demonstraci a je to geniální",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "J0n6WXjZvPE"
+    },
+    "J0qI9bVFPP4": {
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "first_seen_at": "2026-12-18T00:59:28.998861Z",
+      "note": "Duration 864s is below minimum 900s.",
+      "published_at": "2026-12-18T00:43:26Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Joe Rogan Drops a Truly BIZARRE UFO Revelation",
+      "updated_at": "2026-12-18T00:59:28.998861Z",
+      "video_id": "J0qI9bVFPP4"
     },
     "J37tk0fUb4E": {
       "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
@@ -16413,6 +16426,25 @@
       "title": "BELIEVE YOU ME Podcast: 696: UFC Sacramento Was Sick! Ft. Reinier de Ridder & MarQuel Mederos",
       "updated_at": "2026-11-29T17:47:44.423748Z",
       "video_id": "yybTMhV5mP4"
+    },
+    "z2m14KL9KEk": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.017066,
+      "first_seen_at": "2026-12-18T00:59:28.998861Z",
+      "input_tokens": 9955,
+      "model": "gemini-3.8-flash",
+      "note": "Published 23 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2560,
+      "published_at": "2026-12-18T00:43:37Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1646,
+      "title": "James Check: Rethinking Bear Markets - ITC Conference 2026",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-18T00:59:28.998861Z",
+      "video_id": "z2m14KL9KEk"
     },
     "z5lVTQyXOFc": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
