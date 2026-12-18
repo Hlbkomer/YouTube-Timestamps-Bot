@@ -3838,6 +3838,19 @@
       "updated_at": "2026-12-01T01:45:33.881036Z",
       "video_id": "CIHNeymndJo"
     },
+    "CMWeGxSO3-Q": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-18T02:06:28.751135Z",
+      "note": "Duration 69s is below minimum 900s.",
+      "published_at": "2026-12-18T01:56:11Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Sean O'Malley on Petr Yan REMATCH 👀",
+      "updated_at": "2026-12-18T02:06:28.751135Z",
+      "video_id": "CMWeGxSO3-Q"
+    },
     "CT8fNLrjLJU": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
       "channel_name": "HISTORY",
