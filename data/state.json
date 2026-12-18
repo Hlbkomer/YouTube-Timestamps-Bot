@@ -71,7 +71,7 @@
     "2026-12-15": 20,
     "2026-12-16": 19,
     "2026-12-17": 9,
-    "2026-12-18": 5
+    "2026-12-18": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -16715,6 +16715,25 @@
       "title": "🚨 THEY THOUGHT THEY WON... TODAY TRUMP KICKED THEM IN THE NUTS 🚨",
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "zhHJ3-aLxXE"
+    },
+    "zihquczEXAY": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.015465,
+      "first_seen_at": "2026-12-18T12:23:14.483589Z",
+      "input_tokens": 8925,
+      "model": "gemini-3.8-flash",
+      "note": "Published 22 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2339,
+      "published_at": "2026-12-18T12:10:09Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1498,
+      "title": "Mark Yusko: The Three M’s of Macro: Money, Markets & Mayhem - ITC Conference 2026",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-18T12:23:14.483589Z",
+      "video_id": "zihquczEXAY"
     },
     "zlR6cJ-nCMc": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
