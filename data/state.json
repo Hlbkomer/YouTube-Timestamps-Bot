@@ -71,7 +71,7 @@
     "2026-12-15": 20,
     "2026-12-16": 19,
     "2026-12-17": 9,
-    "2026-12-18": 10
+    "2026-12-18": 11
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3531,6 +3531,25 @@
       "title": "Machado Garry vs Amosov",
       "updated_at": "2026-12-01T22:30:48.567876Z",
       "video_id": "BBAT-YQqXVI"
+    },
+    "BEKh_IK_lMA": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.0312,
+      "first_seen_at": "2026-12-18T18:19:18Z",
+      "input_tokens": 56634,
+      "model": "gemini-helium",
+      "note": "Published 31 chapters to shared library.",
+      "output_tokens": 2653,
+      "published_at": "2026-12-18T18:00:05Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1474,
+      "title": "Joe Rogan Experience #2599 - Lucy Biggers",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-18T18:19:18Z",
+      "video_id": "BEKh_IK_lMA"
     },
     "BEQ7U9wMLBI": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",

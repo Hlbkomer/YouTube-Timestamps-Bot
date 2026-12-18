@@ -178,7 +178,20 @@ jobs:
           if [ -n "$(git status --porcelain data/state.json docs/dashboard.json)" ]; then
             git add data/state.json docs/dashboard.json
             git commit -m "chore(state): update processed videos [skip ci]"
-            git pull --rebase origin "${GITHUB_REF_NAME}"
+            if ! git pull --rebase origin "${GITHUB_REF_NAME}"; then
+              CONFLICTS=$(git diff --name-only --diff-filter=U)
+              if [ "$CONFLICTS" = "docs/dashboard.json" ]; then
+                echo "Auto-resolving rebase conflict on derived docs/dashboard.json..."
+                git checkout --ours docs/dashboard.json
+                uv run --python 3.12 better-chapters export-dashboard
+                git add docs/dashboard.json
+                GIT_EDITOR=true git rebase --continue
+              else
+                echo "Unresolved rebase conflict on: $CONFLICTS"
+                git rebase --abort
+                exit 1
+              fi
+            fi
             git push origin "HEAD:${GITHUB_REF_NAME}"
           else
             echo "No state changes to commit."
