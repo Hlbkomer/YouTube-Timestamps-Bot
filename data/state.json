@@ -71,7 +71,7 @@
     "2026-12-15": 20,
     "2026-12-16": 19,
     "2026-12-17": 9,
-    "2026-12-18": 6
+    "2026-12-18": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8957,6 +8957,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T18:08:26.764289Z",
       "video_id": "X6jH7wMaDxk"
+    },
+    "X8SByEC57OA": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.011918,
+      "first_seen_at": "2026-12-18T13:30:16.895964Z",
+      "input_tokens": 5755,
+      "model": "gemini-3.8-flash",
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2222,
+      "published_at": "2026-12-18T13:00:20Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1548,
+      "title": "On the Future of Gaming",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-18T13:30:16.895964Z",
+      "video_id": "X8SByEC57OA"
     },
     "XGH900y0N-M": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
