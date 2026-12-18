@@ -71,7 +71,7 @@
     "2026-12-15": 20,
     "2026-12-16": 19,
     "2026-12-17": 9,
-    "2026-12-18": 1
+    "2026-12-18": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -15579,6 +15579,25 @@
       "title": "Discovery Proves Existence of Money Pit! | The Curse of Oak Island",
       "updated_at": "2026-12-09T17:11:49.588395Z",
       "video_id": "wME5yrWUCl8"
+    },
+    "wMjK55SO-Yg": {
+      "channel_id": "UCfBLE5ZGq2IxwjEryl5qi9g",
+      "channel_name": "Exiting Plato's Cave",
+      "estimated_cost_usd": 0.032118,
+      "first_seen_at": "2026-12-18T00:32:13.274863Z",
+      "input_tokens": 23459,
+      "model": "gemini-3.8-flash",
+      "note": "Published 27 chapters to shared library.",
+      "output_tokens": 3873,
+      "published_at": "2026-11-24T02:16:04Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 2788,
+      "title": "Are UFOs Future Humans? Time Travel with Dr Michael Masters",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-18T00:32:13.274863Z",
+      "video_id": "wMjK55SO-Yg"
     },
     "wRJ2N8qBPs0": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",

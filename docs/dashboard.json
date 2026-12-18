@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-18T00:26:13.060777+00:00",
+  "generated_at": "2026-12-18T00:32:15.179243+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "mac-local",
+    "runner_label": "cloud-dashboard",
     "mac_heartbeat_utc": "2026-12-18T00:25:49Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 203,
+      "used_credits": 204,
       "max_credits": 800,
-      "remaining_credits": 597
+      "remaining_credits": 596
     },
     "gemini_usage": {
-      "tracked_videos": 328,
-      "total_input_tokens": 8490571,
-      "total_output_tokens": 920679,
-      "total_thoughts_tokens": 612516,
-      "total_cost_usd": 7.2005,
-      "today_cost_usd": 0.0149,
+      "tracked_videos": 329,
+      "total_input_tokens": 8514030,
+      "total_output_tokens": 924552,
+      "total_thoughts_tokens": 615304,
+      "total_cost_usd": 7.2326,
+      "today_cost_usd": 0.047,
       "avg_cost_per_video": 0.022
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 1,
+    "chapters_today": 2,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 403,
-    "total_shared_library": 475,
-    "archived_transcripts_count": 205,
+    "total_db_only": 404,
+    "total_shared_library": 476,
+    "archived_transcripts_count": 206,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 301,
-      "supadata": 165,
+      "supadata": 166,
       "shared": 8,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-18",
       "comments": 0,
-      "db_only": 1,
-      "total": 1
+      "db_only": 2,
+      "total": 2
     }
   ],
   "queue_items": [],
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "wMjK55SO-Yg",
+      "channel_id": "UCfBLE5ZGq2IxwjEryl5qi9g",
+      "channel_name": "Exiting Plato's Cave",
+      "title": "Are UFOs Future Humans? Time Travel with Dr Michael Masters",
+      "status": "published_db_only",
+      "updated_at": "2026-12-18T00:32:13.274863+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 27,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 23459,
+      "output_tokens": 3873,
+      "estimated_cost_usd": 0.032118,
+      "note": "Published 27 chapters to shared library."
+    },
     {
       "video_id": "dA7qMQp5jQg",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2158,
       "estimated_cost_usd": 0.015455,
       "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "518_fCgmidk",
-      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
-      "channel_name": "Asmongold TV",
-      "title": "I can explain..",
-      "status": "published_db_only",
-      "updated_at": "2026-12-11T01:49:30.596673+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 34,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 25712,
-      "output_tokens": 3505,
-      "estimated_cost_usd": 0.032428,
-      "note": "Published 34 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
