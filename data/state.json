@@ -71,7 +71,7 @@
     "2026-12-15": 20,
     "2026-12-16": 19,
     "2026-12-17": 9,
-    "2026-12-18": 14
+    "2026-12-18": 15
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8888,6 +8888,25 @@
       "title": "Most SHOCKING Alien Finds of 2026 | Ancient Aliens | Part 2",
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "W6YGlXnnCTM"
+    },
+    "W9tBrImDoS0": {
+      "channel_id": "UCkd7avf-sjVjF-JqoxOt0qA",
+      "channel_name": "Boxing King Media",
+      "estimated_cost_usd": 0.011675,
+      "first_seen_at": "2026-12-18T21:06:29.124148Z",
+      "input_tokens": 8606,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared library.",
+      "output_tokens": 1392,
+      "published_at": "2026-12-18T18:02:32Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1091,
+      "title": "‘TRUTH ON ANTHONY JOSHUA WIN & TRAINING TEAM USYK FIGHTER…’ Peter Fury IN UKRAINE | EXCLUSIVE ",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-18T21:06:29.124148Z",
+      "video_id": "W9tBrImDoS0"
     },
     "WENOoGVyGFY": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",

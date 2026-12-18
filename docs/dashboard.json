@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-18T21:03:07.722396+00:00",
+  "generated_at": "2026-12-18T21:06:30.758118+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "cloud-dashboard",
-    "mac_heartbeat_utc": "2026-12-18T20:49:09Z",
+    "mac_heartbeat_utc": "2026-12-18T21:05:47Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 208,
+      "used_credits": 209,
       "max_credits": 800,
-      "remaining_credits": 592
+      "remaining_credits": 591
     },
     "gemini_usage": {
-      "tracked_videos": 341,
-      "total_input_tokens": 8762843,
-      "total_output_tokens": 951564,
-      "total_thoughts_tokens": 632565,
-      "total_cost_usd": 7.4865,
-      "today_cost_usd": 0.301,
-      "avg_cost_per_video": 0.022
+      "tracked_videos": 342,
+      "total_input_tokens": 8771449,
+      "total_output_tokens": 952956,
+      "total_thoughts_tokens": 633656,
+      "total_cost_usd": 7.4982,
+      "today_cost_usd": 0.3127,
+      "avg_cost_per_video": 0.0219
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 14,
+    "chapters_today": 15,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 416,
-    "total_shared_library": 488,
-    "archived_transcripts_count": 218,
+    "total_db_only": 417,
+    "total_shared_library": 489,
+    "archived_transcripts_count": 219,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 310,
-      "supadata": 169,
+      "supadata": 170,
       "shared": 8,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-18",
       "comments": 0,
-      "db_only": 14,
-      "total": 14
+      "db_only": 15,
+      "total": 15
     }
   ],
   "queue_items": [],
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "W9tBrImDoS0",
+      "channel_id": "UCkd7avf-sjVjF-JqoxOt0qA",
+      "channel_name": "Boxing King Media",
+      "title": "‘TRUTH ON ANTHONY JOSHUA WIN & TRAINING TEAM USYK FIGHTER…’ Peter Fury IN UKRAINE | EXCLUSIVE ",
+      "status": "published_db_only",
+      "updated_at": "2026-12-18T21:06:29.124148+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 12,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 8606,
+      "output_tokens": 1392,
+      "estimated_cost_usd": 0.011675,
+      "note": "Published 12 chapters to shared library."
+    },
     {
       "video_id": "3xJv-fmO2qc",
       "channel_id": "UC71vsoCXoJm1AvWhWJV_1lw",
@@ -2710,26 +2730,6 @@
       "output_tokens": 1818,
       "estimated_cost_usd": 0.014563,
       "note": "Published 16 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
-    },
-    {
-      "video_id": "ImRC4wovd08",
-      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
-      "channel_name": "Nux Taku",
-      "title": "WATCH EVERYONE REALIZE I WAS RIGHT ALL ALONG... BAHAHAHAHAHA.",
-      "status": "published_db_only",
-      "updated_at": "2026-12-11T18:15:44.286708+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 25,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 11210,
-      "output_tokens": 3293,
-      "estimated_cost_usd": 0.020756,
-      "note": "Published 25 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
     }
   ],
   "rejected_channel_items": [
