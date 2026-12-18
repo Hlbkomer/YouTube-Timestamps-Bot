@@ -71,7 +71,7 @@
     "2026-12-15": 20,
     "2026-12-16": 19,
     "2026-12-17": 9,
-    "2026-12-18": 4
+    "2026-12-18": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5869,6 +5869,25 @@
       "title": "NVIDIA's Becoming a Defense Contractor and $2000/Year GPUs",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "KbWm2MHL2i0"
+    },
+    "KcWG7Mo1CuU": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.023226,
+      "first_seen_at": "2026-12-18T11:32:38.804911Z",
+      "input_tokens": 18012,
+      "model": "gemini-3.8-flash",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3863,
+      "published_at": "2026-12-18T11:16:22Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 3096,
+      "title": "FNC a výzva od Sulíka, Pirátova palba do Siváka/Shorties, borec Pereira a UFC na lodi? | NEWS",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-18T11:32:38.804911Z",
+      "video_id": "KcWG7Mo1CuU"
     },
     "KgqWyVVH4Oc": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
