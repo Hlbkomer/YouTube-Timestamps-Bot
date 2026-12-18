@@ -103,8 +103,10 @@ jobs:
           MAX_BOT_POOL_COMMENTS_PER_DAY: ${{ vars.MAX_BOT_POOL_COMMENTS_PER_DAY || '20' }}
           MAX_COMMENTS_PER_HOUR: ${{ vars.MAX_COMMENTS_PER_HOUR || '6' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-helium' }}
           GEMINI_ENABLE_SEARCH: ${{ vars.GEMINI_ENABLE_SEARCH || 'true' }}
+          GEMINI_THINKING_LEVEL: ${{ vars.GEMINI_THINKING_LEVEL || 'low' }}
+          GEMINI_SERVICE_TIER: ${{ vars.GEMINI_SERVICE_TIER || 'flex' }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           SUPADATA_API_KEY: ${{ secrets.SUPADATA_API_KEY }}
           TRANSCRIPT_PROXY_URL: ${{ secrets.TRANSCRIPT_PROXY_URL }}

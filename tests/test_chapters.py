@@ -108,3 +108,23 @@ def test_estimate_gemini_cost_usd_intro_vs_standard() -> None:
     )
     assert std == round(intro * 2, 6)
 
+    # Gemini Helium standard ($1.50/$7.50) vs Flex 50% off ($0.75/$3.75)
+    helium_std = estimate_gemini_cost_usd(
+        input_tokens=40_000,
+        cached_tokens=10_000,
+        output_tokens=4_000,
+        model="gemini-helium",
+        service_tier="standard",
+        now=datetime(2026, 12, 18, tzinfo=UTC),
+    )
+    assert helium_std == std
+    helium_flex = estimate_gemini_cost_usd(
+        input_tokens=40_000,
+        cached_tokens=10_000,
+        output_tokens=4_000,
+        model="gemini-helium",
+        service_tier="flex",
+        now=datetime(2026, 12, 18, tzinfo=UTC),
+    )
+    assert helium_flex == round(helium_std * 0.5, 6)
+

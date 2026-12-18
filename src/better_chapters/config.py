@@ -62,8 +62,10 @@ class Settings(BaseSettings):
 
     # Gemini API
     gemini_api_key: str = ""
-    gemini_model: str = "gemini-3.8-flash"
+    gemini_model: str = "gemini-helium"
     gemini_enable_search: bool = True
+    gemini_thinking_level: str = "low"
+    gemini_service_tier: str = "flex"
 
     # YouTube Data API v3
     youtube_api_key: str = ""

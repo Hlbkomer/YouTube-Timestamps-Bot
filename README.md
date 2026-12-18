@@ -165,8 +165,10 @@ Configure under **Settings -> Secrets and variables -> Actions -> Variables**:
 - `MAX_BOT_POOL_COMMENTS_PER_DAY` (default `20`)
 - `MAX_BOT_CHANNEL_COMMENTS_PER_DAY` (default `1`)
 - `DISCOVERY_MAX_PER_WEEK` (default `3`)
-- `GEMINI_MODEL` (default `gemini-3.8-flash`)
+- `GEMINI_MODEL` (default `gemini-helium`)
 - `GEMINI_ENABLE_SEARCH` (default `true`)
+- `GEMINI_THINKING_LEVEL` (default `low` — supports `minimal`, `low`, `medium`, `high`, `xhigh`, or empty for model default)
+- `GEMINI_SERVICE_TIER` (default `flex` — 50% off synchronous Flex inference with automatic fallback to `standard` on transient `503`/timeout)
 - `DIRECT_TRANSCRIPT_COOLDOWN_HOURS` (default `48` — hours to skip direct `/api/timedtext` locally after `IpBlocked` when a fallback provider is configured; `0` disables)
 - `SHARED_CHAPTERS_REPO` (default `Hlbkomer/YouTube-Shared-Chapters`)
 - `TRANSCRIPT_CACHE_REPO` *(optional — `owner/private-repo` for private LZMA `.json.xz` transcript caching alongside `TRANSCRIPT_CACHE_TOKEN`)*

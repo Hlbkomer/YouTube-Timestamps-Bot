@@ -90,7 +90,7 @@ jobs:
           INPUT_DISCOVERY_LIMIT: ${{ inputs.discovery_limit }}
           INPUT_DISCOVERY_DRY_RUN: ${{ inputs.discovery_dry_run }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-helium' }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           SUPADATA_API_KEY: ${{ secrets.SUPADATA_API_KEY }}
           RUNNER_LABEL: cloud-maintenance

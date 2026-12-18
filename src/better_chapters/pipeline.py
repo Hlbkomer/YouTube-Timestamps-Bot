@@ -123,6 +123,8 @@ class ChapterPipeline:
                 api_key=self.settings.gemini_api_key,
                 model=self.settings.gemini_model,
                 enable_search=self.settings.gemini_enable_search,
+                thinking_level=self.settings.gemini_thinking_level,
+                service_tier=self.settings.gemini_service_tier,
             )
         return self._generator
 

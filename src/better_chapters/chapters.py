@@ -53,6 +53,7 @@ class GeminiUsage:
     output_tokens: int = 0
     thoughts_tokens: int = 0
     search_queries: int = 0
+    service_tier: str = "standard"
     estimated_cost_usd: float = 0.0
 
 
@@ -61,20 +62,33 @@ def estimate_gemini_cost_usd(
     input_tokens: int,
     output_tokens: int,
     cached_tokens: int = 0,
+    model: str = "gemini-3.8-flash",
+    service_tier: str = "standard",
     now: datetime | None = None,
 ) -> float:
-    """Estimate Gemini 3.8 Flash USD cost (intro rates through 2026-12-31, standard from 2027-01-01)."""
+    """Estimate Gemini USD cost across models and service tiers (Flex = 50% off)."""
     ts = now or datetime.now(UTC)
     if ts.tzinfo is None:
         ts = ts.replace(tzinfo=UTC)
-    if ts < _INTRO_PRICING_END_UTC:
+
+    model_lower = (model or "").lower()
+    if "helium" in model_lower:
+        in_rate, cached_rate, out_rate = 1.50, 0.15, 7.50
+    elif ts < _INTRO_PRICING_END_UTC:
         in_rate, cached_rate, out_rate = 0.75, 0.075, 3.75
     else:
         in_rate, cached_rate, out_rate = 1.50, 0.15, 7.50
 
+    tier_lower = (service_tier or "standard").strip().lower()
+    tier_mult = 0.5 if tier_lower == "flex" else 1.0
+
     cached = max(0, min(cached_tokens, input_tokens))
     non_cached = max(0, input_tokens - cached)
-    cost = (non_cached * in_rate + cached * cached_rate + max(0, output_tokens) * out_rate) / 1_000_000.0
+    cost = (
+        (non_cached * in_rate + cached * cached_rate + max(0, output_tokens) * out_rate)
+        / 1_000_000.0
+        * tier_mult
+    )
     return round(cost, 6)
 
 
@@ -203,8 +217,10 @@ class GeminiChapterGenerator:
     def __init__(
         self,
         api_key: str,
-        model: str = "gemini-3.8-flash",
+        model: str = "gemini-helium",
         enable_search: bool = True,
+        thinking_level: str = "low",
+        service_tier: str = "flex",
     ) -> None:
         cleaned_key = api_key.strip()
         if not cleaned_key or cleaned_key.startswith("your-"):
@@ -212,6 +228,8 @@ class GeminiChapterGenerator:
         self.api_key = cleaned_key
         self.model = model
         self.enable_search = enable_search
+        self.thinking_level = thinking_level.strip().lower()
+        self.service_tier = (service_tier or "standard").strip().lower()
         self.last_usage: GeminiUsage | None = None
 
     def generate(
@@ -220,6 +238,7 @@ class GeminiChapterGenerator:
         segments: list[TranscriptSegment],
     ) -> list[Chapter]:
         from google import genai
+        from google.genai import errors as genai_errors
         from google.genai import types
 
         self.last_usage = None
@@ -244,28 +263,70 @@ class GeminiChapterGenerator:
         )
 
         logger.info(
-            "Generating chapters for %s with %s (%d chars transcript)",
+            "Generating chapters for %s with %s (tier=%s, thinking=%s, %d chars transcript)",
             video.video_id,
             self.model,
+            self.service_tier or "standard",
+            self.thinking_level or "default",
             len(transcript_text),
         )
 
-        client = genai.Client(
-            api_key=self.api_key,
-            http_options=types.HttpOptions(api_version="v1beta", timeout=120_000),
-        )
+        thinking_cfg = None
+        if self.thinking_level:
+            tl_enum = getattr(types.ThinkingLevel, self.thinking_level.upper(), None)
+            if tl_enum is not None:
+                thinking_cfg = types.ThinkingConfig(thinking_level=tl_enum)
+            else:
+                logger.warning(
+                    "Unknown GEMINI_THINKING_LEVEL=%r; using model default.", self.thinking_level
+                )
+
         tools = [types.Tool(google_search=types.GoogleSearch())] if self.enable_search else None
-        response = client.models.generate_content(
-            model=self.model,
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                system_instruction=SYSTEM_INSTRUCTION,
-                response_mime_type="application/json",
-                response_schema=ChapterListResponse,
-                temperature=0.2,
-                tools=tools,
-            ),
-        )
+
+        def _call_tier(tier_name: str):
+            timeout_ms = 300_000 if tier_name == "flex" else 120_000
+            client = genai.Client(
+                api_key=self.api_key,
+                http_options=types.HttpOptions(api_version="v1beta", timeout=timeout_ms),
+            )
+            cfg_kwargs: dict = {
+                "system_instruction": SYSTEM_INSTRUCTION,
+                "response_mime_type": "application/json",
+                "response_schema": ChapterListResponse,
+                "temperature": 0.2,
+                "tools": tools,
+            }
+            if thinking_cfg is not None:
+                cfg_kwargs["thinking_config"] = thinking_cfg
+            tier_enum = getattr(types.ServiceTier, tier_name.upper(), None) if tier_name else None
+            if tier_enum is not None:
+                cfg_kwargs["service_tier"] = tier_enum
+            return client.models.generate_content(
+                model=self.model,
+                contents=prompt,
+                config=types.GenerateContentConfig(**cfg_kwargs),
+            )
+
+        effective_tier = self.service_tier or "standard"
+        try:
+            response = _call_tier(effective_tier)
+        except Exception as exc:
+            is_retryable_flex = effective_tier == "flex" and (
+                isinstance(exc, (genai_errors.ServerError, TimeoutError))
+                or any(
+                    token in str(exc)
+                    for token in ("503", "504", "429", "UNAVAILABLE", "DEADLINE_EXCEEDED", "timed out")
+                )
+            )
+            if not is_retryable_flex:
+                raise
+            logger.warning(
+                "Gemini Flex tier temporarily unavailable for %s (%s); falling back to standard tier.",
+                video.video_id,
+                exc,
+            )
+            effective_tier = "standard"
+            response = _call_tier("standard")
 
         search_query_count = 0
         if self.enable_search and response.candidates:
@@ -286,6 +347,8 @@ class GeminiChapterGenerator:
                 input_tokens=prompt_toks,
                 output_tokens=total_out_toks,
                 cached_tokens=cached_toks,
+                model=self.model,
+                service_tier=effective_tier,
             )
             self.last_usage = GeminiUsage(
                 input_tokens=prompt_toks,
@@ -293,11 +356,14 @@ class GeminiChapterGenerator:
                 output_tokens=total_out_toks,
                 thoughts_tokens=thoughts_toks,
                 search_queries=search_query_count,
+                service_tier=effective_tier,
                 estimated_cost_usd=cost_usd,
             )
             logger.info(
-                "Gemini usage for %s: in=%d (cached=%d) out=%d (thoughts=%d) queries=%d est=$%.4f",
+                "Gemini usage for %s (%s/%s): in=%d (cached=%d) out=%d (thoughts=%d) queries=%d est=$%.4f",
                 video.video_id,
+                self.model,
+                effective_tier,
                 prompt_toks,
                 cached_toks,
                 total_out_toks,

@@ -136,8 +136,10 @@ jobs:
           MAX_COMMENTS_PER_HOUR: ${{ vars.MAX_COMMENTS_PER_HOUR || '6' }}
           COMMENT_DELAY_SECONDS: ${{ vars.COMMENT_DELAY_SECONDS || '15' }}
           COMMENT_JITTER_SECONDS: ${{ vars.COMMENT_JITTER_SECONDS || '15' }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-helium' }}
           GEMINI_ENABLE_SEARCH: ${{ vars.GEMINI_ENABLE_SEARCH || 'true' }}
+          GEMINI_THINKING_LEVEL: ${{ vars.GEMINI_THINKING_LEVEL || 'low' }}
+          GEMINI_SERVICE_TIER: ${{ vars.GEMINI_SERVICE_TIER || 'flex' }}
           MIN_DURATION_MINUTES: ${{ vars.MIN_DURATION_MINUTES || '15' }}
           MAX_VIDEO_AGE_HOURS: ${{ vars.MAX_VIDEO_AGE_HOURS || '24' }}
           MAX_TRANSCRIPT_WAIT_HOURS: ${{ vars.MAX_TRANSCRIPT_WAIT_HOURS || '6' }}

@@ -573,6 +573,7 @@ function providerBadge(prov) {
 function modelBadge(model) {
   if (!model) return `<span class="badge b-muted">—</span>`;
   if (model.includes("luna")) return `<span class="badge b-cyan" title="${escapeHtml(model)}">GPT-6 Luna</span>`;
+  if (model.includes("helium")) return `<span class="badge b-user" title="${escapeHtml(model)}">Gemini Helium</span>`;
   if (model.includes("gemini-3.8-flash")) return `<span class="badge b-user" title="${escapeHtml(model)}">Gemini 3.8</span>`;
   return `<span class="badge b-muted" title="${escapeHtml(model)}">${escapeHtml(model)}</span>`;
 }
