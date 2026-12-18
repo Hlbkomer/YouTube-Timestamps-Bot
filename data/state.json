@@ -71,7 +71,7 @@
     "2026-12-15": 20,
     "2026-12-16": 19,
     "2026-12-17": 9,
-    "2026-12-18": 8
+    "2026-12-18": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -11529,6 +11529,25 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "gUn53Xk7xig"
     },
+    "gXa_1NwHXTE": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.020139,
+      "first_seen_at": "2026-12-18T15:44:32.975714Z",
+      "input_tokens": 11261,
+      "model": "gemini-3.8-flash",
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 3892,
+      "published_at": "2026-12-18T15:30:09Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 3136,
+      "title": "Trisha Paytas Hasan Situation Just Went Nuclear…",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-18T15:44:32.975714Z",
+      "video_id": "gXa_1NwHXTE"
+    },
     "gY4iO-xaTEk": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -12959,6 +12978,19 @@
       "title": "GTA Liberty City in Real Life ‼️😂",
       "updated_at": "2026-12-04T03:45:35.273809Z",
       "video_id": "mAc-TNXSnvU"
+    },
+    "mHNH8qj_-30": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-18T15:44:32.975714Z",
+      "note": "Channel is configured to skip livestreams and livestream VODs.",
+      "published_at": "2026-12-18T15:28:33Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_livestream",
+      "title": "Annual Airing of Grievances: UFC Titles Devalued, Dana White Checked Out | The Craic | 12/18/26",
+      "updated_at": "2026-12-18T15:44:32.975714Z",
+      "video_id": "mHNH8qj_-30"
     },
     "mOWIzd-n9do": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",

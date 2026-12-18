@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T15:11:15.833825+00:00",
+  "generated_at": "2026-12-18T15:45:10.422959+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-18T15:10:41Z",
+    "mac_heartbeat_utc": "2026-12-18T15:44:31Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 205,
@@ -14,12 +14,12 @@
       "remaining_credits": 595
     },
     "gemini_usage": {
-      "tracked_videos": 335,
-      "total_input_tokens": 8615271,
-      "total_output_tokens": 941346,
-      "total_thoughts_tokens": 627245,
-      "total_cost_usd": 7.3617,
-      "today_cost_usd": 0.1761,
+      "tracked_videos": 336,
+      "total_input_tokens": 8626532,
+      "total_output_tokens": 945238,
+      "total_thoughts_tokens": 630381,
+      "total_cost_usd": 7.3818,
+      "today_cost_usd": 0.1962,
       "avg_cost_per_video": 0.022
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 8,
+    "chapters_today": 9,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 410,
-    "total_shared_library": 482,
-    "archived_transcripts_count": 212,
+    "total_db_only": 411,
+    "total_shared_library": 483,
+    "archived_transcripts_count": 213,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 306,
+      "direct": 307,
       "supadata": 167,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-18",
       "comments": 0,
-      "db_only": 8,
-      "total": 8
+      "db_only": 9,
+      "total": 9
     }
   ],
   "queue_items": [],
@@ -297,7 +297,7 @@
       ],
       "comments_today": 0,
       "posted_count": 6,
-      "db_only_count": 13,
+      "db_only_count": 14,
       "total_likes": 2,
       "avg_likes": 0.33,
       "checked_comments": 6,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "gXa_1NwHXTE",
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "title": "Trisha Paytas Hasan Situation Just Went Nuclear…",
+      "status": "published_db_only",
+      "updated_at": "2026-12-18T15:44:32.975714+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 19,
+      "shared_published": true,
+      "model": "gemini-3.8-flash",
+      "input_tokens": 11261,
+      "output_tokens": 3892,
+      "estimated_cost_usd": 0.020139,
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "Xg4RA2mm_3M",
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2186,
       "estimated_cost_usd": 0.020681,
       "note": "Published 16 chapters to shared library."
-    },
-    {
-      "video_id": "o2TEXwwVK0A",
-      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
-      "channel_name": "MorePegasus",
-      "title": "Emiru Asmongold Situation Just Got Worse…",
-      "status": "posted",
-      "updated_at": "2026-12-11T16:04:54.635052+00:00",
-      "comment_id": "UgyZjtkGZaqPc-GHaIJ4AaABAg",
-      "like_count": 1,
-      "reply_count": 0,
-      "publicly_visible": true,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 15,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 10358,
-      "output_tokens": 1394,
-      "estimated_cost_usd": 0.012996,
-      "note": "Posted 15 chapters."
     }
   ],
   "rejected_channel_items": [
