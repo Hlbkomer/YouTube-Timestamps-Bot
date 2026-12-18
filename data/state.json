@@ -71,7 +71,7 @@
     "2026-12-15": 20,
     "2026-12-16": 19,
     "2026-12-17": 9,
-    "2026-12-18": 3
+    "2026-12-18": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1496,6 +1496,25 @@
       "title": "The Race to Reinvent Air Travel | The Machines That Built America (S1, E2) | Full Episode",
       "updated_at": "2026-12-08T01:23:34.304514Z",
       "video_id": "4KmHirh4ANg"
+    },
+    "4LYxqk8wX9Q": {
+      "channel_id": "UC2lCFhJIC4adt_oP1dwSOVg",
+      "channel_name": "Aktuality.sk",
+      "estimated_cost_usd": 0.019696,
+      "first_seen_at": "2026-12-18T01:21:29.998670Z",
+      "input_tokens": 17424,
+      "model": "gemini-3.8-flash",
+      "note": "Published 23 chapters to shared library.",
+      "output_tokens": 2924,
+      "published_at": "2026-11-26T10:00:32Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1910,
+      "title": "Je to ako nájsť mimozemskú technológiu. Matematik Kollár o umelej inteligencii | Živé",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-18T01:21:29.998670Z",
+      "video_id": "4LYxqk8wX9Q"
     },
     "4OKNS5j0lSY": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
