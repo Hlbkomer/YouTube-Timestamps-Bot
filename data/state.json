@@ -70,7 +70,8 @@
     "2026-12-14": 15,
     "2026-12-15": 20,
     "2026-12-16": 19,
-    "2026-12-17": 9
+    "2026-12-17": 9,
+    "2026-12-18": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -10579,6 +10580,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:49:21.605571Z",
       "video_id": "d9y30vB88zg"
+    },
+    "dA7qMQp5jQg": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.01492,
+      "first_seen_at": "2026-12-18T00:25:50.109345Z",
+      "input_tokens": 10749,
+      "model": "gemini-3.8-flash",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1829,
+      "published_at": "2026-12-18T00:00:17Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1270,
+      "title": "How the f*ck did xQc make THIS??",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-18T00:25:50.109345Z",
+      "video_id": "dA7qMQp5jQg"
     },
     "dMBBOawFy_4": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
