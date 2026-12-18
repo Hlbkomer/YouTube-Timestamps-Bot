@@ -1925,6 +1925,19 @@
       "updated_at": "2026-12-01T16:39:34.079906Z",
       "video_id": "5IOELKXSF3g"
     },
+    "5IgxyWBy0oM": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-18T23:19:41.069397Z",
+      "note": "Duration 125s is below minimum 900s.",
+      "published_at": "2026-12-18T23:00:34Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "XQC IS A GENERATIONAL AI PROMPTER 😂😂😂",
+      "updated_at": "2026-12-18T23:19:41.069397Z",
+      "video_id": "5IgxyWBy0oM"
+    },
     "5OszlMNUZD0": {
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
       "channel_name": "a16z",
