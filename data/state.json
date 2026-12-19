@@ -72,7 +72,7 @@
     "2026-12-16": 19,
     "2026-12-17": 9,
     "2026-12-18": 17,
-    "2026-12-19": 3
+    "2026-12-19": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2663,6 +2663,25 @@
       "transcript_provider": "shared-chapters",
       "updated_at": "2026-12-06T18:50:10.085187Z",
       "video_id": "7HxkY_QPg7U"
+    },
+    "7Ji6DXvUjQc": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.00806,
+      "first_seen_at": "2026-12-19T13:31:14.593694Z",
+      "input_tokens": 8607,
+      "model": "gemini-helium",
+      "note": "Published 22 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 428,
+      "published_at": "2026-12-19T13:00:29Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "This might be the best police chase ever..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-19T13:31:14.593694Z",
+      "video_id": "7Ji6DXvUjQc"
     },
     "7SzYbqsUSog": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
