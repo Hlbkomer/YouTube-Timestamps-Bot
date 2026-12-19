@@ -72,7 +72,7 @@
     "2026-12-16": 19,
     "2026-12-17": 9,
     "2026-12-18": 17,
-    "2026-12-19": 2
+    "2026-12-19": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -11181,6 +11181,25 @@
       "title": "Steelers Bye Week Talk And A Bengals Reality Check Ep 146",
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "eKfmN2CyvaE"
+    },
+    "eL15X6JSObE": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.013925,
+      "first_seen_at": "2026-12-19T08:13:08.975912Z",
+      "input_tokens": 15952,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 523,
+      "published_at": "2026-12-19T07:00:20Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "\"Shorties mi lezou krkem!\" nechal se slyšet OKTAGON promotér Ondřej Novotný | Reakce",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-19T08:13:08.975912Z",
+      "video_id": "eL15X6JSObE"
     },
     "eL3fa2W483Q": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
