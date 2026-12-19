@@ -72,7 +72,7 @@
     "2026-12-16": 19,
     "2026-12-17": 9,
     "2026-12-18": 17,
-    "2026-12-19": 7
+    "2026-12-19": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -16052,6 +16052,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T20:24:05.996823Z",
       "video_id": "wH2Nd8oHixo"
+    },
+    "wIyYa8DjKMg": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.011973,
+      "first_seen_at": "2026-12-19T21:36:13.167496Z",
+      "input_tokens": 10244,
+      "model": "gemini-helium",
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1144,
+      "published_at": "2026-12-19T21:00:05Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 567,
+      "title": "ASIANS ARE REVOLTING IN NYC… HOLY SH*T.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-19T21:36:13.167496Z",
+      "video_id": "wIyYa8DjKMg"
     },
     "wME5yrWUCl8": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",

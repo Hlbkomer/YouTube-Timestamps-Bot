@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T21:19:35.397568+00:00",
+  "generated_at": "2026-12-19T21:36:27.069551+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-19T21:19:31Z",
+    "mac_heartbeat_utc": "2026-12-19T21:36:11Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 209,
@@ -14,20 +14,20 @@
       "remaining_credits": 591
     },
     "gemini_usage": {
-      "tracked_videos": 351,
-      "total_input_tokens": 8884450,
-      "total_output_tokens": 958030,
-      "total_thoughts_tokens": 634075,
-      "total_cost_usd": 7.602,
-      "today_cost_usd": 0.0838,
-      "avg_cost_per_video": 0.0217
+      "tracked_videos": 352,
+      "total_input_tokens": 8894694,
+      "total_output_tokens": 959174,
+      "total_thoughts_tokens": 634642,
+      "total_cost_usd": 7.614,
+      "today_cost_usd": 0.0958,
+      "avg_cost_per_video": 0.0216
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 7,
+    "chapters_today": 8,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 426,
-    "total_shared_library": 498,
-    "archived_transcripts_count": 228,
+    "total_db_only": 427,
+    "total_shared_library": 499,
+    "archived_transcripts_count": 229,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 319,
+      "direct": 320,
       "supadata": 170,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-19",
       "comments": 0,
-      "db_only": 7,
-      "total": 7
+      "db_only": 8,
+      "total": 8
     }
   ],
   "queue_items": [],
@@ -231,7 +231,7 @@
       ],
       "comments_today": 0,
       "posted_count": 8,
-      "db_only_count": 25,
+      "db_only_count": 26,
       "total_likes": 7,
       "avg_likes": 0.88,
       "checked_comments": 8,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "wIyYa8DjKMg",
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "title": "ASIANS ARE REVOLTING IN NYC… HOLY SH*T.",
+      "status": "published_db_only",
+      "updated_at": "2026-12-19T21:36:13.167496+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 16,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 10244,
+      "output_tokens": 1144,
+      "estimated_cost_usd": 0.011973,
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "emDCU80GWMM",
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -2710,26 +2730,6 @@
       "output_tokens": 3064,
       "estimated_cost_usd": 0.038218,
       "note": "Published 25 chapters to shared library."
-    },
-    {
-      "video_id": "d1y9ISjZf08",
-      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
-      "channel_name": "Nux Taku",
-      "title": "SHOE0NHEAD FINALLY NOTICED LEFTISM IS CANCER... HAHAHAHAHAHA.",
-      "status": "published_db_only",
-      "updated_at": "2026-12-12T21:12:16.511496+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 31,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 21854,
-      "output_tokens": 2353,
-      "estimated_cost_usd": 0.025214,
-      "note": "Published 31 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
