@@ -72,7 +72,7 @@
     "2026-12-16": 19,
     "2026-12-17": 9,
     "2026-12-18": 17,
-    "2026-12-19": 4
+    "2026-12-19": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8679,6 +8679,19 @@
       "updated_at": "2026-11-29T17:47:44.423748Z",
       "video_id": "UdxX35SWZ4Y"
     },
+    "UguKBxiqkRA": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-19T14:06:07.772215Z",
+      "note": "Duration 118s is below minimum 900s.",
+      "published_at": "2026-12-19T14:00:24Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "TRUMP THE AI TIME TRAVELLER IS HILARIOUS 😂😂😂",
+      "updated_at": "2026-12-19T14:06:07.772215Z",
+      "video_id": "UguKBxiqkRA"
+    },
     "UlRHECIUNng": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -10327,6 +10340,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-10T16:48:02.639967Z",
       "video_id": "aEUzTZ-wHB8"
+    },
+    "aILbj3WupEo": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.011614,
+      "first_seen_at": "2026-12-19T14:06:07.772215Z",
+      "input_tokens": 13171,
+      "model": "gemini-helium",
+      "note": "Published 21 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 463,
+      "published_at": "2026-12-19T13:48:11Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Michael Saylor: Closing Keynote - ITC Conference 2026",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-19T14:06:07.772215Z",
+      "video_id": "aILbj3WupEo"
     },
     "aN7RnoyZXmQ": {
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",

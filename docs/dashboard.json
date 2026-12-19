@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T13:32:51.165888+00:00",
+  "generated_at": "2026-12-19T14:06:20.263708+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-19T13:31:13Z",
+    "mac_heartbeat_utc": "2026-12-19T14:06:06Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 209,
@@ -14,20 +14,20 @@
       "remaining_credits": 591
     },
     "gemini_usage": {
-      "tracked_videos": 348,
-      "total_input_tokens": 8854145,
-      "total_output_tokens": 956142,
+      "tracked_videos": 349,
+      "total_input_tokens": 8867316,
+      "total_output_tokens": 956605,
       "total_thoughts_tokens": 633656,
-      "total_cost_usd": 7.5722,
-      "today_cost_usd": 0.054,
-      "avg_cost_per_video": 0.0218
+      "total_cost_usd": 7.5838,
+      "today_cost_usd": 0.0656,
+      "avg_cost_per_video": 0.0217
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 4,
+    "chapters_today": 5,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 423,
-    "total_shared_library": 495,
-    "archived_transcripts_count": 225,
+    "total_db_only": 424,
+    "total_shared_library": 496,
+    "archived_transcripts_count": 226,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 316,
+      "direct": 317,
       "supadata": 170,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-19",
       "comments": 0,
-      "db_only": 4,
-      "total": 4
+      "db_only": 5,
+      "total": 5
     }
   ],
   "queue_items": [],
@@ -565,7 +565,7 @@
       ],
       "comments_today": 0,
       "posted_count": 1,
-      "db_only_count": 20,
+      "db_only_count": 21,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 1,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "aILbj3WupEo",
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "title": "Michael Saylor: Closing Keynote - ITC Conference 2026",
+      "status": "published_db_only",
+      "updated_at": "2026-12-19T14:06:07.772215+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 21,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 13171,
+      "output_tokens": 463,
+      "estimated_cost_usd": 0.011614,
+      "note": "Published 21 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "7Ji6DXvUjQc",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2710,26 +2730,6 @@
       "output_tokens": 1857,
       "estimated_cost_usd": 0.015478,
       "note": "Posted 14 chapters."
-    },
-    {
-      "video_id": "cqfI4mCLwSs",
-      "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
-      "channel_name": "Diary of a Pro Gambler",
-      "title": "💰 10 bets for UFC 335 | UFC 335 Predictions 💰",
-      "status": "published_db_only",
-      "updated_at": "2026-12-12T08:15:43.038327+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 16,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 16703,
-      "output_tokens": 1895,
-      "estimated_cost_usd": 0.013783,
-      "note": "Published 16 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
     }
   ],
   "rejected_channel_items": [
