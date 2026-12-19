@@ -71,7 +71,8 @@
     "2026-12-15": 20,
     "2026-12-16": 19,
     "2026-12-17": 9,
-    "2026-12-18": 17
+    "2026-12-18": 17,
+    "2026-12-19": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -14589,6 +14590,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T16:00:16.459285Z",
       "video_id": "ruVJE9po3-U"
+    },
+    "rvswpcGpo98": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.027456,
+      "first_seen_at": "2026-12-19T01:49:44.857778Z",
+      "input_tokens": 32238,
+      "model": "gemini-helium",
+      "note": "Published 25 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 874,
+      "published_at": "2026-12-19T01:30:27Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "This game looks amazing..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-19T01:49:44.857778Z",
+      "video_id": "rvswpcGpo98"
     },
     "s5uvuIn4ayE": {
       "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
