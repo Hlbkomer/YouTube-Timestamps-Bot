@@ -16718,6 +16718,19 @@
       "updated_at": "2026-11-29T19:09:48.003390Z",
       "video_id": "x_iGXvD04KM"
     },
+    "xuXQUL43tgs": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-19T23:49:52.465829Z",
+      "note": "Duration 48s is below minimum 900s.",
+      "published_at": "2026-12-19T23:31:27Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“The most likely outcome.”",
+      "updated_at": "2026-12-19T23:49:52.465829Z",
+      "video_id": "xuXQUL43tgs"
+    },
     "y-ywxPcQQ3I": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
