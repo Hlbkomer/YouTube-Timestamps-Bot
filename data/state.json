@@ -12531,6 +12531,19 @@
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "jB-LGQEm43w"
     },
+    "jCPw6DFg2BY": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "first_seen_at": "2026-12-19T18:49:40.509200Z",
+      "note": "Duration 752s is below minimum 900s.",
+      "published_at": "2026-12-19T18:30:12Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "People are actually defending her??",
+      "updated_at": "2026-12-19T18:49:40.509200Z",
+      "video_id": "jCPw6DFg2BY"
+    },
     "jHT4iHJxzOI": {
       "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
       "channel_name": "Gamers Nexus",
