@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T21:36:27.069551+00:00",
+  "generated_at": "2026-12-19T21:53:18.196785+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-19T21:36:11Z",
+    "mac_heartbeat_utc": "2026-12-19T21:53:05Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 209,
@@ -14,12 +14,12 @@
       "remaining_credits": 591
     },
     "gemini_usage": {
-      "tracked_videos": 352,
-      "total_input_tokens": 8894694,
-      "total_output_tokens": 959174,
+      "tracked_videos": 353,
+      "total_input_tokens": 8903824,
+      "total_output_tokens": 959835,
       "total_thoughts_tokens": 634642,
-      "total_cost_usd": 7.614,
-      "today_cost_usd": 0.0958,
+      "total_cost_usd": 7.6233,
+      "today_cost_usd": 0.1051,
       "avg_cost_per_video": 0.0216
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 8,
+    "chapters_today": 9,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 427,
-    "total_shared_library": 499,
-    "archived_transcripts_count": 229,
+    "total_db_only": 428,
+    "total_shared_library": 500,
+    "archived_transcripts_count": 230,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 320,
+      "direct": 321,
       "supadata": 170,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-19",
       "comments": 0,
-      "db_only": 8,
-      "total": 8
+      "db_only": 9,
+      "total": 9
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 13,
-      "db_only_count": 52,
+      "db_only_count": 53,
       "total_likes": 81,
       "avg_likes": 6.75,
       "checked_comments": 12,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "mAIJY34hDOk",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "I finally cleaned my ENTIRE house..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-19T21:53:07.004414+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 18,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 9130,
+      "output_tokens": 661,
+      "estimated_cost_usd": 0.009326,
+      "note": "Published 18 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "wIyYa8DjKMg",
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -2710,26 +2730,6 @@
       "output_tokens": 1317,
       "estimated_cost_usd": 0.008752,
       "note": "Published 8 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "UmdN2Fu70yM",
-      "channel_id": "UC71vsoCXoJm1AvWhWJV_1lw",
-      "channel_name": "THIRD EYE DROPS with Michael Phillip",
-      "title": "UFO Professor: \"They Took Me Out Of My Body\": Time Travel & Consciousness | Dr. Michael Masters",
-      "status": "published_db_only",
-      "updated_at": "2026-12-12T21:23:11.600648+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 25,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 35637,
-      "output_tokens": 3064,
-      "estimated_cost_usd": 0.038218,
-      "note": "Published 25 chapters to shared library."
     }
   ],
   "rejected_channel_items": [

@@ -72,7 +72,7 @@
     "2026-12-16": 19,
     "2026-12-17": 9,
     "2026-12-18": 17,
-    "2026-12-19": 8
+    "2026-12-19": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -13272,6 +13272,25 @@
       "title": "GTA 6 in Real Life ‼️☠️",
       "updated_at": "2026-12-03T03:15:38.218582Z",
       "video_id": "m8AKyyHk4-w"
+    },
+    "mAIJY34hDOk": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.009326,
+      "first_seen_at": "2026-12-19T21:53:07.004414Z",
+      "input_tokens": 9130,
+      "model": "gemini-helium",
+      "note": "Published 18 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 661,
+      "published_at": "2026-12-19T21:31:21Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "I finally cleaned my ENTIRE house..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-19T21:53:07.004414Z",
+      "video_id": "mAIJY34hDOk"
     },
     "mAc-TNXSnvU": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
