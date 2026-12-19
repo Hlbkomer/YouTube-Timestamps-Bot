@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T14:39:37.544474+00:00",
+  "generated_at": "2026-12-19T15:13:05.652470+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-19T14:39:34Z",
+    "mac_heartbeat_utc": "2026-12-19T15:12:52Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 209,
@@ -14,12 +14,12 @@
       "remaining_credits": 591
     },
     "gemini_usage": {
-      "tracked_videos": 349,
-      "total_input_tokens": 8867316,
-      "total_output_tokens": 956605,
-      "total_thoughts_tokens": 633656,
-      "total_cost_usd": 7.5838,
-      "today_cost_usd": 0.0656,
+      "tracked_videos": 350,
+      "total_input_tokens": 8873097,
+      "total_output_tokens": 957455,
+      "total_thoughts_tokens": 634075,
+      "total_cost_usd": 7.5913,
+      "today_cost_usd": 0.0731,
       "avg_cost_per_video": 0.0217
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 5,
+    "chapters_today": 6,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 424,
-    "total_shared_library": 496,
-    "archived_transcripts_count": 226,
+    "total_db_only": 425,
+    "total_shared_library": 497,
+    "archived_transcripts_count": 227,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 317,
+      "direct": 318,
       "supadata": 170,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-19",
       "comments": 0,
-      "db_only": 5,
-      "total": 5
+      "db_only": 6,
+      "total": 6
     }
   ],
   "queue_items": [],
@@ -231,7 +231,7 @@
       ],
       "comments_today": 0,
       "posted_count": 8,
-      "db_only_count": 24,
+      "db_only_count": 25,
       "total_likes": 7,
       "avg_likes": 0.88,
       "checked_comments": 8,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "AmpEm1acsyE",
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "title": "ONLINE PR0STITUTES JUST FOUND OUT… HAHAHAHAH.",
+      "status": "published_db_only",
+      "updated_at": "2026-12-19T15:12:53.593775+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 11,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 5781,
+      "output_tokens": 850,
+      "estimated_cost_usd": 0.007523,
+      "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "aILbj3WupEo",
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2394,
       "estimated_cost_usd": 0.01418,
       "note": "Posted 16 chapters."
-    },
-    {
-      "video_id": "4qPjyxmcl8A",
-      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
-      "channel_name": "MorePegasus",
-      "title": "The Ethan Klein Tamara Leaks Are Insane..",
-      "status": "posted",
-      "updated_at": "2026-12-12T17:51:19.858448+00:00",
-      "comment_id": "UgwmYNPonjaV37XNILl4AaABAg",
-      "like_count": 0,
-      "reply_count": 0,
-      "publicly_visible": true,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 14,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 11353,
-      "output_tokens": 1857,
-      "estimated_cost_usd": 0.015478,
-      "note": "Posted 14 chapters."
     }
   ],
   "rejected_channel_items": [

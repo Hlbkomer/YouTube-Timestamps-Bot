@@ -72,7 +72,7 @@
     "2026-12-16": 19,
     "2026-12-17": 9,
     "2026-12-18": 17,
-    "2026-12-19": 5
+    "2026-12-19": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3542,6 +3542,25 @@
       "title": "STÁVKA ČESKÉ TELEVIZE. Takhle začíná konec demokracie?",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "AmiKVAHQVeY"
+    },
+    "AmpEm1acsyE": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.007523,
+      "first_seen_at": "2026-12-19T15:12:53.593775Z",
+      "input_tokens": 5781,
+      "model": "gemini-helium",
+      "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 850,
+      "published_at": "2026-12-19T15:00:14Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 419,
+      "title": "ONLINE PR0STITUTES JUST FOUND OUT… HAHAHAHAH.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-19T15:12:53.593775Z",
+      "video_id": "AmpEm1acsyE"
     },
     "Aoh4XHbrX4k": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
