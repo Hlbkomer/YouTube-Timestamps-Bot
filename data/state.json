@@ -4251,6 +4251,19 @@
       "updated_at": "2026-12-10T22:11:24.716950Z",
       "video_id": "DsS6EUQMvlE"
     },
+    "Dv02OZrMesc": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-19T23:16:34.515260Z",
+      "note": "Duration 568s is below minimum 900s.",
+      "published_at": "2026-12-19T23:00:13Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Bitcoin Market Cycles",
+      "updated_at": "2026-12-19T23:16:34.515260Z",
+      "video_id": "Dv02OZrMesc"
+    },
     "DvsrZqYxJBM": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -16719,6 +16732,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:47:08.320231Z",
       "video_id": "y-ywxPcQQ3I"
+    },
+    "y23DEB1Kx44": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-19T23:16:34.515260Z",
+      "note": "Duration 139s is below minimum 900s.",
+      "published_at": "2026-12-19T23:00:09Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "AI POKEMON IS ACTUALLY GORGEOUS WTF 😂😂😂",
+      "updated_at": "2026-12-19T23:16:34.515260Z",
+      "video_id": "y23DEB1Kx44"
     },
     "y2SD_z61FRo": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
