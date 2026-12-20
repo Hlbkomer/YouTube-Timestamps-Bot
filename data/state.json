@@ -868,11 +868,11 @@
       "first_seen_at": "2026-12-20T18:11:43.784241Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-20T17:54:15Z",
-      "retry_count": 18,
+      "retry_count": 19,
       "shared_published": false,
       "status": "pending_live",
       "title": "What's 2027 REALLY About?",
-      "updated_at": "2026-12-20T22:56:55.716427Z",
+      "updated_at": "2026-12-20T23:13:36.092901Z",
       "video_id": "1mNthxL87Og"
     },
     "1ufzB3nB98Y": {
@@ -10669,6 +10669,19 @@
       "updated_at": "2026-12-06T14:07:51.030677Z",
       "video_id": "aYt_2KoP4v4"
     },
+    "aj6BQMv5k18": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-20T23:13:36.092901Z",
+      "note": "Duration 114s is below minimum 900s.",
+      "published_at": "2026-12-20T23:00:37Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "TECTONE ANIME IS DIABOLICAL 😂😂",
+      "updated_at": "2026-12-20T23:13:36.092901Z",
+      "video_id": "aj6BQMv5k18"
+    },
     "atUsu_OnCus": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
       "channel_name": "Lucrative James",
@@ -14929,6 +14942,19 @@
       "title": "Big Ben & Santonio Holmes talk The Catch That Won A Super Bowl, Steelers Week 1 Win and More! Ep 139",
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "ra1DU0i0NJw"
+    },
+    "rbg-6T_P-Ss": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-20T23:13:36.092901Z",
+      "note": "Older than 24h on first discovery.",
+      "published_at": "2026-12-18T22:14:29Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_old",
+      "title": "What is Armored MMA? Behind-the-Scenes Look at Crazy New Sport | An Uncrowned Film",
+      "updated_at": "2026-12-20T23:13:36.092901Z",
+      "video_id": "rbg-6T_P-Ss"
     },
     "rhQc2SPV3tQ": {
       "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
