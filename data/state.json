@@ -73,7 +73,7 @@
     "2026-12-17": 9,
     "2026-12-18": 17,
     "2026-12-19": 9,
-    "2026-12-20": 13
+    "2026-12-20": 14
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4981,6 +4981,25 @@
       "title": "4 losses in a row and Adesanya is still the betting favourite?",
       "updated_at": "2026-12-01T00:30:48.087046Z",
       "video_id": "G_ADouJs15I"
+    },
+    "Ghu6Od2nCuA": {
+      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
+      "channel_name": "Lex Fridman",
+      "estimated_cost_usd": 0.037647,
+      "first_seen_at": "2026-12-20T22:06:15.131774Z",
+      "input_tokens": 44856,
+      "model": "gemini-helium",
+      "note": "Published 29 chapters to shared library.",
+      "output_tokens": 1068,
+      "published_at": "2026-12-20T21:24:17Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-20T22:06:15.131774Z",
+      "video_id": "Ghu6Od2nCuA"
     },
     "GjhPcYEV1yk": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
