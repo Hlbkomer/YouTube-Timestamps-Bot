@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T20:59:26.252206+00:00",
+  "generated_at": "2026-12-20T21:16:23.631449+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-20T20:59:21Z",
+    "mac_heartbeat_utc": "2026-12-20T21:16:04Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 210,
@@ -14,20 +14,20 @@
       "remaining_credits": 590
     },
     "gemini_usage": {
-      "tracked_videos": 364,
-      "total_input_tokens": 9010236,
-      "total_output_tokens": 965925,
+      "tracked_videos": 365,
+      "total_input_tokens": 9018830,
+      "total_output_tokens": 966532,
       "total_thoughts_tokens": 635147,
-      "total_cost_usd": 7.7354,
-      "today_cost_usd": 0.1121,
-      "avg_cost_per_video": 0.0213
+      "total_cost_usd": 7.7441,
+      "today_cost_usd": 0.1208,
+      "avg_cost_per_video": 0.0212
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 11,
+    "chapters_today": 12,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 439,
-    "total_shared_library": 511,
-    "archived_transcripts_count": 241,
+    "total_db_only": 440,
+    "total_shared_library": 512,
+    "archived_transcripts_count": 242,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 331,
+      "direct": 332,
       "supadata": 171,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-20",
       "comments": 0,
-      "db_only": 11,
-      "total": 11
+      "db_only": 12,
+      "total": 12
     }
   ],
   "queue_items": [
@@ -153,8 +153,8 @@
       "channel_name": "Post Disclosure World",
       "title": "What's 2027 REALLY About?",
       "status": "pending_live",
-      "retry_count": 11,
-      "updated_at": "2026-12-20T20:59:22.463769+00:00",
+      "retry_count": 12,
+      "updated_at": "2026-12-20T21:16:05.466023+00:00",
       "note": "Video is currently 'upcoming'; will re-check later."
     }
   ],
@@ -241,7 +241,7 @@
       ],
       "comments_today": 0,
       "posted_count": 8,
-      "db_only_count": 28,
+      "db_only_count": 29,
       "total_likes": 7,
       "avg_likes": 0.88,
       "checked_comments": 8,
@@ -741,6 +741,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "cMQ_fr5qsTQ",
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "title": "HAHAHA... HOLLYWOOD JUST COLLAPSED AFTER AVENGERS DOOMSDAY NIGHTMARE.",
+      "status": "published_db_only",
+      "updated_at": "2026-12-20T21:16:05.466023+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 16,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 8594,
+      "output_tokens": 607,
+      "estimated_cost_usd": 0.008722,
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "S119IgNw4AY",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2720,26 +2740,6 @@
       "output_tokens": 1862,
       "estimated_cost_usd": 0.012304,
       "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "2TBKCDPAntg",
-      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
-      "channel_name": "Post Disclosure World",
-      "title": "David Grusch UFO Story Takes a DARK Turn",
-      "status": "published_db_only",
-      "updated_at": "2026-12-14T01:02:04.163432+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 24,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 17609,
-      "output_tokens": 2543,
-      "estimated_cost_usd": 0.017741,
-      "note": "Published 24 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [

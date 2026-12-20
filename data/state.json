@@ -73,7 +73,7 @@
     "2026-12-17": 9,
     "2026-12-18": 17,
     "2026-12-19": 9,
-    "2026-12-20": 11
+    "2026-12-20": 12
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -868,11 +868,11 @@
       "first_seen_at": "2026-12-20T18:11:43.784241Z",
       "note": "Video is currently 'upcoming'; will re-check later.",
       "published_at": "2026-12-20T17:54:15Z",
-      "retry_count": 11,
+      "retry_count": 12,
       "shared_published": false,
       "status": "pending_live",
       "title": "What's 2027 REALLY About?",
-      "updated_at": "2026-12-20T20:59:22.463769Z",
+      "updated_at": "2026-12-20T21:16:05.466023Z",
       "video_id": "1mNthxL87Og"
     },
     "1ufzB3nB98Y": {
@@ -10941,6 +10941,25 @@
       "title": "Ian Garry Calls Hunter Campbell His Boss 👀",
       "updated_at": "2026-12-08T01:57:45.089186Z",
       "video_id": "cLqy8jjj2Xg"
+    },
+    "cMQ_fr5qsTQ": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.008722,
+      "first_seen_at": "2026-12-20T21:16:05.466023Z",
+      "input_tokens": 8594,
+      "model": "gemini-helium",
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 607,
+      "published_at": "2026-12-20T21:00:23Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "HAHAHA... HOLLYWOOD JUST COLLAPSED AFTER AVENGERS DOOMSDAY NIGHTMARE.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-20T21:16:05.466023Z",
+      "video_id": "cMQ_fr5qsTQ"
     },
     "cat24Pzh-pI": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
