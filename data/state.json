@@ -72,7 +72,8 @@
     "2026-12-16": 19,
     "2026-12-17": 9,
     "2026-12-18": 17,
-    "2026-12-19": 9
+    "2026-12-19": 9,
+    "2026-12-20": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -10915,6 +10916,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-12T08:15:43.038327Z",
       "video_id": "cqfI4mCLwSs"
+    },
+    "cuZB-k2EzHk": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.010067,
+      "first_seen_at": "2026-12-20T02:53:16.468414Z",
+      "input_tokens": 10577,
+      "model": "gemini-helium",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 569,
+      "published_at": "2026-12-20T02:30:16Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "JD Vance might be in trouble..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-20T02:53:16.468414Z",
+      "video_id": "cuZB-k2EzHk"
     },
     "cvqaIVwnDPE": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
