@@ -73,7 +73,7 @@
     "2026-12-17": 9,
     "2026-12-18": 17,
     "2026-12-19": 9,
-    "2026-12-20": 4
+    "2026-12-20": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6717,6 +6717,25 @@
       "title": "I Don't Think We're Ready for Jay Stratton's Book",
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "N8zNdtCLJmA"
+    },
+    "N9aNyK85_mA": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.005945,
+      "first_seen_at": "2026-12-20T13:43:53.491263Z",
+      "input_tokens": 6117,
+      "model": "gemini-helium",
+      "note": "Published 10 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 362,
+      "published_at": "2026-12-20T13:34:39Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Michael Saylor × Benjamin Cowen: Closing 1-on-1 - ITC Conference 2026",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-20T13:43:53.491263Z",
+      "video_id": "N9aNyK85_mA"
     },
     "NFHGtAS8Su4": {
       "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
