@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T03:26:50.391781+00:00",
+  "generated_at": "2026-12-20T04:00:17.171518+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-20T03:26:46Z",
+    "mac_heartbeat_utc": "2026-12-20T04:00:05Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 209,
@@ -14,20 +14,20 @@
       "remaining_credits": 591
     },
     "gemini_usage": {
-      "tracked_videos": 354,
-      "total_input_tokens": 8914401,
-      "total_output_tokens": 960404,
+      "tracked_videos": 355,
+      "total_input_tokens": 8920787,
+      "total_output_tokens": 960809,
       "total_thoughts_tokens": 634642,
-      "total_cost_usd": 7.6334,
-      "today_cost_usd": 0.0101,
-      "avg_cost_per_video": 0.0216
+      "total_cost_usd": 7.6397,
+      "today_cost_usd": 0.0164,
+      "avg_cost_per_video": 0.0215
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 1,
+    "chapters_today": 2,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 429,
-    "total_shared_library": 501,
-    "archived_transcripts_count": 231,
+    "total_db_only": 430,
+    "total_shared_library": 502,
+    "archived_transcripts_count": 232,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 322,
+      "direct": 323,
       "supadata": 170,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-20",
       "comments": 0,
-      "db_only": 1,
-      "total": 1
+      "db_only": 2,
+      "total": 2
     }
   ],
   "queue_items": [],
@@ -363,7 +363,7 @@
       ],
       "comments_today": 0,
       "posted_count": 4,
-      "db_only_count": 12,
+      "db_only_count": 13,
       "total_likes": 11,
       "avg_likes": 2.75,
       "checked_comments": 4,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "sCMKwUvNxdg",
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "title": "Eric Burlison Makes an INSANE UFO Claim",
+      "status": "published_db_only",
+      "updated_at": "2026-12-20T04:00:06.894265+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 11,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 6386,
+      "output_tokens": 405,
+      "estimated_cost_usd": 0.006308,
+      "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "cuZB-k2EzHk",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2708,
       "estimated_cost_usd": 0.017659,
       "note": "Published 29 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "PdVA-eBvyOw",
-      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
-      "channel_name": "Asmongold TV",
-      "title": "I don’t know how to respond to this..",
-      "status": "published_db_only",
-      "updated_at": "2026-12-12T22:52:56.477830+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 17,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 14720,
-      "output_tokens": 2305,
-      "estimated_cost_usd": 0.015876,
-      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
