@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T16:14:49.836251+00:00",
+  "generated_at": "2026-12-20T16:31:41.602657+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-20T16:14:45Z",
+    "mac_heartbeat_utc": "2026-12-20T16:31:28Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 209,
@@ -14,12 +14,12 @@
       "remaining_credits": 591
     },
     "gemini_usage": {
-      "tracked_videos": 360,
-      "total_input_tokens": 8971747,
-      "total_output_tokens": 963045,
+      "tracked_videos": 361,
+      "total_input_tokens": 8985927,
+      "total_output_tokens": 963620,
       "total_thoughts_tokens": 634642,
-      "total_cost_usd": 7.6957,
-      "today_cost_usd": 0.0724,
+      "total_cost_usd": 7.7085,
+      "today_cost_usd": 0.0852,
       "avg_cost_per_video": 0.0214
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 7,
+    "chapters_today": 8,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 435,
-    "total_shared_library": 507,
-    "archived_transcripts_count": 237,
+    "total_db_only": 436,
+    "total_shared_library": 508,
+    "archived_transcripts_count": 238,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 328,
+      "direct": 329,
       "supadata": 170,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-20",
       "comments": 0,
-      "db_only": 7,
-      "total": 7
+      "db_only": 8,
+      "total": 8
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 13,
-      "db_only_count": 55,
+      "db_only_count": 56,
       "total_likes": 81,
       "avg_likes": 6.75,
       "checked_comments": 12,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "NzBMupoNIEw",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "It’s all coming out now..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-20T16:31:29.240631+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 16,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 14180,
+      "output_tokens": 575,
+      "estimated_cost_usd": 0.012791,
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "HId0toETv4E",
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -2710,26 +2730,6 @@
       "output_tokens": 4068,
       "estimated_cost_usd": 0.032747,
       "note": "Published 43 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "DKuEy2hXOoM",
-      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
-      "channel_name": "MorePegasus",
-      "title": "Ludwig Just Got F**king Destroyed…",
-      "status": "published_db_only",
-      "updated_at": "2026-12-13T15:50:11.553857+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 14,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 10551,
-      "output_tokens": 1746,
-      "estimated_cost_usd": 0.014461,
-      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
