@@ -73,7 +73,7 @@
     "2026-12-17": 9,
     "2026-12-18": 17,
     "2026-12-19": 9,
-    "2026-12-20": 2
+    "2026-12-20": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8227,6 +8227,25 @@
       "title": "“What’s happening is normal.”",
       "updated_at": "2026-12-17T02:13:32.761571Z",
       "video_id": "Sd6pFoy4UQc"
+    },
+    "ShSNMDgxxzk": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.018871,
+      "first_seen_at": "2026-12-20T08:26:51.645844Z",
+      "input_tokens": 10721,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 372,
+      "published_at": "2026-12-20T08:24:08Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Smutný KSW večer pro československé barvy, OKTAGON veteráni v PFL a RAF Chimaev | Breakdown Reakce",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-20T08:26:51.645844Z",
+      "video_id": "ShSNMDgxxzk"
     },
     "Sk5KeNI99LI": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
