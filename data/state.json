@@ -73,7 +73,7 @@
     "2026-12-17": 9,
     "2026-12-18": 17,
     "2026-12-19": 9,
-    "2026-12-20": 9
+    "2026-12-20": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -861,6 +861,19 @@
       "title": "DXY to Head Higher",
       "updated_at": "2026-12-05T02:19:21.334289Z",
       "video_id": "1hKTd6hW33g"
+    },
+    "1mNthxL87Og": {
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "first_seen_at": "2026-12-20T18:11:43.784241Z",
+      "note": "Video is currently 'upcoming'; will re-check later.",
+      "published_at": "2026-12-20T17:54:15Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_live",
+      "title": "What's 2027 REALLY About?",
+      "updated_at": "2026-12-20T18:11:43.784241Z",
+      "video_id": "1mNthxL87Og"
     },
     "1ufzB3nB98Y": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
@@ -12910,6 +12923,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-06T14:04:29.564403Z",
       "video_id": "k2D-xNI7XgY"
+    },
+    "k6mImisPqIs": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.012117,
+      "first_seen_at": "2026-12-20T18:11:43.784241Z",
+      "input_tokens": 10756,
+      "model": "gemini-helium",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1080,
+      "published_at": "2026-12-20T18:00:09Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 505,
+      "title": "The truth.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-20T18:11:43.784241Z",
+      "video_id": "k6mImisPqIs"
     },
     "k78xXqGtgJ0": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",

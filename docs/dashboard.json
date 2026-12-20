@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T17:55:05.343406+00:00",
+  "generated_at": "2026-12-20T18:12:05.440594+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-20T17:55:01Z",
+    "mac_heartbeat_utc": "2026-12-20T18:11:42Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 210,
@@ -14,12 +14,12 @@
       "remaining_credits": 590
     },
     "gemini_usage": {
-      "tracked_videos": 362,
-      "total_input_tokens": 8995891,
-      "total_output_tokens": 964485,
-      "total_thoughts_tokens": 634642,
-      "total_cost_usd": 7.7192,
-      "today_cost_usd": 0.0959,
+      "tracked_videos": 363,
+      "total_input_tokens": 9006647,
+      "total_output_tokens": 965565,
+      "total_thoughts_tokens": 635147,
+      "total_cost_usd": 7.7313,
+      "today_cost_usd": 0.108,
       "avg_cost_per_video": 0.0213
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 9,
+    "chapters_today": 10,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,20 +36,20 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 437,
-    "total_shared_library": 509,
-    "archived_transcripts_count": 239,
+    "total_db_only": 438,
+    "total_shared_library": 510,
+    "archived_transcripts_count": 240,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 329,
+      "direct": 330,
       "supadata": 171,
       "shared": 8,
       "cached": 0
     },
     "queue_counts": {
-      "pending_live": 0,
+      "pending_live": 1,
       "pending_transcript": 0,
       "pending_publish": 0,
       "failed": 0
@@ -143,11 +143,21 @@
     {
       "date": "2026-12-20",
       "comments": 0,
-      "db_only": 9,
-      "total": 9
+      "db_only": 10,
+      "total": 10
     }
   ],
-  "queue_items": [],
+  "queue_items": [
+    {
+      "video_id": "1mNthxL87Og",
+      "channel_name": "Post Disclosure World",
+      "title": "What's 2027 REALLY About?",
+      "status": "pending_live",
+      "retry_count": 1,
+      "updated_at": "2026-12-20T18:11:43.784241+00:00",
+      "note": "Video is currently 'upcoming'; will re-check later."
+    }
+  ],
   "channels": [
     {
       "name": "PowerfulJRE",
@@ -231,7 +241,7 @@
       ],
       "comments_today": 0,
       "posted_count": 8,
-      "db_only_count": 27,
+      "db_only_count": 28,
       "total_likes": 7,
       "avg_likes": 0.88,
       "checked_comments": 8,
@@ -731,6 +741,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "k6mImisPqIs",
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "title": "The truth.",
+      "status": "published_db_only",
+      "updated_at": "2026-12-20T18:11:43.784241+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 15,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 10756,
+      "output_tokens": 1080,
+      "estimated_cost_usd": 0.012117,
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "DaFcqeg5cEQ",
       "channel_id": "UCzXkqrWMWa29miU2QqN6Odg",
@@ -2710,26 +2740,6 @@
       "output_tokens": 2243,
       "estimated_cost_usd": 0.017202,
       "note": "Published 26 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "kv-m8EFYvi8",
-      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
-      "channel_name": "Benjamin Cowen",
-      "title": "Grant Cardone: Real Estate Bitcoin Hybrid - ITC Conference 2026",
-      "status": "published_db_only",
-      "updated_at": "2026-12-13T16:07:39.625777+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 23,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 10797,
-      "output_tokens": 2468,
-      "estimated_cost_usd": 0.017353,
-      "note": "Published 23 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
