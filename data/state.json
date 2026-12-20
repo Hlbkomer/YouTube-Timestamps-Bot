@@ -73,7 +73,7 @@
     "2026-12-17": 9,
     "2026-12-18": 17,
     "2026-12-19": 9,
-    "2026-12-20": 3
+    "2026-12-20": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -13647,6 +13647,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-09T00:05:28.414247Z",
       "video_id": "nhvnqVCVyh8"
+    },
+    "nsSfW7IOiqk": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.013534,
+      "first_seen_at": "2026-12-20T13:10:25.404198Z",
+      "input_tokens": 16111,
+      "model": "gemini-helium",
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 387,
+      "published_at": "2026-12-20T13:00:11Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "The new Twitch CEO is one of us..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-20T13:10:25.404198Z",
+      "video_id": "nsSfW7IOiqk"
     },
     "nwcK_uHah8Y": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
