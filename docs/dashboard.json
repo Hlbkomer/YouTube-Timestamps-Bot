@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T20:42:43.354301+00:00",
+  "generated_at": "2026-12-20T20:59:26.252206+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-20T20:42:38Z",
+    "mac_heartbeat_utc": "2026-12-20T20:59:21Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 210,
@@ -153,8 +153,8 @@
       "channel_name": "Post Disclosure World",
       "title": "What's 2027 REALLY About?",
       "status": "pending_live",
-      "retry_count": 10,
-      "updated_at": "2026-12-20T20:42:39.918150+00:00",
+      "retry_count": 11,
+      "updated_at": "2026-12-20T20:59:22.463769+00:00",
       "note": "Video is currently 'upcoming'; will re-check later."
     }
   ],
