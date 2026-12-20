@@ -73,7 +73,7 @@
     "2026-12-17": 9,
     "2026-12-18": 17,
     "2026-12-19": 9,
-    "2026-12-20": 12
+    "2026-12-20": 13
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -868,11 +868,11 @@
       "first_seen_at": "2026-12-20T18:11:43.784241Z",
       "note": "Video is currently 'upcoming'; will re-check later.",
       "published_at": "2026-12-20T17:54:15Z",
-      "retry_count": 13,
+      "retry_count": 14,
       "shared_published": false,
       "status": "pending_live",
       "title": "What's 2027 REALLY About?",
-      "updated_at": "2026-12-20T21:33:02.722814Z",
+      "updated_at": "2026-12-20T21:49:44.423141Z",
       "video_id": "1mNthxL87Og"
     },
     "1ufzB3nB98Y": {
@@ -5278,6 +5278,25 @@
       "title": "UFO Sighting in Ukraine ‼️😲",
       "updated_at": "2026-12-12T03:30:49.953359Z",
       "video_id": "HjyTzb1Tc4w"
+    },
+    "Hm-Dgqga_jQ": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.006739,
+      "first_seen_at": "2026-12-20T21:49:44.423141Z",
+      "input_tokens": 7101,
+      "model": "gemini-helium",
+      "note": "Published 10 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 377,
+      "published_at": "2026-12-20T21:30:24Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "xQc had the perfect response..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-20T21:49:44.423141Z",
+      "video_id": "Hm-Dgqga_jQ"
     },
     "HqfuQ7TZhDM": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
