@@ -73,7 +73,7 @@
     "2026-12-17": 9,
     "2026-12-18": 17,
     "2026-12-19": 9,
-    "2026-12-20": 5
+    "2026-12-20": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4681,6 +4681,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:59:45.736586Z",
       "video_id": "FaGp61HQnBw"
+    },
+    "FfKkMWalTiY": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.007058,
+      "first_seen_at": "2026-12-20T15:07:45.651138Z",
+      "input_tokens": 7026,
+      "model": "gemini-helium",
+      "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 477,
+      "published_at": "2026-12-20T15:00:34Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "EVERYTHING'S OUT IN THE OPEN NOW... HOLY F**K.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-20T15:07:45.651138Z",
+      "video_id": "FfKkMWalTiY"
     },
     "FgtRUqK2W2g": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
