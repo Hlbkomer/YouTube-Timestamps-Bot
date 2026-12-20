@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T15:08:02.024675+00:00",
+  "generated_at": "2026-12-20T15:41:30.058158+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-20T15:07:44Z",
+    "mac_heartbeat_utc": "2026-12-20T15:41:17Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 209,
@@ -14,12 +14,12 @@
       "remaining_credits": 591
     },
     "gemini_usage": {
-      "tracked_videos": 359,
-      "total_input_tokens": 8960762,
-      "total_output_tokens": 962407,
+      "tracked_videos": 360,
+      "total_input_tokens": 8971747,
+      "total_output_tokens": 963045,
       "total_thoughts_tokens": 634642,
-      "total_cost_usd": 7.6851,
-      "today_cost_usd": 0.0618,
+      "total_cost_usd": 7.6957,
+      "today_cost_usd": 0.0724,
       "avg_cost_per_video": 0.0214
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 6,
+    "chapters_today": 7,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 434,
-    "total_shared_library": 506,
-    "archived_transcripts_count": 236,
+    "total_db_only": 435,
+    "total_shared_library": 507,
+    "archived_transcripts_count": 237,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 327,
+      "direct": 328,
       "supadata": 170,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-20",
       "comments": 0,
-      "db_only": 6,
-      "total": 6
+      "db_only": 7,
+      "total": 7
     }
   ],
   "queue_items": [],
@@ -297,7 +297,7 @@
       ],
       "comments_today": 0,
       "posted_count": 6,
-      "db_only_count": 15,
+      "db_only_count": 16,
       "total_likes": 2,
       "avg_likes": 0.33,
       "checked_comments": 6,
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "HId0toETv4E",
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "title": "New Twitch CEO Just Went Nuclear On Hasan…",
+      "status": "published_db_only",
+      "updated_at": "2026-12-20T15:41:18.338554+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 17,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 10985,
+      "output_tokens": 638,
+      "estimated_cost_usd": 0.010631,
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "FfKkMWalTiY",
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -2710,26 +2730,6 @@
       "output_tokens": 1746,
       "estimated_cost_usd": 0.014461,
       "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "x4941gwahFA",
-      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
-      "channel_name": "Nux Taku",
-      "title": "RUBIO JUST WENT SCORCHED EARTH ON JD VANCE... HOLY SH*T.",
-      "status": "published_db_only",
-      "updated_at": "2026-12-13T15:16:33.544681+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 16,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 11334,
-      "output_tokens": 1530,
-      "estimated_cost_usd": 0.014238,
-      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [

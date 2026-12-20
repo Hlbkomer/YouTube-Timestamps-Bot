@@ -73,7 +73,7 @@
     "2026-12-17": 9,
     "2026-12-18": 17,
     "2026-12-19": 9,
-    "2026-12-20": 6
+    "2026-12-20": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5084,6 +5084,25 @@
       "title": "THIS ONE’S A KILLSHOT 😂😂",
       "updated_at": "2026-12-04T14:15:40.302691Z",
       "video_id": "HI05NUwI9rc"
+    },
+    "HId0toETv4E": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.010631,
+      "first_seen_at": "2026-12-20T15:41:18.338554Z",
+      "input_tokens": 10985,
+      "model": "gemini-helium",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 638,
+      "published_at": "2026-12-20T15:30:30Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "New Twitch CEO Just Went Nuclear On Hasan…",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-20T15:41:18.338554Z",
+      "video_id": "HId0toETv4E"
     },
     "HJz7_NdSLMg": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
