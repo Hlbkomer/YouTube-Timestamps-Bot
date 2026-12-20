@@ -2172,6 +2172,19 @@
       "updated_at": "2026-11-29T21:58:16.917286Z",
       "video_id": "62Z5g8WntaM"
     },
+    "65RlTy0sauI": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-20T14:17:44.806034Z",
+      "note": "Duration 67s is below minimum 900s.",
+      "published_at": "2026-12-20T14:00:29Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "AI SAVED HARRY POTTER 😂😂😂",
+      "updated_at": "2026-12-20T14:17:44.806034Z",
+      "video_id": "65RlTy0sauI"
+    },
     "65nweBcUoVU": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
