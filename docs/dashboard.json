@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-20T16:31:41.602657+00:00",
+  "generated_at": "2026-12-20T16:33:42.741787+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "mac-local",
+    "runner_label": "cloud-dashboard",
     "mac_heartbeat_utc": "2026-12-20T16:31:28Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 209,
+      "used_credits": 210,
       "max_credits": 800,
-      "remaining_credits": 591
+      "remaining_credits": 590
     },
     "gemini_usage": {
-      "tracked_videos": 361,
-      "total_input_tokens": 8985927,
-      "total_output_tokens": 963620,
+      "tracked_videos": 362,
+      "total_input_tokens": 8995891,
+      "total_output_tokens": 964485,
       "total_thoughts_tokens": 634642,
-      "total_cost_usd": 7.7085,
-      "today_cost_usd": 0.0852,
-      "avg_cost_per_video": 0.0214
+      "total_cost_usd": 7.7192,
+      "today_cost_usd": 0.0959,
+      "avg_cost_per_video": 0.0213
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 14,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 8,
+    "chapters_today": 9,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 436,
-    "total_shared_library": 508,
-    "archived_transcripts_count": 238,
+    "total_db_only": 437,
+    "total_shared_library": 509,
+    "archived_transcripts_count": 239,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 329,
-      "supadata": 170,
+      "supadata": 171,
       "shared": 8,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-20",
       "comments": 0,
-      "db_only": 8,
-      "total": 8
+      "db_only": 9,
+      "total": 9
     }
   ],
   "queue_items": [],
@@ -731,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "DaFcqeg5cEQ",
+      "channel_id": "UCzXkqrWMWa29miU2QqN6Odg",
+      "channel_name": "Helen Yee Sports",
+      "title": "Georges St-Pierre BRUTALLY HONEST On Islam Makhachev, Alex Pereira, Josh Hokit, Jon Jones Future",
+      "status": "published_db_only",
+      "updated_at": "2026-12-20T16:33:41.234979+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 23,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 9964,
+      "output_tokens": 865,
+      "estimated_cost_usd": 0.010717,
+      "note": "Published 23 chapters to shared library."
+    },
     {
       "video_id": "NzBMupoNIEw",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2710,26 +2730,6 @@
       "output_tokens": 2468,
       "estimated_cost_usd": 0.017353,
       "note": "Published 23 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "AWvlNEwj2Tw",
-      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
-      "channel_name": "Asmongold TV",
-      "title": "AI games are getting scary good..",
-      "status": "published_db_only",
-      "updated_at": "2026-12-13T15:50:11.553857+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 43,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 23323,
-      "output_tokens": 4068,
-      "estimated_cost_usd": 0.032747,
-      "note": "Published 43 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [

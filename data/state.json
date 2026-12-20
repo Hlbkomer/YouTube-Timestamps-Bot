@@ -73,7 +73,7 @@
     "2026-12-17": 9,
     "2026-12-18": 17,
     "2026-12-19": 9,
-    "2026-12-20": 8
+    "2026-12-20": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4180,6 +4180,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-06T14:01:52.208378Z",
       "video_id": "D_ZGWj_38uA"
+    },
+    "DaFcqeg5cEQ": {
+      "channel_id": "UCzXkqrWMWa29miU2QqN6Odg",
+      "channel_name": "Helen Yee Sports",
+      "estimated_cost_usd": 0.010717,
+      "first_seen_at": "2026-12-20T16:33:41.234979Z",
+      "input_tokens": 9964,
+      "model": "gemini-helium",
+      "note": "Published 23 chapters to shared library.",
+      "output_tokens": 865,
+      "published_at": "2026-12-20T02:52:43Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Georges St-Pierre BRUTALLY HONEST On Islam Makhachev, Alex Pereira, Josh Hokit, Jon Jones Future",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-20T16:33:41.234979Z",
+      "video_id": "DaFcqeg5cEQ"
     },
     "DcQbmu4sGtc": {
       "channel_id": "UCm3kyBa06IbgVi7xSPWluwA",
