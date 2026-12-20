@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T23:30:20.927053+00:00",
+  "generated_at": "2026-12-20T23:47:03.289401+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-20T23:30:16Z",
+    "mac_heartbeat_utc": "2026-12-20T23:46:57Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 211,
@@ -49,8 +49,8 @@
       "cached": 0
     },
     "queue_counts": {
-      "pending_live": 1,
-      "pending_transcript": 0,
+      "pending_live": 0,
+      "pending_transcript": 1,
       "pending_publish": 0,
       "failed": 0
     },
@@ -152,10 +152,10 @@
       "video_id": "1mNthxL87Og",
       "channel_name": "Post Disclosure World",
       "title": "What's 2027 REALLY About?",
-      "status": "pending_live",
-      "retry_count": 20,
-      "updated_at": "2026-12-20T23:30:17.758188+00:00",
-      "note": "Video is currently 'live'; will re-check later."
+      "status": "pending_transcript",
+      "retry_count": 21,
+      "updated_at": "2026-12-20T23:46:58.648130+00:00",
+      "note": "youtube-transcript-api-direct found no transcript yet for 1mNthxL87Og: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=1mNthxL87Og! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
     }
   ],
   "channels": [
