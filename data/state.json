@@ -7599,6 +7599,19 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "Q3j0E4eRF54"
     },
+    "Q6nxq_JJvSQ": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "first_seen_at": "2026-12-21T03:24:21.246890Z",
+      "note": "Duration 833s is below minimum 900s.",
+      "published_at": "2026-12-21T03:00:29Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "This could kill WoW Forever..",
+      "updated_at": "2026-12-21T03:24:21.246890Z",
+      "video_id": "Q6nxq_JJvSQ"
+    },
     "Q8Gg5Jz10H4": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
       "channel_name": "Benjamin Cowen",
