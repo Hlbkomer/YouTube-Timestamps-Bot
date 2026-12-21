@@ -74,7 +74,7 @@
     "2026-12-18": 17,
     "2026-12-19": 9,
     "2026-12-20": 14,
-    "2026-12-21": 4
+    "2026-12-21": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -9533,6 +9533,25 @@
       "title": "UFC Predictions Prochazka vs Stirling | Full Card Betting Breakdown",
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "Vq-nJyGC_Bo"
+    },
+    "Vt-eqeOwan8": {
+      "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
+      "channel_name": "Nuxanor",
+      "estimated_cost_usd": 0.067642,
+      "first_seen_at": "2026-12-21T15:21:20.252859Z",
+      "input_tokens": 40725,
+      "model": "gemini-helium",
+      "note": "Published 24 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 874,
+      "published_at": "2026-12-21T15:00:33Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "🚨 ALL AT ONCE... EVERYTHING JUST CHANGED 🚨",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-21T15:21:20.252859Z",
+      "video_id": "Vt-eqeOwan8"
     },
     "W-9IDk11R8E": {
       "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
