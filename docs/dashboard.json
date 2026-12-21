@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T00:03:49.318050+00:00",
+  "generated_at": "2026-12-21T00:20:43.875288+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-21T00:03:42Z",
+    "mac_heartbeat_utc": "2026-12-21T00:20:26Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 211,
@@ -14,12 +14,12 @@
       "remaining_credits": 589
     },
     "gemini_usage": {
-      "tracked_videos": 367,
-      "total_input_tokens": 9070787,
-      "total_output_tokens": 967977,
+      "tracked_videos": 368,
+      "total_input_tokens": 9076894,
+      "total_output_tokens": 968397,
       "total_thoughts_tokens": 635147,
-      "total_cost_usd": 7.7885,
-      "today_cost_usd": 0,
+      "total_cost_usd": 7.7946,
+      "today_cost_usd": 0.0062,
       "avg_cost_per_video": 0.0212
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 0,
+    "chapters_today": 1,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 442,
-    "total_shared_library": 514,
-    "archived_transcripts_count": 244,
+    "total_db_only": 443,
+    "total_shared_library": 515,
+    "archived_transcripts_count": 245,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 333,
+      "direct": 334,
       "supadata": 172,
       "shared": 8,
       "cached": 0
@@ -143,18 +143,18 @@
     {
       "date": "2026-12-21",
       "comments": 0,
-      "db_only": 0,
-      "total": 0
+      "db_only": 1,
+      "total": 1
     }
   ],
   "queue_items": [
     {
       "video_id": "1mNthxL87Og",
       "channel_name": "Post Disclosure World",
-      "title": "What's 2027 REALLY About?",
+      "title": "What’s REALLY Coming in 2027? | UFO Disclosure",
       "status": "pending_transcript",
-      "retry_count": 22,
-      "updated_at": "2026-12-21T00:03:43.417388+00:00",
+      "retry_count": 23,
+      "updated_at": "2026-12-21T00:20:27.742351+00:00",
       "note": "youtube-transcript-api-direct found no transcript yet for 1mNthxL87Og: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=1mNthxL87Og! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
     }
   ],
@@ -219,7 +219,7 @@
       ],
       "comments_today": 0,
       "posted_count": 13,
-      "db_only_count": 58,
+      "db_only_count": 59,
       "total_likes": 81,
       "avg_likes": 6.75,
       "checked_comments": 12,
@@ -741,6 +741,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "q2usAvKErdQ",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "How the f*ck did THIS go viral??",
+      "status": "published_db_only",
+      "updated_at": "2026-12-21T00:20:27.742351+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 12,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 6107,
+      "output_tokens": 420,
+      "estimated_cost_usd": 0.006155,
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "Ghu6Od2nCuA",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
@@ -2720,26 +2740,6 @@
       "output_tokens": 2785,
       "estimated_cost_usd": 0.017479,
       "note": "Published 27 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "RQBAdAShuNs",
-      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
-      "channel_name": "BD BREAKDOWN",
-      "title": "BREAKDOWN 285: Heroes Gate, RFA, Fury vs Joshua, FNC, UFC, IAF a komentáře",
-      "status": "published_db_only",
-      "updated_at": "2026-12-14T12:26:02.203873+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 35,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 30428,
-      "output_tokens": 4391,
-      "estimated_cost_usd": 0.030132,
-      "note": "Published 35 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
