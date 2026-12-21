@@ -15490,6 +15490,19 @@
       "updated_at": "2026-12-14T23:23:02.726470Z",
       "video_id": "r1f74qZpqYc"
     },
+    "r2J_Lj8TqmM": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T16:11:51.278280Z",
+      "note": "Duration 136s is below minimum 900s.",
+      "published_at": "2026-12-21T16:00:13Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "What on EARTH are #playstation and #xbox going to use to sell next-gen consoles? 🤔 #gta6",
+      "updated_at": "2026-12-21T16:11:51.278280Z",
+      "video_id": "r2J_Lj8TqmM"
+    },
     "rFWsrp1tm1k": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
