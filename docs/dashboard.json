@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T00:37:28.479114+00:00",
+  "generated_at": "2026-12-21T00:54:19.566917+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-21T00:37:21Z",
+    "mac_heartbeat_utc": "2026-12-21T00:54:06Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 211,
@@ -14,12 +14,12 @@
       "remaining_credits": 589
     },
     "gemini_usage": {
-      "tracked_videos": 368,
-      "total_input_tokens": 9076894,
-      "total_output_tokens": 968397,
+      "tracked_videos": 369,
+      "total_input_tokens": 9097930,
+      "total_output_tokens": 968720,
       "total_thoughts_tokens": 635147,
-      "total_cost_usd": 7.7946,
-      "today_cost_usd": 0.0062,
+      "total_cost_usd": 7.8116,
+      "today_cost_usd": 0.0231,
       "avg_cost_per_video": 0.0212
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 1,
+    "chapters_today": 2,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,21 +36,21 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 443,
-    "total_shared_library": 515,
-    "archived_transcripts_count": 245,
+    "total_db_only": 444,
+    "total_shared_library": 516,
+    "archived_transcripts_count": 246,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 334,
+      "direct": 335,
       "supadata": 172,
       "shared": 8,
       "cached": 0
     },
     "queue_counts": {
       "pending_live": 0,
-      "pending_transcript": 1,
+      "pending_transcript": 0,
       "pending_publish": 0,
       "failed": 0
     },
@@ -143,21 +143,11 @@
     {
       "date": "2026-12-21",
       "comments": 0,
-      "db_only": 1,
-      "total": 1
+      "db_only": 2,
+      "total": 2
     }
   ],
-  "queue_items": [
-    {
-      "video_id": "1mNthxL87Og",
-      "channel_name": "Post Disclosure World",
-      "title": "The UFO Disclosure Story Just Took a STRANGE Turn",
-      "status": "pending_transcript",
-      "retry_count": 24,
-      "updated_at": "2026-12-21T00:37:23.031961+00:00",
-      "note": "youtube-transcript-api-direct found no transcript yet for 1mNthxL87Og: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=1mNthxL87Og! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
-    }
-  ],
+  "queue_items": [],
   "channels": [
     {
       "name": "PowerfulJRE",
@@ -373,7 +363,7 @@
       ],
       "comments_today": 0,
       "posted_count": 4,
-      "db_only_count": 13,
+      "db_only_count": 14,
       "total_likes": 11,
       "avg_likes": 2.75,
       "checked_comments": 4,
@@ -741,6 +731,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "1mNthxL87Og",
+      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
+      "channel_name": "Post Disclosure World",
+      "title": "The UFO Disclosure Story Just Took a STRANGE Turn",
+      "status": "published_db_only",
+      "updated_at": "2026-12-21T00:54:07.451766+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 14,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 21036,
+      "output_tokens": 323,
+      "estimated_cost_usd": 0.016988,
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "q2usAvKErdQ",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2720,26 +2730,6 @@
       "output_tokens": 2194,
       "estimated_cost_usd": 0.015637,
       "note": "Published 24 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "kq2iR-wKU7k",
-      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
-      "channel_name": "Benjamin Cowen",
-      "title": "Mike McGlone: The Great Reversion: A Macro Outlook - ITC Conference 2026",
-      "status": "published_db_only",
-      "updated_at": "2026-12-14T14:06:42.813876+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 27,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 9381,
-      "output_tokens": 2785,
-      "estimated_cost_usd": 0.017479,
-      "note": "Published 27 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
