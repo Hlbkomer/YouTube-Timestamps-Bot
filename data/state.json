@@ -74,7 +74,7 @@
     "2026-12-18": 17,
     "2026-12-19": 9,
     "2026-12-20": 14,
-    "2026-12-21": 3
+    "2026-12-21": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2997,6 +2997,25 @@
       "title": "Building Visual Intelligence — Andreas Blattmann & Dustin Podell, Black Forest Labs",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "8cGfJOU3AlQ"
+    },
+    "8k2xH1CCASg": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.008464,
+      "first_seen_at": "2026-12-21T13:24:23.251675Z",
+      "input_tokens": 6831,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 891,
+      "published_at": "2026-12-21T13:00:36Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 415,
+      "title": "They finally crossed the line..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-21T13:24:23.251675Z",
+      "video_id": "8k2xH1CCASg"
     },
     "8qTZLqY-cnI": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
