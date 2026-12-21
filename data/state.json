@@ -74,7 +74,7 @@
     "2026-12-18": 17,
     "2026-12-19": 9,
     "2026-12-20": 14,
-    "2026-12-21": 5
+    "2026-12-21": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -14971,6 +14971,25 @@
       "title": "TUCKER CARLSON'S PARTY IS AMAZING 😂😂",
       "updated_at": "2026-12-16T17:18:03.102081Z",
       "video_id": "pHxhJnI0CvA"
+    },
+    "pKArvxsuTfo": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.007423,
+      "first_seen_at": "2026-12-21T15:38:18.543249Z",
+      "input_tokens": 10125,
+      "model": "gemini-helium",
+      "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 417,
+      "published_at": "2026-12-21T15:30:27Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Hasan Dog Shocking Protest Just Went Nuclear…",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-21T15:38:18.543249Z",
+      "video_id": "pKArvxsuTfo"
     },
     "pPGXbaNqU4I": {
       "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
