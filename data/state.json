@@ -1073,6 +1073,19 @@
       "updated_at": "2026-11-29T15:29:55.041546Z",
       "video_id": "2HwFguwpOXE"
     },
+    "2PoKzD_fWJQ": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-21T20:56:14.199784Z",
+      "note": "Duration 894s is below minimum 900s.",
+      "published_at": "2026-12-21T20:41:42Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Bitcoin: The Capitulation Process",
+      "updated_at": "2026-12-21T20:56:14.199784Z",
+      "video_id": "2PoKzD_fWJQ"
+    },
     "2Ri2HAj6mFE": {
       "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
       "channel_name": "Giant Bomb",
