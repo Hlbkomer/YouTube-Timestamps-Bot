@@ -10422,6 +10422,19 @@
       "updated_at": "2026-12-05T20:19:33.916535Z",
       "video_id": "_UduwgMDR-0"
     },
+    "__wW99J2KYE": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-21T05:20:57.775982Z",
+      "note": "Duration 54s is below minimum 900s.",
+      "published_at": "2026-12-21T04:58:46Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“It‘s all very similar.”",
+      "updated_at": "2026-12-21T05:20:57.775982Z",
+      "video_id": "__wW99J2KYE"
+    },
     "_ceE_4LS4cQ": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
       "channel_name": "Benjamin Cowen",
