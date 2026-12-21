@@ -74,7 +74,7 @@
     "2026-12-18": 17,
     "2026-12-19": 9,
     "2026-12-20": 14,
-    "2026-12-21": 6
+    "2026-12-21": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -13885,6 +13885,25 @@
       "title": "BISPING'S BELIEVE YOU ME Podcast: 700: Arman's Undeniable Ft. Marlon \"Chito\" Vera & Sean Sharaf",
       "updated_at": "2026-11-29T17:47:44.423748Z",
       "video_id": "l2KRrJhjaOc"
+    },
+    "l4M7s7_NnnY": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.014819,
+      "first_seen_at": "2026-12-21T17:18:43.135110Z",
+      "input_tokens": 17104,
+      "model": "gemini-helium",
+      "note": "Published 25 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 531,
+      "published_at": "2026-12-21T17:00:18Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Nick Shirley just dropped a nuke..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-21T17:18:43.135110Z",
+      "video_id": "l4M7s7_NnnY"
     },
     "l6USUAIKJls": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
