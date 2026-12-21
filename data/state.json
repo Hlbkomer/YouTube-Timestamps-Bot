@@ -7645,6 +7645,19 @@
       "updated_at": "2026-12-11T17:12:05.421158Z",
       "video_id": "OxS5YetSmPQ"
     },
+    "P1T7s5PsVx8": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-21T17:01:56.363782Z",
+      "note": "Duration 74s is below minimum 900s.",
+      "published_at": "2026-12-21T17:00:21Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "THIS IS BETTER THAN AVENGERS DOOMSDAY 😂😂",
+      "updated_at": "2026-12-21T17:01:56.363782Z",
+      "video_id": "P1T7s5PsVx8"
+    },
     "P735f1xlpL0": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "channel_name": "Latent Space",
