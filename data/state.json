@@ -74,7 +74,7 @@
     "2026-12-18": 17,
     "2026-12-19": 9,
     "2026-12-20": 14,
-    "2026-12-21": 8
+    "2026-12-21": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -11702,6 +11702,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-20T02:53:16.468414Z",
       "video_id": "cuZB-k2EzHk"
+    },
+    "cv4znAxYA4g": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.016398,
+      "first_seen_at": "2026-12-21T21:12:57.555584Z",
+      "input_tokens": 9417,
+      "model": "gemini-helium",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 303,
+      "published_at": "2026-12-21T21:00:09Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "ALL OF INDIA IS IN CHAOS OVER TRUMP RIGHT NOW... HAHAHA.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-21T21:12:57.555584Z",
+      "video_id": "cv4znAxYA4g"
     },
     "cvqaIVwnDPE": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
