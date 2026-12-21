@@ -89,9 +89,9 @@
     "2026-12-12": 2
   },
   "hourly_comment_counts": {},
-  "last_discovery_at": "2026-12-07T19:06:50.536654Z",
+  "last_discovery_at": "2026-12-21T15:00:12.388413Z",
   "mac_runner_paused": false,
-  "shadowban_checked_at": "2026-12-21T08:07:32.713851Z",
+  "shadowban_checked_at": "2026-12-21T15:00:11.383396Z",
   "shadowban_detected": true,
   "shadowban_note": "Paused (anonymous-api-key): 3/3 recent comments visible. Click Resume on dashboard when ready.",
   "shadowban_resumed_at": "2026-12-11T15:38:21.868883Z",
@@ -191,6 +191,19 @@
       "updated_at": "2026-11-29T19:26:11.924130Z",
       "video_id": "-FdDPFt5VMM"
     },
+    "-K7ZVqlhQDk": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-18T14:00:04Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "AVENGERS DOOMSDAY Credits Scenes Explained And How They Set Up Secret Wars | Full Ending Breakdown",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "-K7ZVqlhQDk"
+    },
     "-PKs_3D5kRU": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
       "channel_name": "Lucrative James",
@@ -203,6 +216,19 @@
       "title": "Modestino Rodrigues vs Mateus Duclos",
       "updated_at": "2026-12-03T21:30:46.727671Z",
       "video_id": "-PKs_3D5kRU"
+    },
+    "-SHT3ebi_rk": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-24T02:00:09Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KT #795 - ROSEANNE BARR + CHRISTINA PAZSITZKY",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "-SHT3ebi_rk"
     },
     "-TcjIHj4A3U": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -437,7 +463,7 @@
       "comment_id": "UgzUJJYsyP3gNgH9ol54AaABAg",
       "first_seen_at": "2026-12-02T00:00:57.813692Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 26 chapters.",
       "published_at": "2026-12-01T22:15:09Z",
@@ -688,6 +714,19 @@
       "updated_at": "2026-12-11T10:45:24.977513Z",
       "video_id": "1-GKv3i_748"
     },
+    "13YQgJ88Lz8": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-14T21:23:23Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Yeah. GTA VI is a girly game. That's WHY it rules. #gta #gta6 #gtavi",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "13YQgJ88Lz8"
+    },
     "172gvF8F7Yo": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
       "channel_name": "Benjamin Cowen",
@@ -882,6 +921,19 @@
       "updated_at": "2026-12-21T00:54:07.451766Z",
       "video_id": "1mNthxL87Og"
     },
+    "1rJeSuXEiBk": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-17T02:00:07Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KT #794 - CHRIS O'CONNOR + TOMMY POPE (DALLAS)",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "1rJeSuXEiBk"
+    },
     "1ufzB3nB98Y": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
@@ -1021,6 +1073,19 @@
       "updated_at": "2026-11-29T15:29:55.041546Z",
       "video_id": "2HwFguwpOXE"
     },
+    "2Ri2HAj6mFE": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-14T16:59:48Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Star Wars: KOTOR Remake Director Discusses Story and Combat | Game Mess Mornings 12/14/2026",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "2Ri2HAj6mFE"
+    },
     "2TBKCDPAntg": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
@@ -1048,7 +1113,7 @@
       "first_seen_at": "2026-12-05T20:56:32.622089Z",
       "input_tokens": 5375,
       "like_count": 2,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 12 chapters.",
       "output_tokens": 1483,
@@ -1525,6 +1590,19 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "4GuNg3WT6E0"
     },
+    "4JvaqhSSNmU": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-12T02:51:32Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KT: Behind the Tape (Ep: 797 Joe Derosa + Heidi)",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "4JvaqhSSNmU"
+    },
     "4K5uFmkIuu4": {
       "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
       "channel_name": "STANDASHOW",
@@ -1764,7 +1842,7 @@
       "first_seen_at": "2026-12-12T15:45:40.800355Z",
       "input_tokens": 11353,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "output_tokens": 1857,
@@ -1812,7 +1890,7 @@
       "comment_id": "UgxQm_UrwXbgiiOf3yp4AaABAg",
       "first_seen_at": "2026-12-01T17:06:38.473547Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 22 chapters.",
       "published_at": "2026-12-01T16:30:03Z",
@@ -2044,6 +2122,19 @@
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "5iM0qNBE27o"
     },
+    "5if8UTB7Hgw": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-28T04:32:35Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KT: Behind the Tape (Ep: 795 Roseanne Barr + Christina Pazsitzky)",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "5if8UTB7Hgw"
+    },
     "5iis768_BUo": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -2085,6 +2176,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-07T19:08:34.497453Z",
       "video_id": "5m6AweChnys"
+    },
+    "5mNLGXQCt9c": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-15T15:57:00Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "DUNE AWAKENING JUST HAD A MASSIVE UPDATE",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "5mNLGXQCt9c"
     },
     "5mqE7UOgofo": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
@@ -2258,7 +2362,7 @@
       "first_seen_at": "2026-12-07T20:16:03.298216Z",
       "input_tokens": 7423,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 20 chapters.",
       "output_tokens": 2292,
@@ -2445,6 +2549,19 @@
       "title": "GIB MA FEUER #120 - DJ RON über SPLASH!, Bushido, Eminem, New York, Frauenrap, Radiozeit uvm",
       "updated_at": "2026-12-06T18:38:49.143350Z",
       "video_id": "6WG-YDjd_o8"
+    },
+    "6WlfRqZKInU": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-18T22:09:48Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "PHOENIX WRIGHT IS BACK!!! #aceattorney #gaming #thegameawards",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "6WlfRqZKInU"
     },
     "6jdaXp0iwtw": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -2648,7 +2765,7 @@
       "comment_id": "Ugx_GovZGwV70g0TBgp4AaABAg",
       "first_seen_at": "2026-12-05T16:07:00.794965Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "published_at": "2026-12-05T15:30:24Z",
@@ -2682,7 +2799,7 @@
       "first_seen_at": "2026-12-06T18:34:46.908196Z",
       "input_tokens": 8202,
       "like_count": 2,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 29 chapters.",
       "output_tokens": 3517,
@@ -3509,7 +3626,7 @@
       "first_seen_at": "2026-12-05T21:12:04.592981Z",
       "input_tokens": 7434,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "output_tokens": 1757,
@@ -3844,6 +3961,19 @@
       "updated_at": "2026-12-06T18:38:19.491812Z",
       "video_id": "BTJw3QSioAQ"
     },
+    "BWZjZuzY0CA": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-10T02:00:11Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KT #793 - BIG JAY OAKERSON + ZAC BROWN + MIKE FINOIA",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "BWZjZuzY0CA"
+    },
     "BYVQfLi6wMA": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -3934,6 +4064,19 @@
       "updated_at": "2026-12-06T18:38:19.491812Z",
       "video_id": "C6jeqiKpflo"
     },
+    "CBl2YT5XzQs": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-12T15:23:22Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "BLADE RUNNER (1982) Breakdown | Ending Explained, Easter Eggs, Final Cut Differences & Book changes",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "CBl2YT5XzQs"
+    },
     "CCs2xR7GBIw": {
       "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
       "channel_name": "Diary of a Pro Gambler",
@@ -4000,7 +4143,7 @@
       "comment_id": "UgydMD_7ffECrz6JEr54AaABAg",
       "first_seen_at": "2026-12-01T01:30:52.633962Z",
       "like_count": 18,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 32 chapters.",
       "published_at": "2026-12-01T01:15:30Z",
@@ -4172,7 +4315,7 @@
       "first_seen_at": "2026-12-12T15:01:03.790110Z",
       "input_tokens": 10512,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 16 chapters.",
       "output_tokens": 2394,
@@ -4632,7 +4775,7 @@
       "first_seen_at": "2026-12-07T22:14:11.945380Z",
       "input_tokens": 13911,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 25 chapters.",
       "output_tokens": 2131,
@@ -5046,6 +5189,19 @@
       "updated_at": "2026-12-06T02:00:56.227195Z",
       "video_id": "GjhPcYEV1yk"
     },
+    "Gm1JAZ1dPTM": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-03T06:09:46Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KT #792 - JIMMY CARR + LUIS J GOMEZ + STEVE RANNAZZISI",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "Gm1JAZ1dPTM"
+    },
     "Gpk6uyJ7BrA": {
       "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
       "channel_name": "Diary of a Pro Gambler",
@@ -5071,6 +5227,19 @@
       "title": "America's First Alien Abduction | Ancient Aliens",
       "updated_at": "2026-12-12T17:15:37.999587Z",
       "video_id": "H09_SQxN5BI"
+    },
+    "H1NLpZm5zXA": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-01T02:00:09Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KT #796 - KELLY (ADAM RAY) + MIKE FEENEY + TIM BUTTERLY",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "H1NLpZm5zXA"
     },
     "H9rF1CSSh-w": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
@@ -5208,6 +5377,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:55:45.914450Z",
       "video_id": "HMe3rYJi-DE"
+    },
+    "HOzgpA4bBd0": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-21T14:27:16Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "WHY AVENGERS DOOMSDAY SUCKED",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "HOzgpA4bBd0"
     },
     "HRAqPspUjk8": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
@@ -5459,6 +5641,19 @@
       "updated_at": "2026-12-07T16:15:35.707066Z",
       "video_id": "I9aOUdF2j-E"
     },
+    "IHIxN-7Yzyk": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-16T22:57:15Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KINGDOM HEARTS 4!!! THE HAUNTED MANSION!!! FURRY SORA!!! #kingdomhearts #disney #thegameawards",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "IHIxN-7Yzyk"
+    },
     "IHtD1BUvurc": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -5594,6 +5789,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T18:15:23.229872Z",
       "video_id": "J-CQjxKFb_0"
+    },
+    "J-G0Jb3wT4M": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-11T13:20:52Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Avengers Vs X-Men Doomsday Fight Scene Breakdown, Soundtrack And Every New Trailer & Clip | Marvel",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "J-G0Jb3wT4M"
     },
     "J-yAnjkkTj8": {
       "channel_id": "UCAuE2kmXd4bXA5IEA3hXhkA",
@@ -5873,7 +6081,7 @@
       "comment_id": "UgxoonQZV-UWO6-yPTt4AaABAg",
       "first_seen_at": "2026-11-30T20:00:58.226083Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 19 chapters.",
       "published_at": "2026-11-30T19:15:31Z",
@@ -6065,7 +6273,7 @@
       "first_seen_at": "2026-12-05T17:53:44.091327Z",
       "input_tokens": 34038,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 36 chapters.",
       "output_tokens": 4263,
@@ -6184,6 +6392,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-18T11:32:38.804911Z",
       "video_id": "KcWG7Mo1CuU"
+    },
+    "KfIu3qgcjX8": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-14T02:00:08Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KT: Behind the Tape (Ep: 793 Big Jay Oakerson + Zac Brown + Mike Finoia)",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "KfIu3qgcjX8"
     },
     "KgqWyVVH4Oc": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
@@ -6532,6 +6753,19 @@
       "updated_at": "2026-11-29T14:12:21.406375Z",
       "video_id": "Lg735SHFudw"
     },
+    "Li4yDhUzcsA": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-16T00:32:48Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "DUNE Part 3 Ending Explained, Easter Eggs, Film Analysis, Messiah Book Differences & Spoiler Review",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "Li4yDhUzcsA"
+    },
     "Lm3at3skzTA": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
@@ -6544,6 +6778,19 @@
       "title": "UFO Whistleblower Drops Elon Musk BOMBSHELL",
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "Lm3at3skzTA"
+    },
+    "Lr8AejfDB3I": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-14T19:00:16Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "#Omega Seamaster from #NoTimeToDie #jamesbond",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "Lr8AejfDB3I"
     },
     "M0Mvb8CqP1s": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
@@ -6718,7 +6965,7 @@
       "comment_id": "UgzV2mv7cclQvuGXbwt4AaABAg",
       "first_seen_at": "2026-12-01T16:38:41.214092Z",
       "like_count": 4,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "published_at": "2026-12-01T09:34:20Z",
@@ -7382,7 +7629,7 @@
       "first_seen_at": "2026-12-11T17:12:05.421158Z",
       "input_tokens": 8561,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "output_tokens": 2384,
@@ -7430,7 +7677,7 @@
       "comment_id": "UgwlXyLP1qPtK3sp6Mh4AaABAg",
       "first_seen_at": "2026-12-05T15:06:03.170722Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 16 chapters.",
       "publicly_visible": true,
@@ -7475,6 +7722,19 @@
       "title": "America's Growing Wealth Divide | Ultimate Guide to the Presidents (S1, E5) | Full Episode",
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "PICOxPc2WdE"
+    },
+    "PQ2DloFWm70": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-15T20:02:08Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Recapping The Game Awards and MORE | Giant Bombcast 971: Butter Chicken Chalupa",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "PQ2DloFWm70"
     },
     "PTzREF97ptA": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
@@ -7690,6 +7950,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T05:27:11.627852Z",
       "video_id": "QAf_mNSuOaw"
+    },
+    "QD_U_AHGoYA": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-11T15:40:48Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "FALLOUT SEASON 3 Trailer Breakdown | Liberty Prime Explained, The Enclave, The Legion, Ghoul & More",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "QD_U_AHGoYA"
     },
     "QE8RUq-qiZI": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -9452,6 +9725,19 @@
       "updated_at": "2026-12-02T21:15:34.216328Z",
       "video_id": "X06bUsabmVI"
     },
+    "X4gtgahMn1s": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-12T14:01:02Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "#Spiderman #BrandNewDay 4k Steelbook #marvel",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "X4gtgahMn1s"
+    },
     "X6jH7wMaDxk": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -9689,6 +9975,19 @@
       "updated_at": "2026-11-29T18:43:26.739967Z",
       "video_id": "Xq4QJm7zCZg"
     },
+    "XrELNPQ5lSs": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-17T19:12:05Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Voicemail Dump Truck 234 | Riding for Ebenezer.mp3",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "XrELNPQ5lSs"
+    },
     "Xs86MHxiGWU": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -9697,7 +9996,7 @@
       "first_seen_at": "2026-12-07T21:23:32.824706Z",
       "input_tokens": 7696,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 12 chapters.",
       "output_tokens": 1352,
@@ -9891,7 +10190,7 @@
       "first_seen_at": "2026-12-07T17:04:34.920056Z",
       "input_tokens": 6279,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 7 chapters.",
       "output_tokens": 889,
@@ -9951,6 +10250,19 @@
       "title": "“This is your risk.”",
       "updated_at": "2026-12-14T15:31:36.288253Z",
       "video_id": "Ynh26rnrkGQ"
+    },
+    "Z-E65phDYiA": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-18T21:52:17Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Star Wars: Galactic Racer, Vampire Party, and YOUPF | Unprofessional Fridays 12/18/2026",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "Z-E65phDYiA"
     },
     "Z6nonhvicNE": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
@@ -10122,7 +10434,7 @@
       "comment_id": "UgyHPfdJhEbenbTg7A14AaABAg",
       "first_seen_at": "2026-12-01T00:45:34.401304Z",
       "like_count": 8,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 15 chapters.",
       "published_at": "2026-12-01T00:42:42Z",
@@ -10382,6 +10694,19 @@
       "title": "How one college football game nearly bankrupted DoorDash.",
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "_EFi5y_ULE4"
+    },
+    "_I0TpB_Kdls": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-16T21:07:26Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "BalDan's Wonderworld | 03 | Blight Club",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "_I0TpB_Kdls"
     },
     "_JMJYQiYv6I": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
@@ -10811,6 +11136,19 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "b2hbGFOg_iI"
     },
+    "bHuLgxWgNWM": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-10-31T01:00:09Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KT: Behind the Tape (Ep: 791 Jim Norton + Anthony Cumia)",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "bHuLgxWgNWM"
+    },
     "bKceG6tQc0M": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -10907,7 +11245,7 @@
       "comment_id": "UgzOfs1PRCapXQxldoZ4AaABAg",
       "first_seen_at": "2026-12-02T00:30:48.057018Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 18 chapters.",
       "publicly_visible": true,
@@ -11077,6 +11415,19 @@
       "updated_at": "2026-12-08T01:57:45.089186Z",
       "video_id": "cLqy8jjj2Xg"
     },
+    "cM9mhtUqZx4": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-16T22:21:01Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Mega Man Anniversary Special | Giant Bomb Talks Over",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "cM9mhtUqZx4"
+    },
     "cMQ_fr5qsTQ": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -11095,6 +11446,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-20T21:16:05.466023Z",
       "video_id": "cMQ_fr5qsTQ"
+    },
+    "cOulf_VvffI": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-05T02:00:07Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KT: Behind the Tape (Ep: 796 Kelly (Adam Ray) + Mike Feeney + Tim Butterly)",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "cOulf_VvffI"
     },
     "cat24Pzh-pI": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -11317,6 +11681,19 @@
       "updated_at": "2026-12-18T00:25:50.109345Z",
       "video_id": "dA7qMQp5jQg"
     },
+    "dIjaeUsXd9Q": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-10T16:33:06Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "A KNIGHT OF THE SEVEN KINGDOMS Season 2 Trailer Breakdown | Game Of Thrones Easter Eggs & Characters",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "dIjaeUsXd9Q"
+    },
     "dMBBOawFy_4": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -11411,6 +11788,19 @@
       "title": "🛸 Evidence of Conscious Contact Webinar | Tips For Contact | Lily Nova",
       "updated_at": "2026-11-29T21:58:16.917286Z",
       "video_id": "dfcpzSsVgkk"
+    },
+    "dpMo4_gkSWA": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-19T02:00:09Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KT: Behind the Tape (Ep: 798 Rick Ingraham + Orny Adams)",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "dpMo4_gkSWA"
     },
     "dpY7YzZo4kE": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
@@ -11553,7 +11943,7 @@
       "comment_id": "UgxawXDNi_YMsa-ZfNt4AaABAg",
       "first_seen_at": "2026-12-01T00:00:58.178063Z",
       "like_count": 52,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 62 chapters.",
       "published_at": "2026-11-30T22:15:05Z",
@@ -11818,7 +12208,7 @@
       "comment_id": "Ugzb_Gk-R9XKmf1xJsl4AaABAg",
       "first_seen_at": "2026-12-04T19:15:33.696994Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 38 chapters.",
       "publicly_visible": true,
@@ -11961,7 +12351,7 @@
       "comment_id": "Ugz9tMMUQMHw-jkUT3B4AaABAg",
       "first_seen_at": "2026-12-01T18:15:35.114950Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 17 chapters.",
       "published_at": "2026-12-01T18:00:13Z",
@@ -12137,6 +12527,19 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "gIsD3OJPIss"
     },
+    "gK2axNeRMIY": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-19T14:19:15Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "I Can’t Believe They Changed Dune Part 3 Like That | Full Movie Spoiler Review",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "gK2axNeRMIY"
+    },
     "gMrQqIy6bIg": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
       "channel_name": "HISTORY",
@@ -12220,6 +12623,19 @@
       "updated_at": "2026-12-14T16:55:38.373494Z",
       "video_id": "gY4iO-xaTEk"
     },
+    "g_sevSzQBlM": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-07T02:00:07Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KT: Behind the Tape (Ep: 792 Jimmy Carr + Luis J. Gomez + Steve Rannazzisi)",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "g_sevSzQBlM"
+    },
     "gadsRbkLleY": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
@@ -12258,7 +12674,7 @@
       "comment_id": "UgwxczCdSBj2PkYBQVx4AaABAg",
       "first_seen_at": "2026-12-01T00:00:58.178063Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "published_at": "2026-11-30T21:00:23Z",
@@ -12303,7 +12719,7 @@
       "comment_id": "UgzJCi_4rXUqDcSD5IZ4AaABAg",
       "first_seen_at": "2026-12-01T01:45:33.881036Z",
       "like_count": 5,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 13 chapters.",
       "published_at": "2026-12-01T01:45:00Z",
@@ -12420,6 +12836,19 @@
       "title": "Dvojnásobný olympionik Klammert o kariéře, Krpálkovi a judu v MMA | BREAKDOWN Speciál",
       "updated_at": "2026-12-01T16:39:34.079906Z",
       "video_id": "hApVay-lUZ4"
+    },
+    "hEY6S__24kM": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-17T16:29:25Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "I Can’t Believe What Happens in Avengers Doomsday (Spoiler Review)",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "hEY6S__24kM"
     },
     "hGv96hcF7Js": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
@@ -12710,6 +13139,19 @@
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "iMbdW3FBV94"
     },
+    "iR1U1L5Diqw": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-18T17:11:36Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "The Legend of Zelda Movie Getting a Direct Next Week | Game Mess Mornings 12/17/2026",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "iR1U1L5Diqw"
+    },
     "iV5KpLniwVs": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -12935,7 +13377,7 @@
       "comment_id": "UgzMmdhBh_55cnED4XN4AaABAg",
       "first_seen_at": "2026-12-02T00:00:57.813692Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 15 chapters.",
       "published_at": "2026-12-01T23:47:05Z",
@@ -13045,6 +13487,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:43:07.945625Z",
       "video_id": "jv92XSW5NQE"
+    },
+    "jx4ai7KsW10": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-16T17:01:15Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "NEW Nintendo Direct Coming in January | Game Mess Mornings 12/16/2026",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "jx4ai7KsW10"
     },
     "jzqc2C7FFqg": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -13767,6 +14222,19 @@
       "updated_at": "2026-12-04T02:30:55.141822Z",
       "video_id": "mYh1JGnMRH4"
     },
+    "mZZW-Ol2DyU": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-11-21T02:00:07Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KT: Behind the Tape (Ep: 794 Chris O'Connor + Tommy Pope)",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "mZZW-Ol2DyU"
+    },
     "mexnVn7PxA0": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -13929,6 +14397,19 @@
       "updated_at": "2026-12-06T18:37:41.139412Z",
       "video_id": "nSTG4sfBI2I"
     },
+    "nWrfZO1BEms": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-11T04:28:21Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "The Game Awards 2026 | Giant Bomb Talks Over",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "nWrfZO1BEms"
+    },
     "nepKKz-MzFM": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
@@ -13973,6 +14454,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-09T00:05:28.414247Z",
       "video_id": "nhvnqVCVyh8"
+    },
+    "niQewPTY1xM": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-15T02:00:10Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KT #798 - RICK INGRAHAM + ORNY ADAMS",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "niQewPTY1xM"
     },
     "nsSfW7IOiqk": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -14027,7 +14521,7 @@
       "first_seen_at": "2026-12-11T16:04:54.635052Z",
       "input_tokens": 10358,
       "like_count": 1,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 15 chapters.",
       "output_tokens": 1394,
@@ -14120,7 +14614,7 @@
       "comment_id": "Ugz0glDp1HHNxGlf0iJ4AaABAg",
       "first_seen_at": "2026-12-04T19:15:33.696994Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 74 chapters.",
       "publicly_visible": true,
@@ -14459,6 +14953,19 @@
       "updated_at": "2026-12-16T17:18:03.102081Z",
       "video_id": "pHxhJnI0CvA"
     },
+    "pPGXbaNqU4I": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-08T02:00:06Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "KT #797 - JOE DEROSA + HEIDI",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "pPGXbaNqU4I"
+    },
     "pQKqoMBLeUQ": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -14510,6 +15017,19 @@
       "title": "Why a Bitcoin Rally Is Key to Altcoin Season",
       "updated_at": "2026-12-05T16:53:06.361614Z",
       "video_id": "pYsCzyWm0qs"
+    },
+    "pZNmOG94CRY": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-16T17:31:49Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "AVENGERS DOOMSDAY Ending Explained | Full Movie Breakdown, Secret Wars Post Credits Scene & Review",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "pZNmOG94CRY"
     },
     "pb3lyT4T6Hk": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -14641,13 +15161,26 @@
       "updated_at": "2026-12-21T00:20:27.742351Z",
       "video_id": "q2usAvKErdQ"
     },
+    "q4FCwPxcUGc": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-10T13:26:48Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "The CIVIL WAR at DC Studios Exposed | James Gunn Vs Matt Reeves Over Batman",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "q4FCwPxcUGc"
+    },
     "q89QnSONR9Y": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
       "comment_id": "UgzPl7o8Yp2VXIIVrWR4AaABAg",
       "first_seen_at": "2026-12-02T05:15:33.337801Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 19 chapters.",
       "publicly_visible": true,
@@ -15027,7 +15560,7 @@
       "comment_id": "UgxXkJz1U6WppvOeg0V4AaABAg",
       "first_seen_at": "2026-12-01T13:15:36.648250Z",
       "like_count": 27,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 24 chapters.",
       "published_at": "2026-12-01T13:00:35Z",
@@ -15153,7 +15686,7 @@
       "first_seen_at": "2026-12-11T15:47:24.769464Z",
       "input_tokens": 8798,
       "like_count": 4,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 12 chapters.",
       "output_tokens": 1039,
@@ -15528,6 +16061,19 @@
       "title": "Ethan Just F**king Destroyed Hasan… #530",
       "updated_at": "2026-11-29T15:54:53.373166Z",
       "video_id": "stfWsRPiuoY"
+    },
+    "sv5N-MvlsOI": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-18T19:19:33Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "World of Grubbcraft | 04",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "sv5N-MvlsOI"
     },
     "sw5UInlYJo4": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
@@ -15905,7 +16451,7 @@
       "comment_id": "Ugx3p80ZDhQX1OYOb9d4AaABAg",
       "first_seen_at": "2026-11-30T20:15:36.620895Z",
       "like_count": 6,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 18 chapters.",
       "published_at": "2026-11-30T18:00:38Z",
@@ -16001,7 +16547,7 @@
       "comment_id": "UgyThzod9KDSDWUfhF14AaABAg",
       "first_seen_at": "2026-12-01T17:06:38.473547Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 12 chapters.",
       "published_at": "2026-12-01T15:30:15Z",
@@ -16052,7 +16598,7 @@
       "comment_id": "Ugx8YHZ8oHxlHw7XaX14AaABAg",
       "first_seen_at": "2026-12-01T17:08:51.924649Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 20 chapters.",
       "published_at": "2026-12-01T15:00:27Z",
@@ -16279,7 +16825,7 @@
       "comment_id": "UgyAcMcwfIqADQ7s_CR4AaABAg",
       "first_seen_at": "2026-12-02T00:15:35.270385Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 18 chapters.",
       "published_at": "2026-12-01T21:45:07Z",
@@ -16846,6 +17392,19 @@
       "updated_at": "2026-12-05T18:05:40.776132Z",
       "video_id": "wq0o8pFz_gc"
     },
+    "wrCcjZ__R0U": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-16T18:48:48Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Grubb's Mystery Box of Famicom Games",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "wrCcjZ__R0U"
+    },
     "wrp7MaKca58": {
       "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
       "channel_name": "Diary of a Pro Gambler",
@@ -17179,6 +17738,19 @@
       "updated_at": "2026-11-29T19:09:48.003390Z",
       "video_id": "x_iGXvD04KM"
     },
+    "xrhu7qoVxtY": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-20T12:00:59Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Salem's Lot Breakdown (1979) Breakdown | Ending Explained, Book Differences And Things You Missed",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "xrhu7qoVxtY"
+    },
     "xuXQUL43tgs": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
       "channel_name": "Benjamin Cowen",
@@ -17340,6 +17912,19 @@
       "title": "TAKHLE UŽ NE! Co teď po druhé KO prohře čeká Jiřího Procházku? | Breakdown Reakce",
       "updated_at": "2026-12-01T16:39:34.079906Z",
       "video_id": "yPVYQO51jGo"
+    },
+    "yW8WS_qLo7A": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-21T15:00:40.854224Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-17T17:05:53Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Marathon Partially Going Free-to-Play | Game Mess Mornings 12/17/2026",
+      "updated_at": "2026-12-21T15:00:40.854224Z",
+      "video_id": "yW8WS_qLo7A"
     },
     "yYWIsjbwSBo": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
@@ -17514,7 +18099,7 @@
       "comment_id": "UgxRAeV-UR4VoGcytk94AaABAg",
       "first_seen_at": "2026-12-02T00:15:35.270385Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-21T08:07:32.713851Z",
+      "metrics_updated_at": "2026-12-21T15:00:11.383396Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 12 chapters.",
       "published_at": "2026-12-01T21:15:27Z",

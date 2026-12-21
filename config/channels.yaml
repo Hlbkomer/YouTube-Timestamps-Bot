@@ -284,6 +284,36 @@ channels:
   min_duration_minutes: 15
   languages:
   - en
+- name: Giant Bomb
+  channel_id: UCmeds0MLhjfkjD_5acPnFlQ
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-21'
+  comment_mode: comment
+  category: gaming-commentary
+  min_duration_minutes: 15
+  languages:
+  - en
+- name: Kill Tony
+  channel_id: UCwzCMiicL-hBUzyjWiJaseg
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-21'
+  comment_mode: comment
+  category: comedy-interviews
+  min_duration_minutes: 15
+  languages:
+  - en
+- name: Heavy Spoilers
+  channel_id: UCq3hT5JPPKy87JGbDls_5BQ
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-21'
+  comment_mode: comment
+  category: wildcard
+  min_duration_minutes: 15
+  languages:
+  - en
 rejected_channels:
 - UC4aJMVRrycBeOVEuidU4XVQ
 - UCzwCEE_PchiBULMnAJqhGVg
