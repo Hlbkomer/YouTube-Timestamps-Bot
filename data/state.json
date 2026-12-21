@@ -867,12 +867,12 @@
       "channel_name": "Post Disclosure World",
       "first_seen_at": "2026-12-20T18:11:43.784241Z",
       "note": "youtube-transcript-api-direct found no transcript yet for 1mNthxL87Og: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=1mNthxL87Og! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "published_at": "2026-12-20T17:54:15Z",
-      "retry_count": 21,
+      "published_at": "2026-12-20T23:48:38Z",
+      "retry_count": 22,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "What's 2027 REALLY About?",
-      "updated_at": "2026-12-20T23:46:58.648130Z",
+      "updated_at": "2026-12-21T00:03:43.417388Z",
       "video_id": "1mNthxL87Og"
     },
     "1ufzB3nB98Y": {
