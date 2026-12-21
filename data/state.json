@@ -74,7 +74,7 @@
     "2026-12-18": 17,
     "2026-12-19": 9,
     "2026-12-20": 14,
-    "2026-12-21": 7
+    "2026-12-21": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5672,6 +5672,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-06T17:15:34.533625Z",
       "video_id": "IHtD1BUvurc"
+    },
+    "IdoFGvppORE": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.048861,
+      "first_seen_at": "2026-12-21T20:05:48.678366Z",
+      "input_tokens": 23579,
+      "model": "gemini-helium",
+      "note": "Published 26 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1799,
+      "published_at": "2026-12-21T19:47:24Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 854,
+      "title": "I Played the AI Game That Blew Up on Steam",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-21T20:05:48.678366Z",
+      "video_id": "IdoFGvppORE"
     },
     "IeCEMjHmd4Q": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
