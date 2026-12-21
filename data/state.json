@@ -6571,6 +6571,19 @@
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "M5D8_MxdrNA"
     },
+    "M8SuPxnk5Cw": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-21T04:14:19.147573Z",
+      "note": "Duration 594s is below minimum 900s.",
+      "published_at": "2026-12-21T03:31:36Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "DXY Faces Resistance",
+      "updated_at": "2026-12-21T04:14:19.147573Z",
+      "video_id": "M8SuPxnk5Cw"
+    },
     "M8m8YptZ6gU": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
