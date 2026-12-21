@@ -74,7 +74,7 @@
     "2026-12-18": 17,
     "2026-12-19": 9,
     "2026-12-20": 14,
-    "2026-12-21": 2
+    "2026-12-21": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -7196,6 +7196,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-18T20:32:18.809239Z",
       "video_id": "OG0eYkKI7hY"
+    },
+    "OIdfpJCQAaM": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.023129,
+      "first_seen_at": "2026-12-21T10:20:51.144626Z",
+      "input_tokens": 25539,
+      "model": "gemini-helium",
+      "note": "Published 23 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1060,
+      "published_at": "2026-12-21T10:17:21Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Štummerův titulový souboj, demolice KSW šampionů a PFL | BREAKDOWN #286",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-21T10:20:51.144626Z",
+      "video_id": "OIdfpJCQAaM"
     },
     "OMxdrALf8D4": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
