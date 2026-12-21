@@ -11607,6 +11607,19 @@
       "updated_at": "2026-12-09T14:21:42.545464Z",
       "video_id": "cbYdH6mIgOA"
     },
+    "ccId9oMarBU": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-21T22:36:12.181440Z",
+      "note": "Duration 52s is below minimum 900s.",
+      "published_at": "2026-12-21T22:15:42Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "IntoTheCryptoVerse.com use code: “HOLIDAY”",
+      "updated_at": "2026-12-21T22:36:12.181440Z",
+      "video_id": "ccId9oMarBU"
+    },
     "ce9u329znpw": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
       "channel_name": "HISTORY",
