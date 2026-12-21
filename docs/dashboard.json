@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T00:20:43.875288+00:00",
+  "generated_at": "2026-12-21T00:37:28.479114+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-21T00:20:26Z",
+    "mac_heartbeat_utc": "2026-12-21T00:37:21Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 211,
@@ -151,10 +151,10 @@
     {
       "video_id": "1mNthxL87Og",
       "channel_name": "Post Disclosure World",
-      "title": "What’s REALLY Coming in 2027? | UFO Disclosure",
+      "title": "The UFO Disclosure Story Just Took a STRANGE Turn",
       "status": "pending_transcript",
-      "retry_count": 23,
-      "updated_at": "2026-12-21T00:20:27.742351+00:00",
+      "retry_count": 24,
+      "updated_at": "2026-12-21T00:37:23.031961+00:00",
       "note": "youtube-transcript-api-direct found no transcript yet for 1mNthxL87Og: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=1mNthxL87Og! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
     }
   ],
