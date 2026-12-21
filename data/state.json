@@ -74,7 +74,7 @@
     "2026-12-18": 17,
     "2026-12-19": 9,
     "2026-12-20": 14,
-    "2026-12-21": 9
+    "2026-12-21": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6900,6 +6900,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-07T23:40:14.270393Z",
       "video_id": "M8m8YptZ6gU"
+    },
+    "MB-dIsrXWN4": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.031602,
+      "first_seen_at": "2026-12-21T22:19:18.273026Z",
+      "input_tokens": 17273,
+      "model": "gemini-helium",
+      "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 759,
+      "published_at": "2026-12-21T22:00:20Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Gaming is turning into Hollywood..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-21T22:19:18.273026Z",
+      "video_id": "MB-dIsrXWN4"
     },
     "MIJHJ6Innpg": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
