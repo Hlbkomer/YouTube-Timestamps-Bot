@@ -76,7 +76,7 @@
     "2026-12-19": 9,
     "2026-12-20": 14,
     "2026-12-21": 10,
-    "2026-12-22": 12
+    "2026-12-22": 13
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2628,6 +2628,25 @@
       "title": "PHOENIX WRIGHT IS BACK!!! #aceattorney #gaming #thegameawards",
       "updated_at": "2026-12-21T15:00:40.854224Z",
       "video_id": "6WlfRqZKInU"
+    },
+    "6XL5RtYNyTc": {
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "estimated_cost_usd": 0.018808,
+      "first_seen_at": "2026-12-22T22:34:12.290377Z",
+      "input_tokens": 17608,
+      "model": "gemini-helium",
+      "note": "Published 13 chapters to shared library.",
+      "output_tokens": 1494,
+      "published_at": "2026-12-22T15:30:07Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 987,
+      "title": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-22T22:34:12.290377Z",
+      "video_id": "6XL5RtYNyTc"
     },
     "6jdaXp0iwtw": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
