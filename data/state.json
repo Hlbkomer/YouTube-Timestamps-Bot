@@ -76,7 +76,7 @@
     "2026-12-19": 9,
     "2026-12-20": 14,
     "2026-12-21": 10,
-    "2026-12-22": 6
+    "2026-12-22": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2136,6 +2136,25 @@
       "title": "Frequency Healing | Aha Halo Scalar Wave Device For Health | John White",
       "updated_at": "2026-11-29T21:58:16.917286Z",
       "video_id": "5VpRuE8BJCA"
+    },
+    "5_ntBplhdB4": {
+      "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
+      "channel_name": "Nuxanor",
+      "estimated_cost_usd": 0.034416,
+      "first_seen_at": "2026-12-22T15:04:16.962266Z",
+      "input_tokens": 34113,
+      "model": "gemini-helium",
+      "note": "Published 34 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2355,
+      "published_at": "2026-12-22T15:00:04Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1040,
+      "title": "🚨 TRUMP JUST PUT RUBIO IN CHARGE... IMMEDIATELY EVERYTHING CHANGED 🚨",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-22T15:04:16.962266Z",
+      "video_id": "5_ntBplhdB4"
     },
     "5iM0qNBE27o": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
@@ -5559,11 +5578,11 @@
       "first_seen_at": "2026-12-22T14:13:56.348762Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-22T14:00:09Z",
-      "retry_count": 3,
+      "retry_count": 4,
       "shared_published": false,
       "status": "pending_live",
       "title": "Giant Bomb's Game of the Year 2026 | Day 1",
-      "updated_at": "2026-12-22T14:47:23.129866Z",
+      "updated_at": "2026-12-22T15:04:16.962266Z",
       "video_id": "HlU-yuns6KY"
     },
     "Hm-Dgqga_jQ": {
