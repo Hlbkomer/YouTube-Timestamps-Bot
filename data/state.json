@@ -9,7 +9,7 @@
     "2026-12-09": 5,
     "2026-12-10": 6,
     "2026-12-11": 2,
-    "2026-12-22": 1
+    "2026-12-22": 2
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -76,7 +76,7 @@
     "2026-12-19": 9,
     "2026-12-20": 14,
     "2026-12-21": 10,
-    "2026-12-22": 5
+    "2026-12-22": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5559,11 +5559,11 @@
       "first_seen_at": "2026-12-22T14:13:56.348762Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-22T14:00:09Z",
-      "retry_count": 2,
+      "retry_count": 3,
       "shared_published": false,
       "status": "pending_live",
       "title": "Giant Bomb's Game of the Year 2026 | Day 1",
-      "updated_at": "2026-12-22T14:30:40.793200Z",
+      "updated_at": "2026-12-22T14:47:23.129866Z",
       "video_id": "HlU-yuns6KY"
     },
     "Hm-Dgqga_jQ": {
@@ -18091,6 +18091,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-11-29T19:09:48.003390Z",
       "video_id": "x_iGXvD04KM"
+    },
+    "xbdnJdgumes": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "estimated_cost_usd": 0.012555,
+      "first_seen_at": "2026-12-22T14:47:23.129866Z",
+      "input_tokens": 6305,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 413,
+      "published_at": "2026-12-22T14:28:11Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "What REALLY went wrong on Avengers Doomsday",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-22T14:47:23.129866Z",
+      "video_id": "xbdnJdgumes"
     },
     "xrhu7qoVxtY": {
       "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
