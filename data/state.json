@@ -76,7 +76,7 @@
     "2026-12-19": 9,
     "2026-12-20": 14,
     "2026-12-21": 10,
-    "2026-12-22": 2
+    "2026-12-22": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8614,14 +8614,20 @@
     "RqbInrQhc8I": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
       "channel_name": "Michael Bisping Podcast",
+      "estimated_cost_usd": 0.034637,
       "first_seen_at": "2026-12-22T02:48:32.699463Z",
-      "note": "Video is currently 'live'; will re-check later.",
+      "input_tokens": 40913,
+      "model": "gemini-helium",
+      "note": "Published 28 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1054,
       "published_at": "2026-12-22T03:30:09Z",
       "retry_count": 11,
-      "shared_published": false,
-      "status": "pending_live",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
       "title": "BISPING'S BELIEVE YOU ME Podcast:  714: UFC Ref Tells All Ft. Joe Pyfer & Marc Goddard",
-      "updated_at": "2026-12-22T05:36:28.732011Z",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-22T05:53:09.251760Z",
       "video_id": "RqbInrQhc8I"
     },
     "RwYz8XhZiu0": {
