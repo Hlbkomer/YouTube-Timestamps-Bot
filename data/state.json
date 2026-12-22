@@ -76,7 +76,7 @@
     "2026-12-19": 9,
     "2026-12-20": 14,
     "2026-12-21": 10,
-    "2026-12-22": 13
+    "2026-12-22": 14
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1505,6 +1505,25 @@
       "title": "Wie dieser Junge die USA gehackt hat",
       "updated_at": "2026-12-06T18:34:46.908196Z",
       "video_id": "3eJ2KhzWZVM"
+    },
+    "3lPBuU1SEuk": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.028982,
+      "first_seen_at": "2026-12-22T23:27:21.155043Z",
+      "input_tokens": 33862,
+      "model": "gemini-helium",
+      "note": "Published 27 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 956,
+      "published_at": "2026-12-22T23:00:31Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "WTF IS CHATGPT DOING?",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-22T23:27:21.155043Z",
+      "video_id": "3lPBuU1SEuk"
     },
     "3p1gnAW6UP0": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
