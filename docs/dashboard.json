@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T05:19:49.603813+00:00",
+  "generated_at": "2026-12-22T05:36:31.315316+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-22T05:19:45Z",
+    "mac_heartbeat_utc": "2026-12-22T05:36:27Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 211,
@@ -153,8 +153,8 @@
       "channel_name": "Michael Bisping Podcast",
       "title": "BISPING'S BELIEVE YOU ME Podcast:  714: UFC Ref Tells All Ft. Joe Pyfer & Marc Goddard",
       "status": "pending_live",
-      "retry_count": 10,
-      "updated_at": "2026-12-22T05:19:46.617290+00:00",
+      "retry_count": 11,
+      "updated_at": "2026-12-22T05:36:28.732011+00:00",
       "note": "Video is currently 'live'; will re-check later."
     }
   ],
