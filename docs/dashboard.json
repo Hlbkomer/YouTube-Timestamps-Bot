@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T10:20:12.079339+00:00",
+  "generated_at": "2026-12-22T10:53:44.291527+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-22T10:20:07Z",
+    "mac_heartbeat_utc": "2026-12-22T10:53:27Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 211,
@@ -14,12 +14,12 @@
       "remaining_credits": 589
     },
     "gemini_usage": {
-      "tracked_videos": 380,
-      "total_input_tokens": 9339914,
-      "total_output_tokens": 979131,
+      "tracked_videos": 381,
+      "total_input_tokens": 9353496,
+      "total_output_tokens": 979832,
       "total_thoughts_tokens": 637770,
-      "total_cost_usd": 8.1127,
-      "today_cost_usd": 0.0827,
+      "total_cost_usd": 8.1255,
+      "today_cost_usd": 0.0955,
       "avg_cost_per_video": 0.0213
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 3,
+    "chapters_today": 4,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 455,
-    "total_shared_library": 527,
-    "archived_transcripts_count": 257,
+    "total_db_only": 456,
+    "total_shared_library": 528,
+    "archived_transcripts_count": 258,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 346,
+      "direct": 347,
       "supadata": 172,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-22",
       "comments": 0,
-      "db_only": 3,
-      "total": 3
+      "db_only": 4,
+      "total": 4
     }
   ],
   "queue_items": [],
@@ -431,7 +431,7 @@
       ],
       "comments_today": 0,
       "posted_count": 3,
-      "db_only_count": 18,
+      "db_only_count": 19,
       "total_likes": 8,
       "avg_likes": 2.67,
       "checked_comments": 3,
@@ -797,6 +797,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "e5YigsSYitA",
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "title": "Vyprávění o turnaji UFC Praha - nezapomenutelný zážitek, který nastavil laťku | Breakdown Speciál",
+      "status": "published_db_only",
+      "updated_at": "2026-12-22T10:53:28.697839+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 16,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 13582,
+      "output_tokens": 701,
+      "estimated_cost_usd": 0.012815,
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "RqbInrQhc8I",
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
@@ -2776,26 +2796,6 @@
       "output_tokens": 1676,
       "estimated_cost_usd": 0.014882,
       "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "y7vXMCSaDYU",
-      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "UFC 335 OUTSHINES AJ vs Fury, Dana White Real Winner of Weekend; Ariel Helwani Surprising Revelation",
-      "status": "published_db_only",
-      "updated_at": "2026-12-15T01:04:50.191531+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 12,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 10601,
-      "output_tokens": 1410,
-      "estimated_cost_usd": 0.013238,
-      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
