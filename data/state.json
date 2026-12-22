@@ -74,7 +74,8 @@
     "2026-12-18": 17,
     "2026-12-19": 9,
     "2026-12-20": 14,
-    "2026-12-21": 10
+    "2026-12-21": 10,
+    "2026-12-22": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2951,6 +2952,25 @@
       "title": "TRUMP JUST POSTED A HEATER 😂😂",
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "7c4V6eN-qSk"
+    },
+    "7gdSWamKBi4": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.008173,
+      "first_seen_at": "2026-12-22T00:16:22.683844Z",
+      "input_tokens": 9482,
+      "model": "gemini-helium",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 283,
+      "published_at": "2026-12-22T00:00:34Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "BIGGEST FREAK ON THE INTERNET JUST GOT EXPOSED... HOLY SH*T.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-22T00:16:22.683844Z",
+      "video_id": "7gdSWamKBi4"
     },
     "7ph99mEQrTY": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -7456,6 +7476,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T17:59:38.430827Z",
       "video_id": "O52aLL8ycGU"
+    },
+    "O7cQ5ikcki8": {
+      "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
+      "channel_name": "Kill Tony",
+      "first_seen_at": "2026-12-22T00:16:22.683844Z",
+      "note": "Video is currently 'upcoming'; will re-check later.",
+      "published_at": "2026-12-21T22:49:35Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_live",
+      "title": "KT #799 - JOE ROGAN + JOEY DIAZ",
+      "updated_at": "2026-12-22T00:16:22.683844Z",
+      "video_id": "O7cQ5ikcki8"
     },
     "O8zkZUahTnk": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
