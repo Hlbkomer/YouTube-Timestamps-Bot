@@ -10378,6 +10378,19 @@
       "updated_at": "2026-12-09T17:11:49.588395Z",
       "video_id": "Xv2ULj14dto"
     },
+    "XxW1KzUENe4": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-22T22:03:44.878352Z",
+      "note": "Duration 738s is below minimum 900s.",
+      "published_at": "2026-12-22T21:42:22Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Bitcoin: An Expression of Excess Liquidity",
+      "updated_at": "2026-12-22T22:03:44.878352Z",
+      "video_id": "XxW1KzUENe4"
+    },
     "XyXBwO5jYpw": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
