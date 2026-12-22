@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T01:58:29.119314+00:00",
+  "generated_at": "2026-12-22T02:15:12.275617+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-22T01:58:24Z",
+    "mac_heartbeat_utc": "2026-12-22T02:15:06Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 211,
@@ -153,9 +153,9 @@
       "channel_name": "Kill Tony",
       "title": "KT #799 - JOE ROGAN + JOEY DIAZ",
       "status": "pending_live",
-      "retry_count": 7,
-      "updated_at": "2026-12-22T01:58:25.525915+00:00",
-      "note": "Video is currently 'upcoming'; will re-check later."
+      "retry_count": 8,
+      "updated_at": "2026-12-22T02:15:07.902148+00:00",
+      "note": "Video is currently 'live'; will re-check later."
     }
   ],
   "channels": [
