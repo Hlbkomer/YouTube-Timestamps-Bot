@@ -4293,6 +4293,19 @@
       "updated_at": "2026-11-30T23:30:48.253426Z",
       "video_id": "CUpdqilOHac"
     },
+    "CbIjgcwIcBY": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-22T20:22:33.445937Z",
+      "note": "Duration 68s is below minimum 900s.",
+      "published_at": "2026-12-22T20:00:15Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "AI JUST SAVED WARHAMMER 40k 😂🫵",
+      "updated_at": "2026-12-22T20:22:33.445937Z",
+      "video_id": "CbIjgcwIcBY"
+    },
     "Cdxp2NLtLys": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
