@@ -4711,6 +4711,19 @@
       "updated_at": "2026-12-04T19:15:33.696994Z",
       "video_id": "ENyolKjrIG4"
     },
+    "EVmcdev64H4": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-22T23:10:38.986630Z",
+      "note": "Duration 101s is below minimum 900s.",
+      "published_at": "2026-12-22T23:00:09Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "THE GREATEST GAY JOKE EVER TOLD IN SPACE KING 😂😂😂",
+      "updated_at": "2026-12-22T23:10:38.986630Z",
+      "video_id": "EVmcdev64H4"
+    },
     "Elpn7bz-zsk": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
