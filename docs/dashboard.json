@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T02:31:55.117336+00:00",
+  "generated_at": "2026-12-22T02:48:36.549851+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-22T02:31:49Z",
+    "mac_heartbeat_utc": "2026-12-22T02:48:31Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 211,
@@ -49,7 +49,7 @@
       "cached": 0
     },
     "queue_counts": {
-      "pending_live": 1,
+      "pending_live": 2,
       "pending_transcript": 0,
       "pending_publish": 0,
       "failed": 0
@@ -153,9 +153,18 @@
       "channel_name": "Kill Tony",
       "title": "KT #799 - JOE ROGAN + JOEY DIAZ",
       "status": "pending_live",
-      "retry_count": 9,
-      "updated_at": "2026-12-22T02:31:50.630288+00:00",
+      "retry_count": 10,
+      "updated_at": "2026-12-22T02:48:32.699463+00:00",
       "note": "Video is currently 'live'; will re-check later."
+    },
+    {
+      "video_id": "RqbInrQhc8I",
+      "channel_name": "Michael Bisping Podcast",
+      "title": "BISPING'S BELIEVE YOU ME Podcast:  714: UFC Ref Tells All Ft. Joe Pyfer & Marc Goddard",
+      "status": "pending_live",
+      "retry_count": 1,
+      "updated_at": "2026-12-22T02:48:32.699463+00:00",
+      "note": "Video is currently 'upcoming'; will re-check later."
     }
   ],
   "channels": [

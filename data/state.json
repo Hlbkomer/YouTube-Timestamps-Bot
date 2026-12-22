@@ -7483,11 +7483,11 @@
       "first_seen_at": "2026-12-22T00:16:22.683844Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-22T02:00:08Z",
-      "retry_count": 9,
+      "retry_count": 10,
       "shared_published": false,
       "status": "pending_live",
       "title": "KT #799 - JOE ROGAN + JOEY DIAZ",
-      "updated_at": "2026-12-22T02:31:50.630288Z",
+      "updated_at": "2026-12-22T02:48:32.699463Z",
       "video_id": "O7cQ5ikcki8"
     },
     "O8zkZUahTnk": {
@@ -8603,6 +8603,19 @@
       "title": "Why The Steelers Got Punched In Cleveland And How To Respond Ep 142",
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "Rn7K-KfMeuc"
+    },
+    "RqbInrQhc8I": {
+      "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
+      "channel_name": "Michael Bisping Podcast",
+      "first_seen_at": "2026-12-22T02:48:32.699463Z",
+      "note": "Video is currently 'upcoming'; will re-check later.",
+      "published_at": "2026-12-22T02:16:49Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_live",
+      "title": "BISPING'S BELIEVE YOU ME Podcast:  714: UFC Ref Tells All Ft. Joe Pyfer & Marc Goddard",
+      "updated_at": "2026-12-22T02:48:32.699463Z",
+      "video_id": "RqbInrQhc8I"
     },
     "RwYz8XhZiu0": {
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
