@@ -76,7 +76,7 @@
     "2026-12-19": 9,
     "2026-12-20": 14,
     "2026-12-21": 10,
-    "2026-12-22": 7
+    "2026-12-22": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5578,11 +5578,11 @@
       "first_seen_at": "2026-12-22T14:13:56.348762Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-22T14:00:09Z",
-      "retry_count": 5,
+      "retry_count": 6,
       "shared_published": false,
       "status": "pending_live",
       "title": "Giant Bomb's Game of the Year 2026 | Day 1",
-      "updated_at": "2026-12-22T15:21:15.184853Z",
+      "updated_at": "2026-12-22T15:37:56.554990Z",
       "video_id": "HlU-yuns6KY"
     },
     "Hm-Dgqga_jQ": {
@@ -8840,6 +8840,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-11-29T22:26:40.250697Z",
       "video_id": "SDTn_cgUdZw"
+    },
+    "SE2PixGHREg": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.009397,
+      "first_seen_at": "2026-12-22T15:37:56.554990Z",
+      "input_tokens": 10809,
+      "model": "gemini-helium",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 344,
+      "published_at": "2026-12-22T15:30:32Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Hasan & His Orbiters Just Got Destroyed..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-22T15:37:56.554990Z",
+      "video_id": "SE2PixGHREg"
     },
     "SFkr4lFrZuk": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
