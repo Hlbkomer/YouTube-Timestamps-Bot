@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T15:38:10.320652+00:00",
+  "generated_at": "2026-12-22T15:54:52.141827+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-22T15:37:55Z",
+    "mac_heartbeat_utc": "2026-12-22T15:54:47Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 211,
@@ -153,8 +153,8 @@
       "channel_name": "Giant Bomb",
       "title": "Giant Bomb's Game of the Year 2026 | Day 1",
       "status": "pending_live",
-      "retry_count": 6,
-      "updated_at": "2026-12-22T15:37:56.554990+00:00",
+      "retry_count": 7,
+      "updated_at": "2026-12-22T15:54:48.113986+00:00",
       "note": "Video is currently 'live'; will re-check later."
     }
   ],
