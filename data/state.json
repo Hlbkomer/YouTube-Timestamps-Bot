@@ -8,7 +8,8 @@
     "2026-12-08": 7,
     "2026-12-09": 5,
     "2026-12-10": 6,
-    "2026-12-11": 2
+    "2026-12-11": 2,
+    "2026-12-22": 1
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -75,7 +76,7 @@
     "2026-12-19": 9,
     "2026-12-20": 14,
     "2026-12-21": 10,
-    "2026-12-22": 1
+    "2026-12-22": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -7480,14 +7481,20 @@
     "O7cQ5ikcki8": {
       "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
       "channel_name": "Kill Tony",
+      "estimated_cost_usd": 0.039897,
       "first_seen_at": "2026-12-22T00:16:22.683844Z",
-      "note": "Video is currently 'live'; will re-check later.",
+      "input_tokens": 40996,
+      "model": "gemini-helium",
+      "note": "Published 31 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2440,
       "published_at": "2026-12-22T02:00:08Z",
       "retry_count": 15,
-      "shared_published": false,
-      "status": "pending_live",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1354,
       "title": "KT #799 - JOE ROGAN + JOEY DIAZ",
-      "updated_at": "2026-12-22T04:12:06.572416Z",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-22T04:28:48.935936Z",
       "video_id": "O7cQ5ikcki8"
     },
     "O8zkZUahTnk": {
@@ -8610,11 +8617,11 @@
       "first_seen_at": "2026-12-22T02:48:32.699463Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-22T03:30:09Z",
-      "retry_count": 6,
+      "retry_count": 7,
       "shared_published": false,
       "status": "pending_live",
       "title": "BISPING'S BELIEVE YOU ME Podcast:  714: UFC Ref Tells All Ft. Joe Pyfer & Marc Goddard",
-      "updated_at": "2026-12-22T04:12:06.572416Z",
+      "updated_at": "2026-12-22T04:28:48.935936Z",
       "video_id": "RqbInrQhc8I"
     },
     "RwYz8XhZiu0": {
