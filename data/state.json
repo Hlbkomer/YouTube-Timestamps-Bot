@@ -1849,6 +1849,19 @@
       "updated_at": "2026-12-07T19:31:46.252508Z",
       "video_id": "4lmiRzROTZg"
     },
+    "4nwRcR8hgW4": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-22T14:13:56.348762Z",
+      "note": "Duration 72s is below minimum 900s.",
+      "published_at": "2026-12-22T14:00:29Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "WE ARE SEEING MAGIC HAPPEN 😂😂",
+      "updated_at": "2026-12-22T14:13:56.348762Z",
+      "video_id": "4nwRcR8hgW4"
+    },
     "4qPjyxmcl8A": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
       "channel_name": "MorePegasus",
@@ -5539,6 +5552,19 @@
       "title": "UFO Sighting in Ukraine ‼️😲",
       "updated_at": "2026-12-12T03:30:49.953359Z",
       "video_id": "HjyTzb1Tc4w"
+    },
+    "HlU-yuns6KY": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-22T14:13:56.348762Z",
+      "note": "Video is currently 'live'; will re-check later.",
+      "published_at": "2026-12-22T14:00:09Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_live",
+      "title": "Giant Bomb's Game of the Year 2026 | Day 1",
+      "updated_at": "2026-12-22T14:13:56.348762Z",
+      "video_id": "HlU-yuns6KY"
     },
     "Hm-Dgqga_jQ": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
