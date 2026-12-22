@@ -76,7 +76,7 @@
     "2026-12-19": 9,
     "2026-12-20": 14,
     "2026-12-21": 10,
-    "2026-12-22": 9
+    "2026-12-22": 11
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -775,6 +775,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T16:01:39.503703Z",
       "video_id": "1F0hz8mEHIY"
+    },
+    "1F0umJL_UMg": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.008985,
+      "first_seen_at": "2026-12-22T18:08:42.012808Z",
+      "input_tokens": 9480,
+      "model": "gemini-helium",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 500,
+      "published_at": "2026-12-22T18:00:21Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "THE BIGGEST EPSTEIN SECRET JUST GOT EXPOSED... HOLY SH*T.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-22T18:08:42.012808Z",
+      "video_id": "1F0umJL_UMg"
     },
     "1IrBAdvuzo4": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -7929,6 +7948,25 @@
       "title": "Recapping The Game Awards and MORE | Giant Bombcast 971: Butter Chicken Chalupa",
       "updated_at": "2026-12-21T15:00:40.854224Z",
       "video_id": "PQ2DloFWm70"
+    },
+    "PRnW9EGr7Rk": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.047566,
+      "first_seen_at": "2026-12-22T18:08:42.012808Z",
+      "input_tokens": 58472,
+      "model": "gemini-helium",
+      "note": "Published 26 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 990,
+      "published_at": "2026-12-22T18:00:19Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Joe Rogan Experience #2600 - Matt McCusker",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-22T18:08:42.012808Z",
+      "video_id": "PRnW9EGr7Rk"
     },
     "PTzREF97ptA": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
