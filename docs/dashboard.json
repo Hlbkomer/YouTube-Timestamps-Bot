@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T18:08:18.732235+00:00",
+  "generated_at": "2026-12-23T18:26:16.830347+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-23T18:07:56Z",
+    "mac_heartbeat_utc": "2026-12-23T18:24:55Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 212,
@@ -14,20 +14,20 @@
       "remaining_credits": 588
     },
     "gemini_usage": {
-      "tracked_videos": 397,
-      "total_input_tokens": 9665452,
-      "total_output_tokens": 995590,
-      "total_thoughts_tokens": 643086,
-      "total_cost_usd": 8.4642,
-      "today_cost_usd": 0.1269,
-      "avg_cost_per_video": 0.0213
+      "tracked_videos": 398,
+      "total_input_tokens": 9732978,
+      "total_output_tokens": 998581,
+      "total_thoughts_tokens": 644544,
+      "total_cost_usd": 8.526,
+      "today_cost_usd": 0.1887,
+      "avg_cost_per_video": 0.0214
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 17,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 6,
+    "chapters_today": 7,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 472,
-    "total_shared_library": 544,
-    "archived_transcripts_count": 274,
+    "total_db_only": 473,
+    "total_shared_library": 545,
+    "archived_transcripts_count": 275,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 362,
+      "direct": 363,
       "supadata": 173,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-23",
       "comments": 0,
-      "db_only": 6,
-      "total": 6
+      "db_only": 7,
+      "total": 7
     }
   ],
   "queue_items": [],
@@ -165,7 +165,7 @@
       ],
       "comments_today": 0,
       "posted_count": 2,
-      "db_only_count": 169,
+      "db_only_count": 170,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 1,
@@ -797,6 +797,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "3L9i7vaTkdM",
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "title": "JRE MMA Show #191 - Protect Ya Neck",
+      "status": "published_db_only",
+      "updated_at": "2026-12-23T18:24:57.267269+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 37,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 67526,
+      "output_tokens": 2991,
+      "estimated_cost_usd": 0.061861,
+      "note": "Published 37 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "ce-dNYNc0_4",
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -2776,26 +2796,6 @@
       "output_tokens": 1658,
       "estimated_cost_usd": 0.010637,
       "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "zzgYyfk-3xM",
-      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "Sean O’Malley Makes Zuffa Boxing Pitch, Confirms Petr Yan Next, Advice for Tommy McMillen, RAF Debut",
-      "status": "published_db_only",
-      "updated_at": "2026-12-15T23:43:12.957474+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 17,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 9878,
-      "output_tokens": 2387,
-      "estimated_cost_usd": 0.01636,
-      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [

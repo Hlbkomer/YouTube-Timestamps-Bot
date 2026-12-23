@@ -78,7 +78,7 @@
     "2026-12-20": 14,
     "2026-12-21": 10,
     "2026-12-22": 14,
-    "2026-12-23": 6
+    "2026-12-23": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1364,6 +1364,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-03T01:45:34.623392Z",
       "video_id": "3HojQX0Vy08"
+    },
+    "3L9i7vaTkdM": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.061861,
+      "first_seen_at": "2026-12-23T18:24:57.267269Z",
+      "input_tokens": 67526,
+      "model": "gemini-helium",
+      "note": "Published 37 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2991,
+      "published_at": "2026-12-23T18:00:07Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1458,
+      "title": "JRE MMA Show #191 - Protect Ya Neck",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-23T18:24:57.267269Z",
+      "video_id": "3L9i7vaTkdM"
     },
     "3LWbk6iNEmg": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
