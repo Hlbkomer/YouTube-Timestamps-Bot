@@ -76,7 +76,8 @@
     "2026-12-19": 9,
     "2026-12-20": 14,
     "2026-12-21": 10,
-    "2026-12-22": 14
+    "2026-12-22": 14,
+    "2026-12-23": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3177,6 +3178,25 @@
       "title": "Send this to a SRK fan | Raj Shamani #Shorts #shahrukh",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "8EPO4JsrKH4"
+    },
+    "8FL4dKxCkaE": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.018514,
+      "first_seen_at": "2026-12-23T00:17:32.309647Z",
+      "input_tokens": 10748,
+      "model": "gemini-helium",
+      "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 319,
+      "published_at": "2026-12-23T00:00:08Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "A CIVIL HOLY WAR JUST STARTED... WHAT THE ACTUAL F**K.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-23T00:17:32.309647Z",
+      "video_id": "8FL4dKxCkaE"
     },
     "8Gxnd45Faxk": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
