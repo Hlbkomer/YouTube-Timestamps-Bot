@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T15:20:35.591813+00:00",
+  "generated_at": "2026-12-23T15:54:06.793669+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-23T15:20:30Z",
+    "mac_heartbeat_utc": "2026-12-23T15:53:51Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 212,
@@ -14,20 +14,20 @@
       "remaining_credits": 588
     },
     "gemini_usage": {
-      "tracked_videos": 393,
-      "total_input_tokens": 9614285,
-      "total_output_tokens": 989635,
+      "tracked_videos": 394,
+      "total_input_tokens": 9626224,
+      "total_output_tokens": 990187,
       "total_thoughts_tokens": 639797,
-      "total_cost_usd": 8.3909,
-      "today_cost_usd": 0.0536,
-      "avg_cost_per_video": 0.0214
+      "total_cost_usd": 8.4019,
+      "today_cost_usd": 0.0646,
+      "avg_cost_per_video": 0.0213
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 17,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 2,
+    "chapters_today": 3,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 468,
-    "total_shared_library": 540,
-    "archived_transcripts_count": 270,
+    "total_db_only": 469,
+    "total_shared_library": 541,
+    "archived_transcripts_count": 271,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 358,
+      "direct": 359,
       "supadata": 173,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-23",
       "comments": 0,
-      "db_only": 2,
-      "total": 2
+      "db_only": 3,
+      "total": 3
     }
   ],
   "queue_items": [],
@@ -297,7 +297,7 @@
       ],
       "comments_today": 0,
       "posted_count": 6,
-      "db_only_count": 18,
+      "db_only_count": 19,
       "total_likes": 2,
       "avg_likes": 0.33,
       "checked_comments": 6,
@@ -797,6 +797,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "OQ5xEEt4fRQ",
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "title": "New Ethan Tamara Leaks Are F**king Insane..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-23T15:53:52.883785+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 15,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 11939,
+      "output_tokens": 552,
+      "estimated_cost_usd": 0.011024,
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "RkbPfhHx2lk",
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -2775,26 +2795,6 @@
       "input_tokens": 5962,
       "output_tokens": 1459,
       "estimated_cost_usd": 0.009943,
-      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "Fky5pOl-lsc",
-      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
-      "channel_name": "Benjamin Cowen",
-      "title": "Rob Wolff: It’s Not How Much You Make, It’s How Much You Keep - ITC Conference 2026",
-      "status": "published_db_only",
-      "updated_at": "2026-12-15T21:11:16.410634+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 16,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 6220,
-      "output_tokens": 1872,
-      "estimated_cost_usd": 0.011685,
       "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],

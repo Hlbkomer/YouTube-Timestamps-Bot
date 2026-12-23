@@ -77,7 +77,7 @@
     "2026-12-20": 14,
     "2026-12-21": 10,
     "2026-12-22": 14,
-    "2026-12-23": 2
+    "2026-12-23": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -7771,6 +7771,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T18:24:01.789927Z",
       "video_id": "OMxdrALf8D4"
+    },
+    "OQ5xEEt4fRQ": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.011024,
+      "first_seen_at": "2026-12-23T15:53:52.883785Z",
+      "input_tokens": 11939,
+      "model": "gemini-helium",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 552,
+      "published_at": "2026-12-23T15:45:20Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "New Ethan Tamara Leaks Are F**king Insane..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-23T15:53:52.883785Z",
+      "video_id": "OQ5xEEt4fRQ"
     },
     "OVKt_xyQouw": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
