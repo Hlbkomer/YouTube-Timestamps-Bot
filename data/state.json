@@ -16601,6 +16601,19 @@
       "updated_at": "2026-11-30T15:54:33.880629Z",
       "video_id": "sfmt_uEvLtY"
     },
+    "sr2g2j7dvqI": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "first_seen_at": "2026-12-23T13:23:07.367918Z",
+      "note": "Duration 644s is below minimum 900s.",
+      "published_at": "2026-12-23T13:00:14Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "This is why Halo died..",
+      "updated_at": "2026-12-23T13:23:07.367918Z",
+      "video_id": "sr2g2j7dvqI"
+    },
     "stfWsRPiuoY": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
       "channel_name": "MorePegasus",
