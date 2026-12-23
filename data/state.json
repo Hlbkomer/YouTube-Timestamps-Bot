@@ -9,7 +9,8 @@
     "2026-12-09": 5,
     "2026-12-10": 6,
     "2026-12-11": 2,
-    "2026-12-22": 3
+    "2026-12-22": 3,
+    "2026-12-23": 1
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -77,7 +78,7 @@
     "2026-12-20": 14,
     "2026-12-21": 10,
     "2026-12-22": 14,
-    "2026-12-23": 3
+    "2026-12-23": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -12521,6 +12522,25 @@
       "updated_at": "2026-12-06T18:01:03.935819Z",
       "video_id": "eH8Q0R7b7q0"
     },
+    "eI38Vj2m9NY": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.025859,
+      "first_seen_at": "2026-12-23T16:10:45.900084Z",
+      "input_tokens": 21854,
+      "model": "gemini-helium",
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2525,
+      "published_at": "2026-12-23T15:58:15Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1683,
+      "title": "Novinky a epický OKTAGON 100 s expertem na německé MMA Kubou | Breakdown Speciál",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-23T16:10:45.900084Z",
+      "video_id": "eI38Vj2m9NY"
+    },
     "eJ3ujlVlI4w": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
       "channel_name": "Benjamin Cowen",
@@ -13200,6 +13220,25 @@
       "title": "UFO Sighting in England? ‼️😲",
       "updated_at": "2026-12-10T03:38:11.832520Z",
       "video_id": "gadsRbkLleY"
+    },
+    "gbd8SMpF-qE": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "estimated_cost_usd": 0.025131,
+      "first_seen_at": "2026-12-23T16:10:45.900084Z",
+      "input_tokens": 7519,
+      "model": "gemini-helium",
+      "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1847,
+      "published_at": "2026-12-23T15:54:26Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1151,
+      "title": "Bad Influence! Christmas Special (1995) | Game Tapes",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-23T16:10:45.900084Z",
+      "video_id": "gbd8SMpF-qE"
     },
     "gfNbM6M4xrc": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
