@@ -11773,6 +11773,19 @@
       "updated_at": "2026-12-07T02:15:35.598281Z",
       "video_id": "bZ76ej-G7SY"
     },
+    "bZWWOL_dwyU": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-23T20:22:58.908792Z",
+      "note": "Duration 115s is below minimum 900s.",
+      "published_at": "2026-12-23T20:00:37Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "PODCASTS RUINED WOMEN 😂😂",
+      "updated_at": "2026-12-23T20:22:58.908792Z",
+      "video_id": "bZWWOL_dwyU"
+    },
     "baPp2K_MQT0": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -14449,6 +14462,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-06T23:30:51.965463Z",
       "video_id": "kxMGp3bEVpw"
+    },
+    "kxZjr8Zn9Ek": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "first_seen_at": "2026-12-23T20:22:58.908792Z",
+      "note": "Duration 850s is below minimum 900s.",
+      "published_at": "2026-12-23T20:00:09Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "How the f*ck did AI make THIS??",
+      "updated_at": "2026-12-23T20:22:58.908792Z",
+      "video_id": "kxZjr8Zn9Ek"
     },
     "l-eZ0Rex4Es": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
