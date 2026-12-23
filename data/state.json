@@ -78,7 +78,7 @@
     "2026-12-20": 14,
     "2026-12-21": 10,
     "2026-12-22": 14,
-    "2026-12-23": 5
+    "2026-12-23": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -12026,6 +12026,25 @@
       "updated_at": "2026-12-21T22:36:12.181440Z",
       "video_id": "ccId9oMarBU"
     },
+    "ce-dNYNc0_4": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.011258,
+      "first_seen_at": "2026-12-23T18:07:57.165478Z",
+      "input_tokens": 9855,
+      "model": "gemini-helium",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1031,
+      "published_at": "2026-12-23T18:00:27Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 455,
+      "title": "MASSIVE LEAKS JUST ENDED JD VANCE'S FUTURE... HOLY SH*T.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-23T18:07:57.165478Z",
+      "video_id": "ce-dNYNc0_4"
+    },
     "ce9u329znpw": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
       "channel_name": "HISTORY",
@@ -16523,6 +16542,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-20T04:00:06.894265Z",
       "video_id": "sCMKwUvNxdg"
+    },
+    "sEtNGRIGYig": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-23T18:07:57.165478Z",
+      "note": "Duration 69s is below minimum 900s.",
+      "published_at": "2026-12-23T18:00:37Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Thank you 🙏",
+      "updated_at": "2026-12-23T18:07:57.165478Z",
+      "video_id": "sEtNGRIGYig"
     },
     "sGEtWduR_lo": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",

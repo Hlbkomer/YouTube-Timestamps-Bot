@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T17:51:18.877457+00:00",
+  "generated_at": "2026-12-23T18:08:18.732235+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-23T17:51:14Z",
+    "mac_heartbeat_utc": "2026-12-23T18:07:56Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 212,
@@ -14,12 +14,12 @@
       "remaining_credits": 588
     },
     "gemini_usage": {
-      "tracked_videos": 396,
-      "total_input_tokens": 9655597,
-      "total_output_tokens": 994559,
-      "total_thoughts_tokens": 642631,
-      "total_cost_usd": 8.4529,
-      "today_cost_usd": 0.1156,
+      "tracked_videos": 397,
+      "total_input_tokens": 9665452,
+      "total_output_tokens": 995590,
+      "total_thoughts_tokens": 643086,
+      "total_cost_usd": 8.4642,
+      "today_cost_usd": 0.1269,
       "avg_cost_per_video": 0.0213
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 5,
+    "chapters_today": 6,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 471,
-    "total_shared_library": 543,
-    "archived_transcripts_count": 273,
+    "total_db_only": 472,
+    "total_shared_library": 544,
+    "archived_transcripts_count": 274,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 361,
+      "direct": 362,
       "supadata": 173,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-23",
       "comments": 0,
-      "db_only": 5,
-      "total": 5
+      "db_only": 6,
+      "total": 6
     }
   ],
   "queue_items": [],
@@ -231,7 +231,7 @@
       ],
       "comments_today": 0,
       "posted_count": 8,
-      "db_only_count": 35,
+      "db_only_count": 36,
       "total_likes": 7,
       "avg_likes": 0.88,
       "checked_comments": 8,
@@ -797,6 +797,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "ce-dNYNc0_4",
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "title": "MASSIVE LEAKS JUST ENDED JD VANCE'S FUTURE... HOLY SH*T.",
+      "status": "published_db_only",
+      "updated_at": "2026-12-23T18:07:57.165478+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 15,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 9855,
+      "output_tokens": 1031,
+      "estimated_cost_usd": 0.011258,
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "eI38Vj2m9NY",
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
@@ -2776,26 +2796,6 @@
       "output_tokens": 2387,
       "estimated_cost_usd": 0.01636,
       "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "wTqHRJPM4Ck",
-      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "Ryan Garcia DONE With Oscar De La Hoya ‘Toxic Relationship,’ Floyd in 2027, Blasts Crawford & Haney",
-      "status": "published_db_only",
-      "updated_at": "2026-12-15T23:25:58.222211+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 21,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 11424,
-      "output_tokens": 2781,
-      "estimated_cost_usd": 0.018997,
-      "note": "Published 21 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
