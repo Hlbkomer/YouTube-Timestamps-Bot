@@ -15741,13 +15741,13 @@
       "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
       "channel_name": "Kill Tony",
       "first_seen_at": "2026-12-24T17:15:44.974681Z",
-      "note": "Video is currently 'live'; will re-check later.",
+      "note": "Duration 846s is below minimum 900s.",
       "published_at": "2026-12-24T17:09:20Z",
       "retry_count": 1,
       "shared_published": false,
-      "status": "pending_live",
+      "status": "skipped_too_short",
       "title": "Top 10 Kill Tony NYE Moments",
-      "updated_at": "2026-12-24T17:15:44.974681Z",
+      "updated_at": "2026-12-24T17:30:58.178724Z",
       "video_id": "pFnO6TiqfgI"
     },
     "pHxhJnI0CvA": {
