@@ -79,7 +79,7 @@
     "2026-12-21": 10,
     "2026-12-22": 14,
     "2026-12-23": 8,
-    "2026-12-24": 5
+    "2026-12-24": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3665,6 +3665,25 @@
       "title": "Eric Burlison Is Hunting Down a Video of ALIEN BODIES",
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "A1pEWxUrEq8"
+    },
+    "AA8JcSlA__I": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.008277,
+      "first_seen_at": "2026-12-24T20:15:45.683883Z",
+      "input_tokens": 5996,
+      "model": "gemini-helium",
+      "note": "Published 15 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1008,
+      "published_at": "2026-12-24T20:00:38Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 471,
+      "title": "This is NOT how you get a girlfriend..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-24T20:15:45.683883Z",
+      "video_id": "AA8JcSlA__I"
     },
     "AAORpxApXXs": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
@@ -11709,6 +11728,19 @@
       "updated_at": "2026-12-06T14:07:51.030677Z",
       "video_id": "aYt_2KoP4v4"
     },
+    "aZK1UcF2liE": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-24T20:15:45.683883Z",
+      "note": "Duration 48s is below minimum 900s.",
+      "published_at": "2026-12-24T20:07:19Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "IntoTheCryptoVerse.com use code: “HOLIDAY”",
+      "updated_at": "2026-12-24T20:15:45.683883Z",
+      "video_id": "aZK1UcF2liE"
+    },
     "aj6BQMv5k18": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -15231,6 +15263,25 @@
       "title": "SHURJOKA EXPOSED nach GTA6, so EKELHAFT hat sie ANNITHEDUCK VERRATEN - Kuchen Talks #1320",
       "updated_at": "2026-12-06T18:37:41.139412Z",
       "video_id": "nSTG4sfBI2I"
+    },
+    "nV7tjtX9bRE": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.010332,
+      "first_seen_at": "2026-12-24T20:15:45.683883Z",
+      "input_tokens": 5138,
+      "model": "gemini-helium",
+      "note": "Published 8 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 350,
+      "published_at": "2026-12-24T19:48:35Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Bitcoin: The Night Before Christmas",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-24T20:15:45.683883Z",
+      "video_id": "nV7tjtX9bRE"
     },
     "nWrfZO1BEms": {
       "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
