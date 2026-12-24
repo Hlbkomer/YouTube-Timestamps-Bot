@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:31:02.771094+00:00",
+  "generated_at": "2026-12-24T21:16:00.631166+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,17 +9,17 @@
     "mac_heartbeat_utc": "2026-12-24T19:23:49Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 216,
+      "used_credits": 217,
       "max_credits": 800,
-      "remaining_credits": 584
+      "remaining_credits": 583
     },
     "gemini_usage": {
-      "tracked_videos": 406,
-      "total_input_tokens": 9871030,
-      "total_output_tokens": 1004893,
+      "tracked_videos": 407,
+      "total_input_tokens": 9878723,
+      "total_output_tokens": 1005310,
       "total_thoughts_tokens": 647137,
-      "total_cost_usd": 8.6637,
-      "today_cost_usd": 0.1285,
+      "total_cost_usd": 8.6784,
+      "today_cost_usd": 0.1432,
       "avg_cost_per_video": 0.0213
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 7,
+    "chapters_today": 8,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 481,
-    "total_shared_library": 553,
-    "archived_transcripts_count": 283,
+    "total_db_only": 482,
+    "total_shared_library": 554,
+    "archived_transcripts_count": 284,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 367,
-      "supadata": 177,
+      "supadata": 178,
       "shared": 8,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-24",
       "comments": 0,
-      "db_only": 7,
-      "total": 7
+      "db_only": 8,
+      "total": 8
     }
   ],
   "queue_items": [],
@@ -231,7 +231,7 @@
       ],
       "comments_today": 0,
       "posted_count": 8,
-      "db_only_count": 38,
+      "db_only_count": 39,
       "total_likes": 7,
       "avg_likes": 0.88,
       "checked_comments": 8,
@@ -797,6 +797,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "7cZ50CsD_7w",
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "title": "MASSIVE LEAK... HE JUST LOST EVERYTHING HAHAHAHAHAHA.",
+      "status": "published_db_only",
+      "updated_at": "2026-12-24T21:15:45.413841+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 12,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 7693,
+      "output_tokens": 417,
+      "estimated_cost_usd": 0.014667,
+      "note": "Published 12 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "AA8JcSlA__I",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2776,26 +2796,6 @@
       "output_tokens": 2026,
       "estimated_cost_usd": 0.011789,
       "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "3dueKjG3bXo",
-      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
-      "channel_name": "Benjamin Cowen",
-      "title": "Preparing for the Next Major Collapse - ITC Conference 2026",
-      "status": "published_db_only",
-      "updated_at": "2026-12-16T13:56:11.121149+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 29,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 16460,
-      "output_tokens": 3601,
-      "estimated_cost_usd": 0.025849,
-      "note": "Published 29 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [

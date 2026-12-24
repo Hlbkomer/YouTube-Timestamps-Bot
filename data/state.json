@@ -79,7 +79,7 @@
     "2026-12-21": 10,
     "2026-12-22": 14,
     "2026-12-23": 8,
-    "2026-12-24": 7
+    "2026-12-24": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -3116,6 +3116,25 @@
       "title": "TRUMP JUST POSTED A HEATER 😂😂",
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "7c4V6eN-qSk"
+    },
+    "7cZ50CsD_7w": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.014667,
+      "first_seen_at": "2026-12-24T21:15:45.413841Z",
+      "input_tokens": 7693,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 417,
+      "published_at": "2026-12-24T21:00:09Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "MASSIVE LEAK... HE JUST LOST EVERYTHING HAHAHAHAHAHA.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-24T21:15:45.413841Z",
+      "video_id": "7cZ50CsD_7w"
     },
     "7gdSWamKBi4": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
