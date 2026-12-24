@@ -6381,6 +6381,19 @@
       "updated_at": "2026-12-05T15:48:33.688520Z",
       "video_id": "JgRhP4b20aY"
     },
+    "JiczKqY9b5A": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-24T08:03:16.339235Z",
+      "note": "Older than 24h on first discovery.",
+      "published_at": "2026-12-21T22:07:49Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_old",
+      "title": "Giant Bomb's Game of the Year 2026 | Day 2",
+      "updated_at": "2026-12-24T08:03:16.339235Z",
+      "video_id": "JiczKqY9b5A"
+    },
     "JmpDoZ5aEzk": {
       "channel_id": "UCeDNCzyWtX6Y1ThbVuxbrtw",
       "channel_name": "STANDASHOW",
