@@ -2242,6 +2242,19 @@
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "5iM0qNBE27o"
     },
+    "5iYtsqL907U": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-24T20:30:59.940404Z",
+      "note": "Duration 135s is below minimum 900s.",
+      "published_at": "2026-12-24T20:00:20Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "SPONGEBOB JOHN WICK IN INSANE 😂😂",
+      "updated_at": "2026-12-24T20:30:59.940404Z",
+      "video_id": "5iYtsqL907U"
+    },
     "5if8UTB7Hgw": {
       "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
       "channel_name": "Kill Tony",
