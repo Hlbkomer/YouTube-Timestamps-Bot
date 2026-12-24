@@ -79,7 +79,7 @@
     "2026-12-21": 10,
     "2026-12-22": 14,
     "2026-12-23": 8,
-    "2026-12-24": 1
+    "2026-12-24": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2402,6 +2402,19 @@
       "title": "⁣B‑Spur-Phänomen: Zeitsprünge in Deutschland, die auch Dir passieren könnten.",
       "updated_at": "2026-12-06T18:38:19.491812Z",
       "video_id": "5yKUgBVHp2I"
+    },
+    "60uZCIptOSw": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-24T15:17:01.934205Z",
+      "note": "Duration 659s is below minimum 900s.",
+      "published_at": "2026-12-24T15:06:58Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "How DUNE gets Really REALLY weird after Part 3 | God Emperor Of Dune Explained",
+      "updated_at": "2026-12-24T15:17:01.934205Z",
+      "video_id": "60uZCIptOSw"
     },
     "62Z5g8WntaM": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
@@ -14995,6 +15008,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T15:46:19.130120Z",
       "video_id": "ml1hyhqBEJE"
+    },
+    "mn5p-xpPDaA": {
+      "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
+      "channel_name": "Nuxanor",
+      "estimated_cost_usd": 0.030854,
+      "first_seen_at": "2026-12-24T15:17:01.934205Z",
+      "input_tokens": 38564,
+      "model": "gemini-helium",
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 515,
+      "published_at": "2026-12-24T15:00:07Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "🚨 THEY SAID HE WAS A 'LAME DUCK'... TODAY WAS CHECKMATE 🚨",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-24T15:17:01.934205Z",
+      "video_id": "mn5p-xpPDaA"
     },
     "mp0gAyr3P6M": {
       "channel_id": "UCAuE2kmXd4bXA5IEA3hXhkA",
