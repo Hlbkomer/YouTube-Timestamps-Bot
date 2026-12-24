@@ -79,7 +79,7 @@
     "2026-12-21": 10,
     "2026-12-22": 14,
     "2026-12-23": 8,
-    "2026-12-24": 2
+    "2026-12-24": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5785,6 +5785,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-22T16:11:31.184187Z",
       "video_id": "HlU-yuns6KY"
+    },
+    "HltmzWMqJM4": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.014698,
+      "first_seen_at": "2026-12-24T15:33:57.955419Z",
+      "input_tokens": 11097,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1700,
+      "published_at": "2026-12-24T15:30:35Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1244,
+      "title": "Hasan vs Denims Just Went Nuclear..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-24T15:33:57.955419Z",
+      "video_id": "HltmzWMqJM4"
     },
     "Hm-Dgqga_jQ": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
