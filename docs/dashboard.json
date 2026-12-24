@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T23:26:41.713789+00:00",
+  "generated_at": "2026-12-24T00:00:03.472671+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-23T23:26:36Z",
+    "mac_heartbeat_utc": "2026-12-23T23:59:59Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 212,
@@ -19,7 +19,7 @@
       "total_output_tokens": 998970,
       "total_thoughts_tokens": 644544,
       "total_cost_usd": 8.5352,
-      "today_cost_usd": 0.1979,
+      "today_cost_usd": 0,
       "avg_cost_per_video": 0.0214
     },
     "vip_channels_count": 12,
@@ -27,11 +27,11 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 8,
+    "chapters_today": 0,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
-    "bot_pool_chapters_today": 1,
+    "bot_pool_chapters_today": 0,
     "max_bot_pool_chapters_per_day": 20,
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
@@ -62,12 +62,6 @@
     "last_discovery_at": "2026-12-21T15:00:12.388413+00:00"
   },
   "daily_history": [
-    {
-      "date": "2026-12-10",
-      "comments": 0,
-      "db_only": 24,
-      "total": 24
-    },
     {
       "date": "2026-12-11",
       "comments": 3,
@@ -145,6 +139,12 @@
       "comments": 0,
       "db_only": 8,
       "total": 8
+    },
+    {
+      "date": "2026-12-24",
+      "comments": 0,
+      "db_only": 0,
+      "total": 0
     }
   ],
   "queue_items": [],
