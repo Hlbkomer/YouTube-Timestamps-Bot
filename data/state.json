@@ -79,7 +79,7 @@
     "2026-12-21": 10,
     "2026-12-22": 14,
     "2026-12-23": 8,
-    "2026-12-24": 3
+    "2026-12-24": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -9884,6 +9884,25 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "Un78sPq5nbg"
     },
+    "UqT8X4Halno": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.008576,
+      "first_seen_at": "2026-12-24T18:15:42.751036Z",
+      "input_tokens": 9020,
+      "model": "gemini-helium",
+      "note": "Published 13 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 483,
+      "published_at": "2026-12-24T18:00:23Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "HOMEWRECKING FREAK JUST GOT EXPOSED MASSIVELY... WTF.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-24T18:15:42.751036Z",
+      "video_id": "UqT8X4Halno"
+    },
     "UwllHvA21Oc": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -13477,6 +13496,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-01T01:45:33.881036Z",
       "video_id": "goWvs7GeCyo"
+    },
+    "gocI1srVc04": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.045198,
+      "first_seen_at": "2026-12-24T18:15:42.751036Z",
+      "input_tokens": 52044,
+      "model": "gemini-helium",
+      "note": "Published 27 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1644,
+      "published_at": "2026-12-24T18:00:29Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 878,
+      "title": "Joe Rogan Experience #2601 - Brian Redban",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-24T18:15:42.751036Z",
+      "video_id": "gocI1srVc04"
     },
     "gqeNN2q3OB4": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
