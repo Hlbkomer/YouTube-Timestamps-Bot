@@ -78,7 +78,8 @@
     "2026-12-20": 14,
     "2026-12-21": 10,
     "2026-12-22": 14,
-    "2026-12-23": 8
+    "2026-12-23": 8,
+    "2026-12-24": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -18572,6 +18573,25 @@
       "title": "“The most likely outcome.”",
       "updated_at": "2026-12-19T23:49:52.465829Z",
       "video_id": "xuXQUL43tgs"
+    },
+    "y-0UdsZ5hi4": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.010552,
+      "first_seen_at": "2026-12-24T13:20:05.125933Z",
+      "input_tokens": 5920,
+      "model": "gemini-helium",
+      "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 223,
+      "published_at": "2026-12-24T13:00:13Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "How the f*ck is this real..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-24T13:20:05.125933Z",
+      "video_id": "y-0UdsZ5hi4"
     },
     "y-ywxPcQQ3I": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
