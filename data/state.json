@@ -10,7 +10,8 @@
     "2026-12-10": 6,
     "2026-12-11": 2,
     "2026-12-22": 3,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-25": 1
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -80,7 +81,7 @@
     "2026-12-22": 14,
     "2026-12-23": 8,
     "2026-12-24": 8,
-    "2026-12-25": 1
+    "2026-12-25": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -9036,6 +9037,19 @@
       "updated_at": "2026-12-22T05:53:09.251760Z",
       "video_id": "RqbInrQhc8I"
     },
+    "RtGDahAvhkI": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-25T08:03:46.721389Z",
+      "note": "Duration 88s is below minimum 900s.",
+      "published_at": "2026-12-25T04:13:48Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Ariel Helwani Reacts to Jake Paul Getting KNOCKED OUT 😱",
+      "updated_at": "2026-12-25T08:03:46.721389Z",
+      "video_id": "RtGDahAvhkI"
+    },
     "RwYz8XhZiu0": {
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
       "channel_name": "a16z",
@@ -10831,6 +10845,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-14T23:40:04.709892Z",
       "video_id": "YJ5luzjsZdQ"
+    },
+    "YPn2eP3-on8": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "estimated_cost_usd": 0.153381,
+      "first_seen_at": "2026-12-25T08:03:46.721389Z",
+      "input_tokens": 191853,
+      "model": "gemini-helium",
+      "note": "Published 61 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 2531,
+      "published_at": "2026-12-25T08:00:24Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "JAMES BOND Roger Moore Collection Ultimate Breakdown | Live And Let Die - A View To A Kill",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-25T08:03:46.721389Z",
+      "video_id": "YPn2eP3-on8"
     },
     "YQ0-EMgGMQI": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",

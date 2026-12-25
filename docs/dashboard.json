@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-25T07:30:31.430567+00:00",
+  "generated_at": "2026-12-25T08:04:17.290814+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-25T07:30:27Z",
+    "mac_heartbeat_utc": "2026-12-25T08:03:45Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 218,
+      "used_credits": 219,
       "max_credits": 800,
-      "remaining_credits": 582
+      "remaining_credits": 581
     },
     "gemini_usage": {
-      "tracked_videos": 408,
-      "total_input_tokens": 9884588,
-      "total_output_tokens": 1006477,
+      "tracked_videos": 409,
+      "total_input_tokens": 10076441,
+      "total_output_tokens": 1009008,
       "total_thoughts_tokens": 647813,
-      "total_cost_usd": 8.6871,
-      "today_cost_usd": 0.0088,
-      "avg_cost_per_video": 0.0213
+      "total_cost_usd": 8.8405,
+      "today_cost_usd": 0.1622,
+      "avg_cost_per_video": 0.0216
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 17,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 1,
+    "chapters_today": 2,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
-    "bot_pool_chapters_today": 0,
+    "bot_pool_chapters_today": 1,
     "max_bot_pool_chapters_per_day": 20,
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 483,
-    "total_shared_library": 555,
-    "archived_transcripts_count": 285,
+    "total_db_only": 484,
+    "total_shared_library": 556,
+    "archived_transcripts_count": 286,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 367,
-      "supadata": 179,
+      "supadata": 180,
       "shared": 8,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-25",
       "comments": 0,
-      "db_only": 1,
-      "total": 1
+      "db_only": 2,
+      "total": 2
     }
   ],
   "queue_items": [],
@@ -789,7 +789,7 @@
       ],
       "comments_today": 0,
       "posted_count": 0,
-      "db_only_count": 1,
+      "db_only_count": 2,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 0,
@@ -797,6 +797,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "YPn2eP3-on8",
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "title": "JAMES BOND Roger Moore Collection Ultimate Breakdown | Live And Let Die - A View To A Kill",
+      "status": "published_db_only",
+      "updated_at": "2026-12-25T08:03:46.721389+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 61,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 191853,
+      "output_tokens": 2531,
+      "estimated_cost_usd": 0.153381,
+      "note": "Published 61 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "2wwvoyutCMw",
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -2776,26 +2796,6 @@
       "output_tokens": 1864,
       "estimated_cost_usd": 0.010875,
       "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "ZaUNrMr8VO0",
-      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
-      "channel_name": "MorePegasus",
-      "title": "XQC Just Ended Hasan’s Career..",
-      "status": "published_db_only",
-      "updated_at": "2026-12-16T15:53:55.705931+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 19,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 10421,
-      "output_tokens": 3062,
-      "estimated_cost_usd": 0.019298,
-      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
