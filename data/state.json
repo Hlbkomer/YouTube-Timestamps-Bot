@@ -81,7 +81,7 @@
     "2026-12-22": 14,
     "2026-12-23": 8,
     "2026-12-24": 8,
-    "2026-12-25": 2
+    "2026-12-25": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -17659,6 +17659,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T18:04:20.250645Z",
       "video_id": "uob3BtMixuo"
+    },
+    "upG--K42m20": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.018066,
+      "first_seen_at": "2026-12-25T10:00:52.385116Z",
+      "input_tokens": 10044,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 400,
+      "published_at": "2026-12-25T09:55:30Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Vánoční zázrak! Jake Paul dostal od Doumbého drtivé KO | Breakdown Reakce",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-25T10:00:52.385116Z",
+      "video_id": "upG--K42m20"
     },
     "upqsTvTIqiA": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
