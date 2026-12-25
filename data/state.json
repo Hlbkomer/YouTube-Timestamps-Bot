@@ -5400,6 +5400,19 @@
       "updated_at": "2026-12-05T15:57:13.569224Z",
       "video_id": "GMwihA5jnhY"
     },
+    "GOoiAmhNfZI": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-25T14:13:30.178261Z",
+      "note": "Blocked: Supadata network error for GOoiAmhNfZI: HTTPSConnectionPool(host='api.supadata.ai', port=443): Read timed out. (read timeout=30.0)",
+      "published_at": "2026-12-25T14:00:16Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "pending_transcript",
+      "title": "Hitsmas 2026 | Giant Bomb's Game of the Year 2026",
+      "updated_at": "2026-12-25T14:13:30.178261Z",
+      "video_id": "GOoiAmhNfZI"
+    },
     "GPG5FzoA-_8": {
       "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
       "channel_name": "Simplicissimus",
@@ -13045,6 +13058,19 @@
       "title": "TRUMP'S THANKSGIVING MESSAGE 😂😂😂😂`",
       "updated_at": "2026-11-30T02:59:46.366350Z",
       "video_id": "f1rbDl8oOOQ"
+    },
+    "f9UDts3jPlU": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-25T14:13:30.178261Z",
+      "note": "Duration 71s is below minimum 900s.",
+      "published_at": "2026-12-25T14:00:16Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "SKYEBROWS IS A VISIONARY 😂😂",
+      "updated_at": "2026-12-25T14:13:30.178261Z",
+      "video_id": "f9UDts3jPlU"
     },
     "fFiGWddOs4M": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",

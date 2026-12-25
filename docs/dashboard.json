@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T13:56:52.460974+00:00",
+  "generated_at": "2026-12-25T14:14:04.663767+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-25T13:56:48Z",
+    "mac_heartbeat_utc": "2026-12-25T14:13:29Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 221,
+      "used_credits": 222,
       "max_credits": 800,
-      "remaining_credits": 579
+      "remaining_credits": 578
     },
     "gemini_usage": {
       "tracked_videos": 411,
@@ -50,7 +50,7 @@
     },
     "queue_counts": {
       "pending_live": 0,
-      "pending_transcript": 0,
+      "pending_transcript": 1,
       "pending_publish": 0,
       "failed": 0
     },
@@ -147,7 +147,17 @@
       "total": 4
     }
   ],
-  "queue_items": [],
+  "queue_items": [
+    {
+      "video_id": "GOoiAmhNfZI",
+      "channel_name": "Giant Bomb",
+      "title": "Hitsmas 2026 | Giant Bomb's Game of the Year 2026",
+      "status": "pending_transcript",
+      "retry_count": 1,
+      "updated_at": "2026-12-25T14:13:30.178261+00:00",
+      "note": "Blocked: Supadata network error for GOoiAmhNfZI: HTTPSConnectionPool(host='api.supadata.ai', port=443): Read timed out. (read timeout=30.0)"
+    }
+  ],
   "channels": [
     {
       "name": "PowerfulJRE",
