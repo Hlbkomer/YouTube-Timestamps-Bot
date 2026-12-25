@@ -81,7 +81,7 @@
     "2026-12-22": 14,
     "2026-12-23": 8,
     "2026-12-24": 8,
-    "2026-12-25": 5
+    "2026-12-25": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6062,6 +6062,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-06T17:15:34.533625Z",
       "video_id": "IHtD1BUvurc"
+    },
+    "IYDQROmk7LA": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.008409,
+      "first_seen_at": "2026-12-25T15:04:17.213293Z",
+      "input_tokens": 9162,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 410,
+      "published_at": "2026-12-25T15:00:34Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "THEY TRIED TO RUIN HIS LIFE AND IT BACKFIRED MASSIVELY… MERRY CHRISTMAS.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-25T15:04:17.213293Z",
+      "video_id": "IYDQROmk7LA"
     },
     "IdoFGvppORE": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
