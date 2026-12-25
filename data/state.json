@@ -11,7 +11,7 @@
     "2026-12-11": 2,
     "2026-12-22": 3,
     "2026-12-23": 1,
-    "2026-12-25": 1
+    "2026-12-25": 2
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -81,7 +81,7 @@
     "2026-12-22": 14,
     "2026-12-23": 8,
     "2026-12-24": 8,
-    "2026-12-25": 4
+    "2026-12-25": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5403,14 +5403,20 @@
     "GOoiAmhNfZI": {
       "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
       "channel_name": "Giant Bomb",
+      "estimated_cost_usd": 0.028619,
       "first_seen_at": "2026-12-25T14:13:30.178261Z",
-      "note": "Blocked: Supadata network error for GOoiAmhNfZI: HTTPSConnectionPool(host='api.supadata.ai', port=443): Read timed out. (read timeout=30.0)",
+      "input_tokens": 34234,
+      "model": "gemini-helium",
+      "note": "Published 21 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 785,
       "published_at": "2026-12-25T14:00:16Z",
       "retry_count": 1,
-      "shared_published": false,
-      "status": "pending_transcript",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
       "title": "Hitsmas 2026 | Giant Bomb's Game of the Year 2026",
-      "updated_at": "2026-12-25T14:13:30.178261Z",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-25T14:30:42.756441Z",
       "video_id": "GOoiAmhNfZI"
     },
     "GPG5FzoA-_8": {
