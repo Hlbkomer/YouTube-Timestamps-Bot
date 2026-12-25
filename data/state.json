@@ -14689,6 +14689,19 @@
       "updated_at": "2026-12-23T20:22:58.908792Z",
       "video_id": "kxZjr8Zn9Ek"
     },
+    "kzq7PSl6dSg": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-25T03:37:19.462245Z",
+      "note": "Duration 121s is below minimum 900s.",
+      "published_at": "2026-12-25T02:00:24Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "DR DOOM IN THE OFFICE IS DIABOLICAL 😂😂",
+      "updated_at": "2026-12-25T03:37:19.462245Z",
+      "video_id": "kzq7PSl6dSg"
+    },
     "l-eZ0Rex4Es": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
       "channel_name": "Lucrative James",
