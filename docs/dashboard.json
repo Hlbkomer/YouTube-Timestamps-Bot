@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-24T23:43:51.785156+00:00",
+  "generated_at": "2026-12-25T00:00:51.320388+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-24T23:43:47Z",
+    "mac_heartbeat_utc": "2026-12-25T00:00:31Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 217,
+      "used_credits": 218,
       "max_credits": 800,
-      "remaining_credits": 583
+      "remaining_credits": 582
     },
     "gemini_usage": {
-      "tracked_videos": 407,
-      "total_input_tokens": 9878723,
-      "total_output_tokens": 1005310,
-      "total_thoughts_tokens": 647137,
-      "total_cost_usd": 8.6784,
-      "today_cost_usd": 0.1432,
+      "tracked_videos": 408,
+      "total_input_tokens": 9884588,
+      "total_output_tokens": 1006477,
+      "total_thoughts_tokens": 647813,
+      "total_cost_usd": 8.6871,
+      "today_cost_usd": 0.0088,
       "avg_cost_per_video": 0.0213
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 8,
+    "chapters_today": 1,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 482,
-    "total_shared_library": 554,
-    "archived_transcripts_count": 284,
+    "total_db_only": 483,
+    "total_shared_library": 555,
+    "archived_transcripts_count": 285,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 367,
-      "supadata": 178,
+      "supadata": 179,
       "shared": 8,
       "cached": 0
     },
@@ -62,12 +62,6 @@
     "last_discovery_at": "2026-12-21T15:00:12.388413+00:00"
   },
   "daily_history": [
-    {
-      "date": "2026-12-11",
-      "comments": 3,
-      "db_only": 13,
-      "total": 16
-    },
     {
       "date": "2026-12-12",
       "comments": 2,
@@ -145,6 +139,12 @@
       "comments": 0,
       "db_only": 8,
       "total": 8
+    },
+    {
+      "date": "2026-12-25",
+      "comments": 0,
+      "db_only": 1,
+      "total": 1
     }
   ],
   "queue_items": [],
@@ -187,7 +187,7 @@
       ],
       "comments_today": 0,
       "posted_count": 11,
-      "db_only_count": 44,
+      "db_only_count": 45,
       "total_likes": 24,
       "avg_likes": 2.18,
       "checked_comments": 11,
@@ -797,6 +797,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "2wwvoyutCMw",
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "title": "Jake Paul KNOCKED OUT by Cédric Doumbé, Faces Off with KSI; Ariel Helwani Reacts",
+      "status": "published_db_only",
+      "updated_at": "2026-12-25T00:00:33.113049+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 12,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 5865,
+      "output_tokens": 1167,
+      "estimated_cost_usd": 0.008775,
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "7cZ50CsD_7w",
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -2776,26 +2796,6 @@
       "output_tokens": 3062,
       "estimated_cost_usd": 0.019298,
       "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "FPXHZ6dsib8",
-      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
-      "channel_name": "Asmongold TV",
-      "title": "Hasan just found out..",
-      "status": "published_db_only",
-      "updated_at": "2026-12-16T14:30:02.667658+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 14,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 5589,
-      "output_tokens": 2026,
-      "estimated_cost_usd": 0.011789,
-      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
