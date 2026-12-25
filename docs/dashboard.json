@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-25T12:48:42.602189+00:00",
+  "generated_at": "2026-12-25T13:23:33.238243+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-25T12:48:38Z",
+    "mac_heartbeat_utc": "2026-12-25T13:22:03Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 220,
+      "used_credits": 221,
       "max_credits": 800,
-      "remaining_credits": 580
+      "remaining_credits": 579
     },
     "gemini_usage": {
-      "tracked_videos": 410,
-      "total_input_tokens": 10086485,
-      "total_output_tokens": 1009408,
+      "tracked_videos": 411,
+      "total_input_tokens": 10092033,
+      "total_output_tokens": 1009669,
       "total_thoughts_tokens": 647813,
-      "total_cost_usd": 8.8586,
-      "today_cost_usd": 0.1802,
+      "total_cost_usd": 8.8637,
+      "today_cost_usd": 0.1854,
       "avg_cost_per_video": 0.0216
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 3,
+    "chapters_today": 4,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 485,
-    "total_shared_library": 557,
-    "archived_transcripts_count": 287,
+    "total_db_only": 486,
+    "total_shared_library": 558,
+    "archived_transcripts_count": 288,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 367,
-      "supadata": 181,
+      "supadata": 182,
       "shared": 8,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-25",
       "comments": 0,
-      "db_only": 3,
-      "total": 3
+      "db_only": 4,
+      "total": 4
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 13,
-      "db_only_count": 67,
+      "db_only_count": 68,
       "total_likes": 81,
       "avg_likes": 6.75,
       "checked_comments": 12,
@@ -797,6 +797,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "skJYo1tNOFc",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "I took the weirdest quizzes online..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-25T13:22:04.584127+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 10,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 5548,
+      "output_tokens": 261,
+      "estimated_cost_usd": 0.00514,
+      "note": "Published 10 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "upG--K42m20",
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
@@ -2776,26 +2796,6 @@
       "output_tokens": 3211,
       "estimated_cost_usd": 0.04377,
       "note": "Published 43 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "N89O4mRcFa0",
-      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "channel_name": "PowerfulJRE",
-      "title": "Joe Rogan Experience #2597 - Timothy Alberino",
-      "status": "published_db_only",
-      "updated_at": "2026-12-16T18:24:41.944424+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 45,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 48023,
-      "output_tokens": 3915,
-      "estimated_cost_usd": 0.050699,
-      "note": "Published 45 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
