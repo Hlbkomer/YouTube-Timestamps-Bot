@@ -83,7 +83,7 @@
     "2026-12-23": 8,
     "2026-12-24": 8,
     "2026-12-25": 8,
-    "2026-12-26": 2
+    "2026-12-26": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -18385,6 +18385,25 @@
       "title": "Camera Mass, Software thamass. Enna Flagshipmda idhu 🔥 Custom cases from China🎙️",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "wCoyIYSikJ8"
+    },
+    "wDd0Pgn5tzw": {
+      "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
+      "channel_name": "Nuxanor",
+      "estimated_cost_usd": 0.033999,
+      "first_seen_at": "2026-12-26T15:18:04.498599Z",
+      "input_tokens": 37547,
+      "model": "gemini-helium",
+      "note": "Published 24 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1557,
+      "published_at": "2026-12-26T15:00:05Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 641,
+      "title": "🚨 TOTAL VICTOY… THEIR WORST FEARS JUST CAME TRUE 🚨",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-26T15:18:04.498599Z",
+      "video_id": "wDd0Pgn5tzw"
     },
     "wFDlTl_pi_o": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",

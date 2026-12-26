@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-26T14:44:47.845133+00:00",
+  "generated_at": "2026-12-26T15:19:02.725159+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-26T14:44:44Z",
+    "mac_heartbeat_utc": "2026-12-26T15:18:03Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 228,
+      "used_credits": 229,
       "max_credits": 800,
-      "remaining_credits": 572
+      "remaining_credits": 571
     },
     "gemini_usage": {
-      "tracked_videos": 417,
-      "total_input_tokens": 10176694,
-      "total_output_tokens": 1012965,
-      "total_thoughts_tokens": 648379,
-      "total_cost_usd": 8.9396,
-      "today_cost_usd": 0.0232,
-      "avg_cost_per_video": 0.0214
+      "tracked_videos": 418,
+      "total_input_tokens": 10214241,
+      "total_output_tokens": 1014522,
+      "total_thoughts_tokens": 649020,
+      "total_cost_usd": 8.9736,
+      "today_cost_usd": 0.0572,
+      "avg_cost_per_video": 0.0215
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 17,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 2,
+    "chapters_today": 3,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 492,
-    "total_shared_library": 564,
-    "archived_transcripts_count": 294,
+    "total_db_only": 493,
+    "total_shared_library": 565,
+    "archived_transcripts_count": 295,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 367,
-      "supadata": 188,
+      "supadata": 189,
       "shared": 8,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-26",
       "comments": 0,
-      "db_only": 2,
-      "total": 2
+      "db_only": 3,
+      "total": 3
     }
   ],
   "queue_items": [],
@@ -253,7 +253,7 @@
       ],
       "comments_today": 0,
       "posted_count": 3,
-      "db_only_count": 9,
+      "db_only_count": 10,
       "total_likes": 2,
       "avg_likes": 0.67,
       "checked_comments": 3,
@@ -797,6 +797,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "wDd0Pgn5tzw",
+      "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
+      "channel_name": "Nuxanor",
+      "title": "🚨 TOTAL VICTOY… THEIR WORST FEARS JUST CAME TRUE 🚨",
+      "status": "published_db_only",
+      "updated_at": "2026-12-26T15:18:04.498599+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 24,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 37547,
+      "output_tokens": 1557,
+      "estimated_cost_usd": 0.033999,
+      "note": "Published 24 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "NHNqmnATCJM",
       "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
@@ -2775,26 +2795,6 @@
       "input_tokens": 12473,
       "output_tokens": 2380,
       "estimated_cost_usd": 0.01828,
-      "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "6Hs9vYTJVv8",
-      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "RAF Co-Founder Chad Bronstein Responds to Dana White’s Criticism, Hokit Negotiations, Future Plans",
-      "status": "published_db_only",
-      "updated_at": "2026-12-16T23:25:35.489624+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 20,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 12638,
-      "output_tokens": 2863,
-      "estimated_cost_usd": 0.017012,
       "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
