@@ -83,7 +83,7 @@
     "2026-12-23": 8,
     "2026-12-24": 8,
     "2026-12-25": 8,
-    "2026-12-26": 4
+    "2026-12-26": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1601,6 +1601,25 @@
       "title": "Cody Haddon vs Chris Gutierrez",
       "updated_at": "2026-12-08T16:30:47.540146Z",
       "video_id": "3p1gnAW6UP0"
+    },
+    "3s4yuAZqalI": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.010552,
+      "first_seen_at": "2026-12-26T18:22:32.453547Z",
+      "input_tokens": 11180,
+      "model": "gemini-helium",
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 578,
+      "published_at": "2026-12-26T18:00:07Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "MASSIVE LEAK… IT’S OVER AHAHAHHAHAHA.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-26T18:22:32.453547Z",
+      "video_id": "3s4yuAZqalI"
     },
     "3sE2xC2FxHc": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
