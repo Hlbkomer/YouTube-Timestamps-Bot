@@ -11,7 +11,8 @@
     "2026-12-11": 2,
     "2026-12-22": 3,
     "2026-12-23": 1,
-    "2026-12-25": 2
+    "2026-12-25": 2,
+    "2026-12-26": 1
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -82,7 +83,7 @@
     "2026-12-23": 8,
     "2026-12-24": 8,
     "2026-12-25": 8,
-    "2026-12-26": 1
+    "2026-12-26": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -7677,6 +7678,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-04T05:15:36.244564Z",
       "video_id": "NGzTxHKdMN0"
+    },
+    "NHNqmnATCJM": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "estimated_cost_usd": 0.016265,
+      "first_seen_at": "2026-12-26T14:09:42.082409Z",
+      "input_tokens": 16487,
+      "model": "gemini-helium",
+      "note": "Published 22 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1040,
+      "published_at": "2026-12-26T14:00:29Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 566,
+      "title": "A Quick Look at Look Outside",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-26T14:09:42.082409Z",
+      "video_id": "NHNqmnATCJM"
     },
     "NMFn6IjThPk": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",

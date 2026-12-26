@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-26T13:53:03.382740+00:00",
+  "generated_at": "2026-12-26T14:11:28.984657+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-26T13:52:59Z",
+    "mac_heartbeat_utc": "2026-12-26T14:09:41Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 227,
+      "used_credits": 228,
       "max_credits": 800,
-      "remaining_credits": 573
+      "remaining_credits": 572
     },
     "gemini_usage": {
-      "tracked_videos": 416,
-      "total_input_tokens": 10160207,
-      "total_output_tokens": 1011925,
-      "total_thoughts_tokens": 647813,
-      "total_cost_usd": 8.9233,
-      "today_cost_usd": 0.007,
-      "avg_cost_per_video": 0.0215
+      "tracked_videos": 417,
+      "total_input_tokens": 10176694,
+      "total_output_tokens": 1012965,
+      "total_thoughts_tokens": 648379,
+      "total_cost_usd": 8.9396,
+      "today_cost_usd": 0.0232,
+      "avg_cost_per_video": 0.0214
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 17,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 1,
+    "chapters_today": 2,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
-    "bot_pool_chapters_today": 0,
+    "bot_pool_chapters_today": 1,
     "max_bot_pool_chapters_per_day": 20,
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 491,
-    "total_shared_library": 563,
-    "archived_transcripts_count": 293,
+    "total_db_only": 492,
+    "total_shared_library": 564,
+    "archived_transcripts_count": 294,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 367,
-      "supadata": 187,
+      "supadata": 188,
       "shared": 8,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-26",
       "comments": 0,
-      "db_only": 1,
-      "total": 1
+      "db_only": 2,
+      "total": 2
     }
   ],
   "queue_items": [],
@@ -745,7 +745,7 @@
       ],
       "comments_today": 0,
       "posted_count": 0,
-      "db_only_count": 3,
+      "db_only_count": 4,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 0,
@@ -797,6 +797,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "NHNqmnATCJM",
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "title": "A Quick Look at Look Outside",
+      "status": "published_db_only",
+      "updated_at": "2026-12-26T14:09:42.082409+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 22,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 16487,
+      "output_tokens": 1040,
+      "estimated_cost_usd": 0.016265,
+      "note": "Published 22 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "3NFkbVk_S0Y",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2776,26 +2796,6 @@
       "output_tokens": 2863,
       "estimated_cost_usd": 0.017012,
       "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "PVfAC3ST468",
-      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "Bo Nickal Is Ready for Khamzat Chimaev & Title Shot in 2027, Wrestling Gable Steveson, Hokit Respect",
-      "status": "published_db_only",
-      "updated_at": "2026-12-16T22:51:22.777973+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 23,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 20250,
-      "output_tokens": 3708,
-      "estimated_cost_usd": 0.023817,
-      "note": "Published 23 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
