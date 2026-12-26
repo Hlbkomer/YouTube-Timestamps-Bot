@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-26T15:19:02.725159+00:00",
+  "generated_at": "2026-12-26T15:52:33.568405+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-26T15:18:03Z",
+    "mac_heartbeat_utc": "2026-12-26T15:52:19Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 229,
+      "used_credits": 230,
       "max_credits": 800,
-      "remaining_credits": 571
+      "remaining_credits": 570
     },
     "gemini_usage": {
-      "tracked_videos": 418,
-      "total_input_tokens": 10214241,
-      "total_output_tokens": 1014522,
+      "tracked_videos": 419,
+      "total_input_tokens": 10226117,
+      "total_output_tokens": 1014862,
       "total_thoughts_tokens": 649020,
-      "total_cost_usd": 8.9736,
-      "today_cost_usd": 0.0572,
-      "avg_cost_per_video": 0.0215
+      "total_cost_usd": 8.9837,
+      "today_cost_usd": 0.0674,
+      "avg_cost_per_video": 0.0214
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 17,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 3,
+    "chapters_today": 4,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 493,
-    "total_shared_library": 565,
-    "archived_transcripts_count": 295,
+    "total_db_only": 494,
+    "total_shared_library": 566,
+    "archived_transcripts_count": 296,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 367,
-      "supadata": 189,
+      "supadata": 190,
       "shared": 8,
       "cached": 0
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-26",
       "comments": 0,
-      "db_only": 3,
-      "total": 3
+      "db_only": 4,
+      "total": 4
     }
   ],
   "queue_items": [],
@@ -297,7 +297,7 @@
       ],
       "comments_today": 0,
       "posted_count": 6,
-      "db_only_count": 21,
+      "db_only_count": 22,
       "total_likes": 2,
       "avg_likes": 0.33,
       "checked_comments": 6,
@@ -797,6 +797,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "Z0xUVe2Q5Fo",
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "title": "Mizkif Just Leaked The Emiru Files..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-26T15:52:20.062751+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 15,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 11876,
+      "output_tokens": 340,
+      "estimated_cost_usd": 0.010182,
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "wDd0Pgn5tzw",
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
@@ -2776,26 +2796,6 @@
       "output_tokens": 2252,
       "estimated_cost_usd": 0.015324,
       "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "1KdJlpXC-7I",
-      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
-      "channel_name": "The Ariel Helwani Show",
-      "title": "Michelle Montague Responds to HATRED of Her Celebration at UFC 335, Explains Why She’s ‘Wild One’",
-      "status": "published_db_only",
-      "updated_at": "2026-12-17T00:16:03.990180+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 20,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 12473,
-      "output_tokens": 2380,
-      "estimated_cost_usd": 0.01828,
-      "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [

@@ -83,7 +83,7 @@
     "2026-12-23": 8,
     "2026-12-24": 8,
     "2026-12-25": 8,
-    "2026-12-26": 3
+    "2026-12-26": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -11121,6 +11121,25 @@
       "title": "Star Wars: Galactic Racer, Vampire Party, and YOUPF | Unprofessional Fridays 12/18/2026",
       "updated_at": "2026-12-21T15:00:40.854224Z",
       "video_id": "Z-E65phDYiA"
+    },
+    "Z0xUVe2Q5Fo": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.010182,
+      "first_seen_at": "2026-12-26T15:52:20.062751Z",
+      "input_tokens": 11876,
+      "model": "gemini-helium",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 340,
+      "published_at": "2026-12-26T15:30:26Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Mizkif Just Leaked The Emiru Files..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-26T15:52:20.062751Z",
+      "video_id": "Z0xUVe2Q5Fo"
     },
     "Z6nonhvicNE": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
