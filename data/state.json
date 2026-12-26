@@ -2904,6 +2904,19 @@
       "updated_at": "2026-11-29T17:47:44.423748Z",
       "video_id": "73J4tJhpYNM"
     },
+    "74H7w8zi_qI": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-26T02:12:26.762238Z",
+      "note": "Duration 82s is below minimum 900s.",
+      "published_at": "2026-12-26T02:00:25Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "VANCE JUST COOKED HIMSELF...",
+      "updated_at": "2026-12-26T02:12:26.762238Z",
+      "video_id": "74H7w8zi_qI"
+    },
     "77zgcRhw5EE": {
       "channel_id": "UCzwCEE_PchiBULMnAJqhGVg",
       "channel_name": "Raj Shamani",
