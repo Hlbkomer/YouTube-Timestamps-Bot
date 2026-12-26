@@ -83,7 +83,7 @@
     "2026-12-23": 8,
     "2026-12-24": 8,
     "2026-12-25": 8,
-    "2026-12-26": 5
+    "2026-12-26": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -8862,6 +8862,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-02T12:09:11.995088Z",
       "video_id": "QhyJdBSlfTM"
+    },
+    "Qj0FH3SachQ": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.008921,
+      "first_seen_at": "2026-12-26T21:11:43.556867Z",
+      "input_tokens": 9040,
+      "model": "gemini-helium",
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 571,
+      "published_at": "2026-12-26T21:00:28Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "THEY GOT REJECTED AND THE MELTDOWNS ARE MASSIVE… HAHAHAHAH.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-26T21:11:43.556867Z",
+      "video_id": "Qj0FH3SachQ"
     },
     "QmcF5FUf4JU": {
       "channel_id": "UCAuE2kmXd4bXA5IEA3hXhkA",
