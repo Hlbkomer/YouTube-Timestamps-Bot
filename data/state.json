@@ -81,7 +81,8 @@
     "2026-12-22": 14,
     "2026-12-23": 8,
     "2026-12-24": 8,
-    "2026-12-25": 8
+    "2026-12-25": 8,
+    "2026-12-26": 1
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1446,6 +1447,25 @@
       "title": "UFC 335 Oliveira vs Lopes | Full Card Betting Breakdown",
       "updated_at": "2026-12-06T08:00:56.502644Z",
       "video_id": "3NBPsBp_2D0"
+    },
+    "3NFkbVk_S0Y": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.006953,
+      "first_seen_at": "2026-12-26T13:19:24.007013Z",
+      "input_tokens": 7636,
+      "model": "gemini-helium",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 327,
+      "published_at": "2026-12-26T13:00:36Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Just another day on Facebook Marketplace..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-26T13:19:24.007013Z",
+      "video_id": "3NFkbVk_S0Y"
     },
     "3OQo6ARwLJU": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
