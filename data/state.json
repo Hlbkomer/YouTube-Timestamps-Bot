@@ -85,7 +85,7 @@
     "2026-12-24": 8,
     "2026-12-25": 8,
     "2026-12-26": 6,
-    "2026-12-27": 3
+    "2026-12-27": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -556,6 +556,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-08T14:00:59.043038Z",
       "video_id": "0HR_nW9V2Uk"
+    },
+    "0HcyYJnb9l0": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.009642,
+      "first_seen_at": "2026-12-27T15:45:46.083804Z",
+      "input_tokens": 10491,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 473,
+      "published_at": "2026-12-27T15:30:31Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Frogan Surgery Situation Is F**king Insane…",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-27T15:45:46.083804Z",
+      "video_id": "0HcyYJnb9l0"
     },
     "0MXllsmXWus": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
