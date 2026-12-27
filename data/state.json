@@ -85,7 +85,7 @@
     "2026-12-24": 8,
     "2026-12-25": 8,
     "2026-12-26": 6,
-    "2026-12-27": 5
+    "2026-12-27": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -14554,6 +14554,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-08T01:23:34.304514Z",
       "video_id": "j2S98t_uyDM"
+    },
+    "j342DCWYEP8": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.018601,
+      "first_seen_at": "2026-12-27T18:15:57.914513Z",
+      "input_tokens": 9251,
+      "model": "gemini-helium",
+      "note": "Published 16 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 630,
+      "published_at": "2026-12-27T18:00:14Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "A CHRISTMAS MIRACLE JUST HAPPENED... HAHAHAHHAHAHA.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-27T18:15:57.914513Z",
+      "video_id": "j342DCWYEP8"
     },
     "jAnTd9nBcsU": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
