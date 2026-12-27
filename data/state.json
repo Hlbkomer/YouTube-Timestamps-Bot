@@ -85,7 +85,7 @@
     "2026-12-24": 8,
     "2026-12-25": 8,
     "2026-12-26": 6,
-    "2026-12-27": 2
+    "2026-12-27": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -13167,6 +13167,25 @@
       "title": "Tamara Just Went Nuclear On Ethan... #526",
       "updated_at": "2026-11-29T15:54:53.373166Z",
       "video_id": "eQbPxaj0SP0"
+    },
+    "eYy9M10UZ2o": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.009215,
+      "first_seen_at": "2026-12-27T15:15:46.041282Z",
+      "input_tokens": 9637,
+      "model": "gemini-helium",
+      "note": "Published 15 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 530,
+      "published_at": "2026-12-27T15:00:24Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "TRUMP PUBLICLY ENDS VANCE AND TAKES CUBA... HOLY SH*T",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-27T15:15:46.041282Z",
+      "video_id": "eYy9M10UZ2o"
     },
     "eal3HR5uwz4": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
