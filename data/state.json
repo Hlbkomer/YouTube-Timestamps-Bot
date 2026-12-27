@@ -9841,6 +9841,19 @@
       "updated_at": "2026-12-06T18:38:49.143350Z",
       "video_id": "TTTGqzNBnj0"
     },
+    "TZQ5KEmNuBw": {
+      "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
+      "channel_name": "The Ariel Helwani Show",
+      "first_seen_at": "2026-12-27T19:30:59.618072Z",
+      "note": "Channel is configured to skip livestreams and livestream VODs.",
+      "published_at": "2026-12-27T18:59:53Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_livestream",
+      "title": "Ariel Helwani Reacts to Classic Interviews, Vol. 5: Joe Rogan, Dana White, Jon Jones, The Rock, Shaq",
+      "updated_at": "2026-12-27T19:30:59.618072Z",
+      "video_id": "TZQ5KEmNuBw"
+    },
     "Ta3ZE0k3XgA": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
       "channel_name": "Benjamin Cowen",
@@ -19166,11 +19179,11 @@
       "first_seen_at": "2026-12-27T18:45:45.222478Z",
       "note": "Video is currently 'upcoming'; will re-check later.",
       "published_at": "2026-12-27T18:37:39Z",
-      "retry_count": 3,
+      "retry_count": 4,
       "shared_published": false,
       "status": "pending_live",
       "title": "2027 Is Going to Be INSANE for UFO Disclosure",
-      "updated_at": "2026-12-27T19:15:47.125785Z",
+      "updated_at": "2026-12-27T19:30:59.618072Z",
       "video_id": "xKX5GqwrOoc"
     },
     "xLjTBNoJFeM": {
