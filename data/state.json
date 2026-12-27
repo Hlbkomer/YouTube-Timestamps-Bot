@@ -85,7 +85,7 @@
     "2026-12-24": 8,
     "2026-12-25": 8,
     "2026-12-26": 6,
-    "2026-12-27": 6
+    "2026-12-27": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -10009,6 +10009,25 @@
       "updated_at": "2026-12-05T00:38:29.808465Z",
       "video_id": "UDatHszqYAo"
     },
+    "UDlrHdtr--g": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.009369,
+      "first_seen_at": "2026-12-27T21:17:33.600365Z",
+      "input_tokens": 9512,
+      "model": "gemini-helium",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 596,
+      "published_at": "2026-12-27T21:00:33Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "ASMONGOLD HAS TERMINAL LEVELS OF GOYIM FATIGUE... AHAHAHA.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-27T21:17:33.600365Z",
+      "video_id": "UDlrHdtr--g"
+    },
     "UEJijxLzubU": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -19179,11 +19198,11 @@
       "first_seen_at": "2026-12-27T18:45:45.222478Z",
       "note": "Video is currently 'upcoming'; will re-check later.",
       "published_at": "2026-12-27T18:37:39Z",
-      "retry_count": 11,
+      "retry_count": 12,
       "shared_published": false,
       "status": "pending_live",
       "title": "2027 Is Going to Be INSANE for UFO Disclosure",
-      "updated_at": "2026-12-27T21:00:51.413760Z",
+      "updated_at": "2026-12-27T21:17:33.600365Z",
       "video_id": "xKX5GqwrOoc"
     },
     "xLjTBNoJFeM": {
