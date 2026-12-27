@@ -85,7 +85,7 @@
     "2026-12-24": 8,
     "2026-12-25": 8,
     "2026-12-26": 6,
-    "2026-12-27": 7
+    "2026-12-27": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -11542,6 +11542,25 @@
       "updated_at": "2026-12-05T18:19:48.962233Z",
       "video_id": "ZmejzHXudq0"
     },
+    "ZmyRiN7nago": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.007357,
+      "first_seen_at": "2026-12-27T23:14:53.952751Z",
+      "input_tokens": 8049,
+      "model": "gemini-helium",
+      "note": "Published 9 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 352,
+      "published_at": "2026-12-27T23:09:22Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Bitcoin: The Lost Decade",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-27T23:14:53.952751Z",
+      "video_id": "ZmyRiN7nago"
+    },
     "ZqysU26sEng": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -19198,11 +19217,11 @@
       "first_seen_at": "2026-12-27T18:45:45.222478Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-27T18:37:39Z",
-      "retry_count": 18,
+      "retry_count": 19,
       "shared_published": false,
       "status": "pending_live",
       "title": "2027 Is Going to Be INSANE for UFO Disclosure",
-      "updated_at": "2026-12-27T22:58:12.362209Z",
+      "updated_at": "2026-12-27T23:14:53.952751Z",
       "video_id": "xKX5GqwrOoc"
     },
     "xLjTBNoJFeM": {
