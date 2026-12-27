@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T20:45:47.430501+00:00",
+  "generated_at": "2026-12-27T21:00:56.140922+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "cloud-failover",
-    "mac_heartbeat_utc": "2026-12-27T13:13:40Z",
+    "runner_label": "mac-local",
+    "mac_heartbeat_utc": "2026-12-27T21:00:50Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 237,
@@ -153,8 +153,8 @@
       "channel_name": "Post Disclosure World",
       "title": "2027 Is Going to Be INSANE for UFO Disclosure",
       "status": "pending_live",
-      "retry_count": 10,
-      "updated_at": "2026-12-27T20:45:45.481125+00:00",
+      "retry_count": 11,
+      "updated_at": "2026-12-27T21:00:51.413760+00:00",
       "note": "Video is currently 'upcoming'; will re-check later."
     }
   ],
