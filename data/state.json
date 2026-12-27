@@ -13,7 +13,7 @@
     "2026-12-23": 1,
     "2026-12-25": 2,
     "2026-12-26": 1,
-    "2026-12-27": 1
+    "2026-12-27": 2
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -85,7 +85,7 @@
     "2026-12-24": 8,
     "2026-12-25": 8,
     "2026-12-26": 6,
-    "2026-12-27": 4
+    "2026-12-27": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1943,6 +1943,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-17T00:49:43.337364Z",
       "video_id": "4Xre3yCyabY"
+    },
+    "4YPVtgiSeGI": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "estimated_cost_usd": 0.021822,
+      "first_seen_at": "2026-12-27T17:01:09.586132Z",
+      "input_tokens": 25516,
+      "model": "gemini-helium",
+      "note": "Published 32 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 716,
+      "published_at": "2026-12-27T16:44:27Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "HUNGER GAMES (2012) Breakdown | Ending Explained, Easter Eggs, Book changes, Making of & Analysis",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-27T17:01:09.586132Z",
+      "video_id": "4YPVtgiSeGI"
     },
     "4aJTP5f0k98": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
