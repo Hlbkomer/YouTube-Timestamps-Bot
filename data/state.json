@@ -9604,6 +9604,19 @@
       "updated_at": "2026-12-17T02:13:32.761571Z",
       "video_id": "Sd6pFoy4UQc"
     },
+    "SgTmSQz30lI": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-28T14:16:53.320501Z",
+      "note": "Duration 132s is below minimum 900s.",
+      "published_at": "2026-12-28T14:00:22Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "i must address this...",
+      "updated_at": "2026-12-28T14:16:53.320501Z",
+      "video_id": "SgTmSQz30lI"
+    },
     "ShB512Wca8k": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
