@@ -18483,6 +18483,19 @@
       "updated_at": "2026-12-09T19:11:42.715379Z",
       "video_id": "tnWiE7wpD8c"
     },
+    "trXk1LZVaL0": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T19:52:54.225399Z",
+      "note": "Duration 61s is below minimum 900s.",
+      "published_at": "2026-12-28T19:33:18Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "YOUR FASCIA IS A MAP OF YOUR MOVEMENT HISTORY & YOU CAN CHANGE IT TO ACHIEVE BETTER MOBILITY",
+      "updated_at": "2026-12-28T19:52:54.225399Z",
+      "video_id": "trXk1LZVaL0"
+    },
     "true9QgnaLY": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
       "channel_name": "Michael Bisping Podcast",
