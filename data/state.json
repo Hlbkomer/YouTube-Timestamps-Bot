@@ -86,7 +86,7 @@
     "2026-12-25": 8,
     "2026-12-26": 6,
     "2026-12-27": 8,
-    "2026-12-28": 9
+    "2026-12-28": 10
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -20734,6 +20734,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-15T13:19:22.451306Z",
       "video_id": "zWbahUuzMvU"
+    },
+    "z_O4cqnNHv0": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.00773,
+      "first_seen_at": "2026-12-28T21:01:08.650348Z",
+      "input_tokens": 7637,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 534,
+      "published_at": "2026-12-28T20:48:58Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Bitcoin: Dubious Speculation",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-28T21:01:08.650348Z",
+      "video_id": "z_O4cqnNHv0"
     },
     "zawJJ1lHFvs": {
       "channel_id": "UCsVcWJzbROaYDCM4fKSJ68w",
