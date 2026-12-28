@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T17:54:59.664705+00:00",
+  "generated_at": "2026-12-28T18:12:05.103500+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-28T17:54:55Z",
+    "mac_heartbeat_utc": "2026-12-28T18:11:38Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 237,
@@ -38,12 +38,12 @@
     "total_posted": 72,
     "total_db_only": 511,
     "total_shared_library": 583,
-    "archived_transcripts_count": 313,
+    "archived_transcripts_count": 314,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 377,
+      "direct": 378,
       "supadata": 197,
       "shared": 8,
       "cached": 0
@@ -52,7 +52,7 @@
       "pending_live": 0,
       "pending_transcript": 0,
       "pending_publish": 0,
-      "failed": 0
+      "failed": 1
     },
     "shadowban_detected": true,
     "shadowban_note": "Paused (anonymous-api-key): 3/3 recent comments visible. Click Resume on dashboard when ready.",
@@ -147,7 +147,17 @@
       "total": 7
     }
   ],
-  "queue_items": [],
+  "queue_items": [
+    {
+      "video_id": "dy6t99wnEb0",
+      "channel_name": "Nux Taku",
+      "title": "HARRY POTTER MELTDOWNS ARE GLORIOUS… HAHAHAHA.",
+      "status": "failed",
+      "retry_count": 1,
+      "updated_at": "2026-12-28T18:11:39.687858+00:00",
+      "note": "Generation failed: 1 validation error for ChapterListResponse\nchapters.1.title\n  String should have at most 100 characters [type=string_too_long, input_value='Reacting to Akkad Daily ...on) - Sponsor: Testerup', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_too_long"
+    }
+  ],
   "channels": [
     {
       "name": "PowerfulJRE",
