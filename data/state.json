@@ -86,7 +86,7 @@
     "2026-12-25": 8,
     "2026-12-26": 6,
     "2026-12-27": 8,
-    "2026-12-28": 7
+    "2026-12-28": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4633,6 +4633,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-07T19:31:46.252508Z",
       "video_id": "BvhFuEp55X0"
+    },
+    "C4PvNdV16Mw": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-28T18:28:43.795847Z",
+      "note": "Duration 336s is below minimum 900s.",
+      "published_at": "2026-12-28T18:15:11Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Wall Chicken from Castlevania",
+      "updated_at": "2026-12-28T18:28:43.795847Z",
+      "video_id": "C4PvNdV16Mw"
     },
     "C6jeqiKpflo": {
       "channel_id": "UCAuE2kmXd4bXA5IEA3hXhkA",
@@ -13446,15 +13459,20 @@
     "dy6t99wnEb0": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.011044,
       "first_seen_at": "2026-12-28T18:11:39.687858Z",
-      "note": "Generation failed: 1 validation error for ChapterListResponse\nchapters.1.title\n  String should have at most 100 characters [type=string_too_long, input_value='Reacting to Akkad Daily ...on) - Sponsor: Testerup', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_too_long",
+      "input_tokens": 12560,
+      "model": "gemini-helium",
+      "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 433,
       "published_at": "2026-12-28T18:00:37Z",
       "retry_count": 1,
-      "shared_published": false,
-      "status": "failed",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
       "title": "HARRY POTTER MELTDOWNS ARE GLORIOUS… HAHAHAHA.",
-      "transcript_provider": "youtube-transcript-api-direct",
-      "updated_at": "2026-12-28T18:11:39.687858Z",
+      "transcript_provider": "transcript-cache",
+      "updated_at": "2026-12-28T18:28:43.795847Z",
       "video_id": "dy6t99wnEb0"
     },
     "e-JVvhC-6ps": {
