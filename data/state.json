@@ -86,7 +86,7 @@
     "2026-12-25": 8,
     "2026-12-26": 6,
     "2026-12-27": 8,
-    "2026-12-28": 3
+    "2026-12-28": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -20130,6 +20130,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-17T16:53:47.458645Z",
       "video_id": "ztH9dYneQUc"
+    },
+    "zvO1lyDct5k": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.017524,
+      "first_seen_at": "2026-12-28T13:26:32.795988Z",
+      "input_tokens": 8668,
+      "model": "gemini-helium",
+      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 603,
+      "published_at": "2026-12-28T13:00:21Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Artist got mogged by AI and deleted his biggest video..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-28T13:26:32.795988Z",
+      "video_id": "zvO1lyDct5k"
     },
     "zyrSBAhaFxI": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
