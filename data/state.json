@@ -274,6 +274,19 @@
       "updated_at": "2026-12-28T16:28:00.760196Z",
       "video_id": "-UmFIIaYPbk"
     },
+    "-UuzSK38qa0": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-28T17:04:52.943084Z",
+      "note": "Duration 135s is below minimum 900s.",
+      "published_at": "2026-12-28T17:00:25Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "AI IS MAKING A FULL BERSERK ANIME 😂😂",
+      "updated_at": "2026-12-28T17:04:52.943084Z",
+      "video_id": "-UuzSK38qa0"
+    },
     "-V8jDI2-qgw": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
