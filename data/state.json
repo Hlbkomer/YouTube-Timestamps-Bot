@@ -86,7 +86,7 @@
     "2026-12-25": 8,
     "2026-12-26": 6,
     "2026-12-27": 8,
-    "2026-12-28": 5
+    "2026-12-28": 6
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -13718,6 +13718,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-06T08:15:32.893026Z",
       "video_id": "fqUX8m6BqkA"
+    },
+    "fqgdUN8-keo": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.010082,
+      "first_seen_at": "2026-12-28T15:40:30.243166Z",
+      "input_tokens": 10777,
+      "model": "gemini-helium",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 533,
+      "published_at": "2026-12-28T15:30:10Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Denims Hasan Betrayal Just Went Nuclear..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-28T15:40:30.243166Z",
+      "video_id": "fqgdUN8-keo"
     },
     "g2lWCYl8kQU": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
