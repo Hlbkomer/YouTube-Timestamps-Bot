@@ -86,7 +86,7 @@
     "2026-12-25": 8,
     "2026-12-26": 6,
     "2026-12-27": 8,
-    "2026-12-28": 8
+    "2026-12-28": 9
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -353,6 +353,25 @@
       "title": "Build something big.",
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "-aL8XcfEbu0"
+    },
+    "-fM9OMQ1Chc": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.009895,
+      "first_seen_at": "2026-12-28T19:19:05.838175Z",
+      "input_tokens": 5662,
+      "model": "gemini-helium",
+      "note": "Published 7 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 187,
+      "published_at": "2026-12-28T19:00:09Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "OnlyFans girls found a retirement plan..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-28T19:19:05.838175Z",
+      "video_id": "-fM9OMQ1Chc"
     },
     "-hUJEO6dh0A": {
       "channel_id": "UCF4VhaV3XKBtHmAvIo5b0-Q",
