@@ -9180,6 +9180,19 @@
       "updated_at": "2026-12-06T18:37:41.139412Z",
       "video_id": "RhOddFeoM2A"
     },
+    "RiqzUhFbVNU": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-28T00:38:45.210155Z",
+      "note": "Duration 58s is below minimum 900s.",
+      "published_at": "2026-12-28T00:21:08Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“That leaves room… for an ATH.”",
+      "updated_at": "2026-12-28T00:38:45.210155Z",
+      "video_id": "RiqzUhFbVNU"
+    },
     "RjuTsAbqH54": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -19217,11 +19230,11 @@
       "first_seen_at": "2026-12-27T18:45:45.222478Z",
       "note": "youtube-transcript-api-direct found no transcript yet for xKX5GqwrOoc: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=xKX5GqwrOoc! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "published_at": "2026-12-28T00:02:10Z",
-      "retry_count": 23,
+      "retry_count": 24,
       "shared_published": false,
       "status": "pending_transcript",
       "title": "2027 Is Going to Be INSANE for UFO Disclosure",
-      "updated_at": "2026-12-28T00:22:00.831461Z",
+      "updated_at": "2026-12-28T00:38:45.210155Z",
       "video_id": "xKX5GqwrOoc"
     },
     "xLjTBNoJFeM": {
