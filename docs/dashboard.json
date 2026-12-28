@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T07:36:16.619200+00:00",
+  "generated_at": "2026-12-28T07:53:08.692950+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-28T07:36:13Z",
+    "mac_heartbeat_utc": "2026-12-28T07:52:54Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 237,
@@ -14,12 +14,12 @@
       "remaining_credits": 563
     },
     "gemini_usage": {
-      "tracked_videos": 431,
-      "total_input_tokens": 10365408,
-      "total_output_tokens": 1022122,
+      "tracked_videos": 432,
+      "total_input_tokens": 10374640,
+      "total_output_tokens": 1022589,
       "total_thoughts_tokens": 649459,
-      "total_cost_usd": 9.1627,
-      "today_cost_usd": 0.0579,
+      "total_cost_usd": 9.1801,
+      "today_cost_usd": 0.0753,
       "avg_cost_per_video": 0.0213
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 2,
+    "chapters_today": 3,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 506,
-    "total_shared_library": 578,
-    "archived_transcripts_count": 308,
+    "total_db_only": 507,
+    "total_shared_library": 579,
+    "archived_transcripts_count": 309,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 372,
+      "direct": 373,
       "supadata": 197,
       "shared": 8,
       "cached": 0
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-28",
       "comments": 0,
-      "db_only": 2,
-      "total": 2
+      "db_only": 3,
+      "total": 3
     }
   ],
   "queue_items": [],
@@ -431,7 +431,7 @@
       ],
       "comments_today": 0,
       "posted_count": 3,
-      "db_only_count": 22,
+      "db_only_count": 23,
       "total_likes": 8,
       "avg_likes": 2.67,
       "checked_comments": 3,
@@ -797,6 +797,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "bk9tLQ82ETs",
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "title": "OKTAGON 100 válka Hála vs Lengál očima boxing experta | BREAKDOWN Speciál",
+      "status": "published_db_only",
+      "updated_at": "2026-12-28T07:52:55.478705+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 10,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 9232,
+      "output_tokens": 467,
+      "estimated_cost_usd": 0.017351,
+      "note": "Published 10 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "Q2HhUbBRymc",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2776,26 +2796,6 @@
       "output_tokens": 2339,
       "estimated_cost_usd": 0.015465,
       "note": "Published 22 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "KcWG7Mo1CuU",
-      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
-      "channel_name": "BD BREAKDOWN",
-      "title": "FNC a výzva od Sulíka, Pirátova palba do Siváka/Shorties, borec Pereira a UFC na lodi? | NEWS",
-      "status": "published_db_only",
-      "updated_at": "2026-12-18T11:32:38.804911+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 17,
-      "shared_published": true,
-      "model": "gemini-3.8-flash",
-      "input_tokens": 18012,
-      "output_tokens": 3863,
-      "estimated_cost_usd": 0.023226,
-      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [

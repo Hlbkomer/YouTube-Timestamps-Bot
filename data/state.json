@@ -86,7 +86,7 @@
     "2026-12-25": 8,
     "2026-12-26": 6,
     "2026-12-27": 8,
-    "2026-12-28": 2
+    "2026-12-28": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -12414,6 +12414,25 @@
       "updated_at": "2026-12-10T02:31:29.347925Z",
       "video_id": "bigOW6Li1Ek"
     },
+    "bk9tLQ82ETs": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.017351,
+      "first_seen_at": "2026-12-28T07:52:55.478705Z",
+      "input_tokens": 9232,
+      "model": "gemini-helium",
+      "note": "Published 10 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 467,
+      "published_at": "2026-12-28T07:25:26Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "OKTAGON 100 válka Hála vs Lengál očima boxing experta | BREAKDOWN Speciál",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-28T07:52:55.478705Z",
+      "video_id": "bk9tLQ82ETs"
+    },
     "bxhUVcFkgyw": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",
@@ -13516,6 +13535,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T18:25:18.996843Z",
       "video_id": "fOTMWZNYg9g"
+    },
+    "fTz7XbW1tA8": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "first_seen_at": "2026-12-28T07:52:55.478705Z",
+      "note": "Duration 41s is below minimum 900s.",
+      "published_at": "2026-12-28T05:43:31Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Bejr měl štěstí? Tomáš Le Sy popisuje jejich ostrou potyčku!",
+      "updated_at": "2026-12-28T07:52:55.478705Z",
+      "video_id": "fTz7XbW1tA8"
     },
     "fV6--8fvSlo": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
