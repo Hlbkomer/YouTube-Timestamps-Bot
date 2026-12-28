@@ -86,7 +86,7 @@
     "2026-12-25": 8,
     "2026-12-26": 6,
     "2026-12-27": 8,
-    "2026-12-28": 6
+    "2026-12-28": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -6047,6 +6047,25 @@
       "title": "Mark Hyman rarely snacks.",
       "updated_at": "2026-12-08T17:15:35.629977Z",
       "video_id": "HqgS4PBNJdY"
+    },
+    "Htqw2ydK5ug": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.022114,
+      "first_seen_at": "2026-12-28T15:58:00.264578Z",
+      "input_tokens": 10978,
+      "model": "gemini-helium",
+      "note": "Published 20 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 753,
+      "published_at": "2026-12-28T15:30:01Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Hasan can’t win this one..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-28T15:58:00.264578Z",
+      "video_id": "Htqw2ydK5ug"
     },
     "HumyOjBibW0": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
