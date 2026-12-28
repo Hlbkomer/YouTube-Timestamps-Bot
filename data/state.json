@@ -13270,6 +13270,19 @@
       "updated_at": "2026-12-18T00:25:50.109345Z",
       "video_id": "dA7qMQp5jQg"
     },
+    "dBBOVVFoilc": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T17:21:35.653895Z",
+      "note": "Duration 42s is below minimum 900s.",
+      "published_at": "2026-12-28T17:05:32Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "The Three Unavoidable Things In Life | Rich Roll Podcast",
+      "updated_at": "2026-12-28T17:21:35.653895Z",
+      "video_id": "dBBOVVFoilc"
+    },
     "dIjaeUsXd9Q": {
       "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
       "channel_name": "Heavy Spoilers",
