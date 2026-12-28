@@ -314,6 +314,36 @@ channels:
   min_duration_minutes: 15
   languages:
   - en
+- name: Rich Roll
+  channel_id: UCpjlh0e319ksmoOD7bQFSiw
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-28'
+  comment_mode: comment
+  category: health-psychology
+  min_duration_minutes: 15
+  languages:
+  - en
+- name: Andrew Huberman
+  channel_id: UC2D2CMWXMOVWx7giW1n3LIg
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-28'
+  comment_mode: comment
+  category: health-psychology
+  min_duration_minutes: 15
+  languages:
+  - en
+- name: Stavvy's World
+  channel_id: UCBVAaHkKSwfzee79b7SPyPw
+  enabled: true
+  added_by: el-chapo-boto
+  added_at: '2026-12-28'
+  comment_mode: comment
+  category: wildcard
+  min_duration_minutes: 15
+  languages:
+  - en
 rejected_channels:
 - UC4aJMVRrycBeOVEuidU4XVQ
 - UCzwCEE_PchiBULMnAJqhGVg

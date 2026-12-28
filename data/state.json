@@ -101,9 +101,9 @@
     "2026-12-12": 2
   },
   "hourly_comment_counts": {},
-  "last_discovery_at": "2026-12-21T15:00:12.388413Z",
+  "last_discovery_at": "2026-12-28T16:27:22.581744Z",
   "mac_runner_paused": false,
-  "shadowban_checked_at": "2026-12-28T09:16:26.668508Z",
+  "shadowban_checked_at": "2026-12-28T16:27:21.788488Z",
   "shadowban_detected": true,
   "shadowban_note": "Paused (anonymous-api-key): 3/3 recent comments visible. Click Resume on dashboard when ready.",
   "shadowban_resumed_at": "2026-12-11T15:38:21.868883Z",
@@ -260,6 +260,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-14T02:25:59.217518Z",
       "video_id": "-TcjIHj4A3U"
+    },
+    "-UmFIIaYPbk": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-24T18:00:24Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Is Santa real? | Ep #212 - Oops All Santas! Christmas Special Vol. 2 w/ Zach Cherry & Doughboys",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "-UmFIIaYPbk"
     },
     "-V8jDI2-qgw": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -475,7 +488,7 @@
       "comment_id": "UgzUJJYsyP3gNgH9ol54AaABAg",
       "first_seen_at": "2026-12-02T00:00:57.813692Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 26 chapters.",
       "published_at": "2026-12-01T22:15:09Z",
@@ -1123,6 +1136,19 @@
       "updated_at": "2026-11-29T15:29:55.041546Z",
       "video_id": "2HwFguwpOXE"
     },
+    "2MVPbYbZ7ao": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-07T13:00:08Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "2MVPbYbZ7ao"
+    },
     "2PoKzD_fWJQ": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
       "channel_name": "Benjamin Cowen",
@@ -1176,7 +1202,7 @@
       "first_seen_at": "2026-12-05T20:56:32.622089Z",
       "input_tokens": 5375,
       "like_count": 2,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 12 chapters.",
       "output_tokens": 1483,
@@ -1285,6 +1311,19 @@
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "2rOd8Y-fN2Y"
     },
+    "2s0SvupJIuM": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-25T13:00:28Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Aaron Taylor-Johnson's modesty pouch | Christmas Bonus - Robert Eggers",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "2s0SvupJIuM"
+    },
     "2wwvoyutCMw": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -1329,6 +1368,19 @@
       "title": "Sean Strickland to Defend Title at UFC 337, Jorge Masvidal vs. Mike Perry Official; Return to Japan",
       "updated_at": "2026-12-13T04:59:28.737480Z",
       "video_id": "2yeo29e3AMI"
+    },
+    "3-AkTQWoj4s": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-15T19:17:09Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "WHAT ACTUALLY DETERMINES IF YOUR BRAIN CAN REWIRE?",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "3-AkTQWoj4s"
     },
     "33Fc_mLqY90": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -1527,6 +1579,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-10T18:13:21.777737Z",
       "video_id": "3SgEFvDzIxs"
+    },
+    "3SoIQKS3FP8": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-21T16:55:26Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "DURATION OF A PSYCHEDELIC TRIP DETERMINES THE DURATION OF LATER BRAIN CHANGES | Dr. Gül Dölen",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "3SoIQKS3FP8"
     },
     "3TOAdE5xOig": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -2045,7 +2110,7 @@
       "first_seen_at": "2026-12-12T15:45:40.800355Z",
       "input_tokens": 11353,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "output_tokens": 1857,
@@ -2087,13 +2152,26 @@
       "updated_at": "2026-12-02T23:30:54.553315Z",
       "video_id": "4vC2gBEZcAo"
     },
+    "4vzxIZ2NZMk": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-28T11:00:19Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Stavvy's World #213 - Amelia Dimoldenberg | Full Episode",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "4vzxIZ2NZMk"
+    },
     "4wEFKkTgeGM": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
       "comment_id": "UgxQm_UrwXbgiiOf3yp4AaABAg",
       "first_seen_at": "2026-12-01T17:06:38.473547Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 22 chapters.",
       "published_at": "2026-12-01T16:30:03Z",
@@ -2589,6 +2667,19 @@
       "updated_at": "2026-12-06T18:38:19.491812Z",
       "video_id": "67ja2Ojh7JE"
     },
+    "69dViygYEyI": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-03T13:00:27Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "69dViygYEyI"
+    },
     "69lmLakvDdE": {
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
@@ -2610,7 +2701,7 @@
       "first_seen_at": "2026-12-07T20:16:03.298216Z",
       "input_tokens": 7423,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 20 chapters.",
       "output_tokens": 2292,
@@ -2701,6 +2792,19 @@
       "title": "Issime: Einer der bestbezeugtesten Poltergeistfälle im Alpenraum",
       "updated_at": "2026-12-06T18:38:19.491812Z",
       "video_id": "6OLjgHv5Is8"
+    },
+    "6P2TY21xSPE": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-25T18:00:07Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Sister owes me lava lamp | Bonus Ep #212 - Merry Cheeksmas Vol. 2 w/ Jack Bensinger",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "6P2TY21xSPE"
     },
     "6QoIYP3Xff4": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
@@ -3058,7 +3162,7 @@
       "comment_id": "Ugx_GovZGwV70g0TBgp4AaABAg",
       "first_seen_at": "2026-12-05T16:07:00.794965Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "published_at": "2026-12-05T15:30:24Z",
@@ -3092,7 +3196,7 @@
       "first_seen_at": "2026-12-06T18:34:46.908196Z",
       "input_tokens": 8202,
       "like_count": 2,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 29 chapters.",
       "output_tokens": 3517,
@@ -3192,6 +3296,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-11-29T22:01:08.434161Z",
       "video_id": "7TNSLVv9RkI"
+    },
+    "7VUZh4BPZ8w": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-18T17:00:01Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "It’s Never Too Late to Change Your Life",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "7VUZh4BPZ8w"
     },
     "7W9R6D-E7uQ": {
       "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
@@ -3339,6 +3456,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-06T14:33:02.749454Z",
       "video_id": "7s_XJ5fonGI"
+    },
+    "7tBitzN6rEs": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-21T15:00:25Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "The Newest Science Behind The Benefits of Water-Only Fasting",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "7tBitzN6rEs"
     },
     "8-p-BRPeFq4": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -3583,6 +3713,19 @@
       "title": "BISPING'S BELIEVE YOU ME Podcast:  706: Volk The Goat",
       "updated_at": "2026-11-29T17:47:44.423748Z",
       "video_id": "90B2WCPUrRo"
+    },
+    "93EWjJL_Lxg": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-08T23:31:18Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Use Reflection to Unlock Creative Insights | Dr. Vinod Menon",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "93EWjJL_Lxg"
     },
     "99tFwJW1Afw": {
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
@@ -4027,7 +4170,7 @@
       "first_seen_at": "2026-12-05T21:12:04.592981Z",
       "input_tokens": 7434,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "output_tokens": 1757,
@@ -4042,6 +4185,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-05T21:12:04.592981Z",
       "video_id": "AcyDjyR-SNY"
+    },
+    "AfquDuiUq5E": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-24T17:07:54Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "You Have To Love Yourself First | Dolph Lundgren X Rich Roll Podcast",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "AfquDuiUq5E"
     },
     "Ag7GEsPQhFo": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -4151,6 +4307,19 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-10T03:54:54.807366Z",
       "video_id": "Aoh4XHbrX4k"
+    },
+    "B4dLttZy77I": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-28T13:00:22Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Improve Fascia for Health, Mobility & Pain Relief",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "B4dLttZy77I"
     },
     "B8xEx_g0jWM": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
@@ -4544,7 +4713,7 @@
       "comment_id": "UgydMD_7ffECrz6JEr54AaABAg",
       "first_seen_at": "2026-12-01T01:30:52.633962Z",
       "like_count": 18,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 32 chapters.",
       "published_at": "2026-12-01T01:15:30Z",
@@ -4729,7 +4898,7 @@
       "first_seen_at": "2026-12-12T15:01:03.790110Z",
       "input_tokens": 10512,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 16 chapters.",
       "output_tokens": 2394,
@@ -5008,6 +5177,19 @@
       "updated_at": "2026-12-22T23:10:38.986630Z",
       "video_id": "EVmcdev64H4"
     },
+    "E_GmL6d7mzM": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-28T15:00:35Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "13 Unforgettable Moments From The Rich Roll Podcast | 2026",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "E_GmL6d7mzM"
+    },
     "Elpn7bz-zsk": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
@@ -5202,7 +5384,7 @@
       "first_seen_at": "2026-12-07T22:14:11.945380Z",
       "input_tokens": 13911,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 25 chapters.",
       "output_tokens": 2131,
@@ -5275,6 +5457,32 @@
       "title": "@mariaziffy haut gut raus bei GMF",
       "updated_at": "2026-12-06T18:38:49.143350Z",
       "video_id": "FJ1tVs86U7o"
+    },
+    "FKK-gwyFvz8": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-14T13:00:09Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "FKK-gwyFvz8"
+    },
+    "FLMX4Tp0ECA": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-22T20:28:49Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Cookie thief exposed | Ep #212 - Oops All Santas! Christmas Special Vol. 2",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "FLMX4Tp0ECA"
     },
     "FPXHZ6dsib8": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -6312,6 +6520,19 @@
       "updated_at": "2026-11-29T17:47:44.423748Z",
       "video_id": "Iu2nzab8RIg"
     },
+    "Iu7TCwUszM0": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-14T15:00:07Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Unlearn Your Negativity Bias & Grow Real Emotional Strength",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "Iu7TCwUszM0"
+    },
     "Ixrb4YPhS2c": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -6635,7 +6856,7 @@
       "comment_id": "UgxoonQZV-UWO6-yPTt4AaABAg",
       "first_seen_at": "2026-11-30T20:00:58.226083Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 19 chapters.",
       "published_at": "2026-11-30T19:15:31Z",
@@ -6840,7 +7061,7 @@
       "first_seen_at": "2026-12-05T17:53:44.091327Z",
       "input_tokens": 34038,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 36 chapters.",
       "output_tokens": 4263,
@@ -7032,6 +7253,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-04T18:01:05.280586Z",
       "video_id": "KpqDOP3YoTo"
+    },
+    "KsWyY8ULvpE": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-20T20:58:15Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Peed in pool with UTI | Bonus Ep #211 - Stav Check w/ Ben, David and Griffin",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "KsWyY8ULvpE"
     },
     "Kt5w25o3WNE": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -7455,6 +7689,19 @@
       "updated_at": "2026-12-21T22:19:18.273026Z",
       "video_id": "MB-dIsrXWN4"
     },
+    "MBYGKGJuuxg": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-11T17:12:10Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Stop Smoking Using This Powerful Statement | Rich Roll Podcast",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "MBYGKGJuuxg"
+    },
     "MIJHJ6Innpg": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
       "channel_name": "HISTORY",
@@ -7499,6 +7746,19 @@
       "title": "Ethereum: Dubious Speculation",
       "updated_at": "2026-12-05T02:19:21.334289Z",
       "video_id": "MNuNpDbFXjI"
+    },
+    "MOSVyWCCFnQ": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-24T13:00:17Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "MOSVyWCCFnQ"
     },
     "MVKof7zvVDg": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -7551,7 +7811,7 @@
       "comment_id": "UgzV2mv7cclQvuGXbwt4AaABAg",
       "first_seen_at": "2026-12-01T16:38:41.214092Z",
       "like_count": 4,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "published_at": "2026-12-01T09:34:20Z",
@@ -7595,6 +7855,19 @@
       "title": "LANGLEBEPAPA in den KNAST / HANDOFBLOODs DÄMLICHE HEUCHELEI - Cake News #389",
       "updated_at": "2026-12-06T18:37:41.139412Z",
       "video_id": "MlwuPsbW58Y"
+    },
+    "MmBqwYzkDOk": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-24T15:00:08Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Cheeks Zone makes you smarter  🧠  | Bonus Ep #212 - Merry Cheeksmas Vol. 2 w/ Jack Bensinger",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "MmBqwYzkDOk"
     },
     "MxpP4B5Olw8": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
@@ -8285,7 +8558,7 @@
       "first_seen_at": "2026-12-11T17:12:05.421158Z",
       "input_tokens": 8561,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "output_tokens": 2384,
@@ -8313,6 +8586,19 @@
       "title": "THIS IS BETTER THAN AVENGERS DOOMSDAY 😂😂",
       "updated_at": "2026-12-21T17:01:56.363782Z",
       "video_id": "P1T7s5PsVx8"
+    },
+    "P6OZG0k3w_U": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-21T13:00:24Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "How Psychedelics Change Your Brain | Dr. Gül Dölen",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "P6OZG0k3w_U"
     },
     "P735f1xlpL0": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
@@ -8359,7 +8645,7 @@
       "comment_id": "UgwlXyLP1qPtK3sp6Mh4AaABAg",
       "first_seen_at": "2026-12-05T15:06:03.170722Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 16 chapters.",
       "publicly_visible": true,
@@ -8758,6 +9044,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-04T15:15:43.979352Z",
       "video_id": "QKyiSNAqxwo"
+    },
+    "QL13agT7u7s": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-10T17:11:35Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "How Tom Holland Quit Drinking For Good | Rich Roll Podcast",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "QL13agT7u7s"
     },
     "QL1x4FcLwrM": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -10035,6 +10334,19 @@
       "updated_at": "2026-12-09T15:46:37.186806Z",
       "video_id": "U1YKKffMu6Y"
     },
+    "U1mH5TvJCYc": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-17T13:00:02Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Essentials: How Your Brain's Reward Circuits Drive Your Choices | Dr. Robert Malenka",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "U1mH5TvJCYc"
+    },
     "U8OdWEXP9do": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
       "channel_name": "HISTORY",
@@ -10783,6 +11095,19 @@
       "updated_at": "2026-12-18T13:30:16.895964Z",
       "video_id": "X8SByEC57OA"
     },
+    "XBfORujvX_E": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-10T15:00:36Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "What Alcohol Takes From You & What Quitting Gives You Back",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "XBfORujvX_E"
+    },
     "XGH900y0N-M": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -10846,6 +11171,19 @@
       "title": "Matěj Peňáz o poslední výhře, kritice, Engizekovi/Pukačovi, plánech do budoucna | Breakdown Speciál",
       "updated_at": "2026-12-12T17:51:19.858448Z",
       "video_id": "XMQhYratzp0"
+    },
+    "XViYVrtQgYo": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-10T13:00:18Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Essentials: The Science of Meditation & Effective Meditation Practices",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "XViYVrtQgYo"
     },
     "Xd_DCJho7OM": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
@@ -11003,7 +11341,7 @@
       "first_seen_at": "2026-12-07T21:23:32.824706Z",
       "input_tokens": 7696,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 12 chapters.",
       "output_tokens": 1352,
@@ -11242,7 +11580,7 @@
       "first_seen_at": "2026-12-07T17:04:34.920056Z",
       "input_tokens": 6279,
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 7 chapters.",
       "output_tokens": 889,
@@ -11505,7 +11843,7 @@
       "comment_id": "UgyHPfdJhEbenbTg7A14AaABAg",
       "first_seen_at": "2026-12-01T00:45:34.401304Z",
       "like_count": 8,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 15 chapters.",
       "published_at": "2026-12-01T00:42:42Z",
@@ -12387,7 +12725,7 @@
       "comment_id": "UgzOfs1PRCapXQxldoZ4AaABAg",
       "first_seen_at": "2026-12-02T00:30:48.057018Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 18 chapters.",
       "publicly_visible": true,
@@ -12633,6 +12971,19 @@
       "title": "KT: Behind the Tape (Ep: 796 Kelly (Adam Ray) + Mike Feeney + Tim Butterly)",
       "updated_at": "2026-12-21T15:00:40.854224Z",
       "video_id": "cOulf_VvffI"
+    },
+    "c_AickqKLvw": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-27T18:00:24Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "My dresser is haunted | Bonus Ep #212 - Merry Cheeksmas Vol. 2 w/ Jack Bensinger",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "c_AickqKLvw"
     },
     "cat24Pzh-pI": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -13187,7 +13538,7 @@
       "comment_id": "UgxawXDNi_YMsa-ZfNt4AaABAg",
       "first_seen_at": "2026-12-01T00:00:58.178063Z",
       "like_count": 52,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 62 chapters.",
       "published_at": "2026-11-30T22:15:05Z",
@@ -13360,6 +13711,19 @@
       "updated_at": "2026-11-29T15:54:53.373166Z",
       "video_id": "eQbPxaj0SP0"
     },
+    "eUQrj0fTl8Y": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-03T20:30:48Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "DELIBERATE COLD TO IMPROVE MEMORY (?!)",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "eUQrj0fTl8Y"
+    },
     "eYy9M10UZ2o": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
@@ -13522,7 +13886,7 @@
       "comment_id": "Ugzb_Gk-R9XKmf1xJsl4AaABAg",
       "first_seen_at": "2026-12-04T19:15:33.696994Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 38 chapters.",
       "publicly_visible": true,
@@ -13678,7 +14042,7 @@
       "comment_id": "Ugz9tMMUQMHw-jkUT3B4AaABAg",
       "first_seen_at": "2026-12-01T18:15:35.114950Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 17 chapters.",
       "published_at": "2026-12-01T18:00:13Z",
@@ -14058,7 +14422,7 @@
       "comment_id": "UgwxczCdSBj2PkYBQVx4AaABAg",
       "first_seen_at": "2026-12-01T00:00:58.178063Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 14 chapters.",
       "published_at": "2026-11-30T21:00:23Z",
@@ -14103,7 +14467,7 @@
       "comment_id": "UgzJCi_4rXUqDcSD5IZ4AaABAg",
       "first_seen_at": "2026-12-01T01:45:33.881036Z",
       "like_count": 5,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 13 chapters.",
       "published_at": "2026-12-01T01:45:00Z",
@@ -14831,7 +15195,7 @@
       "comment_id": "UgzMmdhBh_55cnED4XN4AaABAg",
       "first_seen_at": "2026-12-02T00:00:57.813692Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 15 chapters.",
       "published_at": "2026-12-01T23:47:05Z",
@@ -14926,6 +15290,19 @@
       "title": "UFC Selling BMF Title Opportunity to Fans for… 800k?! Ariel Helwani Reacts",
       "updated_at": "2026-12-03T00:15:36.510236Z",
       "video_id": "js_vk2MOvXE"
+    },
+    "ju8T3GYh69s": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-25T11:00:05Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Stavvy's World Christmas Bonus - Robert Eggers | Full Episode",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "ju8T3GYh69s"
     },
     "jv92XSW5NQE": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -15037,6 +15414,19 @@
       "title": "Reptilian Alien Video Real? ‼️😲 - Jordan Wright Behind Mamdani",
       "updated_at": "2026-11-29T22:01:47.279461Z",
       "video_id": "k78xXqGtgJ0"
+    },
+    "k9mSRP0MY3k": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-21T11:00:27Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Stavvy's World #212 - Oops All Santas! Christmas Special Vol. 2 w/ Zach Cherry & Doughboys",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "k9mSRP0MY3k"
     },
     "kBJe4H_WobA": {
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
@@ -15223,6 +15613,19 @@
       "title": "Real ALIEN picture of Tall Whites? ‼️😲",
       "updated_at": "2026-12-07T03:45:34.665405Z",
       "video_id": "krjgBGi6Nes"
+    },
+    "kuKBOvGO_jg": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-14T17:25:12Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "You Shouldn't Do Everything Your Ancestors Did | Dr. Daniel Lieberman",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "kuKBOvGO_jg"
     },
     "kv-m8EFYvi8": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
@@ -15876,6 +16279,19 @@
       "updated_at": "2026-12-05T15:51:41.316129Z",
       "video_id": "n4x-n8bNYhA"
     },
+    "nB0ix-9kqtU": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-23T17:00:17Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Bald for Christmas | Ep #212 - Oops All Santas! Christmas Special Vol. 2 w/ Zach Cherry & Doughboys",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "nB0ix-9kqtU"
+    },
     "nNRF0zXPYYg": {
       "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
       "channel_name": "Diary of a Pro Gambler",
@@ -16005,6 +16421,32 @@
       "updated_at": "2026-12-21T15:00:40.854224Z",
       "video_id": "niQewPTY1xM"
     },
+    "nj4mWtEtBXU": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-14T16:16:19Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Break Your RUMINATION Spiral By Doing This | Dr. Rick Hanson X Rich Roll Podcast",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "nj4mWtEtBXU"
+    },
+    "nltXcpskMqw": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-26T19:24:00Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "How to Rebuild Your Body, Mind & Soul After a Major Setback | Open Container E3",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "nltXcpskMqw"
+    },
     "nsSfW7IOiqk": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -16058,7 +16500,7 @@
       "first_seen_at": "2026-12-11T16:04:54.635052Z",
       "input_tokens": 10358,
       "like_count": 1,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 15 chapters.",
       "output_tokens": 1394,
@@ -16151,7 +16593,7 @@
       "comment_id": "Ugz0glDp1HHNxGlf0iJ4AaABAg",
       "first_seen_at": "2026-12-04T19:15:33.696994Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 74 chapters.",
       "publicly_visible": true,
@@ -16670,6 +17112,19 @@
       "updated_at": "2026-12-10T20:47:00.246023Z",
       "video_id": "pnthEQywdNY"
     },
+    "po-t1JkkeR0": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-07T17:30:44Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Your SUBCONSCIOUS Mind Needs These THREE Things | Jim Curtis X Rich Roll Podcast",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "po-t1JkkeR0"
+    },
     "prSEP6gvGH0": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -16749,7 +17204,7 @@
       "comment_id": "UgzPl7o8Yp2VXIIVrWR4AaABAg",
       "first_seen_at": "2026-12-02T05:15:33.337801Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 19 chapters.",
       "publicly_visible": true,
@@ -16809,6 +17264,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-04T21:15:36.943721Z",
       "video_id": "qEspKpIxArw"
+    },
+    "qEsr5wCQzS8": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-03T17:09:21Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "You Don't Need To Do More To Be More | Kegan Gill X Rich Roll Podcast",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "qEsr5wCQzS8"
     },
     "qFwiXyZHYbU": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -16938,6 +17406,19 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "qjPcaZf_plo"
     },
+    "qjk4jJmmuWc": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-27T15:01:06Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "First Blood influenced Werwulf | Christmas Bonus - Robert Eggers",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "qjk4jJmmuWc"
+    },
     "qlyXg6OBbrI": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -17053,6 +17534,19 @@
       "updated_at": "2026-12-08T00:15:19.252898Z",
       "video_id": "rFWsrp1tm1k"
     },
+    "rGpU61qDek8": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-21T17:56:47Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Mommy and Santa | Ep #212 - Oops All Santas! Christmas Special Vol. 2 w/ Zach Cherry and Doughboys",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "rGpU61qDek8"
+    },
     "rJhersrqO_I": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -17142,7 +17636,7 @@
       "comment_id": "UgxXkJz1U6WppvOeg0V4AaABAg",
       "first_seen_at": "2026-12-01T13:15:36.648250Z",
       "like_count": 27,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 24 chapters.",
       "published_at": "2026-12-01T13:00:35Z",
@@ -17226,6 +17720,19 @@
       "updated_at": "2026-12-15T18:57:18.075141Z",
       "video_id": "riSsF8xZDOQ"
     },
+    "rmUBOdXRjSA": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-18T19:41:26Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "THE PROCESS OF BRAIN CHANGE: NEUROPLASTICITY",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "rmUBOdXRjSA"
+    },
     "rn6iW7XDEHc": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
@@ -17268,7 +17775,7 @@
       "first_seen_at": "2026-12-11T15:47:24.769464Z",
       "input_tokens": 8798,
       "like_count": 4,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 12 chapters.",
       "output_tokens": 1039,
@@ -17821,6 +18328,19 @@
       "updated_at": "2026-12-17T18:52:08.335410Z",
       "video_id": "tKg6ab54hhI"
     },
+    "tUD2DaYMyY0": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-07T15:00:28Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Rewire Your Subconscious To TRANSFORM  Your Life & Behavior",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "tUD2DaYMyY0"
+    },
     "tWLGN2nj3ec": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -18104,7 +18624,7 @@
       "comment_id": "Ugx3p80ZDhQX1OYOb9d4AaABAg",
       "first_seen_at": "2026-11-30T20:15:36.620895Z",
       "like_count": 6,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 18 chapters.",
       "published_at": "2026-11-30T18:00:38Z",
@@ -18200,7 +18720,7 @@
       "comment_id": "UgyThzod9KDSDWUfhF14AaABAg",
       "first_seen_at": "2026-12-01T17:06:38.473547Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 12 chapters.",
       "published_at": "2026-12-01T15:30:15Z",
@@ -18270,7 +18790,7 @@
       "comment_id": "Ugx8YHZ8oHxlHw7XaX14AaABAg",
       "first_seen_at": "2026-12-01T17:08:51.924649Z",
       "like_count": 1,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 20 chapters.",
       "published_at": "2026-12-01T15:00:27Z",
@@ -18444,6 +18964,19 @@
       "updated_at": "2026-12-16T23:42:45.337922Z",
       "video_id": "v4TZikIy7Dw"
     },
+    "v5FgFit0I0k": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-26T14:27:41Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Robert Eggers’s favorite Christmas movies | Christmas Bonus - Robert Eggers",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "v5FgFit0I0k"
+    },
     "v5IJwVnTxzg": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "channel_name": "Latent Space",
@@ -18497,7 +19030,7 @@
       "comment_id": "UgyAcMcwfIqADQ7s_CR4AaABAg",
       "first_seen_at": "2026-12-02T00:15:35.270385Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 18 chapters.",
       "published_at": "2026-12-01T21:45:07Z",
@@ -18640,6 +19173,32 @@
       "updated_at": "2026-12-05T18:07:10.271161Z",
       "video_id": "vtxyvD58eDg"
     },
+    "vwk7QECDQhc": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-24T15:00:14Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "13 Powerful Moments From The Rich Roll Podcast | 2026",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "vwk7QECDQhc"
+    },
+    "vxlhv0Y9NG8": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-24T17:00:21Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "DO PSYCHEDELICS IS THEY WORK TO MAKE OTHER THERAPIES MORE EFFECTIVE?",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "vxlhv0Y9NG8"
+    },
     "w-qJVSKI0zk": {
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "channel_name": "Latent Space",
@@ -18658,6 +19217,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-06T17:45:34.606920Z",
       "video_id": "w-qJVSKI0zk"
+    },
+    "w04Wz5SBSJU": {
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "channel_name": "Rich Roll",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-21T17:13:51Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "What's Really Driving Your CRAVINGS? | Dr. Alan Goldhamer X Rich Roll Podcast",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "w04Wz5SBSJU"
     },
     "w2-owFmWBhE": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
@@ -19860,7 +20432,7 @@
       "comment_id": "UgxRAeV-UR4VoGcytk94AaABAg",
       "first_seen_at": "2026-12-02T00:15:35.270385Z",
       "like_count": 0,
-      "metrics_updated_at": "2026-12-28T09:16:26.668508Z",
+      "metrics_updated_at": "2026-12-28T16:27:21.788488Z",
       "model": "gemini-3.8-flash",
       "note": "Posted 12 chapters.",
       "published_at": "2026-12-01T21:15:27Z",
@@ -19988,6 +20560,19 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-08T22:45:34.199314Z",
       "video_id": "zQinhCNbDhI"
+    },
+    "zRHw-NRrvZk": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T16:28:00.760196Z",
+      "note": "Seeded existing feed entry.",
+      "published_at": "2026-12-26T18:00:13Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "seeded",
+      "title": "Santa's blunt cruise 🎅 | Bonus Ep #212 - Merry Cheeksmas Vol. 2 w/ Jack Bensinger",
+      "updated_at": "2026-12-28T16:28:00.760196Z",
+      "video_id": "zRHw-NRrvZk"
     },
     "zTtLJPIp6ss": {
       "channel_id": "UC4aJMVRrycBeOVEuidU4XVQ",

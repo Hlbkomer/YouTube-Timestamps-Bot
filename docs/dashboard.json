@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T15:58:15.115419+00:00",
+  "generated_at": "2026-12-28T16:28:01.669902+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-28T15:57:59Z",
+    "runner_label": "cloud-maintenance",
+    "mac_heartbeat_utc": "2026-12-28T16:14:52Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 237,
@@ -23,7 +23,7 @@
       "avg_cost_per_video": 0.0213
     },
     "vip_channels_count": 12,
-    "bot_pool_channels_count": 17,
+    "bot_pool_channels_count": 20,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
@@ -56,10 +56,10 @@
     },
     "shadowban_detected": true,
     "shadowban_note": "Paused (anonymous-api-key): 3/3 recent comments visible. Click Resume on dashboard when ready.",
-    "shadowban_checked_at": "2026-12-28T09:16:26.668508+00:00",
+    "shadowban_checked_at": "2026-12-28T16:27:21.788488+00:00",
     "mac_runner_paused": false,
     "bot_paused": false,
-    "last_discovery_at": "2026-12-21T15:00:12.388413+00:00"
+    "last_discovery_at": "2026-12-28T16:27:22.581744+00:00"
   },
   "daily_history": [
     {
@@ -790,6 +790,72 @@
       "comments_today": 0,
       "posted_count": 0,
       "db_only_count": 3,
+      "total_likes": 0,
+      "avg_likes": 0.0,
+      "checked_comments": 0,
+      "last_posted_at": null
+    },
+    {
+      "name": "Rich Roll",
+      "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
+      "url": "https://www.youtube.com/channel/UCpjlh0e319ksmoOD7bQFSiw",
+      "enabled": true,
+      "added_by": "el-chapo-boto",
+      "is_bot_channel": true,
+      "added_at": "2026-12-28",
+      "comment_mode": "comment",
+      "category": "health-psychology",
+      "min_duration_minutes": 15,
+      "languages": [
+        "en"
+      ],
+      "comments_today": 0,
+      "posted_count": 0,
+      "db_only_count": 0,
+      "total_likes": 0,
+      "avg_likes": 0.0,
+      "checked_comments": 0,
+      "last_posted_at": null
+    },
+    {
+      "name": "Andrew Huberman",
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "url": "https://www.youtube.com/channel/UC2D2CMWXMOVWx7giW1n3LIg",
+      "enabled": true,
+      "added_by": "el-chapo-boto",
+      "is_bot_channel": true,
+      "added_at": "2026-12-28",
+      "comment_mode": "comment",
+      "category": "health-psychology",
+      "min_duration_minutes": 15,
+      "languages": [
+        "en"
+      ],
+      "comments_today": 0,
+      "posted_count": 0,
+      "db_only_count": 0,
+      "total_likes": 0,
+      "avg_likes": 0.0,
+      "checked_comments": 0,
+      "last_posted_at": null
+    },
+    {
+      "name": "Stavvy's World",
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "url": "https://www.youtube.com/channel/UCBVAaHkKSwfzee79b7SPyPw",
+      "enabled": true,
+      "added_by": "el-chapo-boto",
+      "is_bot_channel": true,
+      "added_at": "2026-12-28",
+      "comment_mode": "comment",
+      "category": "wildcard",
+      "min_duration_minutes": 15,
+      "languages": [
+        "en"
+      ],
+      "comments_today": 0,
+      "posted_count": 0,
+      "db_only_count": 0,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 0,
