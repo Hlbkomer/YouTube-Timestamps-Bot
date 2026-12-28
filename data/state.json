@@ -86,7 +86,7 @@
     "2026-12-25": 8,
     "2026-12-26": 6,
     "2026-12-27": 8,
-    "2026-12-28": 4
+    "2026-12-28": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -13282,6 +13282,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-09T01:12:47.350030Z",
       "video_id": "eL3fa2W483Q"
+    },
+    "eNfByo35-3I": {
+      "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
+      "channel_name": "Nuxanor",
+      "estimated_cost_usd": 0.036457,
+      "first_seen_at": "2026-12-28T15:06:54.793402Z",
+      "input_tokens": 40504,
+      "model": "gemini-helium",
+      "note": "Published 23 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1621,
+      "published_at": "2026-12-28T15:00:37Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 776,
+      "title": "🚨 HOLY F**K... WE TOOK CUBA 🚨",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-28T15:06:54.793402Z",
+      "video_id": "eNfByo35-3I"
     },
     "eOjvhy8Igq4": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
