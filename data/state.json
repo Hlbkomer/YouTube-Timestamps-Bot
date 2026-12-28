@@ -3419,6 +3419,19 @@
       "updated_at": "2026-12-22T00:16:22.683844Z",
       "video_id": "7gdSWamKBi4"
     },
+    "7i1gToDI_rE": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-28T20:45:48.208000Z",
+      "note": "Duration 78s is below minimum 900s.",
+      "published_at": "2026-12-28T20:16:18Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Beefeaters | Ep #213 - Amelia Dimoldenberg",
+      "updated_at": "2026-12-28T20:45:48.208000Z",
+      "video_id": "7i1gToDI_rE"
+    },
     "7iNa-jQbT1A": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
       "channel_name": "Nux Taku",
