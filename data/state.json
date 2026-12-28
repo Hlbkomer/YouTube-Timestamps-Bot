@@ -86,7 +86,7 @@
     "2026-12-25": 8,
     "2026-12-26": 6,
     "2026-12-27": 8,
-    "2026-12-28": 11
+    "2026-12-28": 12
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4352,6 +4352,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-10T03:54:54.807366Z",
       "video_id": "Aoh4XHbrX4k"
+    },
+    "Aq9J_aArnWc": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.034256,
+      "first_seen_at": "2026-12-28T21:42:57.424110Z",
+      "input_tokens": 19662,
+      "model": "gemini-helium",
+      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 635,
+      "published_at": "2026-12-28T21:30:20Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "I thought making a game with AI would be easy..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-28T21:42:57.424110Z",
+      "video_id": "Aq9J_aArnWc"
     },
     "B4dLttZy77I": {
       "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
@@ -12602,6 +12621,19 @@
       "title": "IntoTheCryptoVerse.com use code: “HOLIDAY”",
       "updated_at": "2026-12-24T20:15:45.683883Z",
       "video_id": "aZK1UcF2liE"
+    },
+    "ae21P6siE-Q": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-28T21:42:57.424110Z",
+      "note": "Duration 58s is below minimum 900s.",
+      "published_at": "2026-12-28T21:17:40Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“The bottom formation process.”",
+      "updated_at": "2026-12-28T21:42:57.424110Z",
+      "video_id": "ae21P6siE-Q"
     },
     "aj6BQMv5k18": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
