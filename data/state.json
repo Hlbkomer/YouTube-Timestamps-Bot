@@ -86,7 +86,7 @@
     "2026-12-25": 8,
     "2026-12-26": 6,
     "2026-12-27": 8,
-    "2026-12-28": 10
+    "2026-12-28": 11
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -17255,6 +17255,25 @@
       "title": "The Rise and Fall of the Roman Empire and the Byzantine Empire | Lex Fridman Podcast #498",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "pv1TUJSEM2k"
+    },
+    "pzL4nlQIgOo": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.017611,
+      "first_seen_at": "2026-12-28T21:15:46.807447Z",
+      "input_tokens": 9216,
+      "model": "gemini-helium",
+      "note": "Published 14 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 505,
+      "published_at": "2026-12-28T21:00:31Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "HEGSETH TAKES OUT TUCKER CARLSON AHEAD OF CUBA OPERATION... HAHAHAH.",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-28T21:15:46.807447Z",
+      "video_id": "pzL4nlQIgOo"
     },
     "q0KSyXCVBr8": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",

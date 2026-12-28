@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:01:42.476854+00:00",
+  "generated_at": "2026-12-28T21:18:14.499936+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,17 +9,17 @@
     "mac_heartbeat_utc": "2026-12-28T19:52:53Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 238,
+      "used_credits": 239,
       "max_credits": 800,
-      "remaining_credits": 562
+      "remaining_credits": 561
     },
     "gemini_usage": {
-      "tracked_videos": 439,
-      "total_input_tokens": 10471426,
-      "total_output_tokens": 1027253,
+      "tracked_videos": 440,
+      "total_input_tokens": 10480642,
+      "total_output_tokens": 1027758,
       "total_thoughts_tokens": 650235,
-      "total_cost_usd": 9.2949,
-      "today_cost_usd": 0.1901,
+      "total_cost_usd": 9.3125,
+      "today_cost_usd": 0.2077,
       "avg_cost_per_video": 0.0212
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 10,
+    "chapters_today": 11,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 514,
-    "total_shared_library": 586,
-    "archived_transcripts_count": 316,
+    "total_db_only": 515,
+    "total_shared_library": 587,
+    "archived_transcripts_count": 317,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 378,
-      "supadata": 198,
+      "supadata": 199,
       "shared": 8,
       "cached": 1
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-28",
       "comments": 0,
-      "db_only": 10,
-      "total": 10
+      "db_only": 11,
+      "total": 11
     }
   ],
   "queue_items": [],
@@ -231,7 +231,7 @@
       ],
       "comments_today": 0,
       "posted_count": 8,
-      "db_only_count": 47,
+      "db_only_count": 48,
       "total_likes": 7,
       "avg_likes": 0.88,
       "checked_comments": 8,
@@ -863,6 +863,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "pzL4nlQIgOo",
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "title": "HEGSETH TAKES OUT TUCKER CARLSON AHEAD OF CUBA OPERATION... HAHAHAH.",
+      "status": "published_db_only",
+      "updated_at": "2026-12-28T21:15:46.807447+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 14,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 9216,
+      "output_tokens": 505,
+      "estimated_cost_usd": 0.017611,
+      "note": "Published 14 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "z_O4cqnNHv0",
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
@@ -2842,26 +2862,6 @@
       "output_tokens": 1302,
       "estimated_cost_usd": 0.03341,
       "note": "Published 34 chapters to shared library."
-    },
-    {
-      "video_id": "wk7oDig41LY",
-      "channel_id": "UCdl_gZZR6BtKi45eHFGAduw",
-      "channel_name": "iFL TV",
-      "title": "'ABSOLUTELY F****** CLUELESS...' - EDDIE HEARN EXPLODES! / AJ v FURY REMATCH, DANA WHITE, TKO OFFER",
-      "status": "published_db_only",
-      "updated_at": "2026-12-18T20:59:16.763244+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 12,
-      "shared_published": true,
-      "model": "gemini-helium",
-      "input_tokens": 8483,
-      "output_tokens": 536,
-      "estimated_cost_usd": 0.008372,
-      "note": "Published 12 chapters to shared library."
     }
   ],
   "rejected_channel_items": [
