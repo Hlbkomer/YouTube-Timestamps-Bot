@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T01:05:01.661390+00:00",
+  "generated_at": "2026-12-29T01:21:48.099855+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-29T01:04:56Z",
+    "mac_heartbeat_utc": "2026-12-29T01:21:42Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 239,
@@ -49,7 +49,7 @@
       "cached": 1
     },
     "queue_counts": {
-      "pending_live": 0,
+      "pending_live": 1,
       "pending_transcript": 0,
       "pending_publish": 0,
       "failed": 0
@@ -147,7 +147,17 @@
       "total": 1
     }
   ],
-  "queue_items": [],
+  "queue_items": [
+    {
+      "video_id": "YZrmey4Wb8g",
+      "channel_name": "Kill Tony",
+      "title": "KT #800 - JESUS TREJO + EHSAN AHMAD",
+      "status": "pending_live",
+      "retry_count": 1,
+      "updated_at": "2026-12-29T01:21:43.171239+00:00",
+      "note": "Video is currently 'upcoming'; will re-check later."
+    }
+  ],
   "channels": [
     {
       "name": "PowerfulJRE",
