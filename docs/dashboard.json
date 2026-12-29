@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T14:55:39.392431+00:00",
+  "generated_at": "2026-12-29T15:06:07.562812+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "cloud-maintenance",
-    "mac_heartbeat_utc": "2026-12-29T14:48:53Z",
+    "runner_label": "mac-local",
+    "mac_heartbeat_utc": "2026-12-29T15:05:35Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 239,
@@ -14,12 +14,12 @@
       "remaining_credits": 561
     },
     "gemini_usage": {
-      "tracked_videos": 448,
-      "total_input_tokens": 10648151,
-      "total_output_tokens": 1033847,
+      "tracked_videos": 449,
+      "total_input_tokens": 10654690,
+      "total_output_tokens": 1034304,
       "total_thoughts_tokens": 651226,
-      "total_cost_usd": 9.5054,
-      "today_cost_usd": 0.1587,
+      "total_cost_usd": 9.5121,
+      "today_cost_usd": 0.1653,
       "avg_cost_per_video": 0.0212
     },
     "vip_channels_count": 12,
@@ -27,23 +27,23 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 7,
+    "chapters_today": 8,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
-    "bot_pool_chapters_today": 1,
+    "bot_pool_chapters_today": 2,
     "max_bot_pool_chapters_per_day": 20,
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 523,
-    "total_shared_library": 595,
-    "archived_transcripts_count": 325,
+    "total_db_only": 524,
+    "total_shared_library": 596,
+    "archived_transcripts_count": 326,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 386,
+      "direct": 387,
       "supadata": 199,
       "shared": 8,
       "cached": 1
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-29",
       "comments": 0,
-      "db_only": 7,
-      "total": 7
+      "db_only": 8,
+      "total": 8
     }
   ],
   "queue_items": [],
@@ -789,7 +789,7 @@
       ],
       "comments_today": 0,
       "posted_count": 0,
-      "db_only_count": 3,
+      "db_only_count": 4,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 0,
@@ -863,6 +863,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "4lRHQ-nHu_M",
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "title": "Joe Russo is somehow making Avengers Doomsday Worse",
+      "status": "published_db_only",
+      "updated_at": "2026-12-29T15:05:36.518180+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 12,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 6539,
+      "output_tokens": 457,
+      "estimated_cost_usd": 0.006618,
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "fXqaqTuPmTY",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2842,26 +2862,6 @@
       "output_tokens": 850,
       "estimated_cost_usd": 0.007523,
       "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "aILbj3WupEo",
-      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
-      "channel_name": "Benjamin Cowen",
-      "title": "Michael Saylor: Closing Keynote - ITC Conference 2026",
-      "status": "published_db_only",
-      "updated_at": "2026-12-19T14:06:07.772215+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 21,
-      "shared_published": true,
-      "model": "gemini-helium",
-      "input_tokens": 13171,
-      "output_tokens": 463,
-      "estimated_cost_usd": 0.011614,
-      "note": "Published 21 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [

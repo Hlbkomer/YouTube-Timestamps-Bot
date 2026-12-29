@@ -14,7 +14,7 @@
     "2026-12-25": 2,
     "2026-12-26": 1,
     "2026-12-27": 2,
-    "2026-12-29": 1
+    "2026-12-29": 2
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -88,7 +88,7 @@
     "2026-12-26": 6,
     "2026-12-27": 8,
     "2026-12-28": 12,
-    "2026-12-29": 7
+    "2026-12-29": 8
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2135,6 +2135,25 @@
       "title": "THESE AI POKEMON BATTLES ARE BREATHTAKING 😂😂",
       "updated_at": "2026-12-29T02:11:53.226865Z",
       "video_id": "4hmvvONxJBc"
+    },
+    "4lRHQ-nHu_M": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "estimated_cost_usd": 0.006618,
+      "first_seen_at": "2026-12-29T15:05:36.518180Z",
+      "input_tokens": 6539,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 457,
+      "published_at": "2026-12-29T15:01:33Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Joe Russo is somehow making Avengers Doomsday Worse",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-29T15:05:36.518180Z",
+      "video_id": "4lRHQ-nHu_M"
     },
     "4lmiRzROTZg": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
