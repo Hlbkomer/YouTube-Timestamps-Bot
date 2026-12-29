@@ -88,7 +88,7 @@
     "2026-12-26": 6,
     "2026-12-27": 8,
     "2026-12-28": 12,
-    "2026-12-29": 4
+    "2026-12-29": 5
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -166,6 +166,25 @@
       "title": "Bitcoin: The Nature of Capitulations",
       "updated_at": "2026-12-17T01:23:32.612546Z",
       "video_id": "-3PlpRFHHnY"
+    },
+    "-9RCA8r0ukg": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.020073,
+      "first_seen_at": "2026-12-29T08:55:57.153212Z",
+      "input_tokens": 18349,
+      "model": "gemini-helium",
+      "note": "Published 25 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1683,
+      "published_at": "2026-12-29T08:50:05Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 991,
+      "title": "Kauza YZO, novinky OKTAGON TIME a finální předpovědi OKTAGON 100 | Breakdown Reakce",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-29T08:55:57.153212Z",
+      "video_id": "-9RCA8r0ukg"
     },
     "-AP0rd8x2_E": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
