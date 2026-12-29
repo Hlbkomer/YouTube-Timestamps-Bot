@@ -88,7 +88,7 @@
     "2026-12-26": 6,
     "2026-12-27": 8,
     "2026-12-28": 12,
-    "2026-12-29": 6
+    "2026-12-29": 7
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -14246,6 +14246,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-08T21:45:39.870479Z",
       "video_id": "fV6--8fvSlo"
+    },
+    "fXqaqTuPmTY": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.02099,
+      "first_seen_at": "2026-12-29T13:23:38.450708Z",
+      "input_tokens": 23981,
+      "model": "gemini-helium",
+      "note": "Published 21 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 801,
+      "published_at": "2026-12-29T13:00:16Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "I cheated..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-29T13:23:38.450708Z",
+      "video_id": "fXqaqTuPmTY"
     },
     "f_neykptZPY": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
