@@ -13,7 +13,8 @@
     "2026-12-23": 1,
     "2026-12-25": 2,
     "2026-12-26": 1,
-    "2026-12-27": 2
+    "2026-12-27": 2,
+    "2026-12-29": 1
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -87,7 +88,7 @@
     "2026-12-26": 6,
     "2026-12-27": 8,
     "2026-12-28": 12,
-    "2026-12-29": 2
+    "2026-12-29": 3
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5771,11 +5772,11 @@
       "first_seen_at": "2026-12-29T04:11:07.786671Z",
       "note": "Video is currently 'upcoming'; will re-check later.",
       "published_at": "2026-12-29T03:12:23Z",
-      "retry_count": 1,
+      "retry_count": 2,
       "shared_published": false,
       "status": "pending_live",
       "title": "BISPING'S BELIEVE YOU ME Podcast 715: The BYM Awards 2026!",
-      "updated_at": "2026-12-29T04:11:07.786671Z",
+      "updated_at": "2026-12-29T04:27:52.432912Z",
       "video_id": "G7AisZ-O3IY"
     },
     "GDk5rWWRkc8": {
@@ -11711,14 +11712,20 @@
     "YZrmey4Wb8g": {
       "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
       "channel_name": "Kill Tony",
+      "estimated_cost_usd": 0.031703,
       "first_seen_at": "2026-12-29T01:21:43.171239Z",
-      "note": "Video is currently 'live'; will re-check later.",
+      "input_tokens": 39925,
+      "model": "gemini-helium",
+      "note": "Published 19 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 469,
       "published_at": "2026-12-29T02:00:06Z",
       "retry_count": 11,
-      "shared_published": false,
-      "status": "pending_live",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
       "title": "KT #800 - JESUS TREJO + EHSAN AHMAD",
-      "updated_at": "2026-12-29T04:11:07.786671Z",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-29T04:27:52.432912Z",
       "video_id": "YZrmey4Wb8g"
     },
     "YdmK2Se5BW0": {
