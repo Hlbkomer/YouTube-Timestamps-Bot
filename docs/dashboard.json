@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T23:57:47.511690+00:00",
+  "generated_at": "2026-12-29T00:31:41.380178+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-28T23:57:43Z",
+    "mac_heartbeat_utc": "2026-12-29T00:31:02Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 239,
@@ -14,12 +14,12 @@
       "remaining_credits": 561
     },
     "gemini_usage": {
-      "tracked_videos": 441,
-      "total_input_tokens": 10500304,
-      "total_output_tokens": 1028393,
+      "tracked_videos": 442,
+      "total_input_tokens": 10514517,
+      "total_output_tokens": 1029046,
       "total_thoughts_tokens": 650235,
-      "total_cost_usd": 9.3468,
-      "today_cost_usd": 0.242,
+      "total_cost_usd": 9.3599,
+      "today_cost_usd": 0.0131,
       "avg_cost_per_video": 0.0212
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 12,
+    "chapters_today": 1,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 516,
-    "total_shared_library": 588,
-    "archived_transcripts_count": 318,
+    "total_db_only": 517,
+    "total_shared_library": 589,
+    "archived_transcripts_count": 319,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 379,
+      "direct": 380,
       "supadata": 199,
       "shared": 8,
       "cached": 1
@@ -62,12 +62,6 @@
     "last_discovery_at": "2026-12-28T16:27:22.581744+00:00"
   },
   "daily_history": [
-    {
-      "date": "2026-12-15",
-      "comments": 0,
-      "db_only": 20,
-      "total": 20
-    },
     {
       "date": "2026-12-16",
       "comments": 0,
@@ -145,6 +139,12 @@
       "comments": 0,
       "db_only": 12,
       "total": 12
+    },
+    {
+      "date": "2026-12-29",
+      "comments": 0,
+      "db_only": 1,
+      "total": 1
     }
   ],
   "queue_items": [],
@@ -231,7 +231,7 @@
       ],
       "comments_today": 0,
       "posted_count": 8,
-      "db_only_count": 48,
+      "db_only_count": 49,
       "total_likes": 7,
       "avg_likes": 0.88,
       "checked_comments": 8,
@@ -863,6 +863,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "ayWDl8gc10Q",
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "title": "CHINA IS IN TOTAL CHAOS RIGHT NOW... HOLY SH*T.",
+      "status": "published_db_only",
+      "updated_at": "2026-12-29T00:31:03.394676+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 18,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 14213,
+      "output_tokens": 653,
+      "estimated_cost_usd": 0.013109,
+      "note": "Published 18 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "Aq9J_aArnWc",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2842,26 +2862,6 @@
       "output_tokens": 528,
       "estimated_cost_usd": 0.009583,
       "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "W9tBrImDoS0",
-      "channel_id": "UCkd7avf-sjVjF-JqoxOt0qA",
-      "channel_name": "Boxing King Media",
-      "title": "‘TRUTH ON ANTHONY JOSHUA WIN & TRAINING TEAM USYK FIGHTER…’ Peter Fury IN UKRAINE | EXCLUSIVE ",
-      "status": "published_db_only",
-      "updated_at": "2026-12-18T21:06:29.124148+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "supadata",
-      "chapters_count": 12,
-      "shared_published": true,
-      "model": "gemini-helium",
-      "input_tokens": 8606,
-      "output_tokens": 1392,
-      "estimated_cost_usd": 0.011675,
-      "note": "Published 12 chapters to shared library."
     }
   ],
   "rejected_channel_items": [
