@@ -88,7 +88,7 @@
     "2026-12-26": 6,
     "2026-12-27": 8,
     "2026-12-28": 12,
-    "2026-12-29": 11
+    "2026-12-29": 12
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -20494,6 +20494,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-22T14:47:23.129866Z",
       "video_id": "xbdnJdgumes"
+    },
+    "xf7Fei3Tql8": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "estimated_cost_usd": 0.012143,
+      "first_seen_at": "2026-12-29T17:38:22.510482Z",
+      "input_tokens": 6120,
+      "model": "gemini-helium",
+      "note": "Published 10 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 395,
+      "published_at": "2026-12-29T17:32:44Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Bitcoin Social Interest Hits Historic Lows",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-29T17:38:22.510482Z",
+      "video_id": "xf7Fei3Tql8"
     },
     "xrhu7qoVxtY": {
       "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
