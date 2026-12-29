@@ -16234,6 +16234,19 @@
       "updated_at": "2026-12-08T15:45:40.840349Z",
       "video_id": "ly7cXmnB1-Y"
     },
+    "m6tlgzl4os8": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-29T08:05:54.218676Z",
+      "note": "Older than 24h on first discovery.",
+      "published_at": "2026-12-22T20:56:50Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_old",
+      "title": "Giant Bomb's Game of the Year 2026 | Day 3",
+      "updated_at": "2026-12-29T08:05:54.218676Z",
+      "video_id": "m6tlgzl4os8"
+    },
     "m8AKyyHk4-w": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
       "channel_name": "SKizzle",
