@@ -88,7 +88,7 @@
     "2026-12-26": 6,
     "2026-12-27": 8,
     "2026-12-28": 12,
-    "2026-12-29": 12
+    "2026-12-29": 14
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -4040,6 +4040,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-08T23:15:36.527392Z",
       "video_id": "9ulxQXPz-P0"
+    },
+    "9ynkN0Py7rY": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.0064,
+      "first_seen_at": "2026-12-29T18:11:51.396731Z",
+      "input_tokens": 6828,
+      "model": "gemini-helium",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 341,
+      "published_at": "2026-12-29T18:00:13Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "MASSIVE LEAK... THE CRACKDOWN IS FINALLY HERE HAHAHAHA",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-29T18:11:51.396731Z",
+      "video_id": "9ynkN0Py7rY"
     },
     "A0VImEWSZBQ": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -12358,6 +12377,19 @@
       "updated_at": "2026-12-08T23:15:36.527392Z",
       "video_id": "_8fEeXdG5wI"
     },
+    "_9nIFHvuIIE": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-29T18:11:51.396731Z",
+      "note": "Duration 58s is below minimum 900s.",
+      "published_at": "2026-12-29T17:56:33Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "IntoTheCryptoVerse.com use code: “HOLIDAY”",
+      "updated_at": "2026-12-29T18:11:51.396731Z",
+      "video_id": "_9nIFHvuIIE"
+    },
     "_BF0dqcOWzw": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -14832,6 +14864,25 @@
       "title": "The 15-Year Hunt For Cursed Diamonds | Blood From a Stone | Special",
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "gizP3chH0o4"
+    },
+    "gkJM4dHATmQ": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.036898,
+      "first_seen_at": "2026-12-29T18:11:51.396731Z",
+      "input_tokens": 44902,
+      "model": "gemini-helium",
+      "note": "Published 22 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 859,
+      "published_at": "2026-12-29T18:00:20Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Joe Rogan Experience #2602 - Brian Cory Dobbs",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-29T18:11:51.396731Z",
+      "video_id": "gkJM4dHATmQ"
     },
     "goWvs7GeCyo": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
