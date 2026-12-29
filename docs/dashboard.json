@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T05:52:17.265191+00:00",
+  "generated_at": "2026-12-29T06:08:58.653125+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-29T05:52:11Z",
+    "mac_heartbeat_utc": "2026-12-29T06:08:54Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 239,
@@ -153,8 +153,8 @@
       "channel_name": "Michael Bisping Podcast",
       "title": "BISPING'S BELIEVE YOU ME Podcast 715: The BYM Awards 2026!",
       "status": "pending_live",
-      "retry_count": 7,
-      "updated_at": "2026-12-29T05:52:13.034646+00:00",
+      "retry_count": 8,
+      "updated_at": "2026-12-29T06:08:55.074272+00:00",
       "note": "Video is currently 'live'; will re-check later."
     }
   ],
