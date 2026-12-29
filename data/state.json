@@ -88,7 +88,7 @@
     "2026-12-26": 6,
     "2026-12-27": 8,
     "2026-12-28": 12,
-    "2026-12-29": 3
+    "2026-12-29": 4
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5769,14 +5769,20 @@
     "G7AisZ-O3IY": {
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
       "channel_name": "Michael Bisping Podcast",
+      "estimated_cost_usd": 0.054673,
       "first_seen_at": "2026-12-29T04:11:07.786671Z",
-      "note": "Video is currently 'live'; will re-check later.",
+      "input_tokens": 31564,
+      "model": "gemini-helium",
+      "note": "Published 26 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 977,
       "published_at": "2026-12-29T05:00:08Z",
       "retry_count": 10,
-      "shared_published": false,
-      "status": "pending_live",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
       "title": "BISPING'S BELIEVE YOU ME Podcast 715: The BYM Awards 2026!",
-      "updated_at": "2026-12-29T06:42:20.312589Z",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-29T06:59:02.108947Z",
       "video_id": "G7AisZ-O3IY"
     },
     "GDk5rWWRkc8": {

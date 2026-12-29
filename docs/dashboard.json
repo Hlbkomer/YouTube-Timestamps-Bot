@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T06:42:24.432938+00:00",
+  "generated_at": "2026-12-29T06:59:18.702488+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-29T06:42:19Z",
+    "mac_heartbeat_utc": "2026-12-29T06:59:01Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 239,
@@ -14,12 +14,12 @@
       "remaining_credits": 561
     },
     "gemini_usage": {
-      "tracked_videos": 444,
-      "total_input_tokens": 10561593,
-      "total_output_tokens": 1029880,
+      "tracked_videos": 445,
+      "total_input_tokens": 10593157,
+      "total_output_tokens": 1030857,
       "total_thoughts_tokens": 650235,
-      "total_cost_usd": 9.3983,
-      "today_cost_usd": 0.0515,
+      "total_cost_usd": 9.453,
+      "today_cost_usd": 0.1062,
       "avg_cost_per_video": 0.0212
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 3,
+    "chapters_today": 4,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,20 +36,20 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 519,
-    "total_shared_library": 591,
-    "archived_transcripts_count": 321,
+    "total_db_only": 520,
+    "total_shared_library": 592,
+    "archived_transcripts_count": 322,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 382,
+      "direct": 383,
       "supadata": 199,
       "shared": 8,
       "cached": 1
     },
     "queue_counts": {
-      "pending_live": 1,
+      "pending_live": 0,
       "pending_transcript": 0,
       "pending_publish": 0,
       "failed": 0
@@ -143,21 +143,11 @@
     {
       "date": "2026-12-29",
       "comments": 0,
-      "db_only": 3,
-      "total": 3
+      "db_only": 4,
+      "total": 4
     }
   ],
-  "queue_items": [
-    {
-      "video_id": "G7AisZ-O3IY",
-      "channel_name": "Michael Bisping Podcast",
-      "title": "BISPING'S BELIEVE YOU ME Podcast 715: The BYM Awards 2026!",
-      "status": "pending_live",
-      "retry_count": 10,
-      "updated_at": "2026-12-29T06:42:20.312589+00:00",
-      "note": "Video is currently 'live'; will re-check later."
-    }
-  ],
+  "queue_items": [],
   "channels": [
     {
       "name": "PowerfulJRE",
@@ -351,7 +341,7 @@
       ],
       "comments_today": 0,
       "posted_count": 0,
-      "db_only_count": 3,
+      "db_only_count": 4,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 0,
@@ -873,6 +863,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "G7AisZ-O3IY",
+      "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
+      "channel_name": "Michael Bisping Podcast",
+      "title": "BISPING'S BELIEVE YOU ME Podcast 715: The BYM Awards 2026!",
+      "status": "published_db_only",
+      "updated_at": "2026-12-29T06:59:02.108947+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 26,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 31564,
+      "output_tokens": 977,
+      "estimated_cost_usd": 0.054673,
+      "note": "Published 26 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "YZrmey4Wb8g",
       "channel_id": "UCwzCMiicL-hBUzyjWiJaseg",
@@ -2852,26 +2862,6 @@
       "output_tokens": 248,
       "estimated_cost_usd": 0.004531,
       "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "rvswpcGpo98",
-      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
-      "channel_name": "Asmongold TV",
-      "title": "This game looks amazing..",
-      "status": "published_db_only",
-      "updated_at": "2026-12-19T01:49:44.857778+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 25,
-      "shared_published": true,
-      "model": "gemini-helium",
-      "input_tokens": 32238,
-      "output_tokens": 874,
-      "estimated_cost_usd": 0.027456,
-      "note": "Published 25 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
