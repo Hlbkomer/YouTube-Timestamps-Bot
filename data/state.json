@@ -88,7 +88,7 @@
     "2026-12-26": 6,
     "2026-12-27": 8,
     "2026-12-28": 12,
-    "2026-12-29": 10
+    "2026-12-29": 11
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -1434,6 +1434,25 @@
       "title": "WHAT ACTUALLY DETERMINES IF YOUR BRAIN CAN REWIRE?",
       "updated_at": "2026-12-28T16:28:00.760196Z",
       "video_id": "3-AkTQWoj4s"
+    },
+    "332D3wZfKqM": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.007633,
+      "first_seen_at": "2026-12-29T16:29:49.778607Z",
+      "input_tokens": 7618,
+      "model": "gemini-helium",
+      "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 512,
+      "published_at": "2026-12-29T16:00:32Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Avengers Doomsday can’t be THAT bad..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-29T16:29:49.778607Z",
+      "video_id": "332D3wZfKqM"
     },
     "33Fc_mLqY90": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",

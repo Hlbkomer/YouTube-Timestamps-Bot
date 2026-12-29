@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-29T15:56:32.969868+00:00",
+  "generated_at": "2026-12-29T16:31:33.007020+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-29T15:56:18Z",
+    "mac_heartbeat_utc": "2026-12-29T16:29:48Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 239,
-      "max_credits": 800,
-      "remaining_credits": 561
+      "used_credits": 0,
+      "max_credits": 700,
+      "remaining_credits": 700
     },
     "gemini_usage": {
-      "tracked_videos": 451,
-      "total_input_tokens": 10679018,
-      "total_output_tokens": 1035158,
+      "tracked_videos": 452,
+      "total_input_tokens": 10686636,
+      "total_output_tokens": 1035670,
       "total_thoughts_tokens": 651226,
-      "total_cost_usd": 9.5335,
-      "today_cost_usd": 0.1867,
+      "total_cost_usd": 9.5411,
+      "today_cost_usd": 0.1944,
       "avg_cost_per_video": 0.0211
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 10,
+    "chapters_today": 11,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 526,
-    "total_shared_library": 598,
-    "archived_transcripts_count": 328,
+    "total_db_only": 527,
+    "total_shared_library": 599,
+    "archived_transcripts_count": 329,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 389,
+      "direct": 390,
       "supadata": 199,
       "shared": 8,
       "cached": 1
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-29",
       "comments": 0,
-      "db_only": 10,
-      "total": 10
+      "db_only": 11,
+      "total": 11
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 13,
-      "db_only_count": 77,
+      "db_only_count": 78,
       "total_likes": 81,
       "avg_likes": 6.75,
       "checked_comments": 12,
@@ -863,6 +863,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "332D3wZfKqM",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "Avengers Doomsday can’t be THAT bad..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-29T16:29:49.778607+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 13,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 7618,
+      "output_tokens": 512,
+      "estimated_cost_usd": 0.007633,
+      "note": "Published 13 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "BbzPP6UMdUw",
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -2842,26 +2862,6 @@
       "output_tokens": 661,
       "estimated_cost_usd": 0.009326,
       "note": "Published 18 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "wIyYa8DjKMg",
-      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
-      "channel_name": "Nux Taku",
-      "title": "ASIANS ARE REVOLTING IN NYC… HOLY SH*T.",
-      "status": "published_db_only",
-      "updated_at": "2026-12-19T21:36:13.167496+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 16,
-      "shared_published": true,
-      "model": "gemini-helium",
-      "input_tokens": 10244,
-      "output_tokens": 1144,
-      "estimated_cost_usd": 0.011973,
-      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
