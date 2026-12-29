@@ -87,7 +87,7 @@
     "2026-12-26": 6,
     "2026-12-27": 8,
     "2026-12-28": 12,
-    "2026-12-29": 1
+    "2026-12-29": 2
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -5863,6 +5863,25 @@
       "title": "Alex Pereira's Future, Dana White Debates Eddie Hearn, UFC 335 & Fury-AJ Previews | BITB | 12/10/26",
       "updated_at": "2026-12-10T15:57:47.340289Z",
       "video_id": "GVJN6DTKp6E"
+    },
+    "GVaZ8KE_Qd4": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.006732,
+      "first_seen_at": "2026-12-29T03:52:08.735939Z",
+      "input_tokens": 7151,
+      "model": "gemini-helium",
+      "note": "Published 10 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 365,
+      "published_at": "2026-12-29T03:10:05Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "What the f*ck is going on with Cuba??",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-29T03:52:08.735939Z",
+      "video_id": "GVaZ8KE_Qd4"
     },
     "GX5j4PDxgSw": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
@@ -11682,11 +11701,11 @@
       "first_seen_at": "2026-12-29T01:21:43.171239Z",
       "note": "Video is currently 'live'; will re-check later.",
       "published_at": "2026-12-29T02:00:06Z",
-      "retry_count": 9,
+      "retry_count": 10,
       "shared_published": false,
       "status": "pending_live",
       "title": "KT #800 - JESUS TREJO + EHSAN AHMAD",
-      "updated_at": "2026-12-29T03:35:25.048465Z",
+      "updated_at": "2026-12-29T03:52:08.735939Z",
       "video_id": "YZrmey4Wb8g"
     },
     "YdmK2Se5BW0": {
