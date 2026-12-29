@@ -7959,6 +7959,19 @@
       "updated_at": "2026-12-21T22:19:18.273026Z",
       "video_id": "MB-dIsrXWN4"
     },
+    "MBQpAESqB5Q": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-29T19:19:17.350977Z",
+      "note": "Duration 38s is below minimum 900s.",
+      "published_at": "2026-12-29T19:02:08Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Catcalling men | Ep #213 - Amelia Dimoldenberg",
+      "updated_at": "2026-12-29T19:19:17.350977Z",
+      "video_id": "MBQpAESqB5Q"
+    },
     "MBYGKGJuuxg": {
       "channel_id": "UCpjlh0e319ksmoOD7bQFSiw",
       "channel_name": "Rich Roll",
