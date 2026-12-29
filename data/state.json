@@ -88,7 +88,7 @@
     "2026-12-26": 6,
     "2026-12-27": 8,
     "2026-12-28": 12,
-    "2026-12-29": 15
+    "2026-12-29": 16
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -9632,6 +9632,25 @@
       "title": "Corporate Is Becoming The Villain For The Youth | Sandeep Das | FO595 Raj Shamani",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "R3a6Ds5fjbw"
+    },
+    "RD4qdUBjlpY": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.014062,
+      "first_seen_at": "2026-12-29T21:15:59.956564Z",
+      "input_tokens": 12514,
+      "model": "gemini-helium",
+      "note": "Published 18 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1247,
+      "published_at": "2026-12-29T21:00:02Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "THEY ALL JUST FOUND OUT... MASS LAYOFFS ARE FINALLY HAPPENING HAHAHAHAHA.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-29T21:15:59.956564Z",
+      "video_id": "RD4qdUBjlpY"
     },
     "RKI1TkLNQMA": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
