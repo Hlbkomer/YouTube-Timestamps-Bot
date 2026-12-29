@@ -88,7 +88,7 @@
     "2026-12-26": 6,
     "2026-12-27": 8,
     "2026-12-28": 12,
-    "2026-12-29": 14
+    "2026-12-29": 15
   },
   "daily_counts": {
     "2026-11-29": 16,
@@ -2909,6 +2909,19 @@
       "title": "Sister owes me lava lamp | Bonus Ep #212 - Merry Cheeksmas Vol. 2 w/ Jack Bensinger",
       "updated_at": "2026-12-28T16:28:00.760196Z",
       "video_id": "6P2TY21xSPE"
+    },
+    "6Ql8T6LgtjQ": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "first_seen_at": "2026-12-29T18:45:30.241928Z",
+      "note": "Duration 10s is below minimum 900s.",
+      "published_at": "2026-12-29T18:40:55Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "#ResidentEvil 4k Steelbook",
+      "updated_at": "2026-12-29T18:45:30.241928Z",
+      "video_id": "6Ql8T6LgtjQ"
     },
     "6QoIYP3Xff4": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
@@ -15921,6 +15934,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-15T11:55:41.307227Z",
       "video_id": "kPUa6jnTyts"
+    },
+    "kSDEnBxVIx8": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.003247,
+      "first_seen_at": "2026-12-29T18:45:30.241928Z",
+      "input_tokens": 5443,
+      "model": "gemini-helium",
+      "note": "Published 10 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 387,
+      "published_at": "2026-12-29T18:30:02Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Hasan thinks you guys are stupid..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-29T18:45:30.241928Z",
+      "video_id": "kSDEnBxVIx8"
     },
     "kSEUoL-VPI4": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
