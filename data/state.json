@@ -5770,13 +5770,13 @@
       "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
       "channel_name": "Michael Bisping Podcast",
       "first_seen_at": "2026-12-29T04:11:07.786671Z",
-      "note": "Video is currently 'upcoming'; will re-check later.",
-      "published_at": "2026-12-29T03:12:23Z",
-      "retry_count": 3,
+      "note": "Video is currently 'live'; will re-check later.",
+      "published_at": "2026-12-29T05:00:08Z",
+      "retry_count": 4,
       "shared_published": false,
       "status": "pending_live",
       "title": "BISPING'S BELIEVE YOU ME Podcast 715: The BYM Awards 2026!",
-      "updated_at": "2026-12-29T04:45:24.800093Z",
+      "updated_at": "2026-12-29T05:02:06.375113Z",
       "video_id": "G7AisZ-O3IY"
     },
     "GDk5rWWRkc8": {
