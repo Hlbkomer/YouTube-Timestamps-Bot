@@ -89,7 +89,7 @@
     "2026-12-27": 8,
     "2026-12-28": 12,
     "2026-12-29": 16,
-    "2026-12-30": 1
+    "2026-12-30": 2
   },
   "daily_counts": {
     "2026-11-30": 8,
@@ -17657,6 +17657,25 @@
       "title": "THE JOOS GOYBEAMED HIS WIFE DAMMIT 😂😂",
       "updated_at": "2026-12-15T02:12:32.443366Z",
       "video_id": "pg-wPbLCfgM"
+    },
+    "plainc50w1w": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.007442,
+      "first_seen_at": "2026-12-30T14:01:08.789462Z",
+      "input_tokens": 8717,
+      "model": "gemini-helium",
+      "note": "Published 9 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 241,
+      "published_at": "2026-12-30T13:33:54Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "This is a nightmare for the left..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-30T14:01:08.789462Z",
+      "video_id": "plainc50w1w"
     },
     "pnnw0oOLBJU": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
