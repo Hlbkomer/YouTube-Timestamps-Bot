@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T18:36:43.183906+00:00",
+  "generated_at": "2026-12-30T18:53:38.078343+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-30T18:35:55Z",
+    "mac_heartbeat_utc": "2026-12-30T18:53:20Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 5,
@@ -14,12 +14,12 @@
       "remaining_credits": 695
     },
     "gemini_usage": {
-      "tracked_videos": 464,
-      "total_input_tokens": 10908801,
-      "total_output_tokens": 1043793,
+      "tracked_videos": 465,
+      "total_input_tokens": 10915675,
+      "total_output_tokens": 1044310,
       "total_thoughts_tokens": 651839,
-      "total_cost_usd": 9.7932,
-      "today_cost_usd": 0.1793,
+      "total_cost_usd": 9.8002,
+      "today_cost_usd": 0.1864,
       "avg_cost_per_video": 0.0211
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 7,
+    "chapters_today": 8,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,14 +36,14 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 539,
-    "total_shared_library": 611,
-    "archived_transcripts_count": 341,
+    "total_db_only": 540,
+    "total_shared_library": 612,
+    "archived_transcripts_count": 342,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 397,
+      "direct": 398,
       "supadata": 204,
       "shared": 8,
       "cached": 1
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-30",
       "comments": 0,
-      "db_only": 7,
-      "total": 7
+      "db_only": 8,
+      "total": 8
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 13,
-      "db_only_count": 81,
+      "db_only_count": 82,
       "total_likes": 81,
       "avg_likes": 6.75,
       "checked_comments": 12,
@@ -863,6 +863,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "liYQ9-yjzLk",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "HBO might get the last laugh..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-30T18:53:21.517228+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 14,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 6874,
+      "output_tokens": 517,
+      "estimated_cost_usd": 0.007094,
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "aQM9Z-h_VzM",
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
@@ -2842,26 +2862,6 @@
       "output_tokens": 377,
       "estimated_cost_usd": 0.006739,
       "note": "Published 10 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "cMQ_fr5qsTQ",
-      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
-      "channel_name": "Nux Taku",
-      "title": "HAHAHA... HOLLYWOOD JUST COLLAPSED AFTER AVENGERS DOOMSDAY NIGHTMARE.",
-      "status": "published_db_only",
-      "updated_at": "2026-12-20T21:16:05.466023+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 16,
-      "shared_published": true,
-      "model": "gemini-helium",
-      "input_tokens": 8594,
-      "output_tokens": 607,
-      "estimated_cost_usd": 0.008722,
-      "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
