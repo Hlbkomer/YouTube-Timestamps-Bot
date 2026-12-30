@@ -6557,6 +6557,19 @@
       "updated_at": "2026-12-14T23:57:30.143954Z",
       "video_id": "HwZWfbLZ9H8"
     },
+    "Hy7b3PhaL9Q": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-30T02:17:00.626630Z",
+      "note": "Duration 89s is below minimum 900s.",
+      "published_at": "2026-12-30T02:00:26Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "WHAT CUBA LOOKS LIKE RIGHT NOW 😂😂",
+      "updated_at": "2026-12-30T02:17:00.626630Z",
+      "video_id": "Hy7b3PhaL9Q"
+    },
     "HyDsf1DFEKI": {
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
       "channel_name": "MorePegasus",
