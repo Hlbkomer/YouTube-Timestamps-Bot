@@ -89,7 +89,7 @@
     "2026-12-27": 8,
     "2026-12-28": 12,
     "2026-12-29": 16,
-    "2026-12-30": 6
+    "2026-12-30": 7
   },
   "daily_counts": {
     "2026-11-30": 8,
@@ -12934,6 +12934,25 @@
       "title": "Drtivé KO Navajo Stirlinga proti Procházkovi! BREAKDOWN Reakce s Robem Pukačem",
       "updated_at": "2026-12-01T16:39:34.079906Z",
       "video_id": "aN7RnoyZXmQ"
+    },
+    "aQM9Z-h_VzM": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.046658,
+      "first_seen_at": "2026-12-30T18:35:56.539335Z",
+      "input_tokens": 53411,
+      "model": "gemini-helium",
+      "note": "Published 33 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1760,
+      "published_at": "2026-12-30T18:00:23Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "JRE MMA Show #192 with John Danaher & Gordon Ryan",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-30T18:35:56.539335Z",
+      "video_id": "aQM9Z-h_VzM"
     },
     "aUIfO-vZ_W8": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
