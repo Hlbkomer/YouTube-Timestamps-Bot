@@ -7649,6 +7649,19 @@
       "updated_at": "2026-12-15T00:14:16.011484Z",
       "video_id": "L9k8o2hECjw"
     },
+    "LAP7NKWDjBc": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-30T14:15:46.978031Z",
+      "note": "Duration 281s is below minimum 900s.",
+      "published_at": "2026-12-30T14:00:03Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Train Vlog",
+      "updated_at": "2026-12-30T14:15:46.978031Z",
+      "video_id": "LAP7NKWDjBc"
+    },
     "LD8Anyb4jZU": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
@@ -15075,6 +15088,19 @@
       "title": "Der unmögliche Ausbruch aus Auschwitz",
       "updated_at": "2026-12-06T18:34:46.908196Z",
       "video_id": "gyEb8ErG5x8"
+    },
+    "h-GUhOIKkPg": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-30T14:15:46.978031Z",
+      "note": "Duration 81s is below minimum 900s.",
+      "published_at": "2026-12-30T14:00:14Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "NEUTON VS PLANCK ANIME IS INSANE 😂😂😂",
+      "updated_at": "2026-12-30T14:15:46.978031Z",
+      "video_id": "h-GUhOIKkPg"
     },
     "h1X3Rr2b7Dc": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
