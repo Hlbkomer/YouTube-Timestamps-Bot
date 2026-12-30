@@ -89,7 +89,7 @@
     "2026-12-27": 8,
     "2026-12-28": 12,
     "2026-12-29": 16,
-    "2026-12-30": 9
+    "2026-12-30": 10
   },
   "daily_counts": {
     "2026-11-30": 8,
@@ -11995,6 +11995,25 @@
       "title": "BISPING'S BELIEVE YOU ME Podcast: 698:  Parnasse Rules Paris",
       "updated_at": "2026-11-29T17:47:44.423748Z",
       "video_id": "YQ0-EMgGMQI"
+    },
+    "YQyY4kKehYY": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.005004,
+      "first_seen_at": "2026-12-30T21:57:14.907857Z",
+      "input_tokens": 5067,
+      "model": "gemini-helium",
+      "note": "Published 8 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 321,
+      "published_at": "2026-12-30T21:19:19Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "The CEO behind Gucci actually said this..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-30T21:57:14.907857Z",
+      "video_id": "YQyY4kKehYY"
     },
     "YWsGnFfJny0": {
       "channel_id": "UCgiZs0J_0KaxmdccCUJuYdg",
