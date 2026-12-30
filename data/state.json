@@ -89,7 +89,7 @@
     "2026-12-27": 8,
     "2026-12-28": 12,
     "2026-12-29": 16,
-    "2026-12-30": 8
+    "2026-12-30": 9
   },
   "daily_counts": {
     "2026-11-30": 8,
@@ -17035,6 +17035,25 @@
       "title": "Bald for Christmas | Ep #212 - Oops All Santas! Christmas Special Vol. 2 w/ Zach Cherry & Doughboys",
       "updated_at": "2026-12-28T16:28:00.760196Z",
       "video_id": "nB0ix-9kqtU"
+    },
+    "nMQqPZt-Rmo": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.010346,
+      "first_seen_at": "2026-12-30T21:07:01.231505Z",
+      "input_tokens": 11270,
+      "model": "gemini-helium",
+      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 505,
+      "published_at": "2026-12-30T21:00:27Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "BLACK TIKTOK CANNOT COMPREHEND PER CAPITA... HAHAHAHA.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-30T21:07:01.231505Z",
+      "video_id": "nMQqPZt-Rmo"
     },
     "nNRF0zXPYYg": {
       "channel_id": "UC3mjUtupk7GC0POim3vIBNw",
