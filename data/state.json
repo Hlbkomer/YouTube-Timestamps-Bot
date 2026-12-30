@@ -13419,6 +13419,19 @@
       "updated_at": "2026-12-16T22:17:37.988470Z",
       "video_id": "c7-7It-_NKc"
     },
+    "cFL-8UJyp6A": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-30T23:04:29.566716Z",
+      "note": "Duration 92s is below minimum 900s.",
+      "published_at": "2026-12-30T23:00:17Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "AMERICAN GRIM REAPER VS CUBA HOLY MOLY",
+      "updated_at": "2026-12-30T23:04:29.566716Z",
+      "video_id": "cFL-8UJyp6A"
+    },
     "cGtdYooGgbU": {
       "channel_id": "UC4aJMVRrycBeOVEuidU4XVQ",
       "channel_name": "Siva Bharani Udaya Selvan",
