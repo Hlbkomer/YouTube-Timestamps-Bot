@@ -16157,6 +16157,19 @@
       "updated_at": "2026-12-10T00:32:45.866802Z",
       "video_id": "jgauNwHNvI8"
     },
+    "jifPBPz81ew": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2026-12-31T17:21:26.362455Z",
+      "note": "Duration 87s is below minimum 900s.",
+      "published_at": "2026-12-31T17:00:28Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "New Years Eve plans | Bonus Ep #213 - Live Call Show Vol. 48 (New Years Special!!)",
+      "updated_at": "2026-12-31T17:21:26.362455Z",
+      "video_id": "jifPBPz81ew"
+    },
     "js_vk2MOvXE": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
       "channel_name": "The Ariel Helwani Show",
@@ -16679,6 +16692,19 @@
       "title": "Khabib Nurmagomedov: Dagestan, MMA, UFC, Islam, Conor, Fedor & Football | Lex Fridman Podcast #500",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "l6USUAIKJls"
+    },
+    "l71O4T6f3hk": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-31T17:21:26.362455Z",
+      "note": "Duration 88s is below minimum 900s.",
+      "published_at": "2026-12-31T17:00:24Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "TRUMP THE 2000S KID 😂😂",
+      "updated_at": "2026-12-31T17:21:26.362455Z",
+      "video_id": "l71O4T6f3hk"
     },
     "l7_7gwoNdJ0": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",
