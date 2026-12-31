@@ -9058,6 +9058,19 @@
       "updated_at": "2026-12-04T19:30:46.929192Z",
       "video_id": "OZxaIh5t7vw"
     },
+    "ObG4MbkN29Y": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "first_seen_at": "2026-12-31T20:42:25.393642Z",
+      "note": "Duration 50s is below minimum 900s.",
+      "published_at": "2026-12-31T20:24:28Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "FOAM ROLLING: PERHAPS NOT THE BEST WAY TO START FASCIAL RELEASE (& A BETTER* ALTERNATIVE)",
+      "updated_at": "2026-12-31T20:42:25.393642Z",
+      "video_id": "ObG4MbkN29Y"
+    },
     "OdjOdxEkZEU": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
