@@ -90,7 +90,7 @@
     "2026-12-28": 12,
     "2026-12-29": 16,
     "2026-12-30": 10,
-    "2026-12-31": 1
+    "2026-12-31": 2
   },
   "daily_counts": {
     "2026-12-01": 15,
@@ -1903,6 +1903,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-08T23:00:59.959218Z",
       "video_id": "49hyhhb4YrI"
+    },
+    "4C_FkjuxNUk": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.02209,
+      "first_seen_at": "2026-12-31T04:01:14.341064Z",
+      "input_tokens": 24554,
+      "model": "gemini-helium",
+      "note": "Published 26 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 980,
+      "published_at": "2026-12-31T03:00:20Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "I made my girlfriend the hardest boss in my game..",
+      "transcript_provider": "supadata",
+      "updated_at": "2026-12-31T04:01:14.341064Z",
+      "video_id": "4C_FkjuxNUk"
     },
     "4GAkaCGV3XA": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",

@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-31T02:57:39.236972+00:00",
+  "generated_at": "2026-12-31T04:03:03.330658+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
-    "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-31T02:57:34Z",
+    "runner_label": "cloud-failover",
+    "mac_heartbeat_utc": "2026-12-31T03:14:17Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 5,
+      "used_credits": 6,
       "max_credits": 700,
-      "remaining_credits": 695
+      "remaining_credits": 694
     },
     "gemini_usage": {
-      "tracked_videos": 468,
-      "total_input_tokens": 10939077,
-      "total_output_tokens": 1045654,
+      "tracked_videos": 469,
+      "total_input_tokens": 10963631,
+      "total_output_tokens": 1046634,
       "total_thoughts_tokens": 651839,
-      "total_cost_usd": 9.8228,
-      "today_cost_usd": 0.0072,
+      "total_cost_usd": 9.8449,
+      "today_cost_usd": 0.0293,
       "avg_cost_per_video": 0.021
     },
     "vip_channels_count": 12,
@@ -27,7 +27,7 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 1,
+    "chapters_today": 2,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 543,
-    "total_shared_library": 615,
-    "archived_transcripts_count": 345,
+    "total_db_only": 544,
+    "total_shared_library": 616,
+    "archived_transcripts_count": 346,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 401,
-      "supadata": 204,
+      "supadata": 205,
       "shared": 8,
       "cached": 1
     },
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-31",
       "comments": 0,
-      "db_only": 1,
-      "total": 1
+      "db_only": 2,
+      "total": 2
     }
   ],
   "queue_items": [],
@@ -209,7 +209,7 @@
       ],
       "comments_today": 0,
       "posted_count": 13,
-      "db_only_count": 84,
+      "db_only_count": 85,
       "total_likes": 81,
       "avg_likes": 6.75,
       "checked_comments": 12,
@@ -863,6 +863,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "4C_FkjuxNUk",
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "title": "I made my girlfriend the hardest boss in my game..",
+      "status": "published_db_only",
+      "updated_at": "2026-12-31T04:01:14.341064+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 26,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 24554,
+      "output_tokens": 980,
+      "estimated_cost_usd": 0.02209,
+      "note": "Published 26 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "RBcy8rMaoUU",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2842,26 +2862,6 @@
       "output_tokens": 1060,
       "estimated_cost_usd": 0.023129,
       "note": "Published 23 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "1mNthxL87Og",
-      "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
-      "channel_name": "Post Disclosure World",
-      "title": "The UFO Disclosure Story Just Took a STRANGE Turn",
-      "status": "published_db_only",
-      "updated_at": "2026-12-21T00:54:07.451766+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 14,
-      "shared_published": true,
-      "model": "gemini-helium",
-      "input_tokens": 21036,
-      "output_tokens": 323,
-      "estimated_cost_usd": 0.016988,
-      "note": "Published 14 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
