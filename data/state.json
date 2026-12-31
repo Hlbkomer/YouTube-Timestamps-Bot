@@ -15,7 +15,7 @@
     "2026-12-26": 1,
     "2026-12-27": 2,
     "2026-12-29": 2,
-    "2026-12-31": 1
+    "2026-12-31": 2
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -91,7 +91,7 @@
     "2026-12-28": 12,
     "2026-12-29": 16,
     "2026-12-30": 10,
-    "2026-12-31": 6
+    "2026-12-31": 7
   },
   "daily_counts": {
     "2026-12-01": 15,
@@ -6313,6 +6313,25 @@
       "title": "Jeff Kaplan: World of Warcraft, Overwatch, Blizzard, and Future of Gaming | Lex Fridman Podcast #493",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "H9rF1CSSh-w"
+    },
+    "HBLMGciRf-c": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "estimated_cost_usd": 0.00547,
+      "first_seen_at": "2026-12-31T16:13:59.675125Z",
+      "input_tokens": 6038,
+      "model": "gemini-helium",
+      "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 251,
+      "published_at": "2026-12-31T16:01:33Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "AVENGERS THE KANG DYNASTY Breakdown | The Original Plan Explained",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-31T16:13:59.675125Z",
+      "video_id": "HBLMGciRf-c"
     },
     "HBkyVr5Yeb4": {
       "channel_id": "UCr78AIw8O_HGs2jMUAGEp_g",

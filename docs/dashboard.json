@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T15:57:20.665505+00:00",
+  "generated_at": "2026-12-31T16:14:48.130534+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
   "shared_repo": "Hlbkomer/YouTube-Shared-Chapters",
   "status": {
     "runner_label": "mac-local",
-    "mac_heartbeat_utc": "2026-12-31T15:56:01Z",
+    "mac_heartbeat_utc": "2026-12-31T16:13:58Z",
     "supadata": {
       "plan": "Free (100/mo)",
       "used_credits": 6,
@@ -14,12 +14,12 @@
       "remaining_credits": 694
     },
     "gemini_usage": {
-      "tracked_videos": 473,
-      "total_input_tokens": 11022487,
-      "total_output_tokens": 1050083,
+      "tracked_videos": 474,
+      "total_input_tokens": 11028525,
+      "total_output_tokens": 1050334,
       "total_thoughts_tokens": 653445,
-      "total_cost_usd": 9.9334,
-      "today_cost_usd": 0.1178,
+      "total_cost_usd": 9.9389,
+      "today_cost_usd": 0.1233,
       "avg_cost_per_video": 0.021
     },
     "vip_channels_count": 12,
@@ -27,23 +27,23 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 6,
+    "chapters_today": 7,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
-    "bot_pool_chapters_today": 1,
+    "bot_pool_chapters_today": 2,
     "max_bot_pool_chapters_per_day": 20,
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 548,
-    "total_shared_library": 620,
-    "archived_transcripts_count": 350,
+    "total_db_only": 549,
+    "total_shared_library": 621,
+    "archived_transcripts_count": 351,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
-      "direct": 405,
+      "direct": 406,
       "supadata": 205,
       "shared": 8,
       "cached": 1
@@ -143,8 +143,8 @@
     {
       "date": "2026-12-31",
       "comments": 0,
-      "db_only": 6,
-      "total": 6
+      "db_only": 7,
+      "total": 7
     }
   ],
   "queue_items": [],
@@ -789,7 +789,7 @@
       ],
       "comments_today": 0,
       "posted_count": 0,
-      "db_only_count": 4,
+      "db_only_count": 5,
       "total_likes": 0,
       "avg_likes": 0.0,
       "checked_comments": 0,
@@ -863,6 +863,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "HBLMGciRf-c",
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "title": "AVENGERS THE KANG DYNASTY Breakdown | The Original Plan Explained",
+      "status": "published_db_only",
+      "updated_at": "2026-12-31T16:13:59.675125+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "youtube-transcript-api-direct",
+      "chapters_count": 11,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 6038,
+      "output_tokens": 251,
+      "estimated_cost_usd": 0.00547,
+      "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.)."
+    },
     {
       "video_id": "4DIxre5KnXg",
       "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
@@ -2842,26 +2862,6 @@
       "output_tokens": 1799,
       "estimated_cost_usd": 0.048861,
       "note": "Published 26 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "l4M7s7_NnnY",
-      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
-      "channel_name": "Asmongold TV",
-      "title": "Nick Shirley just dropped a nuke..",
-      "status": "published_db_only",
-      "updated_at": "2026-12-21T17:18:43.135110+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 25,
-      "shared_published": true,
-      "model": "gemini-helium",
-      "input_tokens": 17104,
-      "output_tokens": 531,
-      "estimated_cost_usd": 0.014819,
-      "note": "Published 25 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
