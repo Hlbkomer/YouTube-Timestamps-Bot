@@ -89,7 +89,8 @@
     "2026-12-27": 8,
     "2026-12-28": 12,
     "2026-12-29": 16,
-    "2026-12-30": 10
+    "2026-12-30": 10,
+    "2026-12-31": 1
   },
   "daily_counts": {
     "2026-12-01": 15,
@@ -9747,6 +9748,25 @@
       "title": "Corporate Is Becoming The Villain For The Youth | Sandeep Das | FO595 Raj Shamani",
       "updated_at": "2026-12-02T11:51:51.423092Z",
       "video_id": "R3a6Ds5fjbw"
+    },
+    "RBcy8rMaoUU": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.007241,
+      "first_seen_at": "2026-12-31T00:27:59.484831Z",
+      "input_tokens": 7065,
+      "model": "gemini-helium",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 518,
+      "published_at": "2026-12-31T00:00:26Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Uber drivers might be cooked..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-31T00:27:59.484831Z",
+      "video_id": "RBcy8rMaoUU"
     },
     "RD4qdUBjlpY": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
