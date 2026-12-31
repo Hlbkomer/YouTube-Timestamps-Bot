@@ -91,7 +91,7 @@
     "2026-12-28": 12,
     "2026-12-29": 16,
     "2026-12-30": 10,
-    "2026-12-31": 9
+    "2026-12-31": 10
   },
   "daily_counts": {
     "2026-12-01": 15,
@@ -8222,6 +8222,25 @@
       "title": "Stop Smoking Using This Powerful Statement | Rich Roll Podcast",
       "updated_at": "2026-12-28T16:28:00.760196Z",
       "video_id": "MBYGKGJuuxg"
+    },
+    "MByL5PVq2b8": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.00605,
+      "first_seen_at": "2026-12-31T21:15:46.490842Z",
+      "input_tokens": 19620,
+      "model": "gemini-helium",
+      "note": "Published 24 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 851,
+      "published_at": "2026-12-31T21:00:32Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "My AI game is getting out of hand..",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-31T21:15:46.490842Z",
+      "video_id": "MByL5PVq2b8"
     },
     "MIJHJ6Innpg": {
       "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
