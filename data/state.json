@@ -19566,6 +19566,19 @@
       "updated_at": "2026-12-05T18:14:16.772178Z",
       "video_id": "uYO2fJ-M_M4"
     },
+    "uYcYsy-9Zq0": {
+      "channel_id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "channel_name": "Giant Bomb",
+      "first_seen_at": "2026-12-31T05:45:45.819451Z",
+      "note": "Older than 24h on first discovery.",
+      "published_at": "2026-12-23T00:32:59Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_old",
+      "title": "THE FINAL DAY. Giant Bomb's Game of the Year 2026 | Day 4",
+      "updated_at": "2026-12-31T05:45:45.819451Z",
+      "video_id": "uYcYsy-9Zq0"
+    },
     "uef2wLMFuY4": {
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
       "channel_name": "BD BREAKDOWN",
