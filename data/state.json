@@ -105,7 +105,7 @@
   },
   "hourly_comment_counts": {},
   "last_discovery_at": "2026-12-28T16:27:22.581744Z",
-  "mac_runner_paused": false,
+  "mac_runner_paused": true,
   "shadowban_checked_at": "2026-12-31T14:24:00.654377Z",
   "shadowban_detected": true,
   "shadowban_note": "Paused (anonymous-api-key): 3/3 recent comments visible. Click Resume on dashboard when ready.",
