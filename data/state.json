@@ -91,7 +91,7 @@
     "2026-12-28": 12,
     "2026-12-29": 16,
     "2026-12-30": 10,
-    "2026-12-31": 7
+    "2026-12-31": 9
   },
   "daily_counts": {
     "2026-12-01": 15,
@@ -407,6 +407,25 @@
       "title": "How The Steelers Survived Three Quarters Of Stalled Offense Ep 144",
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "-hUJEO6dh0A"
+    },
+    "-hWPySKS5Xk": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.050581,
+      "first_seen_at": "2026-12-31T18:11:30.032552Z",
+      "input_tokens": 62246,
+      "model": "gemini-helium",
+      "note": "Published 27 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1039,
+      "published_at": "2026-12-31T18:00:39Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Joe Rogan Experience #2603 - Brian Simpson",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-31T18:11:30.032552Z",
+      "video_id": "-hWPySKS5Xk"
     },
     "-jOUO0KwD8I": {
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
@@ -13391,6 +13410,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-08T18:15:39.818022Z",
       "video_id": "bS7CtHGEGjc"
+    },
+    "bSOwjSM2aZI": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.012236,
+      "first_seen_at": "2026-12-31T18:11:30.032552Z",
+      "input_tokens": 10145,
+      "model": "gemini-helium",
+      "note": "Published 11 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1234,
+      "published_at": "2026-12-31T18:00:18Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 805,
+      "title": "AI JUST BROKE THE INSTITUTIONS... HOLY F**KING SH*T.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-31T18:11:30.032552Z",
+      "video_id": "bSOwjSM2aZI"
     },
     "bSUnGNnVqIA": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
