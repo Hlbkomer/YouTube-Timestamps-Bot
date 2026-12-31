@@ -91,7 +91,7 @@
     "2026-12-28": 12,
     "2026-12-29": 16,
     "2026-12-30": 10,
-    "2026-12-31": 4
+    "2026-12-31": 5
   },
   "daily_counts": {
     "2026-12-01": 15,
@@ -12440,6 +12440,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-08T07:30:51.044552Z",
       "video_id": "ZU5xsfIv8wc"
+    },
+    "ZX3dYB7XCMo": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.016627,
+      "first_seen_at": "2026-12-31T15:05:43.034115Z",
+      "input_tokens": 9710,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 275,
+      "published_at": "2026-12-31T15:00:14Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "CUBA RESPONDS AND HASAN MELTS DOWN... BAHAHAHAHAHA.",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-31T15:05:43.034115Z",
+      "video_id": "ZX3dYB7XCMo"
     },
     "Z_SK9pdYHS0": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
