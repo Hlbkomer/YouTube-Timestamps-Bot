@@ -91,7 +91,7 @@
     "2026-12-28": 12,
     "2026-12-29": 16,
     "2026-12-30": 10,
-    "2026-12-31": 3
+    "2026-12-31": 4
   },
   "daily_counts": {
     "2026-12-01": 15,
@@ -2532,6 +2532,25 @@
       "title": "How Spawn Uses Claude to Build Games and Run the Company",
       "updated_at": "2026-12-07T19:08:31.362993Z",
       "video_id": "5SLCzk56hb8"
+    },
+    "5VocahAMU60": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.046215,
+      "first_seen_at": "2026-12-31T13:58:44.626071Z",
+      "input_tokens": 27915,
+      "model": "gemini-helium",
+      "note": "Published 22 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 579,
+      "published_at": "2026-12-31T13:30:26Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "The Big Announcement",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-31T13:58:44.626071Z",
+      "video_id": "5VocahAMU60"
     },
     "5VpRuE8BJCA": {
       "channel_id": "UCSM1TupMl-BlCpWJNvVCiFw",
