@@ -2731,6 +2731,19 @@
       "updated_at": "2026-12-04T00:15:37.468023Z",
       "video_id": "5mqE7UOgofo"
     },
+    "5nAuqP-6smA": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-31T18:45:40.567717Z",
+      "note": "Duration 790s is below minimum 900s.",
+      "published_at": "2026-12-31T18:11:12Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Reflections on 2026",
+      "updated_at": "2026-12-31T18:45:40.567717Z",
+      "video_id": "5nAuqP-6smA"
+    },
     "5pMgc0eqQgY": {
       "channel_id": "UCKGMHVipEvuZudhHD05FOYA",
       "channel_name": "Simplicissimus",
@@ -19655,6 +19668,19 @@
       "title": "BISPING'S BELIEVE YOU ME Podcast: Tom Vacates! Plus UFC 331 Picks Ft. Tim Elliott",
       "updated_at": "2026-11-29T17:47:44.423748Z",
       "video_id": "uIB354Kppu0"
+    },
+    "uJ1rZjHVu7Q": {
+      "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "channel_name": "Benjamin Cowen",
+      "first_seen_at": "2026-12-31T18:45:40.567717Z",
+      "note": "Duration 57s is below minimum 900s.",
+      "published_at": "2026-12-31T18:28:22Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "“What if plays out like it always does?”",
+      "updated_at": "2026-12-31T18:45:40.567717Z",
+      "video_id": "uJ1rZjHVu7Q"
     },
     "uKY8Ycy-40M": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
