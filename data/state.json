@@ -14,7 +14,8 @@
     "2026-12-25": 2,
     "2026-12-26": 1,
     "2026-12-27": 2,
-    "2026-12-29": 2
+    "2026-12-29": 2,
+    "2026-12-31": 1
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -90,7 +91,7 @@
     "2026-12-28": 12,
     "2026-12-29": 16,
     "2026-12-30": 10,
-    "2026-12-31": 2
+    "2026-12-31": 3
   },
   "daily_counts": {
     "2026-12-01": 15,
@@ -7795,6 +7796,25 @@
       "title": "Der berühmteste Mord der Geschichte",
       "updated_at": "2026-12-06T18:34:46.908196Z",
       "video_id": "LFyc2CsuQCA"
+    },
+    "LGcT228mV1Y": {
+      "channel_id": "UC2D2CMWXMOVWx7giW1n3LIg",
+      "channel_name": "Andrew Huberman",
+      "estimated_cost_usd": 0.011839,
+      "first_seen_at": "2026-12-31T13:07:22.651289Z",
+      "input_tokens": 10675,
+      "model": "gemini-helium",
+      "note": "Published 15 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1022,
+      "published_at": "2026-12-31T13:00:34Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 492,
+      "title": "Essentials: Fitness Toolkit for Improved Physical Health",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-31T13:07:22.651289Z",
+      "video_id": "LGcT228mV1Y"
     },
     "LH8elFO0Yqo": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
