@@ -91,7 +91,7 @@
     "2026-12-28": 12,
     "2026-12-29": 16,
     "2026-12-30": 10,
-    "2026-12-31": 5
+    "2026-12-31": 6
   },
   "daily_counts": {
     "2026-12-01": 15,
@@ -1923,6 +1923,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-31T04:01:14.341064Z",
       "video_id": "4C_FkjuxNUk"
+    },
+    "4DIxre5KnXg": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.013816,
+      "first_seen_at": "2026-12-31T15:56:02.323372Z",
+      "input_tokens": 10556,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.).",
+      "output_tokens": 1573,
+      "published_at": "2026-12-31T15:30:29Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 1114,
+      "title": "Hasan’s Dark Past Just Got Exposed…",
+      "transcript_provider": "youtube-transcript-api-direct",
+      "updated_at": "2026-12-31T15:56:02.323372Z",
+      "video_id": "4DIxre5KnXg"
     },
     "4GAkaCGV3XA": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
