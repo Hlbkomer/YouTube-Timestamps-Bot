@@ -13653,6 +13653,19 @@
       "updated_at": "2026-12-21T15:00:40.854224Z",
       "video_id": "cOulf_VvffI"
     },
+    "cWwtTaenI6g": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2026-12-31T14:15:38.891647Z",
+      "note": "Duration 150s is below minimum 900s.",
+      "published_at": "2026-12-31T14:00:06Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "A VIDEO GAME ABOUT ME FIGHTING MUSLIMS 😭😭",
+      "updated_at": "2026-12-31T14:15:38.891647Z",
+      "video_id": "cWwtTaenI6g"
+    },
     "c_AickqKLvw": {
       "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
       "channel_name": "Stavvy's World",
