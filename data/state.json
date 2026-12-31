@@ -3795,6 +3795,19 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "8cGfJOU3AlQ"
     },
+    "8iYwlOGT4hs": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "first_seen_at": "2026-12-31T06:01:13.823576Z",
+      "note": "Duration 34s is below minimum 900s.",
+      "published_at": "2026-12-31T05:49:04Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Robo Pukač: Česky, nebo slovensky? #breakdown #mma #robopukac #fnc",
+      "updated_at": "2026-12-31T06:01:13.823576Z",
+      "video_id": "8iYwlOGT4hs"
+    },
     "8k2xH1CCASg": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
