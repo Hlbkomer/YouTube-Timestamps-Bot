@@ -92,7 +92,7 @@
     "2026-12-29": 16,
     "2026-12-30": 10,
     "2026-12-31": 10,
-    "2027-01-01": 3
+    "2027-01-01": 4
   },
   "daily_counts": {
     "2026-12-02": 9,
@@ -13674,6 +13674,25 @@
       "title": "David Grusch Drops a Truly BIZARRE Revelation",
       "updated_at": "2026-11-29T19:47:09.420877Z",
       "video_id": "bxhUVcFkgyw"
+    },
+    "bxxMcYP2LBA": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.011341,
+      "first_seen_at": "2027-01-01T16:01:05.129089Z",
+      "input_tokens": 9271,
+      "model": "gemini-helium",
+      "note": "Published 15 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1170,
+      "published_at": "2027-01-01T15:30:39Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 582,
+      "title": "xQc went straight for the throat..",
+      "transcript_provider": "supadata",
+      "updated_at": "2027-01-01T16:01:05.129089Z",
+      "video_id": "bxxMcYP2LBA"
     },
     "c-313sIpL_0": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
