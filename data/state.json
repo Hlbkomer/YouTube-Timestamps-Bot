@@ -92,7 +92,7 @@
     "2026-12-29": 16,
     "2026-12-30": 10,
     "2026-12-31": 10,
-    "2027-01-01": 5
+    "2027-01-01": 7
   },
   "daily_counts": {
     "2026-12-02": 9,
@@ -9007,6 +9007,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-23T15:53:52.883785Z",
       "video_id": "OQ5xEEt4fRQ"
+    },
+    "OQt6p2fvrkQ": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.011466,
+      "first_seen_at": "2027-01-01T18:15:39.812223Z",
+      "input_tokens": 11678,
+      "model": "gemini-helium",
+      "note": "Published 20 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 722,
+      "published_at": "2027-01-01T18:00:08Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "EVERYONE'S TALKING ABOUT HOW BADLY THIS BACKFIRED... HAHAHAHA.",
+      "transcript_provider": "supadata",
+      "updated_at": "2027-01-01T18:15:39.812223Z",
+      "video_id": "OQt6p2fvrkQ"
     },
     "OVKt_xyQouw": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
@@ -20303,6 +20322,25 @@
       "title": "What Frontier Labs Buy: A Data Deep Dive with Handshake AI — Garrett Lord & Team",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "v5IJwVnTxzg"
+    },
+    "v6e2OLVdbDE": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.014178,
+      "first_seen_at": "2027-01-01T18:15:39.812223Z",
+      "input_tokens": 7147,
+      "model": "gemini-helium",
+      "note": "Published 20 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 461,
+      "published_at": "2027-01-01T18:00:19Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "He showed AI some gameplay. It made THIS..",
+      "transcript_provider": "supadata",
+      "updated_at": "2027-01-01T18:15:39.812223Z",
+      "video_id": "v6e2OLVdbDE"
     },
     "v6zFvIpgaio": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
