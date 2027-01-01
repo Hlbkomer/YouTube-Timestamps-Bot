@@ -92,7 +92,7 @@
     "2026-12-29": 16,
     "2026-12-30": 10,
     "2026-12-31": 10,
-    "2027-01-01": 7
+    "2027-01-01": 8
   },
   "daily_counts": {
     "2026-12-02": 9,
@@ -19580,15 +19580,20 @@
     "tB7-3CLeG20": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
+      "estimated_cost_usd": 0.082633,
       "first_seen_at": "2027-01-01T18:30:54.084949Z",
-      "note": "Generation failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "input_tokens": 50174,
+      "model": "gemini-helium",
+      "note": "Published 35 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 983,
       "published_at": "2027-01-01T18:00:05Z",
       "retry_count": 1,
-      "shared_published": false,
-      "status": "failed",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
       "title": "Joe Rogan Experience #2604 - Joey Diaz",
-      "transcript_provider": "supadata",
-      "updated_at": "2027-01-01T18:30:54.084949Z",
+      "transcript_provider": "transcript-cache",
+      "updated_at": "2027-01-01T18:45:57.912294Z",
       "video_id": "tB7-3CLeG20"
     },
     "tDHjiN2yw80": {
