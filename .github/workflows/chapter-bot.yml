@@ -80,6 +80,8 @@ jobs:
       - name: Checkout repository
         if: steps.check_mac.outputs.should_run == 'true'
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Check global pause flag in state.json
         id: check_pause
