@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:16:47.484104+00:00",
+  "generated_at": "2027-01-01T18:31:03.693619+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,9 +9,9 @@
     "mac_heartbeat_utc": "2026-12-31T22:29:36Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 13,
+      "used_credits": 14,
       "max_credits": 700,
-      "remaining_credits": 687
+      "remaining_credits": 686
     },
     "gemini_usage": {
       "tracked_videos": 484,
@@ -38,13 +38,13 @@
     "total_posted": 72,
     "total_db_only": 559,
     "total_shared_library": 631,
-    "archived_transcripts_count": 361,
+    "archived_transcripts_count": 362,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 409,
-      "supadata": 212,
+      "supadata": 213,
       "shared": 8,
       "cached": 1
     },
@@ -52,7 +52,7 @@
       "pending_live": 0,
       "pending_transcript": 0,
       "pending_publish": 0,
-      "failed": 0
+      "failed": 1
     },
     "shadowban_detected": true,
     "shadowban_note": "Paused (anonymous-api-key): 3/3 recent comments visible. Click Resume on dashboard when ready.",
@@ -147,7 +147,17 @@
       "total": 7
     }
   ],
-  "queue_items": [],
+  "queue_items": [
+    {
+      "video_id": "tB7-3CLeG20",
+      "channel_name": "PowerfulJRE",
+      "title": "Joe Rogan Experience #2604 - Joey Diaz",
+      "status": "failed",
+      "retry_count": 1,
+      "updated_at": "2027-01-01T18:30:54.084949+00:00",
+      "note": "Generation failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    }
+  ],
   "channels": [
     {
       "name": "PowerfulJRE",

@@ -19577,6 +19577,20 @@
       "updated_at": "2026-12-05T16:06:51.108263Z",
       "video_id": "t6Jrww8kG24"
     },
+    "tB7-3CLeG20": {
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "channel_name": "PowerfulJRE",
+      "first_seen_at": "2027-01-01T18:30:54.084949Z",
+      "note": "Generation failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "published_at": "2027-01-01T18:00:05Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "failed",
+      "title": "Joe Rogan Experience #2604 - Joey Diaz",
+      "transcript_provider": "supadata",
+      "updated_at": "2027-01-01T18:30:54.084949Z",
+      "video_id": "tB7-3CLeG20"
+    },
     "tDHjiN2yw80": {
       "channel_id": "UCrxm8U7aEu18LW3YRFZSvNg",
       "channel_name": "Lucrative James",
