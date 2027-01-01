@@ -92,7 +92,7 @@
     "2026-12-29": 16,
     "2026-12-30": 10,
     "2026-12-31": 10,
-    "2027-01-01": 1
+    "2027-01-01": 2
   },
   "daily_counts": {
     "2026-12-02": 9,
@@ -18325,6 +18325,25 @@
       "transcript_provider": "supadata",
       "updated_at": "2026-12-28T21:15:46.807447Z",
       "video_id": "pzL4nlQIgOo"
+    },
+    "pzPKHHlFu7A": {
+      "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
+      "channel_name": "Nuxanor",
+      "estimated_cost_usd": 0.031763,
+      "first_seen_at": "2027-01-01T15:01:03.281022Z",
+      "input_tokens": 39496,
+      "model": "gemini-helium",
+      "note": "Published 25 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 571,
+      "published_at": "2027-01-01T15:00:17Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "🚨 TRUMP DECLARES 'OPEN WAR' ON COMMIES... HAPPY NEW YEAR 🚨",
+      "transcript_provider": "supadata",
+      "updated_at": "2027-01-01T15:01:03.281022Z",
+      "video_id": "pzPKHHlFu7A"
     },
     "q0KSyXCVBr8": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
