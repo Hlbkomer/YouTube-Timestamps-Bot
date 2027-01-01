@@ -91,7 +91,8 @@
     "2026-12-28": 12,
     "2026-12-29": 16,
     "2026-12-30": 10,
-    "2026-12-31": 10
+    "2026-12-31": 10,
+    "2027-01-01": 1
   },
   "daily_counts": {
     "2026-12-02": 9,
@@ -2472,6 +2473,25 @@
       "title": "SNEAKO JUST ARRESTED FOR TERRORISM... BAHAHAHAHAHA.",
       "updated_at": "2026-11-29T15:31:59.327579Z",
       "video_id": "58aG4CrUVeg"
+    },
+    "5HG0c4VM2QY": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.007007,
+      "first_seen_at": "2027-01-01T13:15:42.566749Z",
+      "input_tokens": 8008,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 267,
+      "published_at": "2027-01-01T13:00:10Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Ethan Klein just lost it on stream..",
+      "transcript_provider": "supadata",
+      "updated_at": "2027-01-01T13:15:42.566749Z",
+      "video_id": "5HG0c4VM2QY"
     },
     "5HjnQYS1QOc": {
       "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
