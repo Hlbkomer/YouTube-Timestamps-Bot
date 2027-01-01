@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:02:03.331689+00:00",
+  "generated_at": "2027-01-01T16:46:31.817284+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,25 +9,25 @@
     "mac_heartbeat_utc": "2026-12-31T22:29:36Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 10,
+      "used_credits": 11,
       "max_credits": 700,
-      "remaining_credits": 690
+      "remaining_credits": 689
     },
     "gemini_usage": {
-      "tracked_videos": 481,
-      "total_input_tokens": 11187930,
-      "total_output_tokens": 1055760,
+      "tracked_videos": 482,
+      "total_input_tokens": 11221243,
+      "total_output_tokens": 1056827,
       "total_thoughts_tokens": 654832,
-      "total_cost_usd": 10.0669,
-      "today_cost_usd": 0.0592,
-      "avg_cost_per_video": 0.0209
+      "total_cost_usd": 10.1249,
+      "today_cost_usd": 0.1172,
+      "avg_cost_per_video": 0.021
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 20,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 4,
+    "chapters_today": 5,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 556,
-    "total_shared_library": 628,
-    "archived_transcripts_count": 358,
+    "total_db_only": 557,
+    "total_shared_library": 629,
+    "archived_transcripts_count": 359,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 409,
-      "supadata": 209,
+      "supadata": 210,
       "shared": 8,
       "cached": 1
     },
@@ -143,8 +143,8 @@
     {
       "date": "2027-01-01",
       "comments": 0,
-      "db_only": 4,
-      "total": 4
+      "db_only": 5,
+      "total": 5
     }
   ],
   "queue_items": [],
@@ -431,7 +431,7 @@
       ],
       "comments_today": 0,
       "posted_count": 3,
-      "db_only_count": 25,
+      "db_only_count": 26,
       "total_likes": 8,
       "avg_likes": 2.67,
       "checked_comments": 3,
@@ -863,6 +863,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "uaKzdgDCR68",
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "title": "OKTAGON 100, Lucerna, Rizin a Novinky ze světa bojových sportů | Breakdown #287",
+      "status": "published_db_only",
+      "updated_at": "2027-01-01T16:46:03.387718+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 21,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 33313,
+      "output_tokens": 1067,
+      "estimated_cost_usd": 0.057972,
+      "note": "Published 21 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "bxxMcYP2LBA",
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
@@ -2842,26 +2862,6 @@
       "output_tokens": 413,
       "estimated_cost_usd": 0.012555,
       "note": "Published 12 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "ShB512Wca8k",
-      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
-      "channel_name": "Asmongold TV",
-      "title": "This was supposed to be easy..",
-      "status": "published_db_only",
-      "updated_at": "2026-12-22T13:23:46.816519+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 17,
-      "shared_published": true,
-      "model": "gemini-helium",
-      "input_tokens": 8335,
-      "output_tokens": 594,
-      "estimated_cost_usd": 0.008479,
-      "note": "Published 17 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [

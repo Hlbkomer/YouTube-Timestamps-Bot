@@ -92,7 +92,7 @@
     "2026-12-29": 16,
     "2026-12-30": 10,
     "2026-12-31": 10,
-    "2027-01-01": 4
+    "2027-01-01": 5
   },
   "daily_counts": {
     "2026-12-02": 9,
@@ -19924,6 +19924,25 @@
       "title": "THE FINAL DAY. Giant Bomb's Game of the Year 2026 | Day 4",
       "updated_at": "2026-12-31T05:45:45.819451Z",
       "video_id": "uYcYsy-9Zq0"
+    },
+    "uaKzdgDCR68": {
+      "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
+      "channel_name": "BD BREAKDOWN",
+      "estimated_cost_usd": 0.057972,
+      "first_seen_at": "2027-01-01T16:46:03.387718Z",
+      "input_tokens": 33313,
+      "model": "gemini-helium",
+      "note": "Published 21 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 1067,
+      "published_at": "2027-01-01T16:41:38Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "OKTAGON 100, Lucerna, Rizin a Novinky ze světa bojových sportů | Breakdown #287",
+      "transcript_provider": "supadata",
+      "updated_at": "2027-01-01T16:46:03.387718Z",
+      "video_id": "uaKzdgDCR68"
     },
     "uef2wLMFuY4": {
       "channel_id": "UCz3SOWhRElo3dh4qAEa5_Og",
