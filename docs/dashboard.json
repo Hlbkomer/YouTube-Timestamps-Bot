@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:04:41.399259+00:00",
+  "generated_at": "2027-01-01T15:47:33.608065+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,25 +9,25 @@
     "mac_heartbeat_utc": "2026-12-31T22:29:36Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 8,
+      "used_credits": 9,
       "max_credits": 700,
-      "remaining_credits": 692
+      "remaining_credits": 691
     },
     "gemini_usage": {
-      "tracked_videos": 479,
-      "total_input_tokens": 11168040,
-      "total_output_tokens": 1054296,
+      "tracked_videos": 480,
+      "total_input_tokens": 11178659,
+      "total_output_tokens": 1054590,
       "total_thoughts_tokens": 654250,
-      "total_cost_usd": 10.0465,
-      "today_cost_usd": 0.0388,
-      "avg_cost_per_video": 0.021
+      "total_cost_usd": 10.0556,
+      "today_cost_usd": 0.0478,
+      "avg_cost_per_video": 0.0209
     },
     "vip_channels_count": 12,
     "bot_pool_channels_count": 20,
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 2,
+    "chapters_today": 3,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
@@ -36,15 +36,15 @@
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
     "total_posted": 72,
-    "total_db_only": 554,
-    "total_shared_library": 626,
-    "archived_transcripts_count": 356,
+    "total_db_only": 555,
+    "total_shared_library": 627,
+    "archived_transcripts_count": 357,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 409,
-      "supadata": 207,
+      "supadata": 208,
       "shared": 8,
       "cached": 1
     },
@@ -143,8 +143,8 @@
     {
       "date": "2027-01-01",
       "comments": 0,
-      "db_only": 2,
-      "total": 2
+      "db_only": 3,
+      "total": 3
     }
   ],
   "queue_items": [],
@@ -297,7 +297,7 @@
       ],
       "comments_today": 0,
       "posted_count": 6,
-      "db_only_count": 27,
+      "db_only_count": 28,
       "total_likes": 2,
       "avg_likes": 0.33,
       "checked_comments": 6,
@@ -863,6 +863,26 @@
     }
   ],
   "recent_videos": [
+    {
+      "video_id": "GL0N2u90Wsg",
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "title": "New Ethan Tamara Leaks Are Insane..",
+      "status": "published_db_only",
+      "updated_at": "2027-01-01T15:45:41.040366+00:00",
+      "comment_id": null,
+      "like_count": null,
+      "reply_count": null,
+      "publicly_visible": null,
+      "transcript_provider": "supadata",
+      "chapters_count": 13,
+      "shared_published": true,
+      "model": "gemini-helium",
+      "input_tokens": 10619,
+      "output_tokens": 294,
+      "estimated_cost_usd": 0.009067,
+      "note": "Published 13 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).)."
+    },
     {
       "video_id": "pzPKHHlFu7A",
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
@@ -2842,26 +2862,6 @@
       "output_tokens": 701,
       "estimated_cost_usd": 0.012815,
       "note": "Published 16 chapters to shared DB only (Shadowban canary paused commenting.)."
-    },
-    {
-      "video_id": "RqbInrQhc8I",
-      "channel_id": "UCMTmbsnNJ8zj7E0UZfsoS7A",
-      "channel_name": "Michael Bisping Podcast",
-      "title": "BISPING'S BELIEVE YOU ME Podcast:  714: UFC Ref Tells All Ft. Joe Pyfer & Marc Goddard",
-      "status": "published_db_only",
-      "updated_at": "2026-12-22T05:53:09.251760+00:00",
-      "comment_id": null,
-      "like_count": null,
-      "reply_count": null,
-      "publicly_visible": null,
-      "transcript_provider": "youtube-transcript-api-direct",
-      "chapters_count": 28,
-      "shared_published": true,
-      "model": "gemini-helium",
-      "input_tokens": 40913,
-      "output_tokens": 1054,
-      "estimated_cost_usd": 0.034637,
-      "note": "Published 28 chapters to shared DB only (Shadowban canary paused commenting.)."
     }
   ],
   "rejected_channel_items": [
