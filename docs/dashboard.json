@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:16:01.476490+00:00",
+  "generated_at": "2027-01-01T00:01:09.530198+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -19,7 +19,7 @@
       "total_output_tokens": 1053458,
       "total_thoughts_tokens": 654250,
       "total_cost_usd": 10.0078,
-      "today_cost_usd": 0.1922,
+      "today_cost_usd": 0,
       "avg_cost_per_video": 0.021
     },
     "vip_channels_count": 12,
@@ -27,11 +27,11 @@
     "max_bot_pool_channels": 30,
     "comments_today": 0,
     "max_comments_per_day": 8,
-    "chapters_today": 10,
+    "chapters_today": 0,
     "max_chapters_per_day": 60,
     "bot_pool_today": 0,
     "max_bot_pool_comments_per_day": 5,
-    "bot_pool_chapters_today": 2,
+    "bot_pool_chapters_today": 0,
     "max_bot_pool_chapters_per_day": 20,
     "comments_this_hour": 0,
     "max_comments_per_hour": 1,
@@ -62,12 +62,6 @@
     "last_discovery_at": "2026-12-28T16:27:22.581744+00:00"
   },
   "daily_history": [
-    {
-      "date": "2026-12-18",
-      "comments": 0,
-      "db_only": 17,
-      "total": 17
-    },
     {
       "date": "2026-12-19",
       "comments": 0,
@@ -145,6 +139,12 @@
       "comments": 0,
       "db_only": 10,
       "total": 10
+    },
+    {
+      "date": "2027-01-01",
+      "comments": 0,
+      "db_only": 0,
+      "total": 0
     }
   ],
   "queue_items": [],
