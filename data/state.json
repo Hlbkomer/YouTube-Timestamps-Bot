@@ -18835,6 +18835,19 @@
       "updated_at": "2026-12-28T16:28:00.760196Z",
       "video_id": "rGpU61qDek8"
     },
+    "rIbLXtGQ2DM": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "first_seen_at": "2027-01-01T23:30:53.646568Z",
+      "note": "Duration 76s is below minimum 900s.",
+      "published_at": "2027-01-01T23:00:16Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "AI IS PUTTING SOUL INTO POKEMON 😂😂",
+      "updated_at": "2027-01-01T23:30:53.646568Z",
+      "video_id": "rIbLXtGQ2DM"
+    },
     "rJhersrqO_I": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
