@@ -92,7 +92,7 @@
     "2026-12-29": 16,
     "2026-12-30": 10,
     "2026-12-31": 10,
-    "2027-01-01": 8
+    "2027-01-01": 9
   },
   "daily_counts": {
     "2026-12-02": 9,
@@ -20885,6 +20885,25 @@
       "title": "⚡️Anthropic: Know Before You IPO — Tanay Jaipuria, Wing VC",
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "wX8nDtGIfYA"
+    },
+    "wYTufPnRi3I": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.006147,
+      "first_seen_at": "2027-01-01T21:15:40.960095Z",
+      "input_tokens": 6641,
+      "model": "gemini-helium",
+      "note": "Published 14 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 311,
+      "published_at": "2027-01-01T21:00:20Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Tesla’s robots are getting scary good..",
+      "transcript_provider": "supadata",
+      "updated_at": "2027-01-01T21:15:40.960095Z",
+      "video_id": "wYTufPnRi3I"
     },
     "w_D7oCravg0": {
       "channel_id": "UCRvqjQPSeaWn-uEx-w0XOIg",
