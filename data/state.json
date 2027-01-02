@@ -15,7 +15,8 @@
     "2026-12-26": 1,
     "2026-12-27": 2,
     "2026-12-29": 2,
-    "2026-12-31": 2
+    "2026-12-31": 2,
+    "2027-01-02": 1
   },
   "daily_bot_pool_counts": {
     "2026-12-07": 2
@@ -88,7 +89,7 @@
     "2026-12-30": 10,
     "2026-12-31": 10,
     "2027-01-01": 9,
-    "2027-01-02": 2
+    "2027-01-02": 3
   },
   "daily_counts": {
     "2026-12-04": 3,
@@ -14260,6 +14261,25 @@
       "title": "Grand Theft Lucrative",
       "updated_at": "2026-11-29T17:27:19.471867Z",
       "video_id": "dPUETv5JFlM"
+    },
+    "dVMaoSRynpA": {
+      "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ",
+      "channel_name": "Heavy Spoilers",
+      "estimated_cost_usd": 0.006772,
+      "first_seen_at": "2027-01-02T13:45:44.683426Z",
+      "input_tokens": 7240,
+      "model": "gemini-helium",
+      "note": "Published 13 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 358,
+      "published_at": "2027-01-02T13:28:38Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "two drunk losers complaining about Avengers Doomsday again",
+      "transcript_provider": "supadata",
+      "updated_at": "2027-01-02T13:45:44.683426Z",
+      "video_id": "dVMaoSRynpA"
     },
     "dWTj4vTt_Qo": {
       "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
