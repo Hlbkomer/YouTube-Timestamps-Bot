@@ -89,7 +89,7 @@
     "2026-12-30": 10,
     "2026-12-31": 10,
     "2027-01-01": 9,
-    "2027-01-02": 5
+    "2027-01-02": 6
   },
   "daily_counts": {
     "2026-12-04": 3,
@@ -20983,6 +20983,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-05T18:13:38.898171Z",
       "video_id": "wTdqkloiSvk"
+    },
+    "wTlGwSSb6vs": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.006905,
+      "first_seen_at": "2027-01-02T16:15:43.142060Z",
+      "input_tokens": 6557,
+      "model": "gemini-helium",
+      "note": "Published 16 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 530,
+      "published_at": "2027-01-02T16:00:31Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "All she had to do was leave..",
+      "transcript_provider": "supadata",
+      "updated_at": "2027-01-02T16:15:43.142060Z",
+      "video_id": "wTlGwSSb6vs"
     },
     "wTqHRJPM4Ck": {
       "channel_id": "UCVOdVp54jLrFhRUm4S29HeA",
