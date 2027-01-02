@@ -87,7 +87,8 @@
     "2026-12-29": 16,
     "2026-12-30": 10,
     "2026-12-31": 10,
-    "2027-01-01": 9
+    "2027-01-01": 9,
+    "2027-01-02": 1
   },
   "daily_counts": {
     "2026-12-04": 3,
@@ -18800,15 +18801,20 @@
     "rFUv-WJfZnI": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
       "channel_name": "Asmongold TV",
+      "estimated_cost_usd": 0.007652,
       "first_seen_at": "2027-01-02T00:15:43.791814Z",
-      "note": "Generation failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}",
+      "input_tokens": 7363,
+      "model": "gemini-helium",
+      "note": "Published 15 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 568,
       "published_at": "2027-01-02T00:00:24Z",
       "retry_count": 1,
-      "shared_published": false,
-      "status": "failed",
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
       "title": "The cops got a new toy..",
-      "transcript_provider": "supadata",
-      "updated_at": "2027-01-02T00:15:43.791814Z",
+      "transcript_provider": "transcript-cache",
+      "updated_at": "2027-01-02T00:30:54.246505Z",
       "video_id": "rFUv-WJfZnI"
     },
     "rFWsrp1tm1k": {
