@@ -21,10 +21,6 @@
     "2026-12-07": 2
   },
   "daily_channel_comment_counts": {
-    "2026-12-02": {
-      "UCQeRaTukNYft1_6AZPACnog": 1,
-      "UCeDNCzyWtX6Y1ThbVuxbrtw": 1
-    },
     "2026-12-04": {
       "UCQeRaTukNYft1_6AZPACnog": 1,
       "UCVOdVp54jLrFhRUm4S29HeA": 1,
@@ -62,7 +58,6 @@
     }
   },
   "daily_chapter_counts": {
-    "2026-12-02": 12,
     "2026-12-03": 19,
     "2026-12-04": 16,
     "2026-12-05": 15,
@@ -95,7 +90,6 @@
     "2027-01-01": 9
   },
   "daily_counts": {
-    "2026-12-02": 9,
     "2026-12-04": 3,
     "2026-12-05": 8,
     "2026-12-06": 1,
