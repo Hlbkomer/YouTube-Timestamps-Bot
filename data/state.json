@@ -89,7 +89,7 @@
     "2026-12-30": 10,
     "2026-12-31": 10,
     "2027-01-01": 9,
-    "2027-01-02": 4
+    "2027-01-02": 5
   },
   "daily_counts": {
     "2026-12-04": 3,
@@ -10101,6 +10101,25 @@
       "transcript_provider": "youtube-transcript-api-direct",
       "updated_at": "2026-12-14T12:26:02.203873Z",
       "video_id": "RQBAdAShuNs"
+    },
+    "RQLYKsoeWw0": {
+      "channel_id": "UCjuKQCmKlCtrPL2wl1uIphQ",
+      "channel_name": "MorePegasus",
+      "estimated_cost_usd": 0.009736,
+      "first_seen_at": "2027-01-02T15:45:42.580888Z",
+      "input_tokens": 10676,
+      "model": "gemini-helium",
+      "note": "Published 12 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 461,
+      "published_at": "2027-01-02T15:30:20Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "Hasan Is F**king Cooked..",
+      "transcript_provider": "supadata",
+      "updated_at": "2027-01-02T15:45:42.580888Z",
+      "video_id": "RQLYKsoeWw0"
     },
     "RSZ2Apn4kL0": {
       "channel_id": "UCNgWKYz-_O0ji11BG9crjLA",
