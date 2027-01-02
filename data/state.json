@@ -18837,6 +18837,19 @@
       "updated_at": "2026-12-02T11:31:03.636437Z",
       "video_id": "qo9NYpDJkSo"
     },
+    "qolGOoQjQMc": {
+      "channel_id": "UCBVAaHkKSwfzee79b7SPyPw",
+      "channel_name": "Stavvy's World",
+      "first_seen_at": "2027-01-02T17:15:42.228308Z",
+      "note": "Duration 97s is below minimum 900s.",
+      "published_at": "2027-01-02T17:00:33Z",
+      "retry_count": 0,
+      "shared_published": false,
+      "status": "skipped_too_short",
+      "title": "Lying to family about unemployment | Bonus Ep #213 - Live Call Show Vol. 48 (New Years Special!!)",
+      "updated_at": "2027-01-02T17:15:42.228308Z",
+      "video_id": "qolGOoQjQMc"
+    },
     "qrKuqmJmz0Q": {
       "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
       "channel_name": "PowerfulJRE",
