@@ -89,7 +89,7 @@
     "2026-12-30": 10,
     "2026-12-31": 10,
     "2027-01-01": 9,
-    "2027-01-02": 3
+    "2027-01-02": 4
   },
   "daily_counts": {
     "2026-12-04": 3,
@@ -15968,6 +15968,25 @@
       "title": "The Evolution of AAWSAP | Bigelow Podcast Ep. 2",
       "updated_at": "2026-11-29T15:36:54.066046Z",
       "video_id": "hz7jHEgYzQw"
+    },
+    "i-V16AfJ4xs": {
+      "channel_id": "UCBBU7zUOhR_qShfMV26UUCA",
+      "channel_name": "Nux Taku",
+      "estimated_cost_usd": 0.00897,
+      "first_seen_at": "2027-01-02T15:15:56.468754Z",
+      "input_tokens": 9210,
+      "model": "gemini-helium",
+      "note": "Published 15 chapters to shared DB only (Cloud failover is configured for Shared DB only (comments run on Mac).).",
+      "output_tokens": 550,
+      "published_at": "2027-01-02T15:00:44Z",
+      "retry_count": 0,
+      "shared_published": true,
+      "status": "published_db_only",
+      "thoughts_tokens": 0,
+      "title": "CUBAN REGIME COLLAPSED... TOTAL APOCALYPSE FOR THE LEFT.",
+      "transcript_provider": "supadata",
+      "updated_at": "2027-01-02T15:15:56.468754Z",
+      "video_id": "i-V16AfJ4xs"
     },
     "iBA1btP3LHk": {
       "channel_id": "UCQeRaTukNYft1_6AZPACnog",
