@@ -18797,6 +18797,20 @@
       "updated_at": "2026-12-21T16:11:51.278280Z",
       "video_id": "r2J_Lj8TqmM"
     },
+    "rFUv-WJfZnI": {
+      "channel_id": "UCQeRaTukNYft1_6AZPACnog",
+      "channel_name": "Asmongold TV",
+      "first_seen_at": "2027-01-02T00:15:43.791814Z",
+      "note": "Generation failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}",
+      "published_at": "2027-01-02T00:00:24Z",
+      "retry_count": 1,
+      "shared_published": false,
+      "status": "failed",
+      "title": "The cops got a new toy..",
+      "transcript_provider": "supadata",
+      "updated_at": "2027-01-02T00:15:43.791814Z",
+      "video_id": "rFUv-WJfZnI"
+    },
     "rFWsrp1tm1k": {
       "channel_id": "UC67hCZ36ZgD5M8Og72_SUkw",
       "channel_name": "Post Disclosure World",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:01:09.306126+00:00",
+  "generated_at": "2027-01-02T00:19:53.220459+00:00",
   "bot_name": "el-chapo-boto",
   "user_owner": "user",
   "repo": "Hlbkomer/YouTube-Timestamps-Bot",
@@ -9,9 +9,9 @@
     "mac_heartbeat_utc": "2026-12-31T22:29:36Z",
     "supadata": {
       "plan": "Free (100/mo)",
-      "used_credits": 15,
+      "used_credits": 16,
       "max_credits": 700,
-      "remaining_credits": 685
+      "remaining_credits": 684
     },
     "gemini_usage": {
       "tracked_videos": 486,
@@ -38,13 +38,13 @@
     "total_posted": 72,
     "total_db_only": 561,
     "total_shared_library": 633,
-    "archived_transcripts_count": 363,
+    "archived_transcripts_count": 364,
     "total_likes": 158,
     "total_replies": 9,
     "avg_likes_overall": 2.26,
     "provider_counts": {
       "direct": 409,
-      "supadata": 213,
+      "supadata": 214,
       "shared": 8,
       "cached": 2
     },
@@ -52,7 +52,7 @@
       "pending_live": 0,
       "pending_transcript": 0,
       "pending_publish": 0,
-      "failed": 0
+      "failed": 1
     },
     "shadowban_detected": true,
     "shadowban_note": "Paused (anonymous-api-key): 3/3 recent comments visible. Click Resume on dashboard when ready.",
@@ -147,7 +147,17 @@
       "total": 0
     }
   ],
-  "queue_items": [],
+  "queue_items": [
+    {
+      "video_id": "rFUv-WJfZnI",
+      "channel_name": "Asmongold TV",
+      "title": "The cops got a new toy..",
+      "status": "failed",
+      "retry_count": 1,
+      "updated_at": "2027-01-02T00:15:43.791814+00:00",
+      "note": "Generation failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}"
+    }
+  ],
   "channels": [
     {
       "name": "PowerfulJRE",
